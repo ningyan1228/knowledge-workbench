@@ -58999,4 +58999,98 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 72
     }
   }
+]).concat([
+  {
+    "id": "lasure-production-montmelian",
+    "company": "Lasure Production",
+    "productId": "nl-h-860",
+    "country": "France",
+    "countryZh": "法国",
+    "city": "Montmélian, Savoie (own business/manufacturing address; France country-level illustrative marker, not factory or city coordinates)",
+    "latitude": 46.6,
+    "longitude": 2.2,
+    "fit": "可开发候选",
+    "signal": "自主配方生产木材防护涂料并设研发及质控实验室；AQUA LP为水性丙烯酸／醇酸木器底涂及面涂。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "独立审读官网首页完整可见经营导航、企业制造／配方／原料试验和实验室介绍、AQUA LP完整产品正文及法律声明／联系页。经营为木材着色、木器涂料、浸渍油、清漆、蜡、成品防护与处理剂，兼售工具、清洁剂及稀释剂等配套。已读可见范围未识别CPP／CPO或水性聚烯烃原料分散体外售；客户自行测试新原料并配制木器涂料，是下游配方角色。有限范围排除，未声称逐读全部SKU、SDS或辅助品完整化学成分。XILIX为木材预处理成品的推荐／销售，不推为水性CPO输入分散体或当前Berkem股权关系。Lasure Production、SARL ALPEINTURE、SIREN451158208、VAT FR74451158208和Montmélian地址合并一户，Lasure Chimie只保留网站所述早期起源，不伪造当前母公司关系。 NLH860仅据用户原始Rev01 TDS木器水性涂料功能添加剂和润湿／渗透方向初评；不把客户丙烯酸／醇酸体系说成已采用CPP，不保证相容性、抗UV、防水、玩具合规、耐候或当前采购。"
+    },
+    "contact": {
+      "label": "官网联系表单及公司公开电话；真实收件邮箱未公开，表单未提交",
+      "phone": "04 79 71 52 50",
+      "contactUrl": "https://www.lasure-prod.com/nous-contacter"
+    },
+    "source": {
+      "label": "Own AQUA LP original: water-based acrylic/alkyd wood stain for priming and finishing; own manufacturing and lab separately sourced",
+      "url": "https://www.lasure-prod.com/huisserie/110-lasure-a-l-eau-aqua-lp.html"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自主配方生产木材防护涂料并设研发及质控实验室；AQUA LP为水性丙烯酸／醇酸木器底涂及面涂。 自有水性木器配方／制造对应NLH860原始Rev01 TDS的wood coatings及润湿、渗透初评用途，形成潜在原料评估关系；不等于确认采购、已用我方产品或现配方相容。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "自主配方生产木材防护涂料并设研发及质控实验室；AQUA LP为水性丙烯酸／醇酸木器底涂及面涂。",
+      "sourceName": "Own Home and About manufacture/formulation/laboratory originals, AQUA LP water-based wood primer/finish product, legal operator and real public Contact form; original user NLH860 Rev01 TDS independently verified",
+      "sourceUrl": "https://www.lasure-prod.com/huisserie/110-lasure-a-l-eau-aqua-lp.html",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://www.lasure-prod.com/",
+      "contactPage": "https://www.lasure-prod.com/nous-contacter",
+      "generalPhone": "04 79 71 52 50",
+      "generalPhoneEvidence": {
+        "company": "Lasure Production",
+        "value": "04 79 71 52 50",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own actual Contact form and business contact block",
+            "url": "https://www.lasure-prod.com/nous-contacter",
+            "summary": "Exact 04 79 71 52 50 printed repeatedly with Lasure Production, Avenue de la Caronnière,73800Montmélian. Company business telephone only, not WhatsApp, fax or named procurement contact."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Avenue de la Caronnière,73800Montmélian,France. Own legal notice identifies SARL ALPEINTURE,SIREN451158208,VAT FR74451158208,Chambéry RCS and Lasure Production at this address. Self-reported legal identity,not separate registry/currentultimateownership audit. Historical Bouchet/LasureChimie origins not currentpersonrole or parent relationship. Site About holiday banner refers2025/2026,not currentholidayhours.46.6,2.2 is France country-level illustration,not factory-gate geocoding. No recipient email published in accepted originals; votre@email.com is visitor-input placeholder,not company mailbox. Own Contact page publicly supplies inquiry form; not submitted.",
+      "sources": [
+        {
+          "label": "Own Lasure Production original https://www.lasure-prod.com/",
+          "url": "https://www.lasure-prod.com/"
+        },
+        {
+          "label": "Own Lasure Production original https://www.lasure-prod.com/content/13-qui-sommes-nous-",
+          "url": "https://www.lasure-prod.com/content/13-qui-sommes-nous-"
+        },
+        {
+          "label": "Own Lasure Production original https://www.lasure-prod.com/huisserie/110-lasure-a-l-eau-aqua-lp.html",
+          "url": "https://www.lasure-prod.com/huisserie/110-lasure-a-l-eau-aqua-lp.html"
+        },
+        {
+          "label": "Own Lasure Production original https://www.lasure-prod.com/content/2-mentions-legales",
+          "url": "https://www.lasure-prod.com/content/2-mentions-legales"
+        },
+        {
+          "label": "Own Lasure Production original https://www.lasure-prod.com/nous-contacter",
+          "url": "https://www.lasure-prod.com/nous-contacter"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "lasure-production-montmelian",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Lasure Production Team,\n\nYour AQUA LP is a water-based acrylic/alkyd wood stain for priming and finishing.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your AQUA LP is a water-based acrylic/alkyd wood stain for priming and finishing.",
+      "evidenceUrl": "https://www.lasure-prod.com/huisserie/110-lasure-a-l-eau-aqua-lp.html",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 79
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
