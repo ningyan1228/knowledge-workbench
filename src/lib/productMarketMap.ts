@@ -60055,4 +60055,118 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 85
     }
   }
+]).concat([
+  {
+    "id": "cleopatre-colles-ballan-mire",
+    "company": "Cléopâtre Colles et Couleurs",
+    "productId": "nl-8260",
+    "country": "France",
+    "countryZh": "法国",
+    "city": "Ballan-Miré (own factory city and official SDS address; France country-level illustrative marker, not factory GPS)",
+    "latitude": 46.6,
+    "longitude": 2.2,
+    "fit": "可开发候选",
+    "signal": "在法国Ballan-Miré自有工厂生产胶黏剂；Vinyl’école为纸张、纸板和木材用无溶剂乙烯基胶，官方SDS记载为液体且完全水溶。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "实际审读官网工厂／历史、Vinyl’école具体成品说明、现行产品页所链8页官方SDS、业务联系表单，另审读液体胶28项分类与EPV说明两份有限表示。官网公开业务导航覆盖学校／成人／专业成品胶、涂料、文具、工艺用品及UV／环氧艺术树脂。上述已读经营／成品范围未识别对配方厂外售同类水性CPP／CPO／聚烯烃附着促进原料；乙烯基成品胶、UV／环氧工艺树脂和艺术用媒介不因“树脂／胶”字样自动变成CPO原料，不编造外购例外。没有逐一读取所有树脂SKU、所有SDS／助剂完整组成或未披露业务，不声称全目录／最终股权穷尽。SDS仅列危险组分，不把未列组分当作CPO不存在的证明。Cléopâtre及其2021收购L’image Gribouill’Art（官网称Saint Pierre du Perray工坊）按一组账户，Vinyl’école／Cléocol不拆新增；WePam为零售导航名称，不据此猜母公司。历史页面中10岁Alice讲的埃及神话和家用面粉胶配方不是工业工艺或事实；不用其作准入证据。EPV说明只载2019续期，不当作2026有效认证；EMAS、儿童安全／无害等客户成品宣传不移植给NL8260。"
+    },
+    "contact": {
+      "label": "当前官网业务联系表单及官方产品SDS通用邮箱；未核实具名采购或技术负责人",
+      "email": "info@colles-cleopatre.com",
+      "phone": "+33 (0)2 47 801 800",
+      "contactUrl": "https://www.colles-cleopatre.com/pages/contact"
+    },
+    "source": {
+      "label": "Own Vinyl’école solvent-free vinyl adhesive for paper/cardboard/wood; own factory and current-linked SDS independently read",
+      "url": "https://www.colles-cleopatre.com/products/colle-vinylique-vinylecole"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在法国Ballan-Miré自有工厂生产胶黏剂；Vinyl’école为纸张、纸板和木材用无溶剂乙烯基胶，官方SDS记载为液体且完全水溶。 自主制胶、所选纸张胶用途与NL8260原始TDS明列纸张／胶黏剂构成潜在附着促进配方初评链。只按官网无溶剂／水清洁及SDS完全水溶的实际表述，不从溶解性补造完整水相／PVAc配方、比例或已相容；客户当前CPO使用、采购计划、儿童用途／法规适用、性能改善均未确认。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "在法国Ballan-Miré自有工厂生产胶黏剂；Vinyl’école为纸张、纸板和木材用无溶剂乙烯基胶，官方SDS记载为液体且完全水溶。",
+      "sourceName": "Own factory/history, actual Vinyl’école product, current-linked official SDS and actual Contact form; original user NL8260 TDS adhesive/paper application verified",
+      "sourceUrl": "https://www.colles-cleopatre.com/products/colle-vinylique-vinylecole",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://www.colles-cleopatre.com/",
+      "contactPage": "https://www.colles-cleopatre.com/pages/contact",
+      "generalEmail": "info@colles-cleopatre.com",
+      "generalPhone": "+33 (0)2 47 801 800",
+      "generalEmailEvidence": {
+        "company": "Cléopâtre Colles et Couleurs",
+        "value": "info@colles-cleopatre.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Official Vinyl’école SDS linked by current own product page, section1.3",
+            "url": "https://cdn.shopify.com/s/files/1/0942/5692/2954/files/FDS_VINYL_ECOLE_v4.1_06112020_FR.pdf?v=1754464829",
+            "summary": "SDS lists Cléopâtre,12bddeChinon37510Ballan-Miré,companytelephoneand exact info@colles-cleopatre.com assupplierbusinessidentity. Printed29June2023/fileversion2020preserved; currentownproductlinkread29Nov2026,notclaimed2026SDSrevision. Generalcompanyroute,notnamedbuyer,notemergencymailor guaranteedmaildelivery."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "generalPhoneEvidence": {
+        "company": "Cléopâtre Colles et Couleurs",
+        "value": "+33 (0)2 47 801 800",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Official product-linked SDS section1.3 companytelephone",
+            "url": "https://cdn.shopify.com/s/files/1/0942/5692/2954/files/FDS_VINYL_ECOLE_v4.1_06112020_FR.pdf?v=1754464829",
+            "summary": "Exact+33(0)247801800 is companytelephone; separatelylistedfaxand112/ORFILA/foreignemergencynumbersnotbusinesscontacts. NoWhatsAppinferred."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "12 bd de Chinon,37510 Ballan-Miré,France,as printed in own product-linked SDS section1.3. Own history independently locates glue manufacture at Ballan-Miré. Full legal form/registry/tax number and ultimate equity not independently read; do not fill from third-party directory.46.6,2.2 is France illustration,notcity/factory GPS. Actual Contact form has name/email/message/send button,not submitted; newsletter/login forms not contact proof. Official SDS supplier mailbox info@colles-cleopatre.com general,notnamedpurchasing. PreserveSDSprinted2023andfilename2020;no2026revisionclaim. GroupacquiredGribouillArt/brandsonecount; no regulated/school-contact approval for NL8260 assumed.",
+      "sources": [
+        {
+          "label": "Own company/product business original https://www.colles-cleopatre.com/pages/histoire-des-colles-cleopatre",
+          "url": "https://www.colles-cleopatre.com/pages/histoire-des-colles-cleopatre"
+        },
+        {
+          "label": "Own limited category/historic certificate representation https://www.colles-cleopatre.com/collections/liquide-e",
+          "url": "https://www.colles-cleopatre.com/collections/liquide-e"
+        },
+        {
+          "label": "Own company/product business original https://www.colles-cleopatre.com/products/colle-vinylique-vinylecole",
+          "url": "https://www.colles-cleopatre.com/products/colle-vinylique-vinylecole"
+        },
+        {
+          "label": "Own limited category/historic certificate representation https://www.colles-cleopatre.com/pages/notre-savoir-faire",
+          "url": "https://www.colles-cleopatre.com/pages/notre-savoir-faire"
+        },
+        {
+          "label": "Own company/product business original https://cdn.shopify.com/s/files/1/0942/5692/2954/files/FDS_VINYL_ECOLE_v4.1_06112020_FR.pdf?v=1754464829",
+          "url": "https://cdn.shopify.com/s/files/1/0942/5692/2954/files/FDS_VINYL_ECOLE_v4.1_06112020_FR.pdf?v=1754464829"
+        },
+        {
+          "label": "Own company/product business original https://www.colles-cleopatre.com/pages/contact",
+          "url": "https://www.colles-cleopatre.com/pages/contact"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "cleopatre-colles-ballan-mire",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Cléopâtre Colles et Couleurs Team,\n\nYour Vinyl'école is a solvent-free vinyl adhesive for paper, cardboard and wood.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesive formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Vinyl'école is a solvent-free vinyl adhesive for paper, cardboard and wood.",
+      "evidenceUrl": "https://www.colles-cleopatre.com/products/colle-vinylique-vinylecole",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 77
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

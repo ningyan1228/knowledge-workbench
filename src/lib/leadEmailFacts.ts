@@ -748,4 +748,5 @@ export const leadEmailFacts: Record<string, string> = {
   'toriel-apeldoorn': "Your water-based starch adhesives are made for paper-bag bottom pasting and side seams.",
   'tsaquimica-criciuma': "Your water-based inks and varnishes are formulated for corrugated boxes and paper sacks.",
   'lakma-sat-gdynia': "Your HYDROPARKIET SN is a water-thinnable polyurethane-acrylic varnish for parquet, wooden stairs and furniture.",
+  'cleopatre-colles-ballan-mire': "Your Vinyl'école is a solvent-free vinyl adhesive for paper, cardboard and wood.",
 }
