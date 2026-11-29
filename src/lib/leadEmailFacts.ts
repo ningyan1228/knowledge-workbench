@@ -739,4 +739,5 @@ export const leadEmailFacts: Record<string, string> = {
   'camerini-sesto-ed-uniti': "Your Epogrifos ST range includes high-solids epoxy coatings for anticorrosion maintenance.",
   'stikoia-sallaumines': "Your packaging adhesive range covers cardboard cases, cardboard trays and bags.",
   'lasure-production-montmelian': "Your AQUA LP is a water-based acrylic/alkyd wood stain for priming and finishing.",
+  'quimicas-thai-alaquas': "Your Aquafond and Aquaterm lines include one- and two-component water-based wood coatings.",
 }

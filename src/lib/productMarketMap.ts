@@ -59093,4 +59093,115 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 79
     }
   }
+]).concat([
+  {
+    "id": "quimicas-thai-alaquas",
+    "company": "Químicas Thái, S.L.",
+    "productId": "nl-h-860",
+    "country": "Spain",
+    "countryZh": "西班牙",
+    "city": "Alacuás (Alaquàs), Valencia (own business city; Spain country-level illustrative marker, not factory or city coordinates)",
+    "latitude": 40.4,
+    "longitude": -3.7,
+    "fit": "可开发候选",
+    "signal": "自主设计制造木器及工业涂料；Aquafond／Aquaterm为用于室内外家具的一／双组分水性木器系列。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "独立审读企业自产／自配方介绍、木器Barnices原文列出的水性及溶剂型各系列、工业事业部列出的金属／玻璃／塑料／三聚氰胺／船舶／淋浴盘成品涂料及配套调配溶剂，以及首页木器／工业／建筑三事业部经营范围。可见经营为下游成品涂料配方与制造，未识别所选CPP／CPO、水性氯化聚丙烯或聚烯烃原料分散体外售。明确的Disolventes Formulados是调配溶剂类别，不能等同CPP／CPO原料；不因工业塑料成品涂料而冒称供应同类CPO输入。有限可见范围排除，木器事业部总览403不作已读，也不声称穷尽全部SKU、SDS或隐含股权。Químicas Thái／Quimicas Thai／quimicasthai.com／Aquafond／Aquaterm／Thaidecor合并一户，Andalucía分支不另计；Solrac的Aquafond UV产品用词重合不是共同主体或股权证明。官网重复印刷S.L.，只采自述身份与Alacuás城市，不把搜索中的CIF／第三方街址当独立已核验注册资料。 NLH860仅按用户原始Rev01 TDS木器水性涂料功能添加剂及润湿／渗透方向初评，不保证附着提升幅度、具体相容性、固化、耐候、认证或实际采购。"
+    },
+    "contact": {
+      "label": "公司官网重复公开的通用业务邮箱及电话；不冒充采购负责人",
+      "email": "thai@quimicasthai.com",
+      "phone": "+34.96.150.54.61",
+      "contactUrl": "https://www.quimicasthai.com/"
+    },
+    "source": {
+      "label": "Own Barnices original: Aquafond and Aquaterm one-/two-component water-based coatings for interior/exterior furniture; own manufacturing separately verified",
+      "url": "https://www.quimicasthai.com/barnices"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自主设计制造木器及工业涂料；Aquafond／Aquaterm为用于室内外家具的一／双组分水性木器系列。 自有配方／制造和已核实水性木器成品对应NLH860 Rev01 TDS的wood coatings及润湿、渗透初评用途，形成潜在原料评估关系；尚未确认采购需求、采购量、现用我方产品或配方相容性。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "自主设计制造木器及工业涂料；Aquafond／Aquaterm为用于室内外家具的一／双组分水性木器系列。",
+      "sourceName": "Own Empresa explicitly designs/manufactures coatings and custom formulations; Barnices precise Aquafond/Aquaterm water wood families; Industrial and Home finite current business scope; original user NLH860 Rev01 TDS",
+      "sourceUrl": "https://www.quimicasthai.com/barnices",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://www.quimicasthai.com/",
+      "contactPage": "https://www.quimicasthai.com/",
+      "generalEmail": "thai@quimicasthai.com",
+      "generalPhone": "+34.96.150.54.61",
+      "generalEmailEvidence": {
+        "company": "Químicas Thái, S.L.",
+        "value": "thai@quimicasthai.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Empresa, Barnices and Home business Contact blocks",
+            "url": "https://www.quimicasthai.com/",
+            "summary": "Exact thai@quimicasthai.com printed with Químicas Thái S.L. and Alacuás in repeated own Contact blocks. Generic company mailbox; no named person or inferred procurement responsibility."
+          },
+          {
+            "label": "Own Barnices business contact block",
+            "url": "https://www.quimicasthai.com/barnices",
+            "summary": "Exact same mailbox repeated below the actual water-based wood coating families."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "generalPhoneEvidence": {
+        "company": "Químicas Thái, S.L.",
+        "value": "+34.96.150.54.61",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Home business Contact block",
+            "url": "https://www.quimicasthai.com/",
+            "summary": "Exact +34.96.150.54.61 printed beside company mailbox and Alacuás city. Company public business telephone, not WhatsApp or a named buyer line."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Alacuás (Alaquàs),Valencia,Spain, printed in repeated own Contact footer. Own footer self-identifies Químicas Thái,S.L.; not an independent registry or ultimate-parent audit. Third-party Search CIF B46137162 and street addresses not imported as verified original legal facts. Family origins in Vietnam do not imply Vietnamese operating address or mainland-China ownership.40.4,-3.7 is Spain country-level illustration,not factory geocoding. Own Home contact block is public email/phone route; actual contact form not read or submitted.",
+      "sources": [
+        {
+          "label": "Own Químicas Thái original https://www.quimicasthai.com/empresa/nuestra-empresa",
+          "url": "https://www.quimicasthai.com/empresa/nuestra-empresa"
+        },
+        {
+          "label": "Own Químicas Thái original https://www.quimicasthai.com/barnices",
+          "url": "https://www.quimicasthai.com/barnices"
+        },
+        {
+          "label": "Own Químicas Thái original https://www.quimicasthai.com/divisiones/division-industrial",
+          "url": "https://www.quimicasthai.com/divisiones/division-industrial"
+        },
+        {
+          "label": "Own Químicas Thái original https://www.quimicasthai.com/",
+          "url": "https://www.quimicasthai.com/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "quimicas-thai-alaquas",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Químicas Thái, S.L. Team,\n\nYour Aquafond and Aquaterm lines include one- and two-component water-based wood coatings.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Aquafond and Aquaterm lines include one- and two-component water-based wood coatings.",
+      "evidenceUrl": "https://www.quimicasthai.com/barnices",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 79
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
