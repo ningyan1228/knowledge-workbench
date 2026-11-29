@@ -743,4 +743,5 @@ export const leadEmailFacts: Record<string, string> = {
   'policromia-milano': "Your Ciclo Epossidico a Film Spesso is a solvent-free epoxy coating for concrete floors.",
   'collall-stadskanaal': "Your White Glue is a water-based PVAc adhesive for paper and cardboard.",
   'littlefairs-blackburn': "Your Extra Strong Varnish is water-based and formulated for indoor wooden surfaces.",
+  'multicolas-jundiai': "Your XP PVA adhesive range is developed for paper packaging and cardboard bonding.",
 }

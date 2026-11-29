@@ -59510,4 +59510,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 80
     }
   }
+]).concat([
+  {
+    "id": "multicolas-jundiai",
+    "company": "MultiColas",
+    "productId": "nl-8260",
+    "country": "Brazil",
+    "countryZh": "巴西",
+    "city": "Jundiaí, São Paulo (own business address; Brazil country-level illustrative marker, not factory or city coordinates)",
+    "latitude": -14.2,
+    "longitude": -51.9,
+    "fit": "可开发候选",
+    "signal": "在巴西Jundiaí自主研发与生产水性胶黏剂；XP系列为纸包装、纸板及复合纸用途的PVA胶。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "独立审读完整Home、XP/PVA产品页、About与实际Contact。Home明确自有研发／全国生产／水性胶及可定制配方，About明确所有胶内部开发、实验室、批量生产；实际有限产品导航为成品标签胶、植物基纸包装胶、PVA胶及成品定制方案，XP为纸包装、纸板、树脂纸和BOPP复合纸粘接应用。已读有限经营范围未识别氯化聚烯烃附着原料、水性CPP/CPO原料分散体外售，不把成品PVA胶或植物胶误称CPO原料，不宣称穷尽全部SKU/SDS/股权。NL8260仅按用户原始TDS纸及胶黏剂用途作材料初评，不能推定与客户PVA配方相容、已有采购或BOPP性能保证。以自述商号MultiColas、域名及Demarchi150/Jundiaí地址去重；搜索中的Multiglue/Múltipla/CNPJ仅作保守别名查重，不冒充已核实法律运营主体。"
+    },
+    "contact": {
+      "label": "官网公开技术团队业务邮箱及公司电话；非具名采购人员",
+      "email": "contato@multicolas.com.br",
+      "phone": "(11) 4582-8624 / 4581-8951",
+      "contactUrl": "https://multicolas.com.br/contato/"
+    },
+    "source": {
+      "label": "Own XP/PVA adhesive applications for paper packaging/cardboard; aqueous formulations and own manufacture separately established by Home/About",
+      "url": "https://multicolas.com.br/adesivos-base-pva/"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在巴西Jundiaí自主研发与生产水性胶黏剂；XP系列为纸包装、纸板及复合纸用途的PVA胶。 自有胶黏剂配方与制造可开展NL8260水性附着原料评估，采购需求、现用配方、阴离子体系相容性、用量及时机未确认。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "在巴西Jundiaí自主研发与生产水性胶黏剂；XP系列为纸包装、纸板及复合纸用途的PVA胶。",
+      "sourceName": "Own Home aqueous adhesive production/RD, XP/PVA paper-packaging applications, About internal formulation and production, actual business Contact; user original NL8260 TDS independently verified",
+      "sourceUrl": "https://multicolas.com.br/adesivos-base-pva/",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://multicolas.com.br/",
+      "contactPage": "https://multicolas.com.br/contato/",
+      "generalEmail": "contato@multicolas.com.br",
+      "generalPhone": "(11) 4582-8624 / 4581-8951",
+      "generalEmailEvidence": {
+        "company": "MultiColas",
+        "value": "contato@multicolas.com.br",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own actual Contact technical business email and company footer",
+            "url": "https://multicolas.com.br/contato/",
+            "summary": "Exact contato@multicolas.com.br explicitly labelled E-mail técnico; unnamed company technical-team route,not a named buyer or deliverability claim. vendas@ is separately labelled commercial and not substituted."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "generalPhoneEvidence": {
+        "company": "MultiColas",
+        "value": "(11) 4582-8624 / 4581-8951",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own actual Contact Telefone field",
+            "url": "https://multicolas.com.br/contato/",
+            "summary": "Exact (11)4582-8624 /4581-8951 printed as business telephone; stored original formatting,not fax or WhatsApp. Separate WhatsApp number is not silently assigned to this landline."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "R. Antônio Demarchi,150,Engordadouro,Jundiaí,SP,13214-721,Brazil. Own repeated business address; not independently geocoded factory gate. -14.2,-51.9 is Brazil country illustration. Trade name only: directory Multiglue/Múltipla/CNPJ not independently verified legal registry identity. About own founded1996 text is historical,not a currentanniversary/certification audit. Own ISO9001/performance/sustainability claims not transferred to NL8260. Client logos are customers,not subsidiaries or namedprocurement people. No Contactform/WhatsApp/sample/quote buttons submitted.",
+      "sources": [
+        {
+          "label": "Own MultiColas complete original https://multicolas.com.br/",
+          "url": "https://multicolas.com.br/"
+        },
+        {
+          "label": "Own MultiColas complete original https://multicolas.com.br/adesivos-base-pva/",
+          "url": "https://multicolas.com.br/adesivos-base-pva/"
+        },
+        {
+          "label": "Own MultiColas complete original https://multicolas.com.br/sobre-nos/",
+          "url": "https://multicolas.com.br/sobre-nos/"
+        },
+        {
+          "label": "Own MultiColas complete original https://multicolas.com.br/contato/",
+          "url": "https://multicolas.com.br/contato/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "multicolas-jundiai",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi MultiColas Team,\n\nYour XP PVA adhesive range is developed for paper packaging and cardboard bonding.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesive formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your XP PVA adhesive range is developed for paper packaging and cardboard bonding.",
+      "evidenceUrl": "https://multicolas.com.br/adesivos-base-pva/",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 75
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
