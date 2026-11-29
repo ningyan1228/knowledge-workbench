@@ -57805,4 +57805,106 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 73
     }
   }
+]).concat([
+  {
+    "id": "rdc-coatings-mckees-rocks",
+    "company": "RDC Coatings (R&D Coatings, LLC; Apogee Enterprises group)",
+    "productId": "nl-h-860",
+    "country": "United States",
+    "countryZh": "美国",
+    "city": "McKees Rocks, Pennsylvania (own business contact address; country-level illustrative marker, not city or factory coordinates)",
+    "latitude": 39.8,
+    "longitude": -98.6,
+    "fit": "可开发候选",
+    "signal": "自主配方并生产水性木器涂料；水性产品页明确清漆、底漆、着色载体和调色剂，覆盖实木、工程木与复合木。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "核对原始About制造部门、当前水性产品页及实际Contact HTML：可见业务为UV／Excimer／EB及水性成品涂层；自交联树脂底漆、丙烯酸底漆、clear stain vehicles与tints为木器配套涂层，不凭resin／vehicle词判定CPO输入树脂同行。所读经营范围未识别CPP／CPO／水性聚烯烃输入树脂外售；这是有限公开范围排除，未审全部集团SKU／SDS或最终股权。Tru Vue／ChromaLuxe／Unisub／ResinDek及UW Solutions／Apogee关联一集团一账户；不拆品牌计数。H860 Rev01仅按水性木器涂料润湿／渗透初评，不确认现用CPP、采购、配方相容、固化性能或认证。"
+    },
+    "contact": {
+      "label": "官网原始Contact公开一般业务邮箱、电话和联系页；无具名采购负责人或WhatsApp",
+      "email": "info@RDCcoatings.com",
+      "phone": "(877) 378-9860",
+      "contactUrl": "https://rdccoatings.com/contact-us/"
+    },
+    "source": {
+      "label": "Own custom water-based wood coatings: clear stain vehicles and tints",
+      "url": "https://rdccoatings.com/water-based-coatings/"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自有About明确配方开发、应用／QC实验室及生产部门，当前水性页同款产品覆盖木器着色、底漆与清漆；对应用户H860 Rev01木器涂料功能性助剂／润湿渗透用途。仅为潜在初评对象，不确认采购、既有CPP使用或客户体系相容。当前Contact原始HTML确认实际公司、地址与业务邮箱；旧重写Contact不作证据。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "自主配方并生产水性木器涂料；水性产品页明确清漆、底漆、着色载体和调色剂，覆盖实木、工程木与复合木。",
+      "sourceName": "Own water-based wood finish formulation range, supported by own production/laboratory evidence",
+      "sourceUrl": "https://rdccoatings.com/water-based-coatings/",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://rdccoatings.com/",
+      "contactPage": "https://rdccoatings.com/contact-us/",
+      "generalEmail": "info@RDCcoatings.com",
+      "generalPhone": "(877) 378-9860",
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "1320 Island Avenue, McKees Rocks, PA 15136, United States. Own Contact original confirms business address, not independently surveyed factory gate. Country illustration 39.8,-98.6 is not a McKees Rocks or factory coordinate. Trade brand RDC Coatings and legal trademark owner R&D Coatings, LLC retained; Apogee/UW Solutions and disclosed sister brands share one account and source budget.",
+      "sources": [
+        {
+          "label": "Own water-based wood finish products: clear stain vehicles, tints, primers and varnishes",
+          "url": "https://rdccoatings.com/water-based-coatings/"
+        },
+        {
+          "label": "Own About: formulation/application/QC labs, production and UW Solutions/Apogee history; archived 2026-11-25",
+          "url": "https://rdccoatings.com/about-us/"
+        },
+        {
+          "label": "Own actual Contact static HTML: legal/trade relationship, business address, exact mailbox and phone",
+          "url": "https://rdccoatings.com/contact-us/"
+        }
+      ],
+      "generalEmailEvidence": {
+        "company": "RDC Coatings (R&D Coatings, LLC; Apogee Enterprises group)",
+        "value": "info@RDCcoatings.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Actual Contact original HTML and same water-based product footer",
+            "url": "https://rdccoatings.com/contact-us/",
+            "summary": "Exact company info mailbox printed and linked using mailto. Corporate general business route, no individual/buyer role inferred."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "generalPhoneEvidence": {
+        "company": "RDC Coatings (R&D Coatings, LLC; Apogee Enterprises group)",
+        "value": "(877) 378-9860",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Actual official Contact HTML and same product footer",
+            "url": "https://rdccoatings.com/contact-us/",
+            "summary": "Exact company general phone; no WhatsApp status or named procurement role inferred."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      }
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "rdc-coatings-mckees-rocks",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi RDC Coatings (R&D Coatings, LLC; Apogee Enterprises group) Team,\n\nYour custom water-based wood finishes include clear stain vehicles and tints.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your custom water-based wood finishes include clear stain vehicles and tints.",
+      "evidenceUrl": "https://rdccoatings.com/water-based-coatings/",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 83
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
