@@ -59310,4 +59310,118 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 75
     }
   }
+]).concat([
+  {
+    "id": "collall-stadskanaal",
+    "company": "Collall B.V.",
+    "productId": "nl-8260",
+    "country": "Netherlands",
+    "countryZh": "荷兰",
+    "city": "Stadskanaal, Groningen (own factory/business city; Netherlands country-level illustrative marker, not factory or city coordinates)",
+    "latitude": 52.1,
+    "longitude": 5.3,
+    "fit": "可开发候选",
+    "signal": "在荷兰Stadskanaal自有工厂制造胶粘剂并开展原料研发；White Glue为用于纸和纸板的水性PVAc胶。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "独立审读About自有工厂／研发／自有与贴牌生产说明、White Glue完整配方类别及应用原文、实际Contact和胶与清漆目录可见分页1／2／3共40项。主要为学校／手工用成品胶、胶棒、书刊装订／纸制／木材／织物等用途胶、喷胶、套装及清漆；其他经营导航为成品颜料／墨水、装饰材料、画具、胶带、空包装和附件。已读有限范围未识别CPP／CPO附着促进原料或水性聚烯烃原料分散体外售，White Glue是PVAc成品胶而非把其PVAc原料当作我方CPO。保留Textile Hardener、树脂起源和涂层／清漆名称，不凭名称推断原料CPO化学成分，也不把已配制学校胶等同原料分散体供应商。目录页2／3标题显示of4，但已返回分页导航实际终止于3；只证明所读40项，不声称全站所有SKU、SDS或隐含配方已穷尽，不猜读第4页或用第7个来源补抓。Collall B.V.、VAT NL815866586B01、CofC02324436、Stadskanaal地址及Magic Paint／AquaTint按同一账户去重；其他公司类似产品词不合并。 NL8260仅按用户原始英文TDS纸张及胶粘剂用途作附着配方初评，客户PVAc体系的相容性、洗净性、安全性、玩具／CE认证、固化及性能均须独立验证，不作我方承诺。"
+    },
+    "contact": {
+      "label": "官网实际Contact公开通用业务邮箱、电话和联系表单；不冒称具名采购人员",
+      "email": "info@collall.nl",
+      "phone": "+31 599 - 652190",
+      "contactUrl": "https://collall.nl/en/contact/"
+    },
+    "source": {
+      "label": "Own White Glue full original: water-based PVAc adhesive for paper/cardboard; Dutch factory and R&D separately verified on About",
+      "url": "https://collall.nl/en/product/collall-white-glue/"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在荷兰Stadskanaal自有工厂制造胶粘剂并开展原料研发；White Glue为用于纸和纸板的水性PVAc胶。 自有胶粘剂制造／配方与NL8260原始TDS纸张及胶粘剂应用构成潜在材料评估链；未确认已使用CPO、采购量／时机或牌号相容。关于欧洲原料的自述不变成已确认进口我方材料。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "在荷兰Stadskanaal自有工厂制造胶粘剂并开展原料研发；White Glue为用于纸和纸板的水性PVAc胶。",
+      "sourceName": "Own About Dutch factory/adhesive manufacture/R&D and private-label production, White Glue water/PVAc/paper-cardboard specification, actual Contact legal identifiers, finite visible glue catalogue; original user NL8260 TDS verified independently",
+      "sourceUrl": "https://collall.nl/en/product/collall-white-glue/",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://collall.nl/en/",
+      "contactPage": "https://collall.nl/en/contact/",
+      "generalEmail": "info@collall.nl",
+      "generalPhone": "+31 599 - 652190",
+      "generalEmailEvidence": {
+        "company": "Collall B.V.",
+        "value": "info@collall.nl",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own actual Contact legal/business block",
+            "url": "https://collall.nl/en/contact/",
+            "summary": "Exact info@collall.nl printed with CollallB.V.,Electronicaweg6,9503EXStadskanaal,VATNL815866586B01 andCofC02324436. Generic company route,not named buyer or mailbox-deliverability guarantee."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "generalPhoneEvidence": {
+        "company": "Collall B.V.",
+        "value": "+31 599 - 652190",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own actual Contact Phonenumber field",
+            "url": "https://collall.nl/en/contact/",
+            "summary": "Exact +31 599 - 652190 printed in own Contact and footer; public company business line,not fax,named procurement or inferredWhatsApp."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Electronicaweg6,9503EXStadskanaal,Netherlands. Own Contact identifies CollallB.V.,VATNL815866586B01,CofC02324436; self-reported legal/operator identity,not independent registry or ultimate-owner audit.52.1,5.3 is Netherlands country illustration,not factory-gate geocoding. About family-history names not imported as current procurement identities. Cosis/Meidoornschool are disclosed social/assembly partners,not separate owned customer entities. Webba is site designer,not company parent.75year statements not recast as exact current anniversary date. Own product CE/toy and other certification text not transferred to NL8260. Contact/quote/cookie buttons not submitted or used to place an order.",
+      "sources": [
+        {
+          "label": "Own Collall original https://collall.nl/en/about-us/",
+          "url": "https://collall.nl/en/about-us/"
+        },
+        {
+          "label": "Own Collall original https://collall.nl/en/product/collall-white-glue/",
+          "url": "https://collall.nl/en/product/collall-white-glue/"
+        },
+        {
+          "label": "Own Collall original https://collall.nl/en/product-category/glue-and-varnish/",
+          "url": "https://collall.nl/en/product-category/glue-and-varnish/"
+        },
+        {
+          "label": "Own Collall original https://collall.nl/en/contact/",
+          "url": "https://collall.nl/en/contact/"
+        },
+        {
+          "label": "Own Collall original https://collall.nl/en/product-category/glue-and-varnish/page/2/",
+          "url": "https://collall.nl/en/product-category/glue-and-varnish/page/2/"
+        },
+        {
+          "label": "Own Collall original https://collall.nl/en/product-category/glue-and-varnish/page/3/",
+          "url": "https://collall.nl/en/product-category/glue-and-varnish/page/3/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "collall-stadskanaal",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Collall B.V. Team,\n\nYour White Glue is a water-based PVAc adhesive for paper and cardboard.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesive formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your White Glue is a water-based PVAc adhesive for paper and cardboard.",
+      "evidenceUrl": "https://collall.nl/en/product/collall-white-glue/",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 75
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
