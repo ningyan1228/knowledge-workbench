@@ -58857,4 +58857,146 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 74
     }
   }
+]).concat([
+  {
+    "id": "stikoia-sallaumines",
+    "company": "Stikoia",
+    "productId": "nl-8260",
+    "country": "France",
+    "countryZh": "法国",
+    "city": "Sallaumines (industry-partner listed production site; France country-level illustrative marker, not city or factory coordinates)",
+    "latitude": 46.6,
+    "longitude": 2.2,
+    "fit": "可开发候选",
+    "signal": "自主配制生产水性及热熔工业胶；包装系列涵盖纸箱、纸托盘和袋类，并服务图文、标签及工业组装。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "独立审读官网企业、首页、市场及技术解决方案完整原文，另交叉阅读Imprim’Luxe伙伴公司资料。对外经营为成品工业胶及粘接方案；水性胶明确EVA、PVA、丙烯酸、糊精、PVOH和天然／合成乳胶，热熔胶为EVA、茂金属、SIS／SBS和聚酰胺等。伙伴目录另列聚氨酯、酪蛋白、淀粉及APAO热熔成品胶。成品胶中的聚烯烃／聚合物使用不等于外售NL8260同类水性CPO输入分散体；已读可见经营技术范围未识别CPP／CPO或水性氯化聚烯烃原料附着促进剂外售。有限范围排除，未逐读全部SKU、SDS或最终股权登记。Stikoia／Stikoïa、stikoia.fr和Sallaumines生产地址合并一户；历史搜索中的Sealock法国旧名仅作保守别名线索，不把UK Sealock Limited搜索列表推成当前母子关系，亦不拆分旧名计新增。 NL8260仅据原始TDS adhesives和paper用途进行附着促进初评；不保证与客户现有水性体系相容，不借用客户食品／环保／ISO或生物基声明，不称已有采购。"
+    },
+    "contact": {
+      "label": "行业伙伴生产点资料公开总经理业务邮箱及公司共用电话；职务由官网交叉核实",
+      "email": "jmbarki@stikoia.fr",
+      "phone": "03 21 78 60 60",
+      "contactUrl": "https://www.imprim-luxe.fr/stikoia/"
+    },
+    "source": {
+      "label": "Own packaging market original: cardboard cases/trays and bags; own formulation/manufacture separately corroborated",
+      "url": "https://www.stikoia.fr/nos-marches/"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自主配制生产水性及热熔工业胶；包装系列涵盖纸箱、纸托盘和袋类，并服务图文、标签及工业组装。 水性成品胶制造和纸基粘接对应NL8260原始TDS中的adhesives及paper用途，构成潜在材料评估关系；实际采购、使用我方产品及相容性尚未确认。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "自主配制生产水性及热熔工业胶；包装系列涵盖纸箱、纸托盘和袋类，并服务图文、标签及工业组装。",
+      "sourceName": "Own Enterprise and Home actual manufacture/formulation, Solutions finished-adhesive technology and Markets packaging applications; original user NL8260 TDS independently checked",
+      "sourceUrl": "https://www.stikoia.fr/nos-marches/",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://www.stikoia.fr/",
+      "contactPage": "https://www.imprim-luxe.fr/stikoia/",
+      "generalPhone": "03 21 78 60 60",
+      "generalPhoneEvidence": {
+        "company": "Stikoia",
+        "value": "03 21 78 60 60",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Imprim’Luxe Stikoia production-site business telephone",
+            "url": "https://www.imprim-luxe.fr/stikoia/",
+            "summary": "Exact 03 21 78 60 60 in the production-site company block, also repeated as shared landline for multiple roles. Fax03 21 78 61 62 kept separate; no WhatsApp or mobile inference."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "contacts": [
+        {
+          "name": "Jean-Marc Barki",
+          "title": "Directeur Général / Managing Director",
+          "department": "Management",
+          "email": "jmbarki@stikoia.fr",
+          "identityEvidence": {
+            "company": "Stikoia",
+            "name": "Jean-Marc Barki",
+            "title": "Directeur Général / Managing Director",
+            "responsibilities": "Company general management, as explicitly titled on the own homepage; not asserted procurement or sourcing responsibility.",
+            "currentEmployment": true,
+            "sources": [
+              {
+                "label": "Stikoia own current homepage: signed company-management introduction",
+                "url": "https://www.stikoia.fr/",
+                "summary": "Own homepage names Jean-Marc Barki, Directeur Général / Managing Director alongside company formulation/manufacturing statement."
+              },
+              {
+                "label": "Imprim’Luxe actual Stikoia partner-company entry",
+                "url": "https://www.imprim-luxe.fr/stikoia/",
+                "summary": "Direction Générale block explicitly names Jean-Marc BARKI and the same Stikoia business domain."
+              }
+            ],
+            "verifiedAt": "2026-11-29"
+          },
+          "emailEvidence": {
+            "company": "Stikoia",
+            "value": "jmbarki@stikoia.fr",
+            "kind": "named-business",
+            "personName": "Jean-Marc Barki",
+            "publicBusiness": true,
+            "sources": [
+              {
+                "label": "Imprim’Luxe Stikoia partner company: Direction Générale business email",
+                "url": "https://www.imprim-luxe.fr/stikoia/",
+                "summary": "Actual partner profile explicitly attributes jmbarki@stikoia.fr to Jean-Marc BARKI, Direction Générale, next to matching company website and Sallaumines production address. Business directory evidence, not guessed address or general inbox; current role cross-checked on own homepage. No deliverability test."
+              }
+            ],
+            "verifiedAt": "2026-11-29"
+          },
+          "source": {
+            "label": "Own homepage role plus industry partner separate business email",
+            "url": "https://www.imprim-luxe.fr/stikoia/"
+          },
+          "verifiedAt": "2026-11-29"
+        }
+      ],
+      "departmentEmails": [],
+      "address": "Production site listed by industry partner Imprim’Luxe: Parc d’Activités La Galance,53 rue du Marais,62430 Sallaumines,France. Own site independently describes Hauts-de-France manufacturer and names the same managing director. Trade/business identity verified; legal suffix, company registration, complete ultimate ownership and factory-gate survey not independently asserted.46.6,2.2 is France country-level illustration,not production-site geocoding. Association Paris75006 address belongs to Imprim’Luxe,not Stikoia.",
+      "sources": [
+        {
+          "label": "Own Stikoia original https://www.stikoia.fr/notre-entreprise/",
+          "url": "https://www.stikoia.fr/notre-entreprise/"
+        },
+        {
+          "label": "Own Stikoia original https://www.stikoia.fr/nos-marches/",
+          "url": "https://www.stikoia.fr/nos-marches/"
+        },
+        {
+          "label": "Own Stikoia original https://www.stikoia.fr/",
+          "url": "https://www.stikoia.fr/"
+        },
+        {
+          "label": "Own Stikoia original https://www.stikoia.fr/nos-solutions/",
+          "url": "https://www.stikoia.fr/nos-solutions/"
+        },
+        {
+          "label": "Imprim’Luxe Stikoia production-site and separately attributed named business contact",
+          "url": "https://www.imprim-luxe.fr/stikoia/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "stikoia-sallaumines",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Jean-Marc,\n\nYour packaging adhesive range covers cardboard cases, cardboard trays and bags.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesive formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your packaging adhesive range covers cardboard cases, cardboard trays and bags.",
+      "evidenceUrl": "https://www.stikoia.fr/nos-marches/",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 72
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

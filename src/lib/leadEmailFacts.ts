@@ -737,4 +737,5 @@ export const leadEmailFacts: Record<string, string> = {
   'copind-brembate-di-sopra': "Your HYDRA DBS 2021 is a synthetic water-based adhesive for forming industrial paper sacks.",
   'laytech-susegana': "Your clear wood-coating range includes one- and two-component water-based primers and finishes.",
   'camerini-sesto-ed-uniti': "Your Epogrifos ST range includes high-solids epoxy coatings for anticorrosion maintenance.",
+  'stikoia-sallaumines': "Your packaging adhesive range covers cardboard cases, cardboard trays and bags.",
 }
