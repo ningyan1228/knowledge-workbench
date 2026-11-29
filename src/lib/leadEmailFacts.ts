@@ -749,4 +749,5 @@ export const leadEmailFacts: Record<string, string> = {
   'tsaquimica-criciuma': "Your water-based inks and varnishes are formulated for corrugated boxes and paper sacks.",
   'lakma-sat-gdynia': "Your HYDROPARKIET SN is a water-thinnable polyurethane-acrylic varnish for parquet, wooden stairs and furniture.",
   'cleopatre-colles-ballan-mire': "Your Vinyl'école is a solvent-free vinyl adhesive for paper, cardboard and wood.",
+  'hazzin-itajai': "Your HZ-POX Steel 3X is a two-component epoxy coating for steel structures and industrial machinery.",
 }

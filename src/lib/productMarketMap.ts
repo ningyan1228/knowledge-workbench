@@ -60169,4 +60169,118 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 77
     }
   }
+]).concat([
+  {
+    "id": "hazzin-itajai",
+    "company": "Hazzin Indústria e Comércio de Tintas e Resinas Ltda",
+    "productId": "elo",
+    "country": "Brazil",
+    "countryZh": "巴西",
+    "city": "Itajaí (own factory city; Brazil country-level illustrative marker, not factory GPS)",
+    "latitude": -14.2,
+    "longitude": -51.9,
+    "fit": "可开发候选",
+    "signal": "巴西Itajaí自有工厂开展配方研发及A+B双组分套装灌装；HZ-POX Steel 3X为钢结构、工业机械等金属保护用途的溶剂型双组分环氧涂料。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "逐份审读官网企业／自有制造说明、HZ-POX Steel 3X具体产品、HR／HE环氧体系、28问完整FAQ原HTML、HZ-SOLV D1000具体组成及HZ-POX Flex 300具体产品六份业务原文。企业明确自有Itajaí工厂、P&D、配方及A+B灌装，非仅转售。HR1020／1030／1040与HE2250／1250／2230／2240为铸造、手工艺、桌面／涂覆配套树脂硬化剂体系，仍如实保留其组分销售业务；FAQ中单独供应的“aditivo”在完整问答中明确指末道涂层石英或氧化铝防滑颗粒。D1000明示混合二甲苯芳烃溶剂、惰性／挥发性稀释清洁剂，不能仅因调黏功能便等同ELO反应型环氧化油。Flex 300为建筑混凝土防水保护用A+B双组分环氧膜成品，不是对配方厂销售的ELO原料。上述实际经营／所选产品范围未识别同类ELO／ESBO／环氧化植物油或生物基功能增塑原料外售。没有逐一读取所有SKU、全套SDS、完整配方或未披露业务，不声称全部原料／最终股权穷尽；不编造外购例外。Itajaí工厂、Balneário Camboriú门店、Brasília配送中心及Hazzin／HZ-POX／HZ100／HR-HE品牌一组账户。CNPJ为官网自述，未声称外部税务核验；hazzindecor支付图标主机不证明法律关联。客户成品ISO／ABNT参考及性能不移植给ELO；ISO不是官网有效认证证据。"
+    },
+    "contact": {
+      "label": "官网明确标注商业邮箱及业务电话；未核实具名采购或技术负责人",
+      "email": "contato@hazzin.com.br",
+      "phone": "+55 (47) 3300-1993",
+      "contactUrl": "https://industria.hazzin.com.br/sobre"
+    },
+    "source": {
+      "label": "Own HZ-POX Steel 3X two-component epoxy coating for steel and industrial machinery; own Itajaí manufacture independently verified",
+      "url": "https://industria.hazzin.com.br/hz-pox-steel"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "巴西Itajaí自有工厂开展配方研发及A+B双组分套装灌装；HZ-POX Steel 3X为钢结构、工业机械等金属保护用途的溶剂型双组分环氧涂料。 自主环氧涂料配方与ELO用户原始TDS涂料／树脂改性及环氧功能链相关，可初步评估配方依赖的柔韧功能。没有确认客户已用／采购ELO、现有增塑剂或完整配方；不保证相容、固化、防腐、耐候、UV、释放期、食品接触或认证，不把我方原料功能写成客户当前化学体系。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "巴西Itajaí自有工厂开展配方研发及A+B双组分套装灌装；HZ-POX Steel 3X为钢结构、工业机械等金属保护用途的溶剂型双组分环氧涂料。",
+      "sourceName": "Own factory/About, exact Steel 3X epoxy coating, full FAQ and selected resin/diluent/flexible membrane product originals; original user ELO TDS coating/resin-modification application verified",
+      "sourceUrl": "https://industria.hazzin.com.br/hz-pox-steel",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://industria.hazzin.com.br/",
+      "contactPage": "https://industria.hazzin.com.br/sobre",
+      "generalEmail": "contato@hazzin.com.br",
+      "generalPhone": "+55 (47) 3300-1993",
+      "generalEmailEvidence": {
+        "company": "Hazzin Indústria e Comércio de Tintas e Resinas Ltda",
+        "value": "contato@hazzin.com.br",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own company About footer and full FAQ business footer",
+            "url": "https://industria.hazzin.com.br/sobre",
+            "summary": "Exact contato@hazzin.com.br is explicitly E-mail comercial under same Hazzin legal name/CNPJ and factory identity; same mailbox in independently read FAQ and both selected products. General commercial route,not named procurement or confirmed delivery."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "generalPhoneEvidence": {
+        "company": "Hazzin Indústria e Comércio de Tintas e Resinas Ltda",
+        "value": "+55 (47) 3300-1993",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own full FAQ original header actual tel link",
+            "url": "https://industria.hazzin.com.br/perguntas-frequentes",
+            "summary": "Published (47)3300-1993 and actual tel:+554733001993 on own FAQ. Own footer separately lists WhatsApp+55(47)99646-7472; shop footer prints another WhatsApp99622-1680. They are preserved literally in originals and not merged or inferred from telephone."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own factory/HQ:Rua Gertrudes da Silva Simas,65,Itaipava,Itajaí/SC,CEP88316-625,Brazil. Own self-published legal name Hazzin Indústria e Comércio de Tintas e Resinas Ltda,CNPJ34.668.821/0001-12,not external tax registry verification. Own Balneário Camboriú shop and Brasília distribution centre one account. Coordinates-14.2,-51.9 illustrate Brazil,not city/factory GPS. About page actually read includes business email/footer; no separate Contact form fetched or submitted. No named engineer/buyer invented. Store Esgotado markers preserved,not claimed available stock. ISO/ABNT references not certification. No payment/cart/review action performed.",
+      "sources": [
+        {
+          "label": "Own company/product business original https://industria.hazzin.com.br/sobre",
+          "url": "https://industria.hazzin.com.br/sobre"
+        },
+        {
+          "label": "Own company/product business original https://industria.hazzin.com.br/hz-pox-steel",
+          "url": "https://industria.hazzin.com.br/hz-pox-steel"
+        },
+        {
+          "label": "Own company/product business original https://industria.hazzin.com.br/resina-epoxi",
+          "url": "https://industria.hazzin.com.br/resina-epoxi"
+        },
+        {
+          "label": "Own company/product business original https://industria.hazzin.com.br/perguntas-frequentes",
+          "url": "https://industria.hazzin.com.br/perguntas-frequentes"
+        },
+        {
+          "label": "Own company/product business original https://hazzin.com.br/produtos/diluente-hz-solv-d1000-1l/",
+          "url": "https://hazzin.com.br/produtos/diluente-hz-solv-d1000-1l/"
+        },
+        {
+          "label": "Own company/product business original https://hazzin.com.br/produtos/hz-pox-flex-300-manta-epoxi-flexivel-1-8kg/",
+          "url": "https://hazzin.com.br/produtos/hz-pox-flex-300-manta-epoxi-flexivel-1-8kg/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "hazzin-itajai",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Hazzin Indústria e Comércio de Tintas e Resinas Ltda Team,\n\nYour HZ-POX Steel 3X is a two-component epoxy coating for steel structures and industrial machinery.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your HZ-POX Steel 3X is a two-component epoxy coating for steel structures and industrial machinery.",
+      "evidenceUrl": "https://industria.hazzin.com.br/hz-pox-steel",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 83
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
