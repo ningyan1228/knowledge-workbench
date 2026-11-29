@@ -728,4 +728,5 @@ export const leadEmailFacts: Record<string, string> = {
   'capital-adhesives-mooresville': "Your water-based adhesives bond treated PP film for windows, labels, and film-laminated cartons.",
   'spectrum-adhesives-memphis': "Your water-based adhesives include paper-to-foil laminating and tube-winding formulations.",
   'rdc-coatings-mckees-rocks': "Your custom water-based wood finishes include clear stain vehicles and tints.",
+  'resin-building-products-doncaster': "Your Resbuild SF Coating is a solvent-free epoxy finish for industrial floors.",
 }

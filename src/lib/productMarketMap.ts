@@ -57907,4 +57907,106 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 77
     }
   }
+]).concat([
+  {
+    "id": "resin-building-products-doncaster",
+    "company": "Resin Building Products Limited",
+    "productId": "elo",
+    "country": "United Kingdom",
+    "countryZh": "英国",
+    "city": "Armthorpe, Doncaster (own business address; United Kingdom country-level illustrative marker, not city or factory coordinates)",
+    "latitude": 55.4,
+    "longitude": -3.4,
+    "fit": "可开发候选",
+    "signal": "在英国Doncaster自主开发及制造环氧／MMA建筑树脂体系；Resbuild SF为工业地面用无溶剂厚膜环氧涂料。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "核对About自主配方制造、可见产品目录、Resbuild SF成品环氧地坪及Texturing Additive原文：目录为地面／防护涂层、MMA、砂浆、粘接与修补、清洗及配套体系。Texturing Additive明确为加入混合涂层的微细聚合物颗粒，不因additive或polymer一词判为环氧化植物油输入同行；SBR、stone bonding／laminating resin等可见配套名称不等于ELO外售证据。所读范围未识别ELO／ESO／环氧化植物油／同类油基增塑稳定原料外售；有限公开经营范围排除，未审全部隐藏SKU／SDS或最终股权。仅ELO原始TDS coatings用途与配方相关柔韧性初评，不承诺现用ELO、实际采购、双组分相容／固化、耐化学／防滑／食品接触或认证。"
+    },
+    "contact": {
+      "label": "官网About与两产品原文页脚公开一般业务邮箱和电话；About含实际回电询问表单，未提交",
+      "email": "enquiries@resbuild.co.uk",
+      "phone": "+44 (0) 1302 300822",
+      "contactUrl": "https://www.resbuild.co.uk/about/"
+    },
+    "source": {
+      "label": "Own Resbuild SF Coating: solvent-free industrial epoxy floor finish",
+      "url": "https://www.resbuild.co.uk/product-categories/coatings-sealers/resbuild-sf-coating/"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在英国Doncaster自主开发及制造环氧／MMA建筑树脂体系；Resbuild SF为工业地面用无溶剂厚膜环氧涂料。 About明确内部团队开发制造，SF同款产品页对应工业环氧成品涂层；ELO原始TDS允许coatings及环氧功能／配方相关柔韧性初评。不是确认其正在使用ELO或有采购需求。实际公开一般邮箱／电话位于已读官网原文，未猜邮箱、具名采购或WhatsApp。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "在英国Doncaster自主开发及制造环氧／MMA建筑树脂体系；Resbuild SF为工业地面用无溶剂厚膜环氧涂料。",
+      "sourceName": "Own Resbuild SF epoxy coating; own About formulation/manufacture separately verified",
+      "sourceUrl": "https://www.resbuild.co.uk/product-categories/coatings-sealers/resbuild-sf-coating/",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://www.resbuild.co.uk/",
+      "contactPage": "https://www.resbuild.co.uk/about/",
+      "generalEmail": "enquiries@resbuild.co.uk",
+      "generalPhone": "+44 (0) 1302 300822",
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Resbuild House, Unit 4 Durham Lane, Armthorpe, Doncaster, DN3 3FE, United Kingdom. Own About and product footers identify Resin Building Products Limited, company registration03047467; registration printed on company site, not independently audited registry. Resbuild/RBP and resbuildtp.co.uk are treated as same account; no parent ownership guessed. Business address is not independently surveyed factory gate. 55.4,-3.4 is United Kingdom country illustration, not Doncaster or factory coordinates; no external map request.",
+      "sources": [
+        {
+          "label": "Own About: in-house formulation/manufacture and actual business contacts/callback form",
+          "url": "https://www.resbuild.co.uk/about/"
+        },
+        {
+          "label": "Own Resbuild SF Coating: industrial epoxy floor finish and actual business footer",
+          "url": "https://www.resbuild.co.uk/product-categories/coatings-sealers/resbuild-sf-coating/"
+        },
+        {
+          "label": "Own Texturing Additive: micronised polymer beads, not epoxidized-oil input",
+          "url": "https://www.resbuild.co.uk/product-categories/coatings-sealers/resbuild-texturing-additive/"
+        }
+      ],
+      "generalEmailEvidence": {
+        "company": "Resin Building Products Limited",
+        "value": "enquiries@resbuild.co.uk",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own About and product footers",
+            "url": "https://www.resbuild.co.uk/about/",
+            "summary": "Exact company enquiries mailbox repeated with Doncaster address and registered company name; general business route, no named procurement identity."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "generalPhoneEvidence": {
+        "company": "Resin Building Products Limited",
+        "value": "+44 (0) 1302 300822",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own About and product footers",
+            "url": "https://www.resbuild.co.uk/about/",
+            "summary": "Exact displayed general business phone; no WhatsApp or named buyer inference."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      }
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "resin-building-products-doncaster",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Resin Building Products Limited Team,\n\nYour Resbuild SF Coating is a solvent-free epoxy finish for industrial floors.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Resbuild SF Coating is a solvent-free epoxy finish for industrial floors.",
+      "evidenceUrl": "https://www.resbuild.co.uk/product-categories/coatings-sealers/resbuild-sf-coating/",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 75
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
