@@ -59698,4 +59698,114 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 77
     }
   }
+]).concat([
+  {
+    "id": "toriel-apeldoorn",
+    "company": "Toriel BV",
+    "productId": "nl-8260",
+    "country": "Netherlands",
+    "countryZh": "荷兰",
+    "city": "Apeldoorn (own laboratory and business city; Netherlands country-level illustrative marker, not city or factory coordinates)",
+    "latitude": 52.1,
+    "longitude": 5.3,
+    "fit": "可开发候选",
+    "signal": "在荷兰Apeldoorn自有实验室研发生产水性胶；纸袋用胶为淀粉基水性底糊胶与纵缝胶。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "审读官网About、纸袋胶、Specials、首页和Toll blending完整原文。自述独立家族胶粘剂生产商，经营水性／粉状成品胶，纸袋胶为淀粉基水性胶，另有纸板、书刊、墙纸、EPDM屋面和EPS保温等成品胶用途。代混业务明确为替第三方混合与包装粉体及水性体系；保留此真实角色，不能仅凭代混或EPDM胶名称认定原料CPP／CPO供应商。上述有限已读范围未识别所选同类CPP／CPO或水性聚烯烃附着促进原料外售；不声称全部SKU、SDS、未披露配方或最终股权均已穷尽。Specials的花卉蔬菜种子涂层不当作肥料包膜客户或追加匹配。Toriel、Toriel BV、toriel.nl、Apeldoorn和Kayersdijk37按同一账户；家族／独立经营为官网自述，不虚构注册号或最终股权。BIG FAT Internet是网站制作方，不是母公司。 NL8260仅按原始TDS纸张与胶粘剂用途作潜在附着配方初评，不保证淀粉体系相容或食品接触合规；客户REACH／食品包装／ISO9001体系自述均不移植给我方材料。"
+    },
+    "contact": {
+      "label": "官网首页公开通用业务邮箱与公司电话；不冒称具名采购人员",
+      "email": "info@toriel.nl",
+      "phone": "+31 - (0)55 5211544",
+      "contactUrl": "https://www.toriel.nl/"
+    },
+    "source": {
+      "label": "Own paper-bag adhesives: starch-based waterborne manufacture, bottom pasting and side-seam applications; Apeldoorn laboratory separately verified",
+      "url": "https://www.toriel.nl/zakkenindustrie/"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在荷兰Apeldoorn自有实验室研发生产水性胶；纸袋用胶为淀粉基水性底糊胶与纵缝胶。 自有研发／制造与NL8260原始TDS纸张及胶粘剂用途构成潜在附着材料评估链；未确认现有CPO配方、采购需求、性能改善或进口我方材料。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "在荷兰Apeldoorn自有实验室研发生产水性胶；纸袋用胶为淀粉基水性底糊胶与纵缝胶。",
+      "sourceName": "Own paper-bag adhesive manufacture and waterborne/starch/bottom-paste/side-seam product description; own About laboratory/manufacture, finite Specials and toll-blending scope, Home public company contacts; original user NL8260 TDS independently verified",
+      "sourceUrl": "https://www.toriel.nl/zakkenindustrie/",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://www.toriel.nl/",
+      "contactPage": "https://www.toriel.nl/",
+      "generalEmail": "info@toriel.nl",
+      "generalPhone": "+31 - (0)55 5211544",
+      "generalEmailEvidence": {
+        "company": "Toriel BV",
+        "value": "info@toriel.nl",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Home public company footer",
+            "url": "https://www.toriel.nl/",
+            "summary": "Exact info@toriel.nl appears with Toriel BV and Apeldoorn business address; general company mailbox, not named procurement or guaranteed deliverability."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "generalPhoneEvidence": {
+        "company": "Toriel BV",
+        "value": "+31 - (0)55 5211544",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Home Tel field",
+            "url": "https://www.toriel.nl/",
+            "summary": "Exact +31 - (0)55 5211544 is company telephone; separately labelled fax is excluded. No WhatsApp inferred."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Kayersdijk 37,7332 AH Apeldoorn,Netherlands. Postal:Postbus1182,7301 BK Apeldoorn. Own About locates the laboratory in Apeldoorn and describes own production. Toriel BV identity is printed in own footer; no external registry number or ultimate-owner verification asserted.52.1,5.3 is Netherlands country illustration,not city/factory GPS. Home public email/phone is the verified business route; a Contact page/form was not read or submitted. Own food-contact/REACH/ISO-based statements not transferred to NL8260.",
+      "sources": [
+        {
+          "label": "Own Toriel original https://www.toriel.nl/over-ons/",
+          "url": "https://www.toriel.nl/over-ons/"
+        },
+        {
+          "label": "Own Toriel original https://www.toriel.nl/zakkenindustrie/",
+          "url": "https://www.toriel.nl/zakkenindustrie/"
+        },
+        {
+          "label": "Own Toriel original https://www.toriel.nl/specials/",
+          "url": "https://www.toriel.nl/specials/"
+        },
+        {
+          "label": "Own Toriel original https://www.toriel.nl/",
+          "url": "https://www.toriel.nl/"
+        },
+        {
+          "label": "Own Toriel original https://www.toriel.nl/toll-blending/",
+          "url": "https://www.toriel.nl/toll-blending/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "toriel-apeldoorn",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Toriel BV Team,\n\nYour water-based starch adhesives are made for paper-bag bottom pasting and side seams.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesive formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your water-based starch adhesives are made for paper-bag bottom pasting and side seams.",
+      "evidenceUrl": "https://www.toriel.nl/zakkenindustrie/",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 76
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

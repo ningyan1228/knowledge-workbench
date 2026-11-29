@@ -745,4 +745,5 @@ export const leadEmailFacts: Record<string, string> = {
   'littlefairs-blackburn': "Your Extra Strong Varnish is water-based and formulated for indoor wooden surfaces.",
   'multicolas-jundiai': "Your XP PVA adhesive range is developed for paper packaging and cardboard bonding.",
   'vernijura-arbois': "Your B’Lineo range includes water-based primers and varnishes for interior wood finishing.",
+  'toriel-apeldoorn': "Your water-based starch adhesives are made for paper-bag bottom pasting and side seams.",
 }
