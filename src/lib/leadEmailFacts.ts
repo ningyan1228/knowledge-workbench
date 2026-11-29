@@ -735,4 +735,5 @@ export const leadEmailFacts: Record<string, string> = {
   'paniker-sant-boi': "Your EUROPANOL range includes water-based adhesives for bonding paper and cardboard to plastic or varnished materials.",
   'dragon-poland-skawina': "Your wood-varnish range includes water-based finishes based on acrylic and polyurethane dispersions.",
   'copind-brembate-di-sopra': "Your HYDRA DBS 2021 is a synthetic water-based adhesive for forming industrial paper sacks.",
+  'laytech-susegana': "Your clear wood-coating range includes one- and two-component water-based primers and finishes.",
 }

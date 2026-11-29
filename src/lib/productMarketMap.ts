@@ -58637,4 +58637,114 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 76
     }
   }
+]).concat([
+  {
+    "id": "laytech-susegana",
+    "company": "Laytech",
+    "productId": "nl-h-860",
+    "country": "Italy",
+    "countryZh": "意大利",
+    "city": "Susegana, Treviso (own business address; Italy country-level illustrative marker, not city or factory coordinates)",
+    "latitude": 42.5,
+    "longitude": 12.5,
+    "fit": "可开发候选",
+    "signal": "官网明确由原料自主配制生产水性／溶剂涂料并设研发及工艺测试实验室；透明木器底漆／面漆类别明确有单组分与双组分水性产品。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "独立审读Azienda自主制造及内部研发原文、透明木器类目完整原文、Contact及木材Reagenti原始HTML。已读完整可见产品／服务导航包含木材染色、仿古、色底／色面、透明底面、木材试剂及特殊效果；生产起点是原料，不把使用原料冒充外售原料。专门Reagenti页明确为直接作用天然木材、呈现结疤／纹理／仿旧效果的水性木材施工处理产品，未因“reagent”一词认定为同类CPP/CPO输入。所读范围未识别CPP／CPO／水性聚烯烃输入分散体或原料级附着促进剂外售；有限公开范围排除，未读全部SKU、SDS、配方或最终股权，不据无具体CPO字样声称完整原料审计。Laytech／LAYTECH S.r.l.、VAT03153520261及Susegana地址为一个账户；旧目录S.p.A.不替代当前官网S.r.l.，HiKrome搜索关联品牌不拆公司，Eles电子企业及Estonia同名技术平台不据名称强行合并。 H860仅按Rev01木器涂层润湿／渗透初评，不保证其现配方相容、透明／耐水／干燥／耐化学品效果、认证或实际采购。"
+    },
+    "contact": {
+      "label": "原始Contact正文实际mailto:info@laytech.it与公司地址／电话相符；排除页脚info@www.laytech.it，不点击邮箱或提交表单",
+      "email": "info@laytech.it",
+      "phone": "+39 0438 450809",
+      "contactUrl": "https://www.laytech.it/contatti/"
+    },
+    "source": {
+      "label": "Own Trasparenti wood coatings: one- and two-component water-based primers/finishes, with separate solvent variants",
+      "url": "https://www.laytech.it/trasparenti/"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "官网明确由原料自主配制生产水性／溶剂涂料并设研发及工艺测试实验室；透明木器底漆／面漆类别明确有单组分与双组分水性产品。 自有木器水性成品制造及实验室与H860原始Rev01木器润湿／渗透用途构成潜在原料评估链；不是已确认使用、采购或配方适配。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "官网明确由原料自主配制生产水性／溶剂涂料并设研发及工艺测试实验室；透明木器底漆／面漆类别明确有单组分与双组分水性产品。",
+      "sourceName": "Own Azienda manufacture/R&D and Trasparenti waterborne wood product originals; original H860Rev01TDS verified independently",
+      "sourceUrl": "https://www.laytech.it/trasparenti/",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://www.laytech.it/",
+      "contactPage": "https://www.laytech.it/contatti/",
+      "generalEmail": "info@laytech.it",
+      "generalPhone": "+39 0438 450809",
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Via dei Colli,159,31058 Susegana(TV),Italy. Current own site identifies Laytech S.r.l.,CF/P.IVA03153520261. Address is own public business location, not independently surveyed factory gate or registry result.42.5,12.5 is Italy country illustration, not Susegana/factory coordinates. Printed correct Contact-body mailbox info@laytech.it and actual mailto target verified; footer distinct info@www.laytech.it preserved only as excluded source discrepancy, not guessed/corrected into customer data.",
+      "sources": [
+        {
+          "label": "Own original https://www.laytech.it/azienda/",
+          "url": "https://www.laytech.it/azienda/"
+        },
+        {
+          "label": "Own original https://www.laytech.it/contatti/",
+          "url": "https://www.laytech.it/contatti/"
+        },
+        {
+          "label": "Own original https://www.laytech.it/trasparenti/",
+          "url": "https://www.laytech.it/trasparenti/"
+        },
+        {
+          "label": "Own original https://www.laytech.it/reagenti-legno/",
+          "url": "https://www.laytech.it/reagenti-legno/"
+        },
+        {
+          "label": "Own original https://www.laytech.it/contatti/",
+          "url": "https://www.laytech.it/contatti/"
+        }
+      ],
+      "generalEmailEvidence": {
+        "company": "Laytech",
+        "value": "info@laytech.it",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own original Contact HTML: exact main-body company mailbox and mailto target",
+            "url": "https://www.laytech.it/contatti/",
+            "summary": "info@laytech.it is explicitly printed in Contact business body with LaytechS.r.l., Susegana address and telephone; actual mailto target confirmed. Footer separately uses info@www.laytech.it and is excluded. No inferred correction, named buyer or deliverability proof."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "generalPhoneEvidence": {
+        "company": "Laytech",
+        "value": "+39 0438 450809",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own original Contact business body",
+            "url": "https://www.laytech.it/contatti/",
+            "summary": "Exact printed+39 0438 450809, repeated with same company/address. Second phone043864784 not adopted as a named contact, fax or WhatsApp."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      }
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "laytech-susegana",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Laytech Team,\n\nYour clear wood-coating range includes one- and two-component water-based primers and finishes.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your clear wood-coating range includes one- and two-component water-based primers and finishes.",
+      "evidenceUrl": "https://www.laytech.it/trasparenti/",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 77
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
