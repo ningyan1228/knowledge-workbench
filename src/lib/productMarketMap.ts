@@ -59808,4 +59808,118 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 76
     }
   }
+]).concat([
+  {
+    "id": "tsaquimica-criciuma",
+    "company": "TSA Química do Brasil LTDA",
+    "productId": "nl-8260",
+    "country": "Brazil",
+    "countryZh": "巴西",
+    "city": "Criciúma, Santa Catarina (own Matriz/business city; Brazil country-level illustrative marker, not city or factory coordinates)",
+    "latitude": -14.2,
+    "longitude": -51.9,
+    "fit": "可开发候选",
+    "signal": "巴西自有工厂制造印刷油墨，总部位于Criciúma；水性纸张油墨用于瓦楞纸箱、微瓦楞纸与纸袋。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "读取官网Quem Somos、Products、Base Solvente、Especialidades、Home及Base Água Papel六次原文。自有工厂制造印刷油墨、研发配方并质控；已读业务为水性与溶剂型成品油墨／清漆、印刷用溶剂及Anilox辊清洁剂，水性塑料类别导航亦保留但未声称读完其内页。有限已读范围未识别CPP／CPO或水性聚烯烃附着促进原料外售；成品水性油墨不等同原料聚烯烃分散体。通用化工方案、溶剂和清洁剂名称不自动判为同类CPO原料，也不声称全站全部SKU、SDS或未披露配方已穷尽。Products与Base Solvente两网址为相同产品正文，计两次实际请求而非双重独立佐证。官网GO／SP／PR／RS／SC单位与Criciúma总部按同一公司账户；不创造分公司新增或最终股权／CNPJ。CPP研究仅证实塑料膜溶剂墨，未明确PP／BOPP，仍不追加该产品匹配。 NL8260仅按原始TDS纸张与油墨／涂层用途作附着配方初评；客户水性纸包装体系相容、耐水性、食品接触或任何性能须另测，客户宣传不移植我方材料。"
+    },
+    "contact": {
+      "label": "官网首页及About总部区公开销售部门邮箱与公司电话；不冒称具名采购人员",
+      "email": "vendas@tsaquimica.com.br",
+      "phone": "(48) 3462.1563",
+      "contactUrl": "https://www.tsaquimica.com.br/"
+    },
+    "source": {
+      "label": "Own Base Água Papel original: water-based inks and varnishes for corrugated/micro-corrugated boxes and paper sacks; own factory/manufacture separately verified",
+      "url": "https://www.tsaquimica.com.br/produto/base-agua-papel"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "巴西自有工厂制造印刷油墨，总部位于Criciúma；水性纸张油墨用于瓦楞纸箱、微瓦楞纸与纸袋。 自有印刷油墨制造／配方与NL8260原始TDS纸张、油墨和涂层用途构成潜在附着材料评估链；未确认使用CPO、采购意向或配方相容。",
+    "targetCompanyTypeId": "nl8260-paper-coatings-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-paper-coatings",
+      "statement": "巴西自有工厂制造印刷油墨，总部位于Criciúma；水性纸张油墨用于瓦楞纸箱、微瓦楞纸与纸袋。",
+      "sourceName": "Own complete Base Água Papel paper/ink/varnish formulation original, prior complete About factory/ink manufacture and Matriz, finite business range and own Home sales route; original user NL8260 TDS independently verified",
+      "sourceUrl": "https://www.tsaquimica.com.br/produto/base-agua-papel",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://www.tsaquimica.com.br/",
+      "contactPage": "https://www.tsaquimica.com.br/",
+      "generalEmail": "vendas@tsaquimica.com.br",
+      "generalPhone": "(48) 3462.1563",
+      "generalEmailEvidence": {
+        "company": "TSA Química do Brasil LTDA",
+        "value": "vendas@tsaquimica.com.br",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own About Matriz block and Home footer",
+            "url": "https://www.tsaquimica.com.br/empresa",
+            "summary": "Exact vendas@tsaquimica.com.br is printed for Matriz and SC unit, and own Home contact footer. Sales/company business route, not named procurement or guaranteed deliverability."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "generalPhoneEvidence": {
+        "company": "TSA Química do Brasil LTDA",
+        "value": "(48) 3462.1563",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own About Matriz Fone",
+            "url": "https://www.tsaquimica.com.br/empresa",
+            "summary": "Exact (48) 3462.1563 is printed at own Matriz and Home business contact; company line, no inferred WhatsApp."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Matriz:Rua Gabriel Budny,280,Bairro Vila Rica,Criciúma/SC,CEP88813-672,Brazil. Own About identifies this as headquarters and separately describes modern manufacturing facilities; no exact factory-gate location inferred from Matriz label. Disclosed GO/SP/PR/RS/SC units retained under same account. Self-reported company identity from own page titles; no CNPJ or ultimate-owner audit asserted. -14.2,-51.9 is Brazil country illustration,not city/factory GPS. Home public sales mailbox/phone is the verified route; separate Contact form not read or submitted. No newsletter,reporting-channel,contact submission or message sent. Customer ISO,adhesion/moisture/performance wording not transferred to NL8260.",
+      "sources": [
+        {
+          "label": "Own TSA original https://www.tsaquimica.com.br/produtos",
+          "url": "https://www.tsaquimica.com.br/produtos"
+        },
+        {
+          "label": "Own TSA original https://www.tsaquimica.com.br/empresa",
+          "url": "https://www.tsaquimica.com.br/empresa"
+        },
+        {
+          "label": "Own TSA original https://www.tsaquimica.com.br/produto/base-solvente",
+          "url": "https://www.tsaquimica.com.br/produto/base-solvente"
+        },
+        {
+          "label": "Own TSA original https://www.tsaquimica.com.br/produto/especialidades",
+          "url": "https://www.tsaquimica.com.br/produto/especialidades"
+        },
+        {
+          "label": "Own TSA original https://www.tsaquimica.com.br/",
+          "url": "https://www.tsaquimica.com.br/"
+        },
+        {
+          "label": "Own TSA original https://www.tsaquimica.com.br/produto/base-agua-papel",
+          "url": "https://www.tsaquimica.com.br/produto/base-agua-papel"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "tsaquimica-criciuma",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi TSA Química do Brasil LTDA Team,\n\nYour water-based inks and varnishes are formulated for corrugated boxes and paper sacks.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for coating formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your water-based inks and varnishes are formulated for corrugated boxes and paper sacks.",
+      "evidenceUrl": "https://www.tsaquimica.com.br/produto/base-agua-papel",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 79
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

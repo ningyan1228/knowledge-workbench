@@ -746,4 +746,5 @@ export const leadEmailFacts: Record<string, string> = {
   'multicolas-jundiai': "Your XP PVA adhesive range is developed for paper packaging and cardboard bonding.",
   'vernijura-arbois': "Your B’Lineo range includes water-based primers and varnishes for interior wood finishing.",
   'toriel-apeldoorn': "Your water-based starch adhesives are made for paper-bag bottom pasting and side seams.",
+  'tsaquimica-criciuma': "Your water-based inks and varnishes are formulated for corrugated boxes and paper sacks.",
 }
