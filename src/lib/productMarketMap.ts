@@ -59616,4 +59616,86 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 75
     }
   }
+]).concat([
+  {
+    "id": "vernijura-arbois",
+    "company": "Vernijura",
+    "productId": "nl-h-860",
+    "country": "France",
+    "countryZh": "法国",
+    "city": "Arbois, Jura (own registered business address; France country-level illustrative marker, not factory or city coordinates)",
+    "latitude": 46.6,
+    "longitude": 2.2,
+    "fit": "可开发候选",
+    "signal": "在法国自有实验室与生产基地制造木器涂料；B’Lineo室内木器系列明确列出hydro水性底涂、色漆及清漆体系。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "独立审读完整官网Home、B’Lineo木器产品正文、Contact业务表单和Mentions légales；另保留两次室内木器册的实际PDF片段，未冒称38页1436行全册读完。完整经营导航为成品皮革及其他材料胶、木器涂料、木材膨胀型防火涂料，以及N’Lineo清洁剂和D’Lineo稀释剂；Home明确后两者用于清洁设备、脱脂及调整清漆黏度。PDF实际片段L686-1110还给出清洗溶剂、PU稀释剂溶剂拼配用途和部分成分，不能把PU固化剂或清洗溶剂名称泛化为CPP原料商。已读有限经营范围未识别水性CPP/CPO原料分散体外售，不宣称穷尽全部SKU/SDS、隐含配方或股权。Vernijura、’Lineo/T&G品牌及披露的西班牙/比利时代理网络保守按一户；不另造品牌/工厂账户。B’Lineo的hydro是官网木器配方原文的水性体系分类；水性匹配及公司事实取自完整当前HTML，不来自未返回的PDF中段，不把整册溶剂型聚氨酯/丙烯酸产品写成水性。 NLH860仅按原始Rev01 TDS木器水性涂料及润湿/渗透初评；不推定客户使用CPP、不保证其现配方相容或购买，也不借用客户防火、低VOC、REACH、EN71或耐候等宣称。"
+    },
+    "contact": {
+      "label": "官网公开产品/技术业务询问表单；收件业务邮箱及本部电话未核验，表单未提交",
+      "contactUrl": "https://www.vernijura.fr/contact/"
+    },
+    "source": {
+      "label": "Own complete B’Lineo wood-finishing page: hydro systems for interior wood; own laboratory/manufacturing separately established by Home",
+      "url": "https://www.vernijura.fr/solutions/lasures-vernis-peintures-bois/"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在法国自有实验室与生产基地制造木器涂料；B’Lineo室内木器系列明确列出hydro水性底涂、色漆及清漆体系。 自有水性木器涂料配方/制造与NLH860原始Rev01 TDS木器功能添加剂形成潜在评估关系，需求、用量、现用原料及相容性未确认。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "在法国自有实验室与生产基地制造木器涂料；B’Lineo室内木器系列明确列出hydro水性底涂、色漆及清漆体系。",
+      "sourceName": "Own complete Home R&D/manufacture, B’Lineo interior-wood hydro finishing systems, actual product/technical inquiry Contact form, own legal head office; original user NLH860 Rev01 TDS verified",
+      "sourceUrl": "https://www.vernijura.fr/solutions/lasures-vernis-peintures-bois/",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://www.vernijura.fr/",
+      "contactPage": "https://www.vernijura.fr/contact/",
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Zone Industrielle,10 Rte de Villeneuve,39600Arbois,France. Ownlegalhead-officeaddress,not independentfactorygategeocoding.46.6,2.2 is Francecountryillustration. Trade nameVernijura; thirdpartySIREN310746672/legalform notadopted asverified. HomeexplainsR&D/productioninFrance andT&GSpain/Belgiumagencies; branch/brandnotextraaccount. OlivierFAHY is ownlegalpublicationdirector/representative,not assumedbuyer. MCube designer/VOXhostnotparents. Contact businessinquiryform isactualpublicroute; notsubmitted. contact@vernijura.fr appears onlyinlegalprivacy-rightsrequestpassage,notcuratedasbusinessrecipient. OwnPDFLineoFranceagencyphones/contact@lineo-france.com are notrelabeledasVernijurahead-officechannels. PDFtwofragments828of1436native lines,608notreturned; noall38pageorallSKUclaim. Customerfire/VOC/environmentalcertificationclaimsnottransferredtoH860.",
+      "sources": [
+        {
+          "label": "Own complete original: https://www.vernijura.fr/",
+          "url": "https://www.vernijura.fr/"
+        },
+        {
+          "label": "Own complete original: https://www.vernijura.fr/solutions/lasures-vernis-peintures-bois/",
+          "url": "https://www.vernijura.fr/solutions/lasures-vernis-peintures-bois/"
+        },
+        {
+          "label": "Own brochure limited native PDF excerpt; not whole38pages: https://www.vernijura.fr/wp-content/uploads/2025/01/brochure-lineo-b-lineo-finitions-bois-interieur-mai-2024-bd-web.pdf",
+          "url": "https://www.vernijura.fr/wp-content/uploads/2025/01/brochure-lineo-b-lineo-finitions-bois-interieur-mai-2024-bd-web.pdf"
+        },
+        {
+          "label": "Own complete original: https://www.vernijura.fr/contact/",
+          "url": "https://www.vernijura.fr/contact/"
+        },
+        {
+          "label": "Own brochure limited native PDF excerpt; not whole38pages: https://www.vernijura.fr/wp-content/uploads/2025/01/brochure-lineo-b-lineo-finitions-bois-interieur-mai-2024-bd-web.pdf",
+          "url": "https://www.vernijura.fr/wp-content/uploads/2025/01/brochure-lineo-b-lineo-finitions-bois-interieur-mai-2024-bd-web.pdf"
+        },
+        {
+          "label": "Own complete original: https://www.vernijura.fr/mentions-legales/",
+          "url": "https://www.vernijura.fr/mentions-legales/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "vernijura-arbois",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Vernijura Team,\n\nYour B’Lineo range includes water-based primers and varnishes for interior wood finishing.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your B’Lineo range includes water-based primers and varnishes for interior wood finishing.",
+      "evidenceUrl": "https://www.vernijura.fr/solutions/lasures-vernis-peintures-bois/",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 77
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
