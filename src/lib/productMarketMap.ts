@@ -60283,4 +60283,114 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 83
     }
   }
+]).concat([
+  {
+    "id": "specialty-adhesives-coatings-memphis",
+    "company": "Specialty Adhesives and Coatings, Inc.",
+    "productId": "nl-8260",
+    "country": "United States",
+    "countryZh": "美国",
+    "city": "Memphis, Tennessee (published business base/address; United States country-level illustrative marker, not factory GPS)",
+    "latitude": 39.8,
+    "longitude": -98.6,
+    "fit": "可开发候选",
+    "signal": "以美国Memphis为基地，官网确认四处制造设施并自主定制水性胶黏剂配方；其纸加工胶系列覆盖纸管卷绕、板材／蜂窝复合等用途，蜂窝复合产品为SpecBond GXP-097-3。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "实际审读官网About制造设施／定制配方、水性产品化学体系及产品家族、纸加工具体应用／蜂窝胶、热熔胶原文四份完整业务正文，另审读仅有三类标题的涂料分类有限表示。水性线明确SpecRes为PVA/VAE乳液及丙烯酸基胶、SpecDex为淀粉／糊精胶、SpecSeal为天然橡胶乳胶胶黏剂，另含PVOH，网站明确与聚合物／原料供应商合作以配制胶黏剂。热熔胶为EVA、茂金属、聚酰胺、APAO Rubber(Pressure Sensitive)、聚乙烯基成品胶及slats／pillows／beads／sticks／drums形态；不把“聚烯烃”字样或水性聚合物乳液自动等同水性CPO／CPP附着促进原料。上述实际经营及所选下游胶黏剂范围未识别对配方厂销售同类水性CPO／CPP原料；涂料页只有防潮／内墙／地坪密封类别，不能补造其配方、基材或完整原料排除。没有穷尽所有SKU、SDS或未披露业务，不声称全部原料／最终股权穷尽，不把泛称与原料商合作当作所选CPO外购例外。Memphis及官网四制造设施／仓库、SpecRes／SpecDex／SpecSeal／SpecBond／SpecMelt为一组账户；wpengine资产域不另造公司。Adherex只在搜索出现，没有集团控制证据，不猜母公司；公司法律名取官网版权，未独立查注册号。原文2020产品发布日保留，不冒充2026新投产。客户网站Performance Guaranteed口号、低成本、成品性能与工艺时间不移植给NL8260。"
+    },
+    "contact": {
+      "label": "官网公开业务邮箱及电话；未核实具名采购或研发负责人",
+      "email": "specialtyadhesives@specialtyadhesivesinc.com",
+      "phone": "1-800-728-9171",
+      "contactUrl": "https://specialtyadhesivesinc.com/about-us/"
+    },
+    "source": {
+      "label": "Own paper-converting adhesive range with tube winding and SpecBond GXP-097-3 honeycomb laminating; own water-based formulation/manufacture independently read",
+      "url": "https://specialtyadhesivesinc.com/markets/paper-converting/"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "以美国Memphis为基地，官网确认四处制造设施并自主定制水性胶黏剂配方；其纸加工胶系列覆盖纸管卷绕、板材／蜂窝复合等用途，蜂窝复合产品为SpecBond GXP-097-3。 自主配胶与NL8260用户原始TDS胶黏剂／纸张用途形成潜在附着促进配方初评链。官网水性产品与纸加工应用分开留证，不把GXP-097-3自行定为PVA、全水相或指定比例，不推定客户已用CPO、已有采购需求、相容性或粘接提升。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "以美国Memphis为基地，官网确认四处制造设施并自主定制水性胶黏剂配方；其纸加工胶系列覆盖纸管卷绕、板材／蜂窝复合等用途，蜂窝复合产品为SpecBond GXP-097-3。",
+      "sourceName": "Own About manufacturing/custom formulation, actual water-based product families, actual paper-converting and hot-melt business originals; original user NL8260 paper/adhesive TDS verified",
+      "sourceUrl": "https://specialtyadhesivesinc.com/markets/paper-converting/",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://specialtyadhesivesinc.com/",
+      "contactPage": "https://specialtyadhesivesinc.com/about-us/",
+      "generalEmail": "specialtyadhesives@specialtyadhesivesinc.com",
+      "generalPhone": "1-800-728-9171",
+      "generalEmailEvidence": {
+        "company": "Specialty Adhesives and Coatings, Inc.",
+        "value": "specialtyadhesives@specialtyadhesivesinc.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own About business address/footer repeated in independently read actual water-based product and paper-converting pages",
+            "url": "https://specialtyadhesivesinc.com/about-us/",
+            "summary": "Exact specialtyadhesives@specialtyadhesivesinc.com published with same company legal name,3791AirParkStreetMemphisTN38118 and1-800-728-9171. General corporate route,not named procurement; not company login or guessed role account,mail delivery unconfirmed."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "generalPhoneEvidence": {
+        "company": "Specialty Adhesives and Coatings, Inc.",
+        "value": "1-800-728-9171",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own About exact business telephone beside company mailbox/address",
+            "url": "https://specialtyadhesivesinc.com/about-us/",
+            "summary": "Exact published1-800-728-9171 corporate line. General business telephone,not WhatsApp or named person; no invented alternate international number."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "3791 Air Park Street,Memphis,TN38118,United States,published business address. Own About says manufacturer with four US manufacturing facilities plus warehouses; no separate group/company count or exact factory address for each inferred.39.8,-98.6 is US country illustration,not Memphis/factory GPS. Copyright company name verified,registry/tax ID/ultimate ownership not independently read. About form inputs and public company mailbox actually seen; no separate Contact page or completed form submission claimed,SharePoint company login not business contact. Do not invent buyer,raw purchase,exact chemistry of GXP-097-3,PP application or certification.",
+      "sources": [
+        {
+          "label": "Own company/product business original https://specialtyadhesivesinc.com/about-us/",
+          "url": "https://specialtyadhesivesinc.com/about-us/"
+        },
+        {
+          "label": "Own company/product business original https://specialtyadhesivesinc.com/our_products/water-based-product/",
+          "url": "https://specialtyadhesivesinc.com/our_products/water-based-product/"
+        },
+        {
+          "label": "Own company/product business original https://specialtyadhesivesinc.com/markets/paper-converting/",
+          "url": "https://specialtyadhesivesinc.com/markets/paper-converting/"
+        },
+        {
+          "label": "Own limited coating-category representation https://specialtyadhesivesinc.com/markets/coatings/",
+          "url": "https://specialtyadhesivesinc.com/markets/coatings/"
+        },
+        {
+          "label": "Own company/product business original https://specialtyadhesivesinc.com/our_products/specmelt/",
+          "url": "https://specialtyadhesivesinc.com/our_products/specmelt/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "specialty-adhesives-coatings-memphis",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Specialty Adhesives and Coatings, Inc. Team,\n\nYour paper-converting adhesive range covers tube winding and honeycomb laminating.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesive formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your paper-converting adhesive range covers tube winding and honeycomb laminating.",
+      "evidenceUrl": "https://specialtyadhesivesinc.com/markets/paper-converting/",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 76
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
