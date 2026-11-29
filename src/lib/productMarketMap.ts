@@ -57808,7 +57808,7 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
 ]).concat([
   {
     "id": "rdc-coatings-mckees-rocks",
-    "company": "RDC Coatings (R&D Coatings, LLC; Apogee Enterprises group)",
+    "company": "RDC Coatings",
     "productId": "nl-h-860",
     "country": "United States",
     "countryZh": "美国",
@@ -57867,7 +57867,7 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
         }
       ],
       "generalEmailEvidence": {
-        "company": "RDC Coatings (R&D Coatings, LLC; Apogee Enterprises group)",
+        "company": "RDC Coatings",
         "value": "info@RDCcoatings.com",
         "kind": "general",
         "publicBusiness": true,
@@ -57881,7 +57881,7 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
         "verifiedAt": "2026-11-29"
       },
       "generalPhoneEvidence": {
-        "company": "RDC Coatings (R&D Coatings, LLC; Apogee Enterprises group)",
+        "company": "RDC Coatings",
         "value": "(877) 378-9860",
         "kind": "general",
         "publicBusiness": true,
@@ -57900,11 +57900,11 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "companyId": "rdc-coatings-mckees-rocks",
       "productId": "nl-h-860",
       "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
-      "body": "Hi RDC Coatings (R&D Coatings, LLC; Apogee Enterprises group) Team,\n\nYour custom water-based wood finishes include clear stain vehicles and tints.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "body": "Hi RDC Coatings Team,\n\nYour custom water-based wood finishes include clear stain vehicles and tints.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
       "companyFact": "Your custom water-based wood finishes include clear stain vehicles and tints.",
       "evidenceUrl": "https://rdccoatings.com/water-based-coatings/",
       "verifiedAt": "2026-11-29",
-      "bodyWordCount": 83
+      "bodyWordCount": 77
     }
   }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

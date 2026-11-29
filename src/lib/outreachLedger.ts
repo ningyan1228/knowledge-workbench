@@ -17,8 +17,11 @@ export type OutreachSend = {
 
 /** Company-level key warns about prior mail even if a company appears under two products. */
 export function outreachCompanyKey(lead: Pick<PublicLead, 'company' | 'country'>) {
-  const company = lead.company.normalize('NFKC').toLocaleLowerCase('en').replace(/[^\p{L}\p{N}]+/gu, '')
-  return `${lead.country.trim().toLocaleLowerCase('en')}|${company}`
+  const country = lead.country.trim().toLocaleLowerCase('en')
+  let company = lead.company.normalize('NFKC').toLocaleLowerCase('en').replace(/[^\p{L}\p{N}]+/gu, '')
+  // The verified RDC trade-name display keeps the key first published with its legal/group label.
+  if (country === 'united states' && company === 'rdccoatings') company = 'rdccoatingsrdcoatingsllcapogeeenterprisesgroup'
+  return `${country}|${company}`
 }
 
 export function validOutreachEmail(value: string) {

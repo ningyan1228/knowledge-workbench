@@ -21,6 +21,18 @@ describe('shared outbound send ledger', () => {
     expect(new Set(keys).size).toBe(publicLeads.length)
   })
 
+  it('retains RDC sending history when its displayed group label becomes its verified trade name', () => {
+    const original = { company: 'RDC Coatings (R&D Coatings, LLC; Apogee Enterprises group)', country: 'United States' }
+    const current = publicLeads.find(lead => lead.id === 'rdc-coatings-mckees-rocks')!
+    expect(current.company).toBe('RDC Coatings')
+    const sent: OutreachSend = { ...sample, company_key: outreachCompanyKey(original), company_name: original.company, lead_id: current.id, product_id: 'nl-h-860', recipient_email: 'info@RDCcoatings.com' }
+    expect(outreachCompanyKey(current)).toBe(sent.company_key)
+    expect(activeOutreachSend([sent], current)).toBe(sent)
+    expect(activeOutreachSend([{ ...sent, voided_at: '2026-11-29T00:00:00Z' }], current)).toBeNull()
+    expect(activeOutreachSend([sent], { company: 'RDC Coatings', country: 'Canada' })).toBeNull()
+    expect(activeOutreachSend([sent], { company: 'Apogee Enterprises', country: 'United States' })).toBeNull()
+  })
+
   it('warns at company level even if a different product is being viewed', () => {
     expect(activeOutreachSend([sample], company)?.recipient_email).toBe('info@haifa-group.com')
     expect(activeOutreachSend([sample], { company: 'Other Co.', country: 'Israel' })).toBeNull()
