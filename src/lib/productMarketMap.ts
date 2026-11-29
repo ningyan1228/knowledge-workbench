@@ -58230,4 +58230,207 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 77
     }
   }
+]).concat([
+  {
+    "id": "arachem-berango",
+    "company": "ARACHEM S.A.",
+    "productId": "nl-8260",
+    "country": "Spain",
+    "countryZh": "西班牙",
+    "city": "Berango, Vizcaya (own production/business address; Spain country-level illustrative marker, not city or factory coordinates)",
+    "latitude": 40.4,
+    "longitude": -3.7,
+    "fit": "可开发候选",
+    "signal": "在西班牙Vizcaya及Las Palmas设有两处自有生产厂，制造水性胶；纸袋／多层纸袋产品含纸—经处理PE薄膜复合粘接配方。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "已读公司自有水性胶制造与纸袋成品胶、Contact两厂入口、Disoluciones y dispersantes。输入配套明确为PVOH溶液及钠／铵聚丙烯酸盐分散剂；这些不同化学类别不因dispersión／polímero一词被误判为CPO输入同行。可见范围未识别CPO／CPP／水性聚烯烃分散体或同类附着力促进输入原料外售。有限公开经营范围排除，未审全部隐藏SKU或登记／最终股权；创办人过去任职Polímeros Industriales／Vinyl Products不是现有母公司证据。两厂同一S.A.及同一邮箱，不拆公司。 NL-8260只按原始TDS水性胶、纸／PE基材及附着力促进初评，不承诺与现有PVAc／PUD等配方相容、食品包装安全、耐水、增粘幅度、认证或实际采购。"
+    },
+    "contact": {
+      "label": "官网Contact两生产点同一通用业务邮箱和Berango原格式电话；表单仅读未提交",
+      "email": "arachem@arachem.es",
+      "phone": "(+34) 94 668 12 11",
+      "contactUrl": "https://www.arachemsa.com/contacto"
+    },
+    "source": {
+      "label": "Own paper-bag/sack production: paper and treated polyethylene lamination adhesives",
+      "url": "https://www.arachemsa.com/colas-para-sacos"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在西班牙Vizcaya及Las Palmas设有两处自有生产厂，制造水性胶；纸袋／多层纸袋产品含纸—经处理PE薄膜复合粘接配方。 自有配方／成品胶制造与NL8260原始TDS adhesives和纸／PE等底材构成潜在原料初评关系，不代表现用我方材料、已确认采购或适配结果。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "在西班牙Vizcaya及Las Palmas设有两处自有生产厂，制造水性胶；纸袋／多层纸袋产品含纸—经处理PE薄膜复合粘接配方。",
+      "sourceName": "Own downstream adhesive production and product page; original user NL8260 TDS verified separately",
+      "sourceUrl": "https://www.arachemsa.com/colas-para-sacos",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://www.arachemsa.com/",
+      "contactPage": "https://www.arachemsa.com/contacto",
+      "generalEmail": "arachem@arachem.es",
+      "generalPhone": "(+34) 94 668 12 11",
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Planta de Berango: Arana Bidea, 30, 48640 Berango, Vizcaya, España. Planta de Las Palmas: General Bravo, 105-107, 35220 Jinamar, Las Palmas, España. Own Contact discloses two production/business sites of the same ARACHEM S.A.; no third company from either plant, no independent factory-gate survey. Website explicitly publishes arachem@arachem.es despite website domain arachemsa.com; no guessed domain substitution.40.4,-3.7 is Spain country illustration, not business city/factory coordinates; no external map request.",
+      "sources": [
+        {
+          "label": "Own original https://www.arachemsa.com/",
+          "url": "https://www.arachemsa.com/"
+        },
+        {
+          "label": "Own original https://www.arachemsa.com/colas-para-sacos",
+          "url": "https://www.arachemsa.com/colas-para-sacos"
+        },
+        {
+          "label": "Own original https://www.arachemsa.com/dispersantes",
+          "url": "https://www.arachemsa.com/dispersantes"
+        },
+        {
+          "label": "Own original https://www.arachemsa.com/contacto",
+          "url": "https://www.arachemsa.com/contacto"
+        }
+      ],
+      "generalEmailEvidence": {
+        "company": "ARACHEM S.A.",
+        "value": "arachem@arachem.es",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact: same mailbox for Berango and Las Palmas",
+            "url": "https://www.arachemsa.com/contacto",
+            "summary": "Exact publicly disclosed arachem@arachem.es; website-domain difference does not imply guessed mailbox. Same company and two actual sites are explicitly labelled."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "generalPhoneEvidence": {
+        "company": "ARACHEM S.A.",
+        "value": "(+34) 94 668 12 11",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own public company/contact page",
+            "url": "https://www.arachemsa.com/contacto",
+            "summary": "Exact displayed company general phone with printed+34; no named buyer, WhatsApp or fax inference."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      }
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "arachem-berango",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi ARACHEM S.A. Team,\n\nYour water-based adhesives include formulations for paper bags and for laminating paper to treated polyethylene film.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesive formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your water-based adhesives include formulations for paper bags and for laminating paper to treated polyethylene film.",
+      "evidenceUrl": "https://www.arachemsa.com/colas-para-sacos",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 79
+    }
+  },
+  {
+    "id": "paniker-sant-boi",
+    "company": "Paniker",
+    "productId": "nl-8260",
+    "country": "Spain",
+    "countryZh": "西班牙",
+    "city": "Sant Boi del Llobregat, Barcelona (own production/business address; Spain country-level illustrative marker, not city or factory coordinates)",
+    "latitude": 40.4,
+    "longitude": -3.7,
+    "fit": "可开发候选",
+    "signal": "在Barcelona地区自有工厂制造水性及溶剂型胶并设实验室；EUROPANOL水性成品胶用于纸／纸板与自身或塑料、涂漆材料的粘接。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "已读Base agua成品胶全主要化学家族及原始Company HTML的工厂、实验室、完整主导航及成品胶家族。水性胶明确PVAc、EVA、苯丙、PUD、聚氯丁及酪蛋白；同时经营溶剂胶、PU、环氧及热熔成品胶。聚氯丁与氯化聚烯烃不作同物质推断；经营成品水性胶不自动等同CPO输入分散体供应。实际所读范围未识别CPP／CPO／水性聚烯烃输入原料外售；有限范围排除，未审全部SKU／SDS或最终股权。EUROPANOL等自有品牌及可能Samtack／AdhesionGroup痕迹已查历史，不以品牌拆公司或推定未披露的控制关系。 NL-8260只按原始TDS水性胶、纸／PE基材及附着力促进初评，不承诺与现有PVAc／PUD等配方相容、食品包装安全、耐水、增粘幅度、认证或实际采购。"
+    },
+    "contact": {
+      "label": "官网Company原始HTML页脚的公司业务邮箱实际链接和地址／电话；排除页首错误mailto域名，不点击发送",
+      "email": "paniker@paniker.com",
+      "phone": "+34 936 402 116",
+      "contactUrl": "https://paniker.com/empresa/paniker/"
+    },
+    "source": {
+      "label": "Own EUROPANOL water-based adhesive product family for paper/cardboard/plastics",
+      "url": "https://paniker.com/adhesivos/base-de-agua/"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在Barcelona地区自有工厂制造水性及溶剂型胶并设实验室；EUROPANOL水性成品胶用于纸／纸板与自身或塑料、涂漆材料的粘接。 自有配方／成品胶制造与NL8260原始TDS adhesives和纸／PE等底材构成潜在原料初评关系，不代表现用我方材料、已确认采购或适配结果。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "在Barcelona地区自有工厂制造水性及溶剂型胶并设实验室；EUROPANOL水性成品胶用于纸／纸板与自身或塑料、涂漆材料的粘接。",
+      "sourceName": "Own downstream adhesive production and product page; original user NL8260 TDS verified separately",
+      "sourceUrl": "https://paniker.com/adhesivos/base-de-agua/",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://paniker.com/",
+      "contactPage": "https://paniker.com/empresa/paniker/",
+      "generalEmail": "paniker@paniker.com",
+      "generalPhone": "+34 936 402 116",
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Crta. Santa Creu de Calafell, 68, 08830 Sant Boi del Llobregat, Barcelona, España. Own Company HTML footer discloses Paniker S.L.U.; company trade-name display remains Paniker, legal text from own site only, not registry-audited. Footer actual mailto:paniker@paniker.com matches displayed company mailbox; distinct header mailto:paniker@paniler.com is a typo and is explicitly not selected. No subscriber form/email click or submission.40.4,-3.7 is Spain country illustration, not business city/factory coordinates; no external map request.",
+      "sources": [
+        {
+          "label": "Own original https://paniker.com/adhesivos/base-de-agua/",
+          "url": "https://paniker.com/adhesivos/base-de-agua/"
+        },
+        {
+          "label": "Own original https://paniker.com/empresa/paniker/",
+          "url": "https://paniker.com/empresa/paniker/"
+        }
+      ],
+      "generalEmailEvidence": {
+        "company": "Paniker",
+        "value": "paniker@paniker.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Company HTML: correct footer mailto target and displayed company mailbox",
+            "url": "https://paniker.com/empresa/paniker/",
+            "summary": "Exact displayed and actual footer mailto paniker@paniker.com with company street/phone. Header paniler.com typo excluded; no guessed correction used as evidence."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "generalPhoneEvidence": {
+        "company": "Paniker",
+        "value": "+34 936 402 116",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own public company/contact page",
+            "url": "https://paniker.com/empresa/paniker/",
+            "summary": "Exact displayed company general phone with printed+34; no named buyer, WhatsApp or fax inference."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      }
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "paniker-sant-boi",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Paniker Team,\n\nYour EUROPANOL range includes water-based adhesives for bonding paper and cardboard to plastic or varnished materials.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesive formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your EUROPANOL range includes water-based adhesives for bonding paper and cardboard to plastic or varnished materials.",
+      "evidenceUrl": "https://paniker.com/adhesivos/base-de-agua/",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 78
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
