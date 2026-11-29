@@ -751,4 +751,5 @@ export const leadEmailFacts: Record<string, string> = {
   'cleopatre-colles-ballan-mire': "Your Vinyl'école is a solvent-free vinyl adhesive for paper, cardboard and wood.",
   'hazzin-itajai': "Your HZ-POX Steel 3X is a two-component epoxy coating for steel structures and industrial machinery.",
   'specialty-adhesives-coatings-memphis': "Your paper-converting adhesive range covers tube winding and honeycomb laminating.",
+  'pinturas-premier-bogota': "Your zinc-phosphate epoxy primer is a two-component coating for steel and aluminium.",
 }

@@ -60393,4 +60393,102 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 76
     }
   }
+]).concat([
+  {
+    "id": "pinturas-premier-bogota",
+    "company": "Pinturas Premier S.A.S.",
+    "productId": "elo",
+    "country": "Colombia",
+    "countryZh": "哥伦比亚",
+    "city": "Bogotá (published office; Colombia country-level illustrative marker, not manufacturing-plant GPS)",
+    "latitude": 4,
+    "longitude": -72,
+    "fit": "可开发候选",
+    "signal": "哥伦比亚Pinturas Premier S.A.S.自主配方制造建筑及工业涂料；其磷酸锌环氧底漆为双组分体系，用于钢、铝、青铜或混凝土，另有金属及地坪用环氧面漆／高固体分环氧体系。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "完整审读官网主页290行实际业务正文及4页自有磷酸锌环氧底漆技术文件111行，另保存目录承载页38行、28页目录0可读文本表示、目录截图抓取超时及直接下载HTTP200后正文超时。后四项不作为目录内容已读或配方／同行排除证明，未审读完整2026目录。准入证据并非只有标题：主页明示自主配方、制造和销售，实述双组分环氧底漆／面漆／高固体分自底漆、聚氨酯面漆，以及Premix室内／外墙水性漆、醇酸防锈／磁漆、交通漆及冷聚脲成品业务；自有底漆TDS进一步说明环氧树脂／聚氨基酰胺加成物固化剂、双包装施工配套及金属／混凝土用途。在这些已读完整业务及所选工业成品涂料范围未识别ELO、ESBO、环氧化植物油或生物基功能增塑原料对配方厂外售。配套固化剂及TDS所称disolvente／Diluyente Epóxico不能仅凭“环氧”字样认定为ELO同类原料；不据此猜其具体化学组成，不编造所选ELO外购例外。同行排除限实际已读范围，不声称全目录、所有SKU/SDS、未披露业务或最终股权穷尽；目录未读状态保留。官网S.A.S.与四页TDS法律名、品牌及Bogotá地址一致；Premicoat／Premix Coraza、.com／旧印刷.co及www不拆新增，不将其他国家同名Premier自动认作同一集团。2021/07是TDS上传路径，不当作印刷修订日期或2026新版本。客户防腐、毒性、ASTM/NTC、耐候、固化期、五年寿命及性能不移植给ELO。"
+    },
+    "contact": {
+      "label": "官网公开商业邮箱及业务电话；未核实具名采购或技术负责人",
+      "email": "comercial@pinturaspremier.com",
+      "phone": "+57 (601) 2641823",
+      "contactUrl": "https://pinturaspremier.com/"
+    },
+    "source": {
+      "label": "Own complete Home manufacturing/formulation and zinc-phosphate2Kepoxy primer for steel/aluminium; own four-page technical original corroborates exact product",
+      "url": "https://pinturaspremier.com/"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "哥伦比亚Pinturas Premier S.A.S.自主配方制造建筑及工业涂料；其磷酸锌环氧底漆为双组分体系，用于钢、铝、青铜或混凝土，另有金属及地坪用环氧面漆／高固体分环氧体系。 自主保护涂料配方与用户ELO原始TDS涂料／树脂改性及环氧功能支持配方依赖的柔韧功能初评。未确认客户已使用ELO、任何当前原料采购需求、配方相容或性能提升；不把我方ELO功能写成客户现有材料，也不承诺防腐／耐候／固化或认证。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "哥伦比亚Pinturas Premier S.A.S.自主配方制造建筑及工业涂料；其磷酸锌环氧底漆为双组分体系，用于钢、铝、青铜或混凝土，另有金属及地坪用环氧面漆／高固体分环氧体系。",
+      "sourceName": "Own complete manufacturer/product business Home and exact four-page Premicoat zinc-phosphate epoxy primer original; original user ELO TDS coating/resin-modification verified",
+      "sourceUrl": "https://pinturaspremier.com/",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://pinturaspremier.com/",
+      "contactPage": "https://pinturaspremier.com/",
+      "generalEmail": "comercial@pinturaspremier.com",
+      "generalPhone": "+57 (601) 2641823",
+      "generalEmailEvidence": {
+        "company": "Pinturas Premier S.A.S.",
+        "value": "comercial@pinturaspremier.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own complete Home business Correo section with matching manufacturer name and Bogotá office",
+            "url": "https://pinturaspremier.com/",
+            "summary": "Actual Home L248-252 explicitly publishes comercial@pinturaspremier.com as business Correo; same page identifies Pinturas Premier S.A.S. as formulator/manufacturer and current Bogotá office. Corporate commercial route,not a named buyer or confirmed delivery."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "generalPhoneEvidence": {
+        "company": "Pinturas Premier S.A.S.",
+        "value": "+57 (601) 2641823",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Home actual business Teléfono section",
+            "url": "https://pinturaspremier.com/",
+            "summary": "Actual Home L260-265 publishes+57(601)2641823 and separately+57(311)2236234. Store exact published landline; no telephone-to-WhatsApp inference or private/named contact."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Cl.37B Sur #72M–06,Barrio Carvajal,Bogotá,Colombia. Current own Home explicitly labels Oficina/sede; do not assert independently verified manufacturing gate or capacity. Four-page primer TDS repeats same street/city/company name but prints old .co domain and old local phones2641823/4521443; preserve source dates,do not replace current Home phone/email. Full registry/tax ID/ultimate equity not independently read. Coordinates4,-72 illustrate Colombia,not office/factory GPS. Public WhatsApp/chat links observed,not clicked or sent. 2026cataloguecontentsunread and no cataloguevisualreview claimed.",
+      "sources": [
+        {
+          "label": "Own manufacturer/product business original https://pinturaspremier.com/",
+          "url": "https://pinturaspremier.com/"
+        },
+        {
+          "label": "Own manufacturer/product business original https://www.pinturaspremier.com/wp-content/uploads/2021/07/IMPRIMANTE-EPOXICO-4.1-FOSFATO-DE-ZINC.pdf",
+          "url": "https://www.pinturaspremier.com/wp-content/uploads/2021/07/IMPRIMANTE-EPOXICO-4.1-FOSFATO-DE-ZINC.pdf"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "pinturas-premier-bogota",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Pinturas Premier S.A.S. Team,\n\nYour zinc-phosphate epoxy primer is a two-component coating for steel and aluminium.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your zinc-phosphate epoxy primer is a two-component coating for steel and aluminium.",
+      "evidenceUrl": "https://pinturaspremier.com/",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 74
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
