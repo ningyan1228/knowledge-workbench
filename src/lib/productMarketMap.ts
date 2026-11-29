@@ -59424,4 +59424,90 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 75
     }
   }
+]).concat([
+  {
+    "id": "littlefairs-blackburn",
+    "company": "Littlefair's Wood Finishing Products",
+    "productId": "nl-h-860",
+    "country": "United Kingdom",
+    "countryZh": "英国",
+    "city": "Blackburn, Lancashire (own stated manufacturing base); Darwen Click & Collect address (UK country-level illustrative marker, not factory or city coordinates)",
+    "latitude": 54.5,
+    "longitude": -2,
+    "fit": "可开发候选",
+    "signal": "在英国自主制造水性木器着色剂及清漆；Extra Strong Varnish为用于室内木材表面的水性清漆。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "独立审读官网About制造及生产流程、Extra Strong Varnish完整产品原文及Contact可见业务资料。经营为木材预处理、木器／地板着色剂、水性清漆、木器油、蜡抛光及刷具等成品。已读有限范围未识别水性CPP／CPO、聚烯烃原料分散体或同类输入外售；客户自行配制水性木器成品形成下游制造角色，不能把其木器油、蜡或成品清漆按名称等同水性CPO输入。结论限所读经营及产品范围，未声称全部SKU、SDS、原料配方或最终股权穷尽。Littlefair’s／littlefairs.shop与Extra Strong／Floor Fast／Titan Topcoat同品牌账户，英国Blackburn制造基地及Darwen自提地址不拆户；US／DE仅网站市场选择，不是美国或德国制造实体。 NLH860只按原始Rev01 TDS水性木器涂料功能助剂及润湿／渗透方向初评，不承诺客户相容性、快干、防水、抗黄、儿童／食品接触安全或采购需求。"
+    },
+    "contact": {
+      "label": "官网产品页Ask a question表单及公司公开电话；暂无已核验收件邮箱，表单未提交",
+      "phone": "01254 366130",
+      "contactUrl": "https://www.littlefairs.shop/products/water-based-extra-strong-varnish"
+    },
+    "source": {
+      "label": "Own complete Extra Strong Varnish original: water-based varnish formulated for indoor wooden surfaces; own manufacturing independently supported by About",
+      "url": "https://www.littlefairs.shop/products/water-based-extra-strong-varnish"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在英国自主制造水性木器着色剂及清漆；Extra Strong Varnish为用于室内木材表面的水性清漆。 自有木器清漆配方／制造与NLH860原始Rev01 TDS的wood coatings及润湿、渗透初评应用形成潜在原料评估链；未确认现用CPP、采购量／时机或本牌号相容。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "在英国自主制造水性木器着色剂及清漆；Extra Strong Varnish为用于室内木材表面的水性清漆。",
+      "sourceName": "Own About water-based wood-finish manufacturing and production process; complete own Extra Strong Varnish description and actual inquiry form; user original H860 Rev01 TDS independently verified",
+      "sourceUrl": "https://www.littlefairs.shop/products/water-based-extra-strong-varnish",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://www.littlefairs.shop/",
+      "contactPage": "https://www.littlefairs.shop/products/water-based-extra-strong-varnish",
+      "generalPhone": "01254 366130",
+      "generalPhoneEvidence": {
+        "company": "Littlefair's Wood Finishing Products",
+        "value": "01254 366130",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own product and company Contact business telephone",
+            "url": "https://www.littlefairs.shop/products/water-based-extra-strong-varnish",
+            "summary": "Exact 01254 366130 repeated in own product footer, About and Contact. Public company telephone,not named buyer,fax or inferredWhatsApp."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own About identifies Blackburn as manufacturing base. Own Contact and About separately identify Click & Collect at Unit18,TheHub,CommercialRd,DarwenBB30FL,UK; this pickup location is not asserted to be factory gate.54.5,-2 is UK country illustration. Public trade brand retained without independently verified legal suffix or registration number. Historical founder LesG.Littlefair not designated procurement contact. No verified recipient mailbox; Emailus navigation does not disclose an email address. Actual ExtraStrongVarnish product page has Ask a question form with Name,Email,Message and Send; form/hCaptcha not submitted or solved. Product finishes Matt/Satin/Gloss are variants,not additional customers. Own retail prices,inventory,safety and performance claims do not become confirmed procurement or NLH860 promises.",
+      "sources": [
+        {
+          "label": "Own manufacturer About",
+          "url": "https://www.littlefairs.shop/en-us/pages/about-us"
+        },
+        {
+          "label": "Own complete Extra Strong Varnish product description and public Ask a question form",
+          "url": "https://www.littlefairs.shop/products/water-based-extra-strong-varnish"
+        },
+        {
+          "label": "Own actual Contact pickup address and business phone",
+          "url": "https://www.littlefairs.shop/en-us/pages/contact-us"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "littlefairs-blackburn",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Littlefair's Wood Finishing Products Team,\n\nYour Extra Strong Varnish is water-based and formulated for indoor wooden surfaces.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Extra Strong Varnish is water-based and formulated for indoor wooden surfaces.",
+      "evidenceUrl": "https://www.littlefairs.shop/products/water-based-extra-strong-varnish",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 80
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

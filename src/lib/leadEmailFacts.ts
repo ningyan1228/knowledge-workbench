@@ -742,4 +742,5 @@ export const leadEmailFacts: Record<string, string> = {
   'quimicas-thai-alaquas': "Your Aquafond and Aquaterm lines include one- and two-component water-based wood coatings.",
   'policromia-milano': "Your Ciclo Epossidico a Film Spesso is a solvent-free epoxy coating for concrete floors.",
   'collall-stadskanaal': "Your White Glue is a water-based PVAc adhesive for paper and cardboard.",
+  'littlefairs-blackburn': "Your Extra Strong Varnish is water-based and formulated for indoor wooden surfaces.",
 }
