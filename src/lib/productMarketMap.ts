@@ -59204,4 +59204,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 79
     }
   }
+]).concat([
+  {
+    "id": "policromia-milano",
+    "company": "Policromia s.r.l.",
+    "productId": "elo",
+    "country": "Italy",
+    "countryZh": "意大利",
+    "city": "Milano, Lombardia (own business address; Italy country-level illustrative marker, not city or factory coordinates)",
+    "latitude": 42.5,
+    "longitude": 12.5,
+    "fit": "可开发候选",
+    "signal": "自行生产工业涂料、建筑水性漆及树脂地坪配方；Ciclo Epossidico a Film Spesso为无溶剂改性环氧地坪涂层。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "独立审读官网Home自有工厂生产说明、完整Products经营与具体地坪体系、Sosteniamo l’Ambiente原文和实际Contact。主要为工业成品涂料、建筑水性漆、环氧地坪涂层／砂浆／自流平施工体系及溶剂。保留真实POLIRES VOC液体粘结组分，不笼统称无树脂或添加材料：原文将POLIPROM／POLIRES／POLIPOX共同明确为用于树脂地坪的已配制环氧体系，非仅由resina／legante词义推断原料ELO销售。已读有限目录未识别ELO、ESBO、环氧植物油、生物基增塑／稳定或同类柔韧输入添加剂外售。Products通用环氧背景段不是客户专属配方或单独原料销售清单，不能据此宣称其实际使用或出售某一种活性稀释剂；不保证任何相容、固化或替换。About页读取失败，制造依据来自实际完整Home及Products，不冒称已读About。未穷尽全部SDS、内部配方或最终股权。Policromia s.r.l.／policromiasrl.com／POLIPROM／POLIRES／POLIPOX为一户；智利Tecnoquim的Polipox675名称重合无共同主体证据，不合并预算、不动其旧私有4/rem2。 ELO仅按用户原始TDS涂层与树脂改性、环氧功能和依配方而定的柔韧初评；不承诺地坪耐磨、抗滑、防腐、VOC、认证、低温固化或采购需求。"
+    },
+    "contact": {
+      "label": "官网Contatti公开通用业务邮箱、总机及联系表单；不冒称具名采购负责人",
+      "email": "info@policromiasrl.com",
+      "phone": "+39 02 31054235",
+      "contactUrl": "https://www.policromiasrl.com/contatti/"
+    },
+    "source": {
+      "label": "Own complete Products original: solvent-free modified-epoxy film-spesso floor coating; own manufacturing on Home separately verified",
+      "url": "https://www.policromiasrl.com/prodotti-e-servizi/"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自行生产工业涂料、建筑水性漆及树脂地坪配方；Ciclo Epossidico a Film Spesso为无溶剂改性环氧地坪涂层。 自有环氧地坪涂料配方／制造对应ELO原始TDS涂层及环氧功能树脂改性初评方向，构成潜在原料评估关系；未确认现用环氧植物油、采购量、采购时机或我方牌号相容性。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "自行生产工业涂料、建筑水性漆及树脂地坪配方；Ciclo Epossidico a Film Spesso为无溶剂改性环氧地坪涂层。",
+      "sourceName": "Own Home self-manufacturing, complete Products modified-epoxy floor systems and formulated-system clarification, actual Contact business identity; original user ELO TDS checked independently",
+      "sourceUrl": "https://www.policromiasrl.com/prodotti-e-servizi/",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://www.policromiasrl.com/",
+      "contactPage": "https://www.policromiasrl.com/contatti/",
+      "generalEmail": "info@policromiasrl.com",
+      "generalPhone": "+39 02 31054235",
+      "generalEmailEvidence": {
+        "company": "Policromia s.r.l.",
+        "value": "info@policromiasrl.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own actual Contatti business block",
+            "url": "https://www.policromiasrl.com/contatti/",
+            "summary": "Exact info@policromiasrl.com appears in Email field and footer with Policromia s.r.l., Milan address and business telephone. Generic company inbox, not named buyer mailbox or deliverability guarantee."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "generalPhoneEvidence": {
+        "company": "Policromia s.r.l.",
+        "value": "+39 02 31054235",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own actual Contatti Tel. field",
+            "url": "https://www.policromiasrl.com/contatti/",
+            "summary": "Exact +39 02 31054235 printed as Tel.; company business landline. Two separate unlabeled-person mobile numbers not imported, no named person or WhatsApp inferred."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Via Mecenate n.76/25,20138 Milano(MI),Italy, repeated on own Products,Home,Contact. Footer identifies Policromia s.r.l.; no tax/VAT or ultimate-owner registry assertion. Business address not factory-gate survey.42.5,12.5 is Italy country illustration,not Milan geocoding. Admin bylines are CMS labels,not procurement or management identity.2017news and2018project entries retain old dates,not new2026 launches/certification evidence. Own2022dated Contact still publicly accessible; form not submitted. MTK srl is disclosed site designer,not inferred parent or customer branch.",
+      "sources": [
+        {
+          "label": "Own Policromia original https://www.policromiasrl.com/prodotti-e-servizi/",
+          "url": "https://www.policromiasrl.com/prodotti-e-servizi/"
+        },
+        {
+          "label": "Own Policromia original https://www.policromiasrl.com/",
+          "url": "https://www.policromiasrl.com/"
+        },
+        {
+          "label": "Own Policromia original https://www.policromiasrl.com/sosteniamo-lambiente/",
+          "url": "https://www.policromiasrl.com/sosteniamo-lambiente/"
+        },
+        {
+          "label": "Own Policromia original https://www.policromiasrl.com/contatti/",
+          "url": "https://www.policromiasrl.com/contatti/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "policromia-milano",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Policromia s.r.l. Team,\n\nYour Ciclo Epossidico a Film Spesso is a solvent-free epoxy coating for concrete floors.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Ciclo Epossidico a Film Spesso is a solvent-free epoxy coating for concrete floors.",
+      "evidenceUrl": "https://www.policromiasrl.com/prodotti-e-servizi/",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 75
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

@@ -740,4 +740,5 @@ export const leadEmailFacts: Record<string, string> = {
   'stikoia-sallaumines': "Your packaging adhesive range covers cardboard cases, cardboard trays and bags.",
   'lasure-production-montmelian': "Your AQUA LP is a water-based acrylic/alkyd wood stain for priming and finishing.",
   'quimicas-thai-alaquas': "Your Aquafond and Aquaterm lines include one- and two-component water-based wood coatings.",
+  'policromia-milano': "Your Ciclo Epossidico a Film Spesso is a solvent-free epoxy coating for concrete floors.",
 }
