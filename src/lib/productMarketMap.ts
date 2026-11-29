@@ -58009,4 +58009,119 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 75
     }
   }
+]).concat([
+  {
+    "id": "mmel-villamayor-de-campos",
+    "company": "MMEL",
+    "productId": "nl-h-860",
+    "country": "Spain",
+    "countryZh": "西班牙",
+    "city": "Villamayor de Campos, Zamora (own business contact address; Spain country-level illustrative marker, not city or factory coordinates)",
+    "latitude": 40.4,
+    "longitude": -3.7,
+    "fit": "可开发候选",
+    "signal": "自有实验室持续开发配方并转为成品木器清漆；MMEL水性产品覆盖木结构、室内门、家具以及水性聚氨酯木地板涂层。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "独立审读Project水性木器全材料家族、I+D+I自有实验室配方、Legal运营方、Contact及Shop第一页12/18项。可见产品为水性木器底涂／面漆、浸渍／着色、木地板聚氨酯体系及施工催化／交联配套；已读12项商店条目是成品清漆／木材浸渍剂。所读范围未识别CPP／CPO／水性聚烯烃分散体输入原料外售；不凭催化剂／助剂／polyurea词判为同类输入同行。排除限这些实际页面与12/18商店项，未读第二页、全部SDS、隐藏SKU或最终股权，不冒充完整18项目录审计。MMEL为品牌、Legal明示Decorgot 2002 SL运营；保守合并Decorgott历史拼写查询，不编关联公司。H860仅按Rev01木器涂料润湿／渗透初评，不保证与客户PUD／2K配方相容、固化／透明性／耐候／抗菌或认证，不确认现用CPP或采购。原NLW1201私有记录保持暂停，不生成其匹配。"
+    },
+    "contact": {
+      "label": "官网Contact与Legal重复披露公司通用业务邮箱；已读业务联系页及原格式电话，无具名采购或WhatsApp推断",
+      "email": "suministros@mmel.es",
+      "phone": "(+34) 639 335 901",
+      "contactUrl": "https://mmel.es/contacto/"
+    },
+    "source": {
+      "label": "Own MMEL project: water-based wood finishes including polyurethane parquet coatings",
+      "url": "https://mmel.es/proyecto-mmel/"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自有实验室持续开发配方并转为成品木器清漆；MMEL水性产品覆盖木结构、室内门、家具以及水性聚氨酯木地板涂层。 自有I+D+I明确实验室每年开发配方并转为可使用清漆，同品牌Project明列水性木器及木地板体系，形成独立H860原始TDS功能助剂初评链。只为潜在下游配方对象，不确认实际采购／材料现用／适配结果。Legal将mmel.es归于Decorgot 2002 SL，Contact同域给出西班牙实际业务地址和公开一般邮箱；部门职责不由suministros字面推定。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "自有实验室持续开发配方并转为成品木器清漆；MMEL水性产品覆盖木结构、室内门、家具以及水性聚氨酯木地板涂层。",
+      "sourceName": "Own MMEL Project water-based wood-coating families and own I+D+I formulation laboratory",
+      "sourceUrl": "https://mmel.es/proyecto-mmel/",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://mmel.es/",
+      "contactPage": "https://mmel.es/contacto/",
+      "generalEmail": "suministros@mmel.es",
+      "generalPhone": "(+34) 639 335 901",
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "calle San Juan, CP49131, Villamayor de Campos, Zamora, España. Own MMEL contact business address, not an independently surveyed manufacturing gate. Legal page identifies Decorgot 2002 SL as mmel.es operator; no CIF/registration or factory area invented. MMEL/Decorgot2002SL share one account and lifetime allowance; Decorgott is a conservative historical spelling lookup, not an independently audited separate legal entity.40.4,-3.7 is Spain country illustration, not this town/factory. No external map request.",
+      "sources": [
+        {
+          "label": "Own Project: water-based wood-coating families and parquet polyurethane",
+          "url": "https://mmel.es/proyecto-mmel/"
+        },
+        {
+          "label": "Own I+D+I: laboratory formulations transformed into ready-to-use varnishes",
+          "url": "https://mmel.es/idi/"
+        },
+        {
+          "label": "Own Legal: Decorgot2002SL website operator and general portal mailbox; legal terms not adopted as legal advice",
+          "url": "https://mmel.es/aviso-legal/"
+        },
+        {
+          "label": "Own Contact: actual Villamayor de Campos address, business mailbox and exact phone",
+          "url": "https://mmel.es/contacto/"
+        },
+        {
+          "label": "Own Shop first page:12of18 results, water-based finished varnishes and impregnating coatings; second page not read",
+          "url": "https://mmel.es/tienda/"
+        }
+      ],
+      "generalEmailEvidence": {
+        "company": "MMEL",
+        "value": "suministros@mmel.es",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact and Legal portal-contact statements",
+            "url": "https://mmel.es/contacto/",
+            "summary": "Exact same-domain mailbox repeatedly disclosed for the company and website operator. General business route; no named buyer or procurement department inferred from the Spanish local-part."
+          },
+          {
+            "label": "Own website operator/contact legal page",
+            "url": "https://mmel.es/aviso-legal/",
+            "summary": "Same mailbox explicitly offered for portal contact as well as customer enquiries/complaints; not a private person address."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "generalPhoneEvidence": {
+        "company": "MMEL",
+        "value": "(+34) 639 335 901",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact",
+            "url": "https://mmel.es/contacto/",
+            "summary": "Exact company business phone with explicitly printed(+34); no guessed country prefix, named buyer or WhatsApp label."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      }
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "mmel-villamayor-de-campos",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi MMEL Team,\n\nYour water-based wood finishes include polyurethane coatings for parquet flooring.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your water-based wood finishes include polyurethane coatings for parquet flooring.",
+      "evidenceUrl": "https://mmel.es/proyecto-mmel/",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 75
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

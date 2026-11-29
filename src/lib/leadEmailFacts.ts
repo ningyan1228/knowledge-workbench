@@ -729,4 +729,5 @@ export const leadEmailFacts: Record<string, string> = {
   'spectrum-adhesives-memphis': "Your water-based adhesives include paper-to-foil laminating and tube-winding formulations.",
   'rdc-coatings-mckees-rocks': "Your custom water-based wood finishes include clear stain vehicles and tints.",
   'resin-building-products-doncaster': "Your Resbuild SF Coating is a solvent-free epoxy finish for industrial floors.",
+  'mmel-villamayor-de-campos': "Your water-based wood finishes include polyurethane coatings for parquet flooring.",
 }
