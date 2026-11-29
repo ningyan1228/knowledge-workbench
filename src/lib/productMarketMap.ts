@@ -59922,4 +59922,137 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 79
     }
   }
+]).concat([
+  {
+    "id": "lakma-sat-gdynia",
+    "company": "LAKMA SAT Sp. z o.o. (LAKMA Group)",
+    "productId": "nl-h-860",
+    "country": "Poland",
+    "countryZh": "波兰",
+    "city": "Gdynia (own LAKMA SAT-operated business shop; factory location unverified; Poland country-level illustrative marker)",
+    "latitude": 52,
+    "longitude": 19,
+    "fit": "可开发候选",
+    "signal": "在波兰制造涂料；HYDROPARKIET SN为水性聚氨酯-丙烯酸木器清漆，用于木地板、楼梯及家具。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "实际审读LAKMA商城O firmie、HYDROPARKIET SN、商城经营条款及集团页四份完整业务原文，另读两次木器清漆分类返回。O firmie明确制造建筑化学品、成品涂料、木材保护装饰品和密封胶；HYDROPARKIET SN明确水性聚氨酯-丙烯酸木器清漆。商城条款明确LAKMA SAT经营、交易对方与公开业务邮箱，不把其自营商城误认独立经销公司；条款印刷更新时间20.03.2020保留，不冒充2026法律修订。集团页明确LAKMA SAT建筑化学品、LAKMA STREFA家用／专业清洁品、POLLENA ASTRA家用／专业液体生产及LAKMA物流公司。上述有限已读业务范围未识别同类水性CPP／CPO或聚烯烃附着促进原料对外销售；成品木器漆、施工底漆、密封胶和清洁液不因类别名称变成同类配方原料，不声称穷尽全部SKU、SDS、未披露化学组成或最终股权。集团、SIDOLUX／PERLUX／PROFIMAX／LAKMA TERM／Francesco GUARDI及Gdynia自营店按一个集团账户；不拆品牌、子公司和门店重计。HYDROPARKIET的NANO CODE、耐水耐磨、无害等客户成品话术不转给我方NLH860，也不借用集团ISO或任何受监管用途认证。"
+    },
+    "contact": {
+      "label": "官网自营商城业务邮箱与电话；未核实具名采购或研发负责人",
+      "email": "sklep@lakma.com",
+      "phone": "+48 603 192 427",
+      "contactUrl": "https://sklep.lakma.pl/webpage/regulamin.html"
+    },
+    "source": {
+      "label": "Own HYDROPARKIET SN water-thinnable polyurethane-acrylic varnish for parquet, wooden stairs and furniture; own manufacture and shop operator independently checked",
+      "url": "https://sklep.lakma.pl/hydroparkiet-sn-lakier-parkietowy-poliuretanowo-akrylowy.html"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在波兰制造涂料；HYDROPARKIET SN为水性聚氨酯-丙烯酸木器清漆，用于木地板、楼梯及家具。 公司制造声明、所选水性木器清漆与原始NLH860 Rev.01木器功能助剂应用构成潜在润湿／渗透配方初评链；客户现用原料、相容性、改善幅度、采购需求和时机未确认。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "在波兰制造涂料；HYDROPARKIET SN为水性聚氨酯-丙烯酸木器清漆，用于木地板、楼梯及家具。",
+      "sourceName": "Own full HYDROPARKIET SN original plus own manufacturing/About, LAKMA SAT shop terms and official LAKMA group business disclosure; original user NLH860 Rev01 independently verified",
+      "sourceUrl": "https://sklep.lakma.pl/hydroparkiet-sn-lakier-parkietowy-poliuretanowo-akrylowy.html",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://sklep.lakma.pl/",
+      "contactPage": "https://sklep.lakma.pl/webpage/regulamin.html",
+      "generalEmail": "sklep@lakma.com",
+      "generalPhone": "+48 603 192 427",
+      "generalEmailEvidence": {
+        "company": "LAKMA SAT Sp. z o.o. (LAKMA Group)",
+        "value": "sklep@lakma.com",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own LAKMA SAT shop operator and business-contact terms, §1/§6/§15; actual shop category contact footer",
+            "url": "https://sklep.lakma.pl/webpage/regulamin.html",
+            "summary": "Own terms identify LAKMA SAT asshopoperatorandcontractingparty and explicitly listsklep@lakma.com for businessordercontact; owncategoryfooter separately printsit. Departmentshop/commercialroute,notverifiedprocurementperson,rawmaterialsbuyeror guaranteedmaildelivery. Printedterms20March2020 notclaimednew2026law."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "generalPhoneEvidence": {
+        "company": "LAKMA SAT Sp. z o.o. (LAKMA Group)",
+        "value": "+48 603 192 427",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own wood-varnish category shop contact footer",
+            "url": "https://sklep.lakma.pl/category/ochrona-i-dekoracja-drewna-lakiery",
+            "summary": "Exact+48603192427 publishedforcompany-operatedLAKMAshopwithGdyniaaddressandbusinessmail;notnamedbuyerorWhatsApp. Secondpublishedshopphone603192381notinventedadditionalrole."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "contacts": [],
+      "departmentEmails": [
+        {
+          "department": "Customer Service",
+          "email": "sklep@lakma.com",
+          "source": {
+            "label": "Own LAKMA SAT shop business-contact terms",
+            "url": "https://sklep.lakma.pl/webpage/regulamin.html"
+          },
+          "emailEvidence": {
+            "company": "LAKMA SAT Sp. z o.o. (LAKMA Group)",
+            "value": "sklep@lakma.com",
+            "kind": "department",
+            "publicBusiness": true,
+            "sources": [
+              {
+                "label": "Own LAKMA SAT shop operator and business-contact terms, §1/§6/§15; actual shop category contact footer",
+                "url": "https://sklep.lakma.pl/webpage/regulamin.html",
+                "summary": "Own terms identify LAKMA SAT asshopoperatorandcontractingparty and explicitly listsklep@lakma.com for businessordercontact; owncategoryfooter separately printsit. Departmentshop/commercialroute,notverifiedprocurementperson,rawmaterialsbuyeror guaranteedmaildelivery. Printedterms20March2020 notclaimednew2026law."
+              }
+            ],
+            "verifiedAt": "2026-11-29"
+          }
+        }
+      ],
+      "address": "Company-operated shop:ul.Pucka35,81-036Gdynia,Poland.Own terms§1/§15 identifyLAKMA SATSp.z o.o. asoperator/contractingparty;Aboutandgroupdisclosureestablishmanufacturerrole. ThisisnotassertedHQorfactorygate. Countryillustration52,19notcity/factoryGPS. No externalregistry/tax-numberauditassumed;rawprintedregistrationdigitsunalteredandnotpromoted. ContactURLactualownshoptermswithbusinessmail;Kontaktanchorrequestreturnedcategoryagainandisnotverifiedform. Owntermslastupdated20March2020;not2026legalguidance. GroupLAKMA STREFA/POLLENA ASTRA/logisticsandbrandsoneaccount. Procurement/technicalrecipientandsharedsendingstateunknown.",
+      "sources": [
+        {
+          "label": "Own LAKMA business original: https://sklep.lakma.pl/webpage/o-firmie.html",
+          "url": "https://sklep.lakma.pl/webpage/o-firmie.html"
+        },
+        {
+          "label": "Own selected wood-varnish category and public shop contact footer: https://sklep.lakma.pl/category/ochrona-i-dekoracja-drewna-lakiery",
+          "url": "https://sklep.lakma.pl/category/ochrona-i-dekoracja-drewna-lakiery"
+        },
+        {
+          "label": "Own LAKMA business original: https://sklep.lakma.pl/hydroparkiet-sn-lakier-parkietowy-poliuretanowo-akrylowy.html",
+          "url": "https://sklep.lakma.pl/hydroparkiet-sn-lakier-parkietowy-poliuretanowo-akrylowy.html"
+        },
+        {
+          "label": "Own LAKMA business original: https://sklep.lakma.pl/webpage/regulamin.html",
+          "url": "https://sklep.lakma.pl/webpage/regulamin.html"
+        },
+        {
+          "label": "Own LAKMA business original: https://www.lakmapro.pl/poznaj_nas/grupa_lakma",
+          "url": "https://www.lakmapro.pl/poznaj_nas/grupa_lakma"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "lakma-sat-gdynia",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi LAKMA SAT Sp. z o.o. (LAKMA Group) Team,\n\nYour HYDROPARKIET SN is a water-thinnable polyurethane-acrylic varnish for parquet, wooden stairs and furniture.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your HYDROPARKIET SN is a water-thinnable polyurethane-acrylic varnish for parquet, wooden stairs and furniture.",
+      "evidenceUrl": "https://sklep.lakma.pl/hydroparkiet-sn-lakier-parkietowy-poliuretanowo-akrylowy.html",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 85
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
