@@ -58747,4 +58747,114 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 77
     }
   }
+]).concat([
+  {
+    "id": "camerini-sesto-ed-uniti",
+    "company": "Camerini & C. S.r.l.",
+    "productId": "elo",
+    "country": "Italy",
+    "countryZh": "意大利",
+    "city": "Sesto ed Uniti, Cremona (own business address; Italy country-level illustrative marker, not city or factory coordinates)",
+    "latitude": 42.5,
+    "longitude": 12.5,
+    "fit": "可开发候选",
+    "signal": "自主配制制造防腐涂料并设内部实验室；Epogrifos ST为双组分高固体分环氧维护涂层，用于钢铁结构等腐蚀环境防护。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "独立审读Home、Azienda自有制造／配方／内部测试、Epossidici Manutenzione具体产品、完整返回产品分类及Contact。当前可见经营为防锈底漆、环氧维护涂层、中间／面漆、耐化学腐蚀、环氧煤焦油、高温及建筑／水性等成品涂层与涂装周期服务；Epogrifos产品中使用柔性改性聚合物，不等于对外售该聚合物或ELO输入添加剂。所读有限公开范围未识别ELO／ESBO／环氧植物油、生物基增塑剂或同类柔韧输入添加剂外售；不声称逐读全部产品叶页、原始PDF／SDS、内部配方或最终股权审计。Camerini & C. S.r.l.、税号00131110199及GRIFOS／EPOGRIFOS／ISOTONE／APIRAL／SILGRIF／PACUSA／RUSTOP自有品牌按同一账户去重；同名人名、其他商标文字不据名称强行合并。 ELO仅按原始TDS涂层配方中的环氧功能及依配方而定的柔韧初评，不保证客户现配方相容、防腐效果、膜厚／寿命、认证、降本或实际采购。"
+    },
+    "contact": {
+      "label": "官网Contact明确同一法人、税号、地址、公开一般业务邮箱及两项Telephone；使用第一项，不猜采购或WhatsApp",
+      "email": "info@camerini.it",
+      "phone": "+39 0372 710705",
+      "contactUrl": "https://www.camerini.it/contatti.php"
+    },
+    "source": {
+      "label": "Own Epogrifos ST two-component high-solids epoxy maintenance/protective coatings",
+      "url": "https://www.camerini.it/prodotti.php?idcategoria=10"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自主配制制造防腐涂料并设内部实验室；Epogrifos ST为双组分高固体分环氧维护涂层，用于钢铁结构等腐蚀环境防护。 自有环氧防腐涂层制造／配方与ELO原始TDS涂层及环氧功能改性构成潜在原料初评链，不代表其已使用环氧植物油、需更换配方或存在采购意向。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "自主配制制造防腐涂料并设内部实验室；Epogrifos ST为双组分高固体分环氧维护涂层，用于钢铁结构等腐蚀环境防护。",
+      "sourceName": "Own company self-manufacture and epoxy-maintenance original product page; original user ELO TDS checked independently",
+      "sourceUrl": "https://www.camerini.it/prodotti.php?idcategoria=10",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://www.camerini.it/",
+      "contactPage": "https://www.camerini.it/contatti.php",
+      "generalEmail": "info@camerini.it",
+      "generalPhone": "+39 0372 710705",
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "via Cavatigozzi11,26028 Sesto ed Uniti(CR),Italy. OwnContact identifies Camerini&C.S.r.l. andCF/P.IVA00131110199; operating identity is own-site disclosure, not independently registry-audited or surveyed factory gate.42.5,12.5 is Italy country illustration, not city/factory coordinates. Second0372710707 explicitly labelledTelephone by ownContact, not treated as fax or WhatsApp. No named procurement person inferred from staff/job/history pages.",
+      "sources": [
+        {
+          "label": "Own original https://www.camerini.it/",
+          "url": "https://www.camerini.it/"
+        },
+        {
+          "label": "Own original https://www.camerini.it/prodotti.php?idcategoria=10",
+          "url": "https://www.camerini.it/prodotti.php?idcategoria=10"
+        },
+        {
+          "label": "Own original https://www.camerini.it/azienda.php",
+          "url": "https://www.camerini.it/azienda.php"
+        },
+        {
+          "label": "Own original https://www.camerini.it/prodotti.php",
+          "url": "https://www.camerini.it/prodotti.php"
+        },
+        {
+          "label": "Own original https://www.camerini.it/contatti.php",
+          "url": "https://www.camerini.it/contatti.php"
+        }
+      ],
+      "generalEmailEvidence": {
+        "company": "Camerini & C. S.r.l.",
+        "value": "info@camerini.it",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact company legal/business block",
+            "url": "https://www.camerini.it/contatti.php",
+            "summary": "Exact info@camerini.it printed with same legal company, tax ID, SestoedUniti address and Telephone lines. General business route only; no personal mailbox or deliverability assertion."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "generalPhoneEvidence": {
+        "company": "Camerini & C. S.r.l.",
+        "value": "+39 0372 710705",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact Telephone field",
+            "url": "https://www.camerini.it/contatti.php",
+            "summary": "First exact own business Telephone + 39 0372 710705; whitespace normalized to+39 0372 710705. No country prefix invented, named buyer/fax/WhatsApp inference or external call."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      }
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "camerini-sesto-ed-uniti",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Camerini & C. S.r.l. Team,\n\nYour Epogrifos ST range includes high-solids epoxy coatings for anticorrosion maintenance.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Epogrifos ST range includes high-solids epoxy coatings for anticorrosion maintenance.",
+      "evidenceUrl": "https://www.camerini.it/prodotti.php?idcategoria=10",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 74
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
