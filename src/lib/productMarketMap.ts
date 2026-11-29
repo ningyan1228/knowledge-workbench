@@ -58433,4 +58433,106 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 78
     }
   }
+]).concat([
+  {
+    "id": "dragon-poland-skawina",
+    "company": "Dragon Poland",
+    "productId": "nl-h-860",
+    "country": "Poland",
+    "countryZh": "波兰",
+    "city": "Skawina (own business/manufacturing history address; Poland country-level illustrative marker, not city or factory coordinates)",
+    "latitude": 52,
+    "longitude": 19,
+    "fit": "可开发候选",
+    "signal": "自有实验室及Skawina制造经营点，持续研发并生产建筑／家用涂层；所读木器清漆类别明确包含水性丙烯酸与聚氨酯分散体型成品。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "已独立审读官网Home的自有实验室和全部可见主营类目、Lakiery木器清漆类目及规范Historia完整静态原文。可见经营为DIY建筑／木器成品涂料、胶、密封／防水、稀释清洗及配套材料，类目6个清漆条目中水性丙烯酸／聚氨酯分散体筛选项明示4项；不把全部6项或全部515目录项均宣称水性。未在实际已读范围识别CPP／CPO／水性聚烯烃分散体输入原料外售；树脂、混合聚合物胶及稀释配套不因词汇相近自动等同CPO输入同行。有限公开范围排除，未审全部SKU／SDS／最终股权，不冒称原生改写公司摘要为原件；制造／历史和邮箱事实仅取随后取得的原始规范HTML与原始Home。H860仅Rev01木器润湿／渗透初评，不保证与客户丙烯酸／PUD现配方相容、干燥／透明／耐水／认证、环境宣传或实际采购。"
+    },
+    "contact": {
+      "label": "原始Home、清漆类目及规范公司HTML页脚重复披露同一公司邮箱、电话和Skawina地址；未使用新闻订阅或联系表单",
+      "email": "info@dragon.com.pl",
+      "phone": "+48 12 625 75 00",
+      "contactUrl": "https://dragon.com.pl/"
+    },
+    "source": {
+      "label": "Own wood-varnish category: water-based acrylic/polyurethane dispersion type explicitly listed",
+      "url": "https://dragon.com.pl/produkty/grupy-produktow/malowanie-ochrona-i-dekoracja/lakiery"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自有实验室及Skawina制造经营点，持续研发并生产建筑／家用涂层；所读木器清漆类别明确包含水性丙烯酸与聚氨酯分散体型成品。 官网首页明确自有实验室，原始公司历史确认生产线和2025配方研发；同一品牌木器类别直接列水性丙烯酸／聚氨酯分散体类型，形成H860原始TDS支持的木器功能助剂初评链。不是确认其已有CPP使用、技术适配或采购。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "自有实验室及Skawina制造经营点，持续研发并生产建筑／家用涂层；所读木器清漆类别明确包含水性丙烯酸与聚氨酯分散体型成品。",
+      "sourceName": "Own Lakiery wood-varnish type filter; original Home laboratory and canonical company-history HTML manufacturing independently read",
+      "sourceUrl": "https://dragon.com.pl/produkty/grupy-produktow/malowanie-ochrona-i-dekoracja/lakiery",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://dragon.com.pl/",
+      "contactPage": "https://dragon.com.pl/",
+      "generalEmail": "info@dragon.com.pl",
+      "generalPhone": "+48 12 625 75 00",
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "ul. Rtm. W. Pileckiego 5, 32-050 Skawina, Poland. Own site identifies Dragon Poland Sp. z o.o.; canonical original history describes Skawina office/warehouse/production complex and later formulation development. Street is own business address, not independently surveyed factory gate or registry record. Dragon, Dragon Poland, Sentic, Pikko, Pomoc Domowa and Izofolia are conservative same-account brand lookups, no separate customer or named procurement person.52,19 is Poland country illustration, not Skawina/factory coordinates; no map request.",
+      "sources": [
+        {
+          "label": "Own original Home: self-manufacture/laboratory, business footer and visible finished-product families; UGC Lorem Ipsum not business evidence",
+          "url": "https://dragon.com.pl/"
+        },
+        {
+          "label": "Own original Lakiery: six listed varnish variants, water-based dispersion type filter4; not a full515-product audit",
+          "url": "https://dragon.com.pl/produkty/grupy-produktow/malowanie-ochrona-i-dekoracja/lakiery"
+        },
+        {
+          "label": "Own canonical original company history HTML after rewritten native representation: manufacture, formulation development and exact company mailbox/address",
+          "url": "https://dragon.com.pl/historia-firmy"
+        }
+      ],
+      "generalEmailEvidence": {
+        "company": "Dragon Poland",
+        "value": "info@dragon.com.pl",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Home/footer and actual canonical company HTML mailto",
+            "url": "https://dragon.com.pl/historia-firmy",
+            "summary": "Exact info@dragon.com.pl displayed with Dragon Poland Sp.z.o.o., Skawina address and company telephone; actual mailto link verified in original HTML. General route, not named buyer or deliverability proof."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "generalPhoneEvidence": {
+        "company": "Dragon Poland",
+        "value": "+48 12 625 75 00",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Home/category and canonical company footers",
+            "url": "https://dragon.com.pl/",
+            "summary": "Exact displayed company general telephone with printed+48, repeated with legal company and street; no WhatsApp/named buyer inferred."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      }
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "dragon-poland-skawina",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Dragon Poland Team,\n\nYour wood-varnish range includes water-based finishes based on acrylic and polyurethane dispersions.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your wood-varnish range includes water-based finishes based on acrylic and polyurethane dispersions.",
+      "evidenceUrl": "https://dragon.com.pl/produkty/grupy-produktow/malowanie-ochrona-i-dekoracja/lakiery",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 78
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

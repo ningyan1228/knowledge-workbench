@@ -733,4 +733,5 @@ export const leadEmailFacts: Record<string, string> = {
   'pit-color-lissone': "Your anticorrosion range includes epoxy primers and coatings for metal and concrete exposed to aggressive chemicals.",
   'arachem-berango': "Your water-based adhesives include formulations for paper bags and for laminating paper to treated polyethylene film.",
   'paniker-sant-boi': "Your EUROPANOL range includes water-based adhesives for bonding paper and cardboard to plastic or varnished materials.",
+  'dragon-poland-skawina': "Your wood-varnish range includes water-based finishes based on acrylic and polyurethane dispersions.",
 }
