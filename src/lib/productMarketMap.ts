@@ -58535,4 +58535,106 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 78
     }
   }
+]).concat([
+  {
+    "id": "copind-brembate-di-sopra",
+    "company": "COPIND",
+    "productId": "nl-8260",
+    "country": "Italy",
+    "countryZh": "意大利",
+    "city": "Brembate di Sopra, Bergamo (own manufacturing/business address; Italy country-level illustrative marker, not city or factory coordinates)",
+    "latitude": 42.5,
+    "longitude": 12.5,
+    "fit": "可开发候选",
+    "signal": "官网明确自有工业纸品用胶制造，Brembate di Sopra研发及生产点和Barzana生产点；纸袋／工业袋产品包括HYDRA DBS 2021合成水性成品胶。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "独立审读官网Home全部可见经营／技术导航、生产点原文及纸袋成品胶页。对外经营为纸品工业、包装／标签／书刊／卫生品等成品胶；水性胶明确淀粉／糊精／酪蛋白和PVA／EVA／丙烯酸体系，热熔胶为EVA、PE茂金属、PP／PIB及APAO成品胶配方。客户在成品胶中使用聚烯烃，不等于对外销售NL8260同类氯化聚烯烃输入分散体；可见已读经营范围未识别CPO／CPP或水性氯化聚烯烃原料附着促进剂外售。有限范围排除，未逐读全部SKU、SDS或下载目录，不声称完整最终股权或认证审核。CO.P.IND. SRL、COPIND及同一VAT01772830160、两生产点和HYDRA品牌合并一户，不把Barzana工厂或历史IPackPro报道另计公司。 NL8260仅依据原始TDS adhesives及paper用途进行附着力促进初评，不保证与其现有水性／淀粉／PVA体系相容，不声称食品合规、机型认证、耐水、性能幅度或当前采购。"
+    },
+    "contact": {
+      "label": "三页官网原文重复披露同一公司通用邮箱、电话和生产经营地址；未提交信息请求或发送邮件",
+      "email": "info@copind.it",
+      "phone": "+39 035 620347",
+      "contactUrl": "https://www.copind.it/"
+    },
+    "source": {
+      "label": "Own Sacchettificio product page: synthetic water-based HYDRA DBS 2021 adhesive for industrial sacks",
+      "url": "https://www.copind.it/sacchettificio/"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "官网明确自有工业纸品用胶制造，Brembate di Sopra研发及生产点和Barzana生产点；纸袋／工业袋产品包括HYDRA DBS 2021合成水性成品胶。 自有水性成品胶配方／制造及纸基粘接对应NL8260原始TDS adhesives和paper用途，构成潜在原料评估关系；非确认使用我方材料、现配方适配或采购意向。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "官网明确自有工业纸品用胶制造，Brembate di Sopra研发及生产点和Barzana生产点；纸袋／工业袋产品包括HYDRA DBS 2021合成水性成品胶。",
+      "sourceName": "Own Home manufacture and full visible adhesive technology scope, manufacturing units, and industrial-paper-sack product originals; original user NL8260 TDS separately verified",
+      "sourceUrl": "https://www.copind.it/sacchettificio/",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://www.copind.it/",
+      "contactPage": "https://www.copind.it/",
+      "generalEmail": "info@copind.it",
+      "generalPhone": "+39 035 620347",
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Via XXIV Maggio, 89, 24030 Brembate di Sopra (BG), Italy. Own site identifies CO.P.IND. SRL, P.Iva01772830160, and R&D/production at this site; secondary production Via Ca Fittavoli19, Barzana, Bergamo. A linked map-label text also says19,20; no inferred second street number, no map visit or separate factory/company count.42.5,12.5 is Italy country illustration, not city/factory coordinates. Legal and current activity from own site only, not registry or factory-gate survey.",
+      "sources": [
+        {
+          "label": "Own original https://www.copind.it/",
+          "url": "https://www.copind.it/"
+        },
+        {
+          "label": "Own original https://www.copind.it/sede-ed-unita-produttive/",
+          "url": "https://www.copind.it/sede-ed-unita-produttive/"
+        },
+        {
+          "label": "Own original https://www.copind.it/sacchettificio/",
+          "url": "https://www.copind.it/sacchettificio/"
+        }
+      ],
+      "generalEmailEvidence": {
+        "company": "COPIND",
+        "value": "info@copind.it",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Home and production/product original business header/footer",
+            "url": "https://www.copind.it/",
+            "summary": "Exact info@copind.it displayed repeatedly alongside CO.P.IND.SRL/VAT01772830160, street, city and company telephone. General business route; no named procurement person, mailbox construction or deliverability assertion."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "generalPhoneEvidence": {
+        "company": "COPIND",
+        "value": "+39 035 620347",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Home business footer and production-site original",
+            "url": "https://www.copind.it/",
+            "summary": "Exact printed+39 035 620347 with same legal company and address. A second general035332120 also printed but not interpreted as named buyer or WhatsApp."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      }
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "copind-brembate-di-sopra",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi COPIND Team,\n\nYour HYDRA DBS 2021 is a synthetic water-based adhesive for forming industrial paper sacks.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesive formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your HYDRA DBS 2021 is a synthetic water-based adhesive for forming industrial paper sacks.",
+      "evidenceUrl": "https://www.copind.it/sacchettificio/",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 76
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

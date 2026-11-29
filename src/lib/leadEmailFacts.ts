@@ -734,4 +734,5 @@ export const leadEmailFacts: Record<string, string> = {
   'arachem-berango': "Your water-based adhesives include formulations for paper bags and for laminating paper to treated polyethylene film.",
   'paniker-sant-boi': "Your EUROPANOL range includes water-based adhesives for bonding paper and cardboard to plastic or varnished materials.",
   'dragon-poland-skawina': "Your wood-varnish range includes water-based finishes based on acrylic and polyurethane dispersions.",
+  'copind-brembate-di-sopra': "Your HYDRA DBS 2021 is a synthetic water-based adhesive for forming industrial paper sacks.",
 }
