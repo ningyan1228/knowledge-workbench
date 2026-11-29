@@ -730,4 +730,5 @@ export const leadEmailFacts: Record<string, string> = {
   'rdc-coatings-mckees-rocks': "Your custom water-based wood finishes include clear stain vehicles and tints.",
   'resin-building-products-doncaster': "Your Resbuild SF Coating is a solvent-free epoxy finish for industrial floors.",
   'mmel-villamayor-de-campos': "Your water-based wood finishes include polyurethane coatings for parquet flooring.",
+  'pit-color-lissone': "Your anticorrosion range includes epoxy primers and coatings for metal and concrete exposed to aggressive chemicals.",
 }

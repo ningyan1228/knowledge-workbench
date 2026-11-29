@@ -58124,4 +58124,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 75
     }
   }
+]).concat([
+  {
+    "id": "pit-color-lissone",
+    "company": "Pit Color",
+    "productId": "elo",
+    "country": "Italy",
+    "countryZh": "意大利",
+    "city": "Lissone, Monza Brianza (own operating address; Italy country-level illustrative marker, not city or factory coordinates)",
+    "latitude": 42.5,
+    "longitude": 12.5,
+    "fit": "可开发候选",
+    "signal": "位于意大利Lissone，自主配方制造环氧涂层；防护系列包括金属／混凝土用环氧底漆、面漆及耐化学侵蚀的涂层，并开发定制成品配方。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-29",
+      "conclusion": "独立审读Azienda自有生产与四类经营产品、Anticorrosione底漆／成品环氧防护涂层、Contatti及原始静态特殊配方页。经营范围为建筑、绝缘／电机、金属混凝土防护及定制成品体系；特殊配方页说明自制标准品修改或开发新成品，不凭resine／composti词等同ELO原料同行。实际已读范围未识别ELO／ESBO／环氧化植物油／同类油基增塑稳定原料外售。有限公开经营范围排除，未审全部隐藏SKU、未下载六个防护品TDS／全部SDS、未作最终股权或登记机关审计；Prodotti菜单点击只返回About原页，照实计费，不冒称另读完整产品目录。ELO原始TDS仅支持涂料用途及配方相关柔韧性初评，不承诺与客户环氧体系相容、固化、耐酸碱、防腐性能、食品接触、认证或实际采购。"
+    },
+    "contact": {
+      "label": "官网Contatti明示公司通用业务邮箱、座机及实际运营／注册地址；联系表单仅读取未提交",
+      "email": "info@pitcolor.it",
+      "phone": "+39 039482560",
+      "contactUrl": "https://pitcolor.it/contatti/"
+    },
+    "source": {
+      "label": "Own Pit Color anticorrosion production: epoxy primers and coatings for metal and concrete",
+      "url": "https://pitcolor.it/prodotti-settori/settore-anticorrosione/"
+    },
+    "checkedAt": "2026-11-29",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "位于意大利Lissone，自主配方制造环氧涂层；防护系列包括金属／混凝土用环氧底漆、面漆及耐化学侵蚀的涂层，并开发定制成品配方。 公司页确认自有配方制造，特殊配方原文说明定制研发成品，而非仅涂装施工或经销；同一防护产品页与ELO原始TDS涂料应用构成潜在配方初评链。只为潜在下游客户，不确认其现用ELO、采购需求或性能适配。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "位于意大利Lissone，自主配方制造环氧涂层；防护系列包括金属／混凝土用环氧底漆、面漆及耐化学侵蚀的涂层，并开发定制成品配方。",
+      "sourceName": "Own anticorrosion products; own About formulation/manufacture and special-formulations original independently read",
+      "sourceUrl": "https://pitcolor.it/prodotti-settori/settore-anticorrosione/",
+      "verifiedAt": "2026-11-29"
+    },
+    "profile": {
+      "website": "https://pitcolor.it/",
+      "contactPage": "https://pitcolor.it/contatti/",
+      "generalEmail": "info@pitcolor.it",
+      "generalPhone": "+39 039482560",
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Sede operativa: Via Oslavia, 2, 20851 Lissone (MB), Italy. Sede legale: Via Pietro da Lissone 22/a, 20851 Lissone (MB). Own site discloses trade name Pit Color and VAT02357720966; no legal suffix or current registry confirmation invented. Operating address is not independently surveyed manufacturing gate. Own About describes family-run business under Roberto Monguzzi; no procurement role or named-recipient email assumed, no separate owner account.42.5,12.5 is Italy country illustration, not Lissone/factory. No external map request.",
+      "sources": [
+        {
+          "label": "Own About: epoxy formulation/manufacture, four business families and Lissone operating address",
+          "url": "https://pitcolor.it/azienda/"
+        },
+        {
+          "label": "Own anticorrosion: epoxy primers/coatings for metal and concrete",
+          "url": "https://pitcolor.it/prodotti-settori/settore-anticorrosione/"
+        },
+        {
+          "label": "Own Contact: general business mailbox, exact telephone and operating/legal addresses",
+          "url": "https://pitcolor.it/contatti/"
+        },
+        {
+          "label": "Own special applications: custom finished formulations; ordinary static original after native cache miss",
+          "url": "https://pitcolor.it/prodotti-settori/settore-applicazioni-speciali/"
+        }
+      ],
+      "generalEmailEvidence": {
+        "company": "Pit Color",
+        "value": "info@pitcolor.it",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact and matching About/product/special-formulation footers",
+            "url": "https://pitcolor.it/contatti/",
+            "summary": "Exact same-domain info mailbox displayed repeatedly for Pit Color with operating/legal addresses and printed VAT. General business route, no guessed procurement identity or deliverability claim."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      },
+      "generalPhoneEvidence": {
+        "company": "Pit Color",
+        "value": "+39 039482560",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact",
+            "url": "https://pitcolor.it/contatti/",
+            "summary": "Exact displayed company landline with printed+39; no guessed WhatsApp or private/named-buyer phone. Additional displayed mobile is not republished as a named/WhatsApp route."
+          }
+        ],
+        "verifiedAt": "2026-11-29"
+      }
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "pit-color-lissone",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Pit Color Team,\n\nYour anticorrosion range includes epoxy primers and coatings for metal and concrete exposed to aggressive chemicals.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your anticorrosion range includes epoxy primers and coatings for metal and concrete exposed to aggressive chemicals.",
+      "evidenceUrl": "https://pitcolor.it/prodotti-settori/settore-anticorrosione/",
+      "verifiedAt": "2026-11-29",
+      "bodyWordCount": 77
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
