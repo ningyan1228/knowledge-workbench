@@ -62319,4 +62319,106 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 84
     }
   }
+]).concat([
+  {
+    "id": "asian-printing-ink-achau-haiphong",
+    "company": "Công ty Cổ phần Mực in Á Châu (Asian Printing Ink Joint Stock Company)",
+    "productId": "cpp-cpo",
+    "country": "Vietnam",
+    "countryZh": "越南",
+    "city": "Hải Phòng (approximate city marker; current own D1 Tràng Duệ industrial-park contact address)",
+    "latitude": 20.8449,
+    "longitude": 106.6881,
+    "fit": "可开发候选",
+    "signal": "自有官网明确制造塑料及纸箱包装油墨；PMG为处理过聚烯烃的凹印/柔印油墨，企业公开Hatex产品页明确其为PE/HDPE及PP编织袋用溶剂型表印油墨。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "完整重核此前官网新闻94行、PMG产品71行，及本轮官网首页100行与Hatex企业产品原文165行；累计4份有效原文430行。官网明示自行制造包装油墨，并展示PMG、OPP、NPET、MATT、FLEXOT、FLEXOAQUA、PVC等成品油墨家族；Hatex产品页为该海防公司2022年公开产品介绍，给出PMG有机溶剂型、经电晕处理PP编织袋等实际用途。所读有限成品目录未识别外售CPP/CPO、MAH改性聚烯烃或同类附着促进原料；不是全部SKU、SDS或集团股权穷尽审计。官网PMG出现的CPP膜为流延聚丙烯基材，不当作已用氯化聚丙烯原料。官网当前An Phong地址与Hatex历史Hong Phong地址同为Trang Due园D1地块，旧行政名称保留并注明日期，不拆分新增。未发现可证集团重复；泛称Asian/A Chau不与其他国家同名油墨商强行合并。此前Expoplus域名解析失败已计1次并保持冻结，没有跨渠道重试。终身历史3+本轮2=5/6，仅保留1次额度，不为凑满额度追加请求。用户七牌号选型指南及已存独立CPO油墨应用来源只支持PP附着配方评估，不保证客户现配方相容、采购、降本、食品接触认证或性能。"
+    },
+    "contact": {
+      "label": "官网公开公司邮箱、办公电话及首页联系区",
+      "email": "asianink@asianink.com.vn",
+      "phone": "+84 225 2643 170",
+      "contactUrl": "https://asianink.com.vn/"
+    },
+    "source": {
+      "label": "Hatex company product listing: PMG organic-solvent surface inks for treated PP woven bags; own website separately confirms ink manufacture",
+      "url": "https://www.hatex.vn/public/gian-hang/20816/san-pham/muc-in-mat-ngoai-pmg-va-flexot.html"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自有官网明确制造塑料及纸箱包装油墨；PMG为处理过聚烯烃的凹印/柔印油墨，企业公开Hatex产品页明确其为PE/HDPE及PP编织袋用溶剂型表印油墨。 经既有独立CPO油墨用途来源与用户MAH改性CPP/CPO选型指南，建立PP油墨附着配方初评链；不表示现用该原料、已确认采购、用量、相容或替代方案。",
+    "targetCompanyTypeId": "cpp-solvent-ink-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "cpp-pp-printing-ink",
+      "statement": "自有官网明确制造塑料及纸箱包装油墨；PMG为处理过聚烯烃的凹印/柔印油墨，企业公开Hatex产品页明确其为PE/HDPE及PP编织袋用溶剂型表印油墨。",
+      "sourceName": "Own Home ink manufacture and original PMG treated-polyolefin gravure/flexo page, corroborated by company-specific dated Hatex solvent PMG/PP product listing; existing independent CPO ink category evidence",
+      "sourceUrl": "https://www.hatex.vn/public/gian-hang/20816/san-pham/muc-in-mat-ngoai-pmg-va-flexot.html",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://asianink.com.vn/",
+      "contactPage": "https://asianink.com.vn/",
+      "generalEmail": "asianink@asianink.com.vn",
+      "generalPhone": "+84 225 2643 170",
+      "generalEmailEvidence": {
+        "company": "Công ty Cổ phần Mực in Á Châu (Asian Printing Ink Joint Stock Company)",
+        "value": "asianink@asianink.com.vn",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own current homepage corporate contact footer",
+            "url": "https://asianink.com.vn/",
+            "summary": "Own homepage explicitly publishes asianink@asianink.com.vn. General business route; no named purchasing/R&D identity or deliverability assertion."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "Công ty Cổ phần Mực in Á Châu (Asian Printing Ink Joint Stock Company)",
+        "value": "+84 225 2643 170",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own current homepage office telephone",
+            "url": "https://asianink.com.vn/",
+            "summary": "Own Tel 02252.643.170 normalised as Vietnam +84 225 2643 170; second office line 02252.223.819 retained in original. Office phone does not establish WhatsApp or purchasing ownership."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Current own contact address: Lô D1 KCN Tràng Duệ, phường An Phong, Tp.Hải Phòng, Việt Nam. Hatex product listing dated 24 June 2022 gives Lô D1 Khu công nghiệp Tràng Duệ, Xã Hồng Phong, Huyện An Dương, Thành phố Hải Phòng. Historical wording retained; no separate company/site count. Approximate Hai Phong city marker, not surveyed factory coordinates. No named procurement identity, current certificate or raw-material purchasing need verified. Hatex performance/certification statements are not independent certification proof or claims about our material.",
+      "sources": [
+        {
+          "label": "Own current homepage: manufacturing declaration, finite finished-ink menu and corporate contact",
+          "url": "https://asianink.com.vn/"
+        },
+        {
+          "label": "Own PMG original: surface gravure/flexo on treated polyolefin substrates; CPP film is not chlorinated-PP input",
+          "url": "https://asianink.com.vn/muc-in-pmg.html"
+        },
+        {
+          "label": "Hatex company-specific PMG/Flexot product listing dated 24 June 2022: solvent system and treated PP",
+          "url": "https://www.hatex.vn/public/gian-hang/20816/san-pham/muc-in-mat-ngoai-pmg-va-flexot.html"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "asian-printing-ink-achau-haiphong",
+      "productId": "cpp-cpo",
+      "subject": "MAH-modified CPP/CPO — a brief introduction",
+      "body": "Hi Công ty Cổ phần Mực in Á Châu (Asian Printing Ink Joint Stock Company) Team,\n\nYour PMG inks serve gravure and flexo printing on treated polyolefin films.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply MAH-modified CPP/CPO for PP adhesion-formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your PMG inks serve gravure and flexo printing on treated polyolefin films.",
+      "evidenceUrl": "https://www.hatex.vn/public/gian-hang/20816/san-pham/muc-in-mat-ngoai-pmg-va-flexot.html",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 83
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
