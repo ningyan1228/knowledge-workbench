@@ -61218,4 +61218,114 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 80
     }
   }
+]).concat([
+  {
+    "id": "ce-bradley-brattleboro",
+    "company": "C.E. Bradley Laboratories, Inc.",
+    "productId": "nl-h-860",
+    "country": "United States",
+    "countryZh": "美国",
+    "city": "Brattleboro, Vermont (own published company and manufacturing location; approximate town marker, not surveyed factory coordinates)",
+    "latitude": 42.85,
+    "longitude": -72.56,
+    "fit": "可开发候选",
+    "signal": "在美国Vermont的Brattleboro开展涂料配方设计与制造，官网披露独立水性涂料制造设施；木器产品明确包含水性透明清漆。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "完整审读官网木器、About、首页、Contact和塑料涂料五份原文。木器范围明确列水性透明清漆及water-borne体系，与溶剂型硝基漆、催化漆、转化清漆、油改性及UV涂料分别描述；About说明按客户规格设计制造涂料并设水性及溶剂型制造、实验与仓储设施，第三设施说明正在出租，不概括为三座正在运行的涂料厂。实际主营四方向是木材、金属、图文印刷及塑料用下游成品涂料；已读塑料页说明把水、粘结料、颜料及助剂配成成品体系，配套底漆／丙烯酸树脂基涂料叙述不直接等于对配方厂单售CPP/CPO树脂或水性氯化聚丙烯附着促进原料。已读有限主营、具体木器及塑料成品业务中未识别外售同类氯化聚烯烃原料；未声称全部图文／金属SKU、SDS、配方或未披露集团已穷尽，也不因定向Search无原料条目而作绝对不存在保证。C.E. Bradley Laboratories、C.E. Bradley Labs、Brattleboro同址设施按一个账户及来源池；公司历史1952年剥离／1971年接管不当2026股权登记，Kanaan及Rowinski旧雇主Standard Detroit Paint和Merrimack Industrial Finishes不是当前母子关系证据。网页版权到2023不改写成2026年产品修订；不将官网人物经验年数或旧履历自动更新为当前采购／研发身份。NL-H-860仅按用户Rev.01 TDS的水性木器涂料功能助剂用途初评，不借用客户清漆的低气味、干燥速度、耐磨、低VOC或塑料涂层通用成本描述为我方性能，不保证相容、客户现用、认证、采购或用量。"
+    },
+    "contact": {
+      "label": "官网公司通用邮箱、业务电话及联系页",
+      "email": "info@cebradley.com",
+      "phone": "+1 802-257-7971",
+      "contactUrl": "https://cebradley.com/contact-us/"
+    },
+    "source": {
+      "label": "Own water-based clear wood finishes; own waterborne-coating manufacture and custom formulation",
+      "url": "https://cebradley.com/wood-coatings/"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在美国Vermont的Brattleboro开展涂料配方设计与制造，官网披露独立水性涂料制造设施；木器产品明确包含水性透明清漆。 用户NL-H-860原始Rev.01英文TDS明确水性木器涂料／清漆功能助剂用途，可供其木器涂料配方团队初评粘接相关性；不表示正在使用或采购，也不保证清漆透明性、混配／储存稳定性、固化及最终附着表现。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "在美国Vermont的Brattleboro开展涂料配方设计与制造，官网披露独立水性涂料制造设施；木器产品明确包含水性透明清漆。",
+      "sourceName": "Own Wood Coatings Water-based Clears; About custom coatings and waterborne manufacturing; original user H860 Rev01 wood-coating additive scope",
+      "sourceUrl": "https://cebradley.com/wood-coatings/",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://cebradley.com/",
+      "contactPage": "https://cebradley.com/contact-us/",
+      "generalEmail": "info@cebradley.com",
+      "generalPhone": "+1 802-257-7971",
+      "generalEmailEvidence": {
+        "company": "C.E. Bradley Laboratories, Inc.",
+        "value": "info@cebradley.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact explicit General Information mailbox",
+            "url": "https://cebradley.com/contact-us/",
+            "summary": "Own Contact lines22-32 explicitly names C.E.Bradley Laboratories,Inc., Brattleboro business address and GeneralInformation info@cebradley.com. Sales sales@cebradley.com is separately published; neither is assigned to the named technical sales staff. No deliverability/contact or current personal-role confirmation."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "C.E. Bradley Laboratories, Inc.",
+        "value": "+1 802-257-7971",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact company business telephone",
+            "url": "https://cebradley.com/contact-us/",
+            "summary": "Own Contact explicitly publishes Phone(802)257-7971 withPOBox8238,56BennettDrive,BrattleboroVT; normalized+18022577971. Corporate business telephone, not private mobile, WhatsApp or named buyer."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own Contact main block:P.O.Box8238,56BennettDrive,BrattleboroVT05304; same-pagefooter and otherpages print56BennettDrive,BrattleboroVT05301. Preserve source postal-code discrepancy, do not invent surveyed address/ZIP correction. Approximate Brattleboro city marker. About states solvent and waterborne manufacturing/lab facilities; third owned facility is leased, not an asserted active third coating factory or2026expansion. C.E.Bradley Laboratories/Labs andsameaddressfacilities oneaccount. HistoricalBradleyfamily/1952divestiture/1971management not independent currentownership proof. Old employee bios and StandardDetroitPaint/Merrimack prior employers are not group ownership or current buyer verification. Ownweb copyright2000–2023, accessed2026-11-30, no invented2026product/personrevision. Corporateinfo@ mailbox andphone independently sourced; alternateSales mailbox exists but no personal assignment. No named procurement/currentR&D identity or exact named email independently verified. No email/form/message sent.",
+      "sources": [
+        {
+          "label": "Own complete business original https://cebradley.com/wood-coatings/",
+          "url": "https://cebradley.com/wood-coatings/"
+        },
+        {
+          "label": "Own complete business original https://cebradley.com/about-us/",
+          "url": "https://cebradley.com/about-us/"
+        },
+        {
+          "label": "Own complete business original https://cebradley.com/",
+          "url": "https://cebradley.com/"
+        },
+        {
+          "label": "Own complete business original https://cebradley.com/contact-us/",
+          "url": "https://cebradley.com/contact-us/"
+        },
+        {
+          "label": "Own complete business original https://cebradley.com/plastic-coatings/",
+          "url": "https://cebradley.com/plastic-coatings/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "ce-bradley-brattleboro",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi C.E. Bradley Laboratories, Inc. Team,\n\nYour wood-coating range includes water-based clear finishes alongside lacquers and sealers.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for preliminary adhesion trials in water-based wood coatings.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your wood-coating range includes water-based clear finishes alongside lacquers and sealers.",
+      "evidenceUrl": "https://cebradley.com/wood-coatings/",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 79
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
