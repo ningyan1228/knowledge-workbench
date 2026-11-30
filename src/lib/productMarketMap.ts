@@ -61328,4 +61328,90 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 79
     }
   }
+]).concat([
+  {
+    "id": "honor-applied-materials-madurai",
+    "company": "Honor Applied Materials P Ltd",
+    "productId": "nl-8260",
+    "country": "India",
+    "countryZh": "印度",
+    "city": "Madurai, Tamil Nadu (own published plant address; approximate city marker, not surveyed factory coordinates)",
+    "latitude": 9.9252,
+    "longitude": 78.1198,
+    "fit": "可开发候选",
+    "signal": "在印度Madurai自有工厂配方与制造水性纸张胶黏剂，实际涵盖纸板复合、纸箱粘合、纸管卷绕及BOPP/PVC薄膜与纸板复合，按基材和生产线要求调整配方并直接供给OEM。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "完整阅读公司单页官网的四条水性成品胶产品、定制配方、Madurai工厂直供、人员与联系栏目，并交叉阅读TradeIndia同名同地址公司页及其专属产品目录。官网列INSTABIND纸板复合胶、INSTAPACK纸箱胶、INSTAWIND纸管胶、POWERBOND薄膜覆纸板胶；PVOH/PVA、矿物填充、固含和黏度描述的是实际胶配方及试验，不因含“polymer”或“resin”一词将其误判为氯化聚烯烃原料供应商。该目录的本公司实际项目为工业胶及洗衣洗涤剂，网页底部通用Popular Products（含Epoxy Resin、设备等）不属于其产品目录，不据此虚构经营范围。已读有限公开业务未识别向配方厂外售CPP/CPO或水性氯化聚烯烃附着促进原料；不声称全部SKU、SDS或股权登记已穷尽。Honor/四个胶品牌及Madurai地址保守一个账户，不把大写相近词与美国Applied Materials或其他POWERBOND/INSTAPACK品牌直接合并。官网称2005创立，目录与注册Search显示2011口径不同，保留差异，不把2005宣称为已核工商注册年。NL8260只按用户TDS纸张/PVC等附着与胶黏剂用途提出配方初评；不把官网纸袋/纸杯/吸管“可评估”项目写成已生产，不承诺与其pH4.5-6.0胶配方直接相容、食品接触认证、快干/减胶效果、已有CPO使用或采购。"
+    },
+    "contact": {
+      "label": "官网公开业务联系栏目及公司电话；邮箱被保护，未核验具体地址",
+      "phone": "+91 90037 99251",
+      "contactUrl": "https://www.honorappliedmaterials.com/"
+    },
+    "source": {
+      "label": "Own complete single-page site: water-based adhesive formulation/manufacture in Madurai and paper/film-to-board products",
+      "url": "https://www.honorappliedmaterials.com/"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在印度Madurai自有工厂配方与制造水性纸张胶黏剂，实际涵盖纸板复合、纸箱粘合、纸管卷绕及BOPP/PVC薄膜与纸板复合，按基材和生产线要求调整配方并直接供给OEM。 用户原始NL8260英文TDS列纸张/PVC等基材附着及胶黏剂用途，可供技术团队初评水性氯化聚烯烃附着促进材料与其实际水性胶配方的相关性；不是其正在采购、使用或已确认相容的证据。须另核主树脂、离子型、pH、分散稳定性及最终粘接。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "在印度Madurai自有工厂配方与制造水性纸张胶黏剂，实际涵盖纸板复合、纸箱粘合、纸管卷绕及BOPP/PVC薄膜与纸板复合，按基材和生产线要求调整配方并直接供给OEM。",
+      "sourceName": "Own water-based paper adhesive product/manufacturing/contact sections; user original NL8260 TDS paper/PVC adhesion and adhesive scope",
+      "sourceUrl": "https://www.honorappliedmaterials.com/",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://www.honorappliedmaterials.com/",
+      "contactPage": "https://www.honorappliedmaterials.com/",
+      "generalPhone": "+91 90037 99251",
+      "generalPhoneEvidence": {
+        "company": "Honor Applied Materials P Ltd",
+        "value": "+91 90037 99251",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own company contact/footer business telephone",
+            "url": "https://www.honorappliedmaterials.com/",
+            "summary": "Own contact/footer explicitly prints +91 90037 99251 next to Honor Applied Materials P Ltd and Madurai industrial-estate address. General corporate route,not assigned to named founder/purchasing team. Native email is protected;no decoded or guessed mailbox. The separate wa.me sample link was not opened or submitted and no WhatsApp URL was constructed from the phone."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own site: Shed No:110,MAHIA Industrial Estate,Uranganpatti,Madurai625020,Tamil Nadu,India; exact same site address corroborated by TradeIndia company/product listings. Approximate city marker,not surveyed plant coordinates. Own current team lists founders Madhu Balan (R&D/formulation/technical support) and Deepakumar (sales/business development/marketing); directory MD Deepakumar Thirunavukkarasu is not autoassigned a verified named email/phone or procurement role. Protected email remains unverified;public telephone/contact section retained. Own2005founding claim vs2011directory/legal Search dates kept distinct,not resolved by invention. Four proprietary glue brands one account. No bare name association to US Applied Materials or third-party PowerBond brands.",
+      "sources": [
+        {
+          "label": "Own complete company/product/formulation/contact single page (two requests,same document)",
+          "url": "https://www.honorappliedmaterials.com/"
+        },
+        {
+          "label": "TradeIndia company profile corroborates same Madurai address and adhesive business;not primary application proof",
+          "url": "https://www.tradeindia.com/honor-applied-materials-p-ltd-5319424/"
+        },
+        {
+          "label": "TradeIndia actual Honor product list adhesives/laundry detergents;generic sitewide listings excluded",
+          "url": "https://www.tradeindia.com/honor-applied-materials-p-ltd-5319424/product-services.html"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "honor-applied-materials-madurai",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Honor Applied Materials P Ltd Team,\n\nYou formulate water-based adhesives in Madurai for board lamination and BOPP/PVC film-to-board bonding.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesive formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "You formulate water-based adhesives in Madurai for board lamination and BOPP/PVC film-to-board bonding.",
+      "evidenceUrl": "https://www.honorappliedmaterials.com/",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 79
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
