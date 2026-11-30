@@ -60802,4 +60802,118 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 76
     }
   }
+]).concat([
+  {
+    "id": "purepoxy-laval-apn-group",
+    "company": "PurEpoxy (APN group)",
+    "productId": "elo",
+    "country": "Canada",
+    "countryZh": "加拿大",
+    "city": "Laval, Quebec (own published Canadian production plant; approximate city marker, not surveyed factory GPS)",
+    "latitude": 45.6,
+    "longitude": -73.7,
+    "fit": "可开发候选",
+    "signal": "在加拿大Laval设生产厂及内部研发质控；PE 100环氧地坪用于制造厂、仓库等混凝土防护。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "完整审读PurEpoxy实际产品总览、About、PE 100、Contact，以及同一网站A.P. Nonweiler品牌介绍和Protective Coatings六份原文共482行。PurEpoxy明确设计配方、内部研发／质控及Laval生产厂；PE 100为100%固体低粘度成品环氧地坪体系，用于制造厂、仓库、汽车车间及储存设施的混凝土重载与化学防护。About总体强调住宅／轻商业，未将其宽泛改写为所有产品皆工业用；工业防护匹配单独取PE 100具体用途。其环氧、聚天门冬氨酸酯、聚氨酯、修补、阻汽体系均为下游地坪／防护成品，产品命名resin或polymer不直接等同外售ELO/ESBO/环氧化植物油或类似增塑稳定原料。A.P. Nonweiler实际介绍为配方、混合及定制制造，防护页列明威斯康星研发和基础设施／海工／机械涂层；未将其任意复杂化学代工能力推断成同类植物油添加剂供应，也未虚构外购豁免。实际已读业务未识别对配方企业外售ELO、ESBO、环氧化植物油或类似添加剂；此为有限公开业务排除，不声称全部集团SKU、全部SDS、Crescent Bronze/Res-Tek全组合或登记股权已穷尽。两次原料定向Search只有无关页面，不能作为完整原料目录或绝对不存在证明。当前APN同一站点及交叉品牌页、美国相同地址，连同Search披露收购线索，保守将PurEpoxy、A.P. Nonweiler、Res-Tek、Crescent Bronze、加拿大／美国厂址视为一个客户／来源池；不声称登记证实最终Renovo股权或持股比例。全历史先查PurEpoxy/Nonweiler/域名及新披露品牌，Crescent Bronze仅旧目录Search，其他宽泛res-tek命中为波兰resztek、Teknos URL、阿根廷Tekno和脚本片段误匹配，未借域名／品牌获取新六次。公司涂料耐化学、耐磨、零VOC等性能不移植到ELO；不承诺ELO防腐、耐化学、固化／混配相容、采购意向或用量。加拿大电话由品牌Contact，邮箱明确来自APN美国品牌页并仅标集团入口，未冒称PurEpoxy加拿大专属邮箱、具名采购或技术负责人。"
+    },
+    "contact": {
+      "label": "APN美国集团公开邮箱；PurEpoxy加拿大生产厂业务电话及官网联系页",
+      "email": "info@apnonweiler.com",
+      "phone": "+1 450-818-0626",
+      "contactUrl": "https://www.apncoatings.com/purepoxy/contact-us/"
+    },
+    "source": {
+      "label": "Own PE 100 industrial concrete-protection flooring; own formulation/R&D and Laval production site",
+      "url": "https://www.apncoatings.com/purepoxy/products/pe-100/"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在加拿大Laval设生产厂及内部研发质控；PE 100环氧地坪用于制造厂、仓库等混凝土防护。 原始ELO TDS明确涂料及树脂改性用途与反应性环氧基，支持其工业防护地坪配方团队进行柔韧／树脂改性方面的初步相关性评估。仅为潜在需求侧，不代表已用或采购ELO，不承诺改善现有成品防腐、耐磨、耐化学、固化或相容。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "在加拿大Laval设生产厂及内部研发质控；PE 100环氧地坪用于制造厂、仓库等混凝土防护。",
+      "sourceName": "Own PE100 manufacturing-plant/warehouse concrete protective flooring, own About formulation and R&D, published Laval production plant; original ELO coating/resin-modification TDS",
+      "sourceUrl": "https://www.apncoatings.com/purepoxy/products/pe-100/",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://www.apncoatings.com/purepoxy/products/",
+      "contactPage": "https://www.apncoatings.com/purepoxy/contact-us/",
+      "generalEmail": "info@apnonweiler.com",
+      "generalPhone": "+1 450-818-0626",
+      "generalEmailEvidence": {
+        "company": "PurEpoxy (APN group)",
+        "value": "info@apnonweiler.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own AP Nonweiler brand current general group business mailbox",
+            "url": "https://www.apncoatings.com/ap-nonweiler-brand/",
+            "summary": "Own AP Nonweiler page prints info@apnonweiler.com with3321CountyRdA,OshkoshWI54901. This is the US APN group/company route used for this conservatively consolidated account, not verified as a dedicated Canadian PurEpoxy mailbox, named buyer or deliverability proof."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "PurEpoxy (APN group)",
+        "value": "+1 450-818-0626",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own PurEpoxy Canadian production-plant public business telephone",
+            "url": "https://www.apncoatings.com/purepoxy/contact-us/",
+            "summary": "Current own Contact prints CANADA Head Office/Production Plant,4400A.ChomedeyO,LavalQC H7R6E9,+1450-818-0626. Exact corporate business route; not private/named phone or WhatsApp."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own PurEpoxy current site: CANADA Head Office / Production Plant,4400 A.Chomedey O,Laval,QC H7R6E9. USA PurEpoxy USA Floor Systems3321CountyRoadA,OshkoshWI54901 appears on same site and AP Nonweiler brand. All current disclosed APN brands/Canadian-US sites conservatively one company/group account and six-source pool. Approx45.6,-73.7 city marker,not plant gate coordinates. APN info@apnonweiler.com is a verified parent/group business mailbox in Wisconsin,not claimed as dedicated Canadian PurEpoxy mailbox. No named procurement/R&D identity verified; do not reuse historical2018 person/mail as current. No email/form/message sent. Contact text exposes phone/address rather than a verified submitted form; source Contact URL is available business entry. Parent custom-manufacture capacity and own customer product performance are not user ELO properties or procurement evidence.",
+      "sources": [
+        {
+          "label": "Own complete current business original https://www.apncoatings.com/purepoxy/products/",
+          "url": "https://www.apncoatings.com/purepoxy/products/"
+        },
+        {
+          "label": "Own complete current business original https://www.apncoatings.com/purepoxy/about-us/",
+          "url": "https://www.apncoatings.com/purepoxy/about-us/"
+        },
+        {
+          "label": "Own complete current business original https://www.apncoatings.com/purepoxy/products/pe-100/",
+          "url": "https://www.apncoatings.com/purepoxy/products/pe-100/"
+        },
+        {
+          "label": "Own complete current business original https://www.apncoatings.com/ap-nonweiler-brand/",
+          "url": "https://www.apncoatings.com/ap-nonweiler-brand/"
+        },
+        {
+          "label": "Own complete current business original https://www.apncoatings.com/purepoxy/contact-us/",
+          "url": "https://www.apncoatings.com/purepoxy/contact-us/"
+        },
+        {
+          "label": "Own complete current business original https://www.apncoatings.com/ap-nonweiler-brand/products/protective-coatings/",
+          "url": "https://www.apncoatings.com/ap-nonweiler-brand/products/protective-coatings/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "purepoxy-laval-apn-group",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi PurEpoxy (APN group) Team,\n\nYour PE 100 epoxy flooring protects concrete in manufacturing plants and warehouses.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your PE 100 epoxy flooring protects concrete in manufacturing plants and warehouses.",
+      "evidenceUrl": "https://www.apncoatings.com/purepoxy/products/pe-100/",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 74
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

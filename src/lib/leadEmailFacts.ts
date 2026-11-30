@@ -754,4 +754,5 @@ export const leadEmailFacts: Record<string, string> = {
   'pinturas-premier-bogota': "Your zinc-phosphate epoxy primer is a two-component coating for steel and aluminium.",
   'har-adhesive-bedford': "You manufacture water-based adhesives for paper converting, tubes and cores.",
   'planatol-rohrdorf': "You manufacture dispersion adhesives for bookbinding and paper packaging at your Rohrdorf site.",
+  'purepoxy-laval-apn-group': "Your PE 100 epoxy flooring protects concrete in manufacturing plants and warehouses.",
 }
