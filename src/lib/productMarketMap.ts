@@ -63244,4 +63244,102 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 74
     }
   }
+]).concat([
+  {
+    "id": "alphadruck-franco-da-rocha",
+    "company": "ALPHADRUCK (Alpha Druck)",
+    "productId": "nl-8260",
+    "country": "Brazil",
+    "countryZh": "巴西",
+    "city": "Franco da Rocha, São Paulo (own manufacturer/contact city; approximate city marker,not factory gate GPS)",
+    "latitude": -23.3216,
+    "longitude": -46.7269,
+    "fit": "可开发候选",
+    "signal": "官网明确在Franco da Rocha配方制造工业胶；ALPHA COLA 130为用于纸袋、纸提手及纸张贴合的水性聚醋酸乙烯酯胶。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "Alpha/DPC同一保守账户终身4来源：两次自有首页原生分段550行(0-549/声明930)及557行(369-925/声明930)，合并仅926唯一原生行，末4行未原生读，不假称930完整；DPC自有177行完整。最后范围槽对已观察Alpha canonical首页正常TLS一次HTTP200/manual no-follow/no-retry，保存424357字节完整HTML，离线静态全文35113字符，与两分段逐节核对并读到最终SAC欢迎语，未执行下载代码。两次原生partial均保留并分别计来源，完整HTML亦另计来源，不能按唯一文档重置额度；Alpha完整首页和DPC完整首页为2份唯一可用业务原件。首页明确自制/研发PVA水性纸袋胶130/130F、其他图文胶、丙烯酸-醋酸酯配方胶、HHS胶、硅酸盐纸包装胶和EVA热熔成品等；配方聚合物、树脂、增塑剂和助剂是成品胶的成分描述，不当同类水性CPO原料供应证据，也不把每个牌号都混称PVA水性。客户BOPP/食品包装/无毒/耐热等宣称不移植为NL8260兼容、食品认证或性能保证。互链DPC原文列印刷清洗剂、醇、溶剂、润版液、显影/定影RX化学品、成品塑料包装和废液管理，保留真实多种化学品业务，不笼统声称只有成品胶；已读有限业务未识别外售CPP/CPO/水性氯化聚烯烃附着促进原料，不穷尽每个SKU/SDS或未披露关联企业。Alpha/DPC互相业务链接，按同一集团预算去重，不宣称已核实法人持股；DPC另有Nutricofuel工业生态链接未读取，历史检索含该域名/品牌仍无旧GET，但不称完成其全部业务审计。自身AlphaCola/AlphaTex/AlphaMelt等品牌不另计公司。官网页脚实际邮箱是vendas1@alphadruck.com，与网站.com.br不同按原样保存，不猜改后缀；页脚固话(11)4449-5173分机1036有原文。表单(11)4567-3210和(11)98765-4321为输入示例不收录；实际WhatsApp链接缺国家码，未打开或猜改，不写入客户跳转。DirectorIndustrial/Compras等仅职务描述无具名身份，不编造采购联系人；一般寻找供应商描述不等于已知NL8260需求。公开仅建议NL8260原始TDS支持的纸胶粘接配方初评，未知现用CPO、采购、相容及改善幅度。Alpha4/rem2，另Borlen私有2/rem4，总范围6/6STOP，严禁第七请求。"
+    },
+    "contact": {
+      "label": "官网页脚公开公司销售邮箱与办公电话分机；首页实际联系表单",
+      "email": "vendas1@alphadruck.com",
+      "phone": "+55 11 4449-5173 ext. 1036",
+      "contactUrl": "https://alphadruck.com.br/"
+    },
+    "source": {
+      "label": "Own complete ALPHADRUCK homepage: manufacturing/formulation and ALPHA COLA130 water-based paper-bag/handle adhesive; linked DPC finite chemicals scope separately read",
+      "url": "https://alphadruck.com.br/"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "官网明确在Franco da Rocha配方制造工业胶；ALPHA COLA 130为用于纸袋、纸提手及纸张贴合的水性聚醋酸乙烯酯胶。 用户NL8260英文TDS列纸张及胶黏剂用途，可由技术团队初评水性CPO附着促进材料在水性纸包装胶中的粘接相关性；现用原料、需求、采购或我方材料相容未确认。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "官网明确在Franco da Rocha配方制造工业胶；ALPHA COLA 130为用于纸袋、纸提手及纸张贴合的水性聚醋酸乙烯酯胶。",
+      "sourceName": "Own complete homepage manufacture/formulation and exact ALPHA COLA130 aqueous paper-bag handle applications; original user NL8260 English TDS",
+      "sourceUrl": "https://alphadruck.com.br/",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://alphadruck.com.br/",
+      "contactPage": "https://alphadruck.com.br/",
+      "generalEmail": "vendas1@alphadruck.com",
+      "generalPhone": "+55 11 4449-5173 ext. 1036",
+      "generalEmailEvidence": {
+        "company": "ALPHADRUCK (Alpha Druck)",
+        "value": "vendas1@alphadruck.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own homepage Contact footer,actual native second view and complete original HTML",
+            "url": "https://alphadruck.com.br/",
+            "summary": "Own footer explicitly prints vendas1@alphadruck.com and its mailto,under Contact. General company sales route,not named purchasing. Mail domain .com is retained exactly despite website .com.br; no guessing,mail delivery or mailbox-login claim."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "ALPHADRUCK (Alpha Druck)",
+        "value": "+55 11 4449-5173 ext. 1036",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own homepage Contact footer",
+            "url": "https://alphadruck.com.br/",
+            "summary": "Own footer prints (11)4449-5173 ramal1036 alongside same company address/mail. Brazil +55 normalization only; office extension retained. Form placeholder numbers not real company phones. WhatsApp URL incomplete country prefix not guessed or opened."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own footer: Av.Heitor Hartmann,931,Vila Leópolis,Franco da Rocha,SP,Brazil. Own introduction explicitly locates manufacturing/formulation company in Franco da Rocha. Approximate city marker,not surveyed plant coordinates. Alpha/DPC mutual business links one conservative account; current ultimate ownership/legal suffix or all related environmental businesses not independently audited. Unnamed director-role labels not named purchasers.",
+      "sources": [
+        {
+          "label": "Own full original Alpha manufacturing/product/contact homepage",
+          "url": "https://alphadruck.com.br/"
+        },
+        {
+          "label": "Mutually linked DPC original graphic/RX chemicals,packaging and waste service range",
+          "url": "https://dpcbrasil.com.br/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "alphadruck-franco-da-rocha",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi ALPHADRUCK (Alpha Druck) Team,\n\nYour ALPHA COLA 130 is a water-based adhesive for paper-bag handles and paper bags.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for preliminary bonding trials in water-based paper adhesives.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your ALPHA COLA 130 is a water-based adhesive for paper-bag handles and paper bags.",
+      "evidenceUrl": "https://alphadruck.com.br/",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 82
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

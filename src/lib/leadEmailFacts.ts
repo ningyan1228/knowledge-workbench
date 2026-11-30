@@ -778,4 +778,5 @@ export const leadEmailFacts: Record<string, string> = {
   'almetac-astigarraga': "Your adhesive portfolio covers paper bags and cardboard-box packaging, alongside water-based cold glues.",
   'slovlak-koseca': "Your AQUALAK water-based acrylic varnish is intended for transparent coatings on interior wooden furniture and panels.",
   'ivaro-buenos-aires': "Your solvent-free epoxy coating is intended for industrial tanks on steel and concrete.",
+  'alphadruck-franco-da-rocha': "Your ALPHA COLA 130 is a water-based adhesive for paper-bag handles and paper bags.",
 }
