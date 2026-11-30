@@ -63971,4 +63971,114 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 76
     }
   }
+]).concat([
+  {
+    "id": "zynthex-san-antonio",
+    "company": "Zynthex SpA",
+    "productId": "nl-h-860",
+    "country": "Chile",
+    "countryZh": "智利",
+    "city": "San Antonio / Llolleo, Valparaiso (own manufacturing city and published legal domicile; approximate city marker)",
+    "latitude": -33.59,
+    "longitude": -71.61,
+    "fit": "可开发候选",
+    "signal": "在San Antonio自主配方生产水性涂料；木地板罩光产品为水性聚氨酯—丙烯酸体系，用于室内木地板、拼花及楼梯。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "五份完整自有原文产品总览354、具体水性木地板涂层170、公司制造188、法定经营者/业务联系131、工业分散剂170，共1013实际原生行，0失败/跳转/改写，5累计/rem1。Nosotros明确在SanAntonio自身工厂配方和生产、水性涂料及化学制品开发、内部逐批开发控制与设备/工艺工程背景，不只是网店转售或凭Fabricacionnacional标签。木地板原文具体水性聚氨酯-丙烯酸罩光，用于室内木地板/拼花/楼梯，非由一般涂料行业猜水性木器，也不推现用CPP。保留真实工业药剂、采矿化学/陶瓷环氧防磨层、冷却液AdBlue/DEF、装备制造和定制配方外售业务；不是纯成品漆厂。完整产品入口列11涂料/涂层及9工业化学/维护/防磨品，实际DispersanteIndustrial叶明确工艺水循环细固体/黏土淤泥分散和减少管槽沉积，不等同已证水性CPP/CPO附着促进树脂输入。有限这些原文范围未识别同类水CPP/CPO分散体或氯化聚烯烃附着原料外售，不能仅因dispersante词当同行，也不因缺CPO词独自放行；未读所有SDS/隐藏定制项目，未审最终股权或所有原料SKU。legalnotice同名ZynthexSpA/RUT自述及ElSauce520LlolleoSanAntonio法定业务地址与About工厂城市分开，非外部工商登记/厂门GPS审计；法律代表姓名未精选为采购/技术联系人。+10年为自身经验陈述，不冒充当前法人存续年数；商城图片明确参考图，不用于设备/人物/案例核验。Marine/C4C5/低VOC/不燃/抗菌/耐磨等客户营销或厂房陈述不移作我方H860认证或效果，不独立认证。当前contacto@zynthex.cl在五页重复且legal明确商业技术联系，+56958967762在实际产品页标提货协调电话，仅公司公开物流/业务入口，非具名采购；wa.me只回域标签未核完整href，不从电话构造。Zynthex/ZynthexSpA/同域店铺与全部产品统一一账户，不拆legal/store/品牌额度；19项扩展历史均本轮，旧无GET证据，prior0非仅缺index。用户NLH860Rev01原始TDS支持水性木器涂料功能性助剂及润湿渗透初评，不承诺与其PU-丙烯酸配方相容、木材渗透改善、耐磨提升、采购或现用材料。"
+    },
+    "contact": {
+      "label": "当前官网通用商业/技术邮箱与公开提货协调电话；非具名采购，完整WhatsApp目标未核",
+      "email": "contacto@zynthex.cl",
+      "phone": "+56 9 5896 7762",
+      "contactUrl": "https://zynthex.cl/policies/legal-notice"
+    },
+    "source": {
+      "label": "Own water-based polyurethane-acrylic wood-floor finish; separate own SanAntonio formulation/manufacture statement",
+      "url": "https://zynthex.cl/products/vitrificante-al-agua-pisos-de-madera"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在San Antonio自主配方生产水性涂料；木地板罩光产品为水性聚氨酯—丙烯酸体系，用于室内木地板、拼花及楼梯。 用户NLH860Rev01列水性木器涂料功能性助剂，可由配方团队初评润湿/渗透相关性；未知客户现用原料、采购和与聚氨酯-丙烯酸配方相容，不保证木材渗透、耐磨或其他性能。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "在San Antonio自主配方生产水性涂料；木地板罩光产品为水性聚氨酯—丙烯酸体系，用于室内木地板、拼花及楼梯。",
+      "sourceName": "Own exact aqueous polyurethane-acrylic wood-floor product and separate SanAntonio internal formulation/production; original user H860 Rev01 TDS",
+      "sourceUrl": "https://zynthex.cl/products/vitrificante-al-agua-pisos-de-madera",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://zynthex.cl/",
+      "contactPage": "https://zynthex.cl/policies/legal-notice",
+      "generalEmail": "contacto@zynthex.cl",
+      "generalPhone": "+56 9 5896 7762",
+      "generalEmailEvidence": {
+        "company": "Zynthex SpA",
+        "value": "contacto@zynthex.cl",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own legal notice explicitly designated commercial/technical business contact and current operator",
+            "url": "https://zynthex.cl/policies/legal-notice",
+            "summary": "contacto@zynthex.cl printed with ZynthexSpA/RUT and legalbusinessaddress,also all5 own original pages. General company route,not named buyer or email-deliverability assurance."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "Zynthex SpA",
+        "value": "+56 9 5896 7762",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own actual wood-floor product store pickup instructions",
+            "url": "https://zynthex.cl/products/vitrificante-al-agua-pisos-de-madera",
+            "summary": "Exact +56 9 5896 7762 publicly labelled Coordina tu retiro for SanAntonio branch. Business pickup/logistics route,not private/named procurement or automaticWhatsApp."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own legal business domicile: ElSauce520,Llolleo,SanAntonio,RegiondeValparaiso,Chile. Own About separately confirms formulation/production plant in SanAntonio city,not exactfactory streetGPS. Approximate city marker. ZynthexSpA/RUT78466714-6 are ownlegalnotice statements,not externalregistry audit; legalrepresentative not curated as buyer. Industrialwater/mine/engineering businesses retained; no certification/stockphoto or performance proof assumed.",
+      "sources": [
+        {
+          "label": "Own original https://zynthex.cl/pages/productos",
+          "url": "https://zynthex.cl/pages/productos"
+        },
+        {
+          "label": "Own original https://zynthex.cl/products/vitrificante-al-agua-pisos-de-madera",
+          "url": "https://zynthex.cl/products/vitrificante-al-agua-pisos-de-madera"
+        },
+        {
+          "label": "Own original https://zynthex.cl/pages/nosotros",
+          "url": "https://zynthex.cl/pages/nosotros"
+        },
+        {
+          "label": "Own original https://zynthex.cl/policies/legal-notice",
+          "url": "https://zynthex.cl/policies/legal-notice"
+        },
+        {
+          "label": "Own original https://zynthex.cl/products/dispersante-industrial",
+          "url": "https://zynthex.cl/products/dispersante-industrial"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "zynthex-san-antonio",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Zynthex SpA Team,\n\nYour water-based polyurethane-acrylic floor finish is designed for interior wooden floors, parquet and stairs.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your water-based polyurethane-acrylic floor finish is designed for interior wooden floors, parquet and stairs.",
+      "evidenceUrl": "https://zynthex.cl/products/vitrificante-al-agua-pisos-de-madera",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 80
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
