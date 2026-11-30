@@ -61614,4 +61614,106 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 85
     }
   }
+]).concat([
+  {
+    "id": "hysol-indael-himsa-ciudad-mexico",
+    "company": "Hysol Indael de México (HIMSA)",
+    "productId": "elo",
+    "country": "Mexico",
+    "countryZh": "墨西哥",
+    "city": "Ciudad de México (approximate city marker)",
+    "latitude": 19.4326,
+    "longitude": -99.1332,
+    "fit": "可开发候选",
+    "signal": "在墨西哥城设有生产和研发设施，制造环氧及聚氨酯体系，产品包括环氧漆、混凝土防护涂层和修补材料。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "完整审读公司ProductosQuímicos、About、Contact三页，共277行。产品页明确墨西哥城设施集办公室、工厂及研发实验室，混凝土/特殊漆门类列湿气底涂、环氧砂浆、清漆及环氧/聚氨酯/丙烯酸漆，并描述化学及腐蚀环境用途；About明确自主制造环氧/聚氨酯体系，超过泛经销证据。实际兼营结构胶、环氧树脂、聚氨酯预聚物/弹性体、模具/电绝缘及修复材料。不能把其销售其他环氧树脂或预聚物自动等同外售ELO/ESBO/环氧化植物油或同类添加剂；有限已读经营门类未发现此类植物油添加剂制造/销售，独立的成品防护涂料制造/配方证据成立。不声称全部SKU/成分/工商股权已穷尽，定向Search空结果不作为供应排除证据。HIMSA/HysolIndael、域名himsa.com.mx、公开邮箱域himsa.mx及restoration部门一个保守账户/来源池；客户名单Henkel不代表母公司，旧目录Nuceq独家经销不证明股权，更不将同名海外Hysol混为集团。旧Search列采购名/邮箱未当现任联系人，不猜具名负责人。Contact明确公司业务邮箱contacto@himsa.mx、办公室电话5555870800及Vallejo地址；另Restauración电话不当采购电话，不把电话当WhatsApp，不验证邮箱可投递性。产品页ISO9001:2008与About修复部门认证进行中两种表述原样保留，不当现行有效认证，也不转写为我方认证。地图仅墨西哥城近似点，不声称厂门坐标；当前官网未明确邮编不从旧目录补写。ELO仅依据用户原始TDS活性环氧基/树脂改性及配方依赖柔韧性初评，不许承诺提高防腐、耐化学、寿命、相容、替代、用量、降本或现有采购。无外联、表单提交或发送历史变更。"
+    },
+    "contact": {
+      "label": "官网明确公开的公司业务邮箱、办公室电话及联系页",
+      "email": "contacto@himsa.mx",
+      "phone": "+525555870800",
+      "contactUrl": "https://himsa.com.mx/contacto/"
+    },
+    "source": {
+      "label": "Own Mexico City plant/R&D and concrete/epoxy protective coating products",
+      "url": "https://himsa.com.mx/productos-quimicos/"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在墨西哥城设有生产和研发设施，制造环氧及聚氨酯体系，产品包括环氧漆、混凝土防护涂层和修补材料。 用户原始ELO英文TDS支持涂料和树脂改性用途，可向其技术团队提出活性环氧功能添加剂的配方依赖柔韧性及树脂改性初评；不表示现用、实际采购、成品配方相容或特定防护性能保证，须由客户独立验证。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "在墨西哥城设有生产和研发设施，制造环氧及聚氨酯体系，产品包括环氧漆、混凝土防护涂层和修补材料。",
+      "sourceName": "Own ProductosQuímicos MexicoCity manufacturing/R&D and epoxy/concrete paints plus About manufacture and Contact;user original ELO TDS",
+      "sourceUrl": "https://himsa.com.mx/productos-quimicos/",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://himsa.com.mx/",
+      "contactPage": "https://himsa.com.mx/contacto/",
+      "generalEmail": "contacto@himsa.mx",
+      "generalEmailEvidence": {
+        "company": "Hysol Indael de México (HIMSA)",
+        "value": "contacto@himsa.mx",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact explicitly invites direct email to company business mailbox",
+            "url": "https://himsa.com.mx/contacto/",
+            "summary": "Lines19-22 and49-54 publish contacto@himsa.mx as direct company mailbox next to office phone and address;same mailbox repeats across own About/products. Different .mx mailbox domain is explicit,not guessed or corrected from .com.mx. Not a named procurement mailbox or deliverability confirmation."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhone": "+525555870800",
+      "generalPhoneEvidence": {
+        "company": "Hysol Indael de México (HIMSA)",
+        "value": "+525555870800",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact corporate office telephone",
+            "url": "https://himsa.com.mx/contacto/",
+            "summary": "Lines49-54 publish Oficinas(55)55870800;normalized+525555870800 with Mexico52country code. Restoration-specific secondnumber notselected as purchasing or WhatsApp."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Av. Poniente 140 No707,Int-1,Col. Industrial Vallejo,Alc. Azcapotzalco,CDMX,Mexico,as published on own Contact. No current postalcode inferred from old directories. MexicoCity approximate marker19.4326,-99.1332,not a surveyed plant point. OwnHIMSA/HysolIndael,restoration division and disclosed website/mail domains one account. No assumed Henkel ownership or Nuceq equity relationship. Old third-partySearch procurement identities notcurrentlyverified,no personalmail assigned. OwnISO2008 and certification-in-process statements retained as unverified/differentlyscoped websiteclaims. No form submission,map request,client contact or CRM write.",
+      "sources": [
+        {
+          "label": "Own complete business original https://himsa.com.mx/productos-quimicos/",
+          "url": "https://himsa.com.mx/productos-quimicos/"
+        },
+        {
+          "label": "Own complete business original https://himsa.com.mx/acerca-de-himsa/",
+          "url": "https://himsa.com.mx/acerca-de-himsa/"
+        },
+        {
+          "label": "Own complete business original https://himsa.com.mx/contacto/",
+          "url": "https://himsa.com.mx/contacto/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "hysol-indael-himsa-ciudad-mexico",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Hysol Indael de México (HIMSA) Team,\n\nYour Mexico City facility develops epoxy paints and concrete coatings for demanding industrial conditions.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Mexico City facility develops epoxy paints and concrete coatings for demanding industrial conditions.",
+      "evidenceUrl": "https://himsa.com.mx/productos-quimicos/",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 78
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
