@@ -63146,4 +63146,102 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 84
     }
   }
+]).concat([
+  {
+    "id": "ivaro-buenos-aires",
+    "company": "Ivaro Argentina",
+    "productId": "elo",
+    "country": "Argentina",
+    "countryZh": "阿根廷",
+    "city": "Buenos Aires (independent IVARO manufacturing-directory listing; current own-site plant address unconfirmed; approximate city marker)",
+    "latitude": -34.6037,
+    "longitude": -58.3816,
+    "fit": "可开发候选",
+    "signal": "官网明确自制工业涂料、环氧涂层和混凝土胶黏剂并开展技术开发；具体无溶剂双组分环氧涂层用于钢铁及混凝土工业罐体内衬。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "六次来源：5份完整自有官网原文910行（Home238/About40/Catalog464/具体罐体产品101/Contact67），另1次对Search已观察PortalIndustrial目录canonicalURI正常TLS单次HTTP200/no-follow/no-retry，原始HTML43296字节及离线静态文本4754字符完整读取。当前Home和About明确自制涂料、环氧涂层及混凝土胶黏剂并有技术开发；目录43项均返回，具体产品明示无溶剂、双组分、钢铁/混凝土罐体表面。配比、固化期、化学耐受及饮用水/食品应用是客户网页原始叙述，不作为我方ELO性能、相容或认证；客户页也明确食品/饮水需另行当前文件，未读取任何技术下载PDF，不称产品证书已核实。网站实际说明before/after为AI模拟及参考照片，不能当真实施工案例、制造设备、产能或用户业绩。有限目录包含含氯橡胶泳池成品漆、ABS/PC/PP用Adherente塑料附着剂、木器聚氨酯、硝基漆、环氧胶及修补砂浆；如实保留，不把塑料附着剂化学组分定为CPP/CPO，也不增其NL8260或CPP匹配。当前只核ELO，有限范围未识别ELO/ESBO、环氧化植物油或同类环氧功能增塑助剂外售，不宣称完整SDS/全部化学配方/最终股权审计。IVARO/Mader-Glass/Epo-One/Oxiline同一官网运营账户及来源池，不拆品牌/行业。独立目录IVARO精确条目为制造、冷翻新浴缸涂料工厂，与官网同名及特殊产品交叉对应；只用其BuenosAires城市目录定位，Nazarre3908是目录所列地址，尚非当前自有厂址核验。不采用无上下文Rosario BvGrlRondeau760搜索片段，不采用目录电话/推断WhatsApp；目录跳转网站链接未打开，未作工商/法律后缀核验。自有Contact直接公布info@ivaroargentina.com.ar，通用商业技术入口非具名采购。原始ELO TDS只支持涂料/树脂改性及环氧功能、配方依赖柔韧初评；未知现用植物油、需求、采购、相容及食品合规。初始7/扩展31历史命中只有旧发现/复述和本次6来源，不重置额度，6/6STOP无第七次。"
+    },
+    "contact": {
+      "label": "官网公开商业及技术咨询通用邮箱与联系表单；未采用目录电话",
+      "email": "info@ivaroargentina.com.ar",
+      "contactUrl": "https://ivaroargentina.com.ar/contacto/"
+    },
+    "source": {
+      "label": "Own solvent-free two-component epoxy coating for industrial tanks on steel and concrete; Home/About separately verify current manufacture and technical development",
+      "url": "https://ivaroargentina.com.ar/productos/esmalte-epoxy-sin-solvente/"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "官网明确自制工业涂料、环氧涂层和混凝土胶黏剂并开展技术开发；具体无溶剂双组分环氧涂层用于钢铁及混凝土工业罐体内衬。 用户ELO原始TDS支持涂料及树脂改性用途，可由技术团队初评环氧功能添加剂的配方依赖柔韧相关性；现有助剂、采购、相容、用量及食品/饮水合规未确认。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "官网明确自制工业涂料、环氧涂层和混凝土胶黏剂并开展技术开发；具体无溶剂双组分环氧涂层用于钢铁及混凝土工业罐体内衬。",
+      "sourceName": "Own industrial-tank epoxy product plus Home/About manufacturer and technical development statements; original user ELO TDS",
+      "sourceUrl": "https://ivaroargentina.com.ar/productos/esmalte-epoxy-sin-solvente/",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://ivaroargentina.com.ar/",
+      "contactPage": "https://ivaroargentina.com.ar/contacto/",
+      "generalEmail": "info@ivaroargentina.com.ar",
+      "generalEmailEvidence": {
+        "company": "Ivaro Argentina",
+        "value": "info@ivaroargentina.com.ar",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact explicit published company route and repeated own footer",
+            "url": "https://ivaroargentina.com.ar/contacto/",
+            "summary": "Own Contact says Contacto publicado por Ivaro Argentina and publishes info@ivaroargentina.com.ar for commercial/technical enquiries; repeated in all five own originals. General corporate mailbox,not named procurement,personal identity or deliverability claim."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Independent Portal Industrial exact IVARO manufacture card lists NAZARRE3908,CIUDAD DE BUENOS AIRES-1417,CAPITAL FEDERAL,ARGENTINA and fabrica de enlozado en frio para bañeras,corresponding the same named own product. Listed directory address,not independently confirmed current own factory street; own five originals do not publish city/street. Approximate Buenos Aires city marker only. No directory phone adopted,tracking redirect opened,current ownership/legal suffix or factory capacity confirmed. Mader-Glass/Epo-One/Oxiline product brands one account; own AI simulation photos not factory or real customer evidence.",
+      "sources": [
+        {
+          "label": "Own original https://ivaroargentina.com.ar/",
+          "url": "https://ivaroargentina.com.ar/"
+        },
+        {
+          "label": "Own original https://ivaroargentina.com.ar/nosotros/",
+          "url": "https://ivaroargentina.com.ar/nosotros/"
+        },
+        {
+          "label": "Own original https://ivaroargentina.com.ar/todos-productos/",
+          "url": "https://ivaroargentina.com.ar/todos-productos/"
+        },
+        {
+          "label": "Own original https://ivaroargentina.com.ar/productos/esmalte-epoxy-sin-solvente/",
+          "url": "https://ivaroargentina.com.ar/productos/esmalte-epoxy-sin-solvente/"
+        },
+        {
+          "label": "Own original https://ivaroargentina.com.ar/contacto/",
+          "url": "https://ivaroargentina.com.ar/contacto/"
+        },
+        {
+          "label": "Independent original static directory: exact IVARO manufacturing card,listed location only",
+          "url": "https://www.portal-industrial.com.ar/provincia/ciudad-de-buenos-aires/pinturas-especiales/P-033800/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "ivaro-buenos-aires",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Ivaro Argentina Team,\n\nYour solvent-free epoxy coating is intended for industrial tanks on steel and concrete.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your solvent-free epoxy coating is intended for industrial tanks on steel and concrete.",
+      "evidenceUrl": "https://ivaroargentina.com.ar/productos/esmalte-epoxy-sin-solvente/",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 74
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

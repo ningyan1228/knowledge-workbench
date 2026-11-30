@@ -777,4 +777,5 @@ export const leadEmailFacts: Record<string, string> = {
   'veekay-industries-noida': "Your packaging adhesives include VPW 20 for side pasting master cartons and mono cartons.",
   'almetac-astigarraga': "Your adhesive portfolio covers paper bags and cardboard-box packaging, alongside water-based cold glues.",
   'slovlak-koseca': "Your AQUALAK water-based acrylic varnish is intended for transparent coatings on interior wooden furniture and panels.",
+  'ivaro-buenos-aires': "Your solvent-free epoxy coating is intended for industrial tanks on steel and concrete.",
 }
