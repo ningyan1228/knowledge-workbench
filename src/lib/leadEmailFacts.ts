@@ -763,4 +763,5 @@ export const leadEmailFacts: Record<string, string> = {
   'werefinish-pennsylvania': "Your Pennsylvania family business makes water-based stains and polyurethane finishes for furniture refinishing.",
   'bestwood-woodcare-hucknall': "Your joinery coatings are predominantly water-based, and you manufacture bespoke primers for MDF and wood.",
   'hysol-indael-himsa-ciudad-mexico': "Your Mexico City facility develops epoxy paints and concrete coatings for demanding industrial conditions.",
+  'suman-chemical-sachin-surat': "Your Chem-O-Bond CorB is a water-based adhesive for corrugated-board lamination and paper cores.",
 }

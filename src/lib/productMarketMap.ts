@@ -61716,4 +61716,90 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 78
     }
   }
+]).concat([
+  {
+    "id": "suman-chemical-sachin-surat",
+    "company": "Suman Chemical Industries",
+    "productId": "nl-8260",
+    "country": "India",
+    "countryZh": "印度",
+    "city": "Sachin, Surat, Gujarat (own published factory address; approximate city marker)",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "fit": "可开发候选",
+    "signal": "在印度Surat制造与开发工业胶，Chem-O-Bond CorB为用于瓦楞纸板复合、纸芯和纸锥制造的水性乳液胶；另有纸张加工胶及水性包装胶。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "已完整阅读官网工业胶与About原文，并用最后一个来源额度按已观察的canonical HTTPS直接读取完整508579字节乳液聚合物目录，不跟随跳转、不重试、不绕过TLS。目录涵盖PVAc均聚、VAE、VeoVa、丙烯酸/苯丙及含DBM乙烯基聚合物，也展示VINAVIL、RAVEMUL、CRILAT品牌产品；这些不同类型粘结剂和乳液原料业务如实保留，不据此声称Suman拥有第三方品牌、供货商或未具名合资公司的股权。工业胶原文单独证明Chem-O-Bond CorB水性纸板复合成品胶与制造用途，不能将所有原料乳液都冒充其成品胶。已读有限业务未识别外售CPP/CPO或水性氯化聚烯烃附着促进原料；chloroprene橡胶胶不等同chlorinated polyolefin。不是全部SKU、SDS、集团股权或其他化学品目录穷尽结论。Suman、Sachin的Shyam Enterprise、S.S. Mane International及披露的基金会/学校保守一个集团账户，共用终身6来源；不把同名Shyam公司或SSMI子串误合并。官网含建筑模板及外部样板项目，不作为实际经营、工厂或集团证据，不访问样板链接。1994为创始人职业起点，不改写为公司成立；Shyam2002业务启动/2003反应器分别保留。只按用户NL8260英文TDS的纸张附着和胶黏剂用途提出初步材料评估，不推断现有CPO使用、采购、原料化学体系相容或食品接触认证。"
+    },
+    "contact": {
+      "label": "官网公开业务联系栏目和公司电话；邮箱被保护，具体地址未核验",
+      "phone": "+91 88069 80817",
+      "contactUrl": "https://sumanchem.in/products/adhesives/"
+    },
+    "source": {
+      "label": "Own industrial adhesive product page: Chem-O-Bond CorB water-based corrugated-board and paper-core adhesive; own factory footer",
+      "url": "https://sumanchem.in/products/adhesives/"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在印度Surat制造与开发工业胶，Chem-O-Bond CorB为用于瓦楞纸板复合、纸芯和纸锥制造的水性乳液胶；另有纸张加工胶及水性包装胶。 用户原始NL8260英文TDS列纸张附着及胶黏剂用途，可由技术团队初评水性CPO附着促进材料与其实际水性纸张胶配方的相关性；采购需求、用量和现有原料体系未确认，须另测主树脂、离子型、pH、分散稳定性和最终粘接。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "在印度Surat制造与开发工业胶，Chem-O-Bond CorB为用于瓦楞纸板复合、纸芯和纸锥制造的水性乳液胶；另有纸张加工胶及水性包装胶。",
+      "sourceName": "Own industrial adhesive development/manufacture and CorB water-based paper-board adhesive; user original NL8260 English TDS",
+      "sourceUrl": "https://sumanchem.in/products/adhesives/",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://sumanchem.in/",
+      "contactPage": "https://sumanchem.in/products/adhesives/",
+      "generalPhone": "+91 88069 80817",
+      "generalPhoneEvidence": {
+        "company": "Suman Chemical Industries",
+        "value": "+91 88069 80817",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own current corporate factory/contact footer on industrial adhesives page",
+            "url": "https://sumanchem.in/products/adhesives/",
+            "summary": "Current corporate footer explicitly prints +91 88069 80817 and +91 90999 93837 with Suman Chemical Industries and Sachin, Surat factory address. Retain first general corporate phone,not attributed to founder or procurement. Protected mailboxes not decoded/guessed; no WhatsApp constructed."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Factory Plot No. C-1-B-461, Road No. 82/4, G.I.D.C., Sachin, Surat, Gujarat, India-394230 (own current published factory address; approximate Surat city marker). Suman Group/own Chem-O-Bond and ChemoFix brands, original Shyam Enterprise Surat unit, S.S. Mane International and disclosed education/foundation entities one group account. Unnamed JV partners not invented; VINAVIL/RAVEMUL/CRILAT labels do not establish ownership. Founder Sanjay Mane identified on own About,not assigned a purchasing role or personal phone/email. Corporate footer second number +91 90999 93837 is public; older template number +91 99257 99747 not selected. Unrelated architecture template text/projects excluded. No verified business mailbox, no certification or incorporation-year inference.",
+      "sources": [
+        {
+          "label": "Own complete industrial adhesive original: actual CorB water-based paper adhesive/development/factory contact",
+          "url": "https://sumanchem.in/products/adhesives/"
+        },
+        {
+          "label": "Own complete About/group original: actual manufacturing role and disclosed group identities",
+          "url": "https://sumanchem.in/about/"
+        },
+        {
+          "label": "Own complete emulsion polymer static original read without redirects: finite input-supplier boundary; earlier three partial windows retained as partial",
+          "url": "https://sumanchem.in/emulsion-polymers/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "suman-chemical-sachin-surat",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Suman Chemical Industries Team,\n\nYour Chem-O-Bond CorB is a water-based adhesive for corrugated-board lamination and paper cores.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for preliminary bonding trials in water-based paper adhesives.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Chem-O-Bond CorB is a water-based adhesive for corrugated-board lamination and paper cores.",
+      "evidenceUrl": "https://sumanchem.in/products/adhesives/",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 81
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
