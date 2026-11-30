@@ -63762,4 +63762,103 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 78
     }
   }
+]).concat([
+  {
+    "id": "lumpack-valentin-alsina",
+    "company": "Lumpack S.A.",
+    "productId": "cpp-cpo",
+    "country": "Argentina",
+    "countryZh": "阿根廷",
+    "city": "Valentin Alsina, Buenos Aires (Argentine parent/company plant city; own Santiago Chile branch counted within same group)",
+    "latitude": -34.6751,
+    "longitude": -58.4089,
+    "fit": "可开发候选",
+    "signal": "自主制造柔印油墨、清漆、稀释剂及PE色母；Primflex为适用于PP表印的溶剂型柔印／凹印油墨，阿根廷与智利工厂同一集团。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "5实际公司请求/6来源单位：公开Primflex单页技术PDF完整原生48行、当前Home完整173行为2独立有效文档221原生行；第三次About披露1跳转并明标rewritten summary，162行仅有限改写呈现，2单位扣额，不当独立原文。第四次正常TLS无跳转Home原HTML953308bytes离线全文5059标准LF字符/5191存储CRLF字符实际读取，验证当前5产品线、真实两地生产和公开业务渠道，为Home同文档再次读取，不虚称第三个独立文档或额外native行。第五次实际HTML产品叶308，正常TLS无跟随，1单位计额，URI冻结，最后第6单位用尽无第7/变体/协议/provider/PDF补抓。Home明确1974起自制油墨/清漆/稀释剂/PE色母与自主进口颜料添加剂树脂；进口原料角色如实保留，不能凭进口就假定外售CPP/CPO，也不能反过来声称无原料业务。所读完整5条成品线Primflex/Primfren/Primcor/Lumprint/MasterpackPE分别为溶剂表印/高耐受墨、水性纸墨、溶剂复合墨与PE颜料浓缩母粒，并有稀释剂和减色清漆；这些成品与助剂不是已证对外出售的MAH改性CPP/CPO/氯化聚烯烃附着促进树脂。有限自有5线与技术书原文未识别所选CPP同类原料外售，不以关键词缺失单独放行，不宣称所有隐藏SKU/全球配方/股权全面审计。Primflex PDF文件名路径含2023，不冒2026最新修订；当前Home确认Primflex仍列活跃溶剂产品，PP具体应用只取实际技术正文。PDF明确前表印、基材须适当处理且不推荐高温或复合用途；不把Lumprint复合用途移植Primflex，不写未处理PP直印或我方100%附着/食品重金属/认证/耐温保证。PDF未取得本地二进制/图像渲染，正文48行完整读，未宣称视觉验收。当前销售邮箱由自身公开HTML两data-cfemail及两href片段离线数学解码一致得ventas@lumpack.com.ar，未执行下载JS或另发请求；旧PDF ventas/info@lumpack.com不采，不猜named采购。Home办公电话+541142285720和明确wa.me/5491162108035公开，可作真实公司渠道，不把智利手机号自动当WhatsApp或主动发送。Lumpack/Lumplast/LUMPACK/两域名/两国工厂/Primflex等同集团跨产品终身来源池，主公司Argentina与Chile productivebranch只新增一次；旧协会标题Lumplast与正文Lumpack保守同池不双算。32项扩展历史中24较早引用为12真实Search和12印尼belumpakai或sistemascolor误匹配，其余本轮材料，缺index不是prior0唯一依据。CPP仅以七牌号选型指南PP附着方向及既有20261102独立NipponPaper油墨扩展进行初评，不冒逐牌号完整TDS，不借用1201/ELO功能，不确认现用CPP、采购或配方相容。"
+    },
+    "contact": {
+      "label": "当前官网公开销售部门邮箱、办公电话及明确WhatsApp；非具名采购",
+      "email": "ventas@lumpack.com.ar",
+      "phone": "+54 11 4228-5720",
+      "contactUrl": "https://lumpack.com/#contacto"
+    },
+    "source": {
+      "label": "Own Primflex solvent-based PP flexographic/gravure surface-printing technical document; own Home original confirms current line and manufacture in Argentina/Chile",
+      "url": "https://lumpack.com/wp-content/uploads/2023/08/HT-LINEA-PRIMFLEX-2023.pdf"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自主制造柔印油墨、清漆、稀释剂及PE色母；Primflex为适用于PP表印的溶剂型柔印／凹印油墨，阿根廷与智利工厂同一集团。 MAH改性CPP/CPO选型指南PP附着方向及既有独立油墨扩展支持技术团队初评相关性；未知现用树脂、原料采购及我方牌号在该溶剂/处理PP体系的相容，不承诺附着、食品/低迁移或温度性能。",
+    "targetCompanyTypeId": "cpp-solvent-ink-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "cpp-pp-printing-ink",
+      "statement": "自主制造柔印油墨、清漆、稀释剂及PE色母；Primflex为适用于PP表印的溶剂型柔印／凹印油墨，阿根廷与智利工厂同一集团。",
+      "sourceName": "Own original PRIMFLEX technical body for solvent ink/PP surface printing; current original Home manufacture and five lines; existing 20261102 NipponPaper independent application extension",
+      "sourceUrl": "https://lumpack.com/wp-content/uploads/2023/08/HT-LINEA-PRIMFLEX-2023.pdf",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://lumpack.com/",
+      "contactPage": "https://lumpack.com/#contacto",
+      "whatsapp": "https://wa.me/5491162108035",
+      "generalEmail": "ventas@lumpack.com.ar",
+      "generalPhone": "+54 11 4228-5720",
+      "generalEmailEvidence": {
+        "company": "Lumpack S.A.",
+        "value": "ventas@lumpack.com.ar",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own current Home original contact/footer HTML public company email encoding",
+            "url": "https://lumpack.com/#contacto",
+            "summary": "Two data-cfemail attributes and two public email-protection href fragments in actual Home HTML mathematically decode identically to ventas@lumpack.com.ar. Public sales department,not guessed email or named procurement; no remote script executed,extra network request or deliverability claim. Historical .com PDFmailboxes not adopted."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "Lumpack S.A.",
+        "value": "+54 11 4228-5720",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Home exact Buenos Aires plant contact and tel href",
+            "url": "https://lumpack.com/#contacto",
+            "summary": "Current original Home explicitly prints+54 11 4228-5720 with Argentine plant Dr.Crotti995,ValentinAlsina. Separate WhatsApp has literal https://wa.me/5491162108035 in ownHTML; no account constructed from telephone."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Argentine primary company/plant: Dr.Crotti995(B1822EIK),ValentinAlsina,BuenosAires,Argentina. Own productive Chilebranch: plant LasAcuarias9080,Quilicura,Santiago; office Providencia1208,Of1603,Providencia. Both one company/group account,not independent newChilelead; approximate Argentinacity marker,not factoryGPS. Current fullHTML phone/email/WhatsApp verified; no customerdemand or ultimateownership claim.",
+      "sources": [
+        {
+          "label": "Own actual original Home manufacturing/portfolio/contact; fullnative plus originalHTMLoffline verification",
+          "url": "https://lumpack.com/"
+        },
+        {
+          "label": "Own onepage Primflex technical text; filename2023 not latestrevision assertion",
+          "url": "https://lumpack.com/wp-content/uploads/2023/08/HT-LINEA-PRIMFLEX-2023.pdf"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "lumpack-valentin-alsina",
+      "productId": "cpp-cpo",
+      "subject": "MAH-modified CPP/CPO — a brief introduction",
+      "body": "Hi Lumpack S.A. Team,\n\nYour Primflex solvent-based inks are recommended for flexographic and gravure surface printing on polypropylene.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply MAH-modified CPP/CPO for PP adhesion-formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Primflex solvent-based inks are recommended for flexographic and gravure surface printing on polypropylene.",
+      "evidenceUrl": "https://lumpack.com/wp-content/uploads/2023/08/HT-LINEA-PRIMFLEX-2023.pdf",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 73
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

@@ -783,4 +783,5 @@ export const leadEmailFacts: Record<string, string> = {
   'serflo-villa-martelli': "Your water-based synthetic adhesives serve paper-bag and paper-and-cardboard packaging applications.",
   'selak-mogi-das-cruzes': "Your Revestlak range includes water-soluble industrial paints developed to customers’ technical specifications.",
   'chimatech-sofia': "Your Chimaprime ZE is a two-component zinc-rich epoxy primer formulated to protect steel structures in industrial environments.",
+  'lumpack-valentin-alsina': "Your Primflex solvent-based inks are recommended for flexographic and gravure surface printing on polypropylene.",
 }
