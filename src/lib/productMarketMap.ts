@@ -62942,4 +62942,114 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 83
     }
   }
+]).concat([
+  {
+    "id": "almetac-astigarraga",
+    "company": "ALMETAC S.A.",
+    "productId": "nl-8260",
+    "country": "Spain",
+    "countryZh": "西班牙",
+    "city": "Astigarraga, Gipuzkoa (own production/business address; approximate town marker)",
+    "latitude": 43.2819,
+    "longitude": -1.9453,
+    "fit": "可开发候选",
+    "signal": "在西班牙Astigarraga设计、配制并生产标签及包装胶黏剂；自有目录列水性冷胶、纸袋和纸箱包装用途，自有实验室开发定制方案并测试纸张。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "六次实际来源请求，四份自有HTML业务原文562原生行，另一次已观察原URI手动no-follow取回237298字节原始单页PDF并本地渲染逐字核验；早先同一PDF零可读行的原生响应保留为limited，未当作制造证据，也未冒称只有五次来源。实际图文核实ALMETAC S.A.标签/包装胶的设计、生产及商业化范围，AvDonostia120Astigarraga地址与官网一致；证书印刷最后签发2024-02-06/到期2027-02-06，文件名日期不当实际签发日期，未另访发证机构数据库，不能宣称独立实时认证状态。About和创新页证明自有实验室、定制开发与纸张评价，成品目录同时含WaterbasedColdGlue及HotMelt、纸袋/纸箱等用途，未把每个纸包装牌号都擅自定为水性。定向原料排除检索出现聚烯烃后实际阅读CalmStick文章：T为茂金属聚烯烃成品热熔胶，V传统热熔胶，E压敏胶；成品聚烯烃胶不自动等于外售水性氯化聚烯烃/CPO原料。有限已读范围未识别同类CPP/CPO附着促进原料销售，不声称穷尽SKU/SDS/最终股权。CalmStick、单一Astigarraga业务及跨国销售同一账户，不按国外市场拆客户；扩展历史只有发现搜索及本轮六次请求，无旧公司GET。官网together邮箱和公司电话分别有来源，协会片段colas邮箱未作为当前已核公司邮箱，未建立具名采购、WhatsApp、需求或配方相容。未读取人物图像或采用第三方Heineken等客户文章内容，不作为我方案例；环保证书、胶性能和补助不移植到我方NL8260。只按NL8260原始英文TDS纸张及胶黏剂用途提出水性纸胶粘接/附着配方初评。终身6/余0STOP，无第七次抓取。"
+    },
+    "contact": {
+      "label": "官网公开公司业务邮箱、电话及产品页联系入口",
+      "email": "together@almetac.com",
+      "phone": "+34 943 330 333",
+      "contactUrl": "https://www.almetac.com/productos-y-aplicaciones"
+    },
+    "source": {
+      "label": "Own products original: water-based cold glue, paper bags and cardboard packaging; own laboratory pages and original issuer document separately support formulation/production",
+      "url": "https://www.almetac.com/productos-y-aplicaciones"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在西班牙Astigarraga设计、配制并生产标签及包装胶黏剂；自有目录列水性冷胶、纸袋和纸箱包装用途，自有实验室开发定制方案并测试纸张。 用户NL8260英文TDS明确纸张及胶黏剂用途，可由技术团队初评水性CPO附着促进材料的粘接/附着相关性；未知目前采购、现用CPO或客户具体牌号化学体系，不承诺与现配方相容或替代。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "在西班牙Astigarraga设计、配制并生产标签及包装胶黏剂；自有目录列水性冷胶、纸袋和纸箱包装用途，自有实验室开发定制方案并测试纸张。",
+      "sourceName": "Own water-based cold-glue/paper-bag/carton portfolio and laboratory development/testing originals; visually read original company-hosted issuer production-scope document; original user NL8260 English TDS",
+      "sourceUrl": "https://www.almetac.com/productos-y-aplicaciones",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://www.almetac.com/",
+      "contactPage": "https://www.almetac.com/productos-y-aplicaciones",
+      "generalEmail": "together@almetac.com",
+      "generalPhone": "+34 943 330 333",
+      "generalEmailEvidence": {
+        "company": "ALMETAC S.A.",
+        "value": "together@almetac.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Products/About/Innovation current company footer",
+            "url": "https://www.almetac.com/productos-y-aplicaciones",
+            "summary": "Own footer explicitly publishes together@almetac.com at matching Astigarraga company address. General corporate route,not a named buyer or deliverability guarantee. Association-search colas mailbox not promoted as own currently read contact."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "ALMETAC S.A.",
+        "value": "+34 943 330 333",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own products company footer",
+            "url": "https://www.almetac.com/productos-y-aplicaciones",
+            "summary": "Own footer explicitly publishes Tel.:+34 943 330 333. Public company office line only,no inferred WhatsApp or named procurement/R&D identity."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Avda. Donostia120,Polígono26,20115Astigarraga,Spain. Same production-scope address visually printed in own-hosted original issuer PDF. Approximate Astigarraga town marker,not surveyed factory-gate GPS. ALMETAC/CalmStick product families and sales presence in multiple countries one source pool. No independent ultimate-ownership/company-registry or current issuer-portal certification audit claimed.",
+      "sources": [
+        {
+          "label": "Own original https://www.almetac.com/productos-y-aplicaciones",
+          "url": "https://www.almetac.com/productos-y-aplicaciones"
+        },
+        {
+          "label": "Own original https://www.almetac.com/sobre-almetac",
+          "url": "https://www.almetac.com/sobre-almetac"
+        },
+        {
+          "label": "Own original https://www.almetac.com/innovacion-i-d-almetac",
+          "url": "https://www.almetac.com/innovacion-i-d-almetac"
+        },
+        {
+          "label": "Own original https://www.almetac.com/en/case-studies/meet-the-new-hotmelt-era",
+          "url": "https://www.almetac.com/en/case-studies/meet-the-new-hotmelt-era"
+        },
+        {
+          "label": "Original issuer PDF,visually read offline; adhesive production scope",
+          "url": "https://www.almetac.com/site/assets/files/1164/certificado_iso_14001_ga-2000-0040_es_2023-12-12.pdf"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "almetac-astigarraga",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi ALMETAC S.A. Team,\n\nYour adhesive portfolio covers paper bags and cardboard-box packaging, alongside water-based cold glues.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for preliminary bonding trials in water-based paper adhesives.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your adhesive portfolio covers paper bags and cardboard-box packaging, alongside water-based cold glues.",
+      "evidenceUrl": "https://www.almetac.com/productos-y-aplicaciones",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 80
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

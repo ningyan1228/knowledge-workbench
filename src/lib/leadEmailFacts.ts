@@ -775,4 +775,5 @@ export const leadEmailFacts: Record<string, string> = {
   'armacoat-products-mumbai': "Your glass-flake epoxy coatings and linings serve onshore and offshore corrosion-protection applications.",
   'chemecoat-paints-trichy': "Your epoxy coating range includes zinc-rich primers, MIO intermediates and industrial topcoats.",
   'veekay-industries-noida': "Your packaging adhesives include VPW 20 for side pasting master cartons and mono cartons.",
+  'almetac-astigarraga': "Your adhesive portfolio covers paper bags and cardboard-box packaging, alongside water-based cold glues.",
 }
