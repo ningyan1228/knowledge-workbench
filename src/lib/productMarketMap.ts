@@ -63448,4 +63448,106 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 79
     }
   }
+]).concat([
+  {
+    "id": "serflo-villa-martelli",
+    "company": "Serflo S.R.L.",
+    "productId": "nl-8260",
+    "country": "Argentina",
+    "countryZh": "阿根廷",
+    "city": "Villa Martelli, Buenos Aires (own business address; approximate Buenos Aires metro marker, not factory GPS)",
+    "latitude": -34.6037,
+    "longitude": -58.3816,
+    "fit": "可开发候选",
+    "signal": "官网明确自制水性合成胶及植物胶；产品正文列明合成胶采用乙烯基、丙烯酸或乙烯类乳液，应用于纸袋及纸与纸板包装。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "实际读取官网Products85行、Empresa54行、Contact58行，共三份完整业务原文197行。Empresa直接说明1980起制造水性乙烯基合成胶，早期曾经销Refinerías de Maíz植物胶，1987起开发并自制植物胶；保留历史经销，不把旧原料品牌当现母公司，也不能因曾经销就否定当前自制原文。Products两个实际业务分支为合成成品胶和糊精/淀粉植物胶；乙烯基/丙烯酸/乙烯类乳液是合成胶配料，不等于外售CPP/CPO附着促进原料。实际纸袋及纸/纸板包装应用在合成胶分支清楚列出；纸贴PVC/PET/PE/PS/PP也真实列出，但本轮仅按NL8260原始TDS纸用胶用途初评，不追加CPP、1201或其他产品匹配。植物胶正文说玉米/木薯/小麦糊精淀粉，虽小标题写ADHESIVOS VINILICOS，保留页面标题与正文差异，按正文分类，不把植物胶说成PVAc。已读两类成品胶与制造范围未识别外售CPP/CPO、水性氯化聚烯烃分散体或同类附着促进输入；有限原文核验，不宣称全部SKU/SDS或最终股权穷尽。官网机器名FisherKrecke/MAISA等仅应用示例，不当客户、采购意向或集团，外链未打开。两个Search观察域名serflo.com.ar与serflosrl.com.ar保守并同一主体来源池；后者没有本轮GET或法律归属审计，不能拆第二公司，也不能称本轮其全文已核验。历史13粗匹配中12是isExistingUserFlow、Janserfloorscrapers、Zellulosefaserflocken等无关字段；严格公司/域名复核排除，不是忽略实际旧抓取或仅凭缺index设prior0。Contact同名公司、VillaMartelli地址、通用邮箱和电话有实际原文，未猜负责人或WhatsApp、未提交表单。只用原始NL8260TDS水性CPO及纸张/胶黏剂功能作初步粘接评估，未知现用树脂/采购/配方相容/稳定性、食品认证及性能幅度。3/rem3，资格链闭合后停止，不为补足配额读取重复Home或旧域名。"
+    },
+    "contact": {
+      "label": "官网公开公司通用业务邮箱、电话及联系表单；无具名采购",
+      "email": "info@serflo.com.ar",
+      "phone": "+54 11 4709 4099",
+      "contactUrl": "https://serflo.com.ar/contacto"
+    },
+    "source": {
+      "label": "Own synthetic adhesive manufacture with paper-bag and paper/cardboard packaging applications; own Empresa separately verifies water-based formulation and production",
+      "url": "https://serflo.com.ar/productos"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "官网明确自制水性合成胶及植物胶；产品正文列明合成胶采用乙烯基、丙烯酸或乙烯类乳液，应用于纸袋及纸与纸板包装。 用户原始NL8260TDS列纸张附着和胶黏剂用途，可初评水性氯化聚烯烃材料在水性纸用胶中的粘接相关性；采购需求、相容、离子型/pH、分散与储存稳定性及最终性能未确认，不能代替实际配方测试。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "官网明确自制水性合成胶及植物胶；产品正文列明合成胶采用乙烯基、丙烯酸或乙烯类乳液，应用于纸袋及纸与纸板包装。",
+      "sourceName": "Own Products synthetic paper-bag adhesive branch and own Empresa water-based manufacturer statement; original user NL8260 English TDS",
+      "sourceUrl": "https://serflo.com.ar/productos",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://serflo.com.ar/",
+      "contactPage": "https://serflo.com.ar/contacto",
+      "generalEmail": "info@serflo.com.ar",
+      "generalPhone": "+54 11 4709 4099",
+      "generalEmailEvidence": {
+        "company": "Serflo S.R.L.",
+        "value": "info@serflo.com.ar",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact publishes corporate mailbox with matching Serflo address",
+            "url": "https://serflo.com.ar/contacto",
+            "summary": "Actual Contact original publishes info@serflo.com.ar with own VillaMartelli business address; repeated on Products/Empresa. General company business route,not named purchasing,RD or assured deliverability."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "Serflo S.R.L.",
+        "value": "+54 11 4709 4099",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact corporate telephone",
+            "url": "https://serflo.com.ar/contacto",
+            "summary": "Actual Contact prints +5411 4709 4099. Formatting normalized +54 11 4709 4099. Business telephone only,no named buyer or inferred WhatsApp."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own Contact and Empresa: Adolfo Alsina5102,VillaMartelli,BuenosAires,Argentina. Approximate BuenosAires metropolitan marker,not factorycoordinates or independent legal registry validation. Own since1980water-based synthetic adhesives and since1987own vegetable adhesives; historical RefineriasdeMaiz distribution not current ownership. Search-observed alternate serflosrl.com.ar conservatively same account/sourcepool,not opened or separately claimed ownership. Machinery names are application examples,not named customers or factory equipment audits.",
+      "sources": [
+        {
+          "label": "Own original https://serflo.com.ar/productos",
+          "url": "https://serflo.com.ar/productos"
+        },
+        {
+          "label": "Own original https://serflo.com.ar/empresa",
+          "url": "https://serflo.com.ar/empresa"
+        },
+        {
+          "label": "Own original https://serflo.com.ar/contacto",
+          "url": "https://serflo.com.ar/contacto"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "serflo-villa-martelli",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Serflo S.R.L. Team,\n\nYour water-based synthetic adhesives serve paper-bag and paper-and-cardboard packaging applications.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for preliminary bonding trials in water-based paper adhesives.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your water-based synthetic adhesives serve paper-bag and paper-and-cardboard packaging applications.",
+      "evidenceUrl": "https://serflo.com.ar/productos",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 77
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

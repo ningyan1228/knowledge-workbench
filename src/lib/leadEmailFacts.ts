@@ -780,4 +780,5 @@ export const leadEmailFacts: Record<string, string> = {
   'ivaro-buenos-aires': "Your solvent-free epoxy coating is intended for industrial tanks on steel and concrete.",
   'alphadruck-franco-da-rocha': "Your ALPHA COLA 130 is a water-based adhesive for paper-bag handles and paper bags.",
   'hempro-color-sid': "Your Hemopox SF is a solvent-free two-component epoxy coating for protecting concrete and steel in industrial environments.",
+  'serflo-villa-martelli': "Your water-based synthetic adhesives serve paper-bag and paper-and-cardboard packaging applications.",
 }
