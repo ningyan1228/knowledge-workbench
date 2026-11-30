@@ -62421,4 +62421,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 83
     }
   }
+]).concat([
+  {
+    "id": "sumukha-hitech-products-puducherry",
+    "company": "Sumukha Hitech Products Industry",
+    "productId": "nl-8260",
+    "country": "India",
+    "countryZh": "印度",
+    "city": "Sedarapet, Puducherry / Pondicherry (own manufacturing-base region; approximate Puducherry city marker)",
+    "latitude": 11.9416,
+    "longitude": 79.8083,
+    "fit": "可开发候选",
+    "signal": "在印度Pondicherry自有制造基地生产水性胶及印刷包装涂层；官网明确纸袋侧粘和底粘胶，并有纸张/纸板水性涂层及纸袋胶应用页。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "完整阅读官网首页、纸袋胶分类、水性纸包装应用和About四份HTML原文共909行。首页与About明确Pondicherry制造基地及水性胶、Aqueous OPV、UV OPV、溶剂/水性Blister成品涂层；纸袋侧粘/底粘用途来自首页文字及独立应用页标题。原文中的图片和未展开PDF并未读取，不采用搜索片段的MB-CG牌号、表格参数或图片内容。所查有限成品业务未识别外售CPP/CPO或水性氯化聚烯烃附着促进原料；不代表穷尽所有SKU、SDS及最终股权。制造有胶/树脂类产品不自动等于同类CPO原料供应商。主域名与adhesivesncoatings.com同一Sumukha名称和Sedarapet制造账户保守合并预算；About泛称分销伙伴/子公司未披露法人，不能拆新增或冒称完整集团核查。官网B34,34,36与B34,35,36地址字段有不一致，保留原文差异，不精确定位地块或拆新厂。历史记录只有发现搜索，无以前公司请求，终身4/rem2且主动停止。主页认证/生物降解/FDA/迁移等自述及动态计数未核证，不作为客户准入、现时证书或我方NL8260性能。仅按用户原始TDS纸张和胶黏剂用途提出附着/粘接配方初评，未知现配方、采购需求、相容、性能、食品认证或替代计划。"
+    },
+    "contact": {
+      "label": "官网公开公司业务邮箱、业务电话及首页联系入口",
+      "email": "admin@sumukhahitech.com",
+      "phone": "+91 9551689192",
+      "contactUrl": "https://sumukhahitech.com/"
+    },
+    "source": {
+      "label": "Own Home: water-based adhesives manufacture at Pondicherry and paper-bag side/bottom pasting applications",
+      "url": "https://sumukhahitech.com/"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在印度Pondicherry自有制造基地生产水性胶及印刷包装涂层；官网明确纸袋侧粘和底粘胶，并有纸张/纸板水性涂层及纸袋胶应用页。 用户NL8260原始英文TDS列纸张及胶黏剂用途，可初评水性CPO附着促进材料在实际纸包装胶中的相关性；不表示现用该原料、已采购、兼容或可替代现胶。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "在印度Pondicherry自有制造基地生产水性胶及印刷包装涂层；官网明确纸袋侧粘和底粘胶，并有纸张/纸板水性涂层及纸袋胶应用页。",
+      "sourceName": "Own Home and About manufacturing-base statements, paper-bag side/bottom adhesive text and water-based paper application pages; original user NL8260 English TDS",
+      "sourceUrl": "https://sumukhahitech.com/",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://sumukhahitech.com/",
+      "contactPage": "https://sumukhahitech.com/",
+      "generalEmail": "admin@sumukhahitech.com",
+      "generalPhone": "+91 9551689192",
+      "generalEmailEvidence": {
+        "company": "Sumukha Hitech Products Industry",
+        "value": "admin@sumukhahitech.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own homepage corporate contact and About contact blocks",
+            "url": "https://sumukhahitech.com/",
+            "summary": "Own site explicitly prints admin@sumukhahitech.com. General corporate/admin business route; no named purchasing or R&D ownership or deliverability claim. Additional company Gmail remains in original."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "Sumukha Hitech Products Industry",
+        "value": "+91 9551689192",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own homepage public company telephone and About phone block",
+            "url": "https://sumukhahitech.com/",
+            "summary": "Own site explicitly prints +91 9551689192 as company phone. Public business line, not a named private buyer. Site displays wa.me anchors but exact destination not independently read; no guessed WhatsApp URL stored."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own manufacturing base described as Pondicherry, India. Own footer: B20,21,22 & B34,35,36 Industrial Estate, Sedarapet, Puducherry-605111, India; header and About also print B34,34,36. Discrepancy retained, not resolved as extra factory or surveyed coordinates. Approximate Puducherry city marker, not exact Sedarapet factory gate. Same Sumukha/adhesivesncoatings account and lifetime source pool. No current named procurement identity, certificate validity, corporate legal suffix or ultimate owner asserted.",
+      "sources": [
+        {
+          "label": "Own original https://sumukhahitech.com/",
+          "url": "https://sumukhahitech.com/"
+        },
+        {
+          "label": "Own original https://sumukhahitech.com/industry/adhesive-paper-bag-industry/",
+          "url": "https://sumukhahitech.com/industry/adhesive-paper-bag-industry/"
+        },
+        {
+          "label": "Own original https://sumukhahitech.com/industry/adhesive-water-base-barrier-industry-paper-cup-bowls-plates-paper-bags/",
+          "url": "https://sumukhahitech.com/industry/adhesive-water-base-barrier-industry-paper-cup-bowls-plates-paper-bags/"
+        },
+        {
+          "label": "Own original https://sumukhahitech.com/about-us/",
+          "url": "https://sumukhahitech.com/about-us/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "sumukha-hitech-products-puducherry",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Sumukha Hitech Products Industry Team,\n\nYour paper-bag adhesives are designed for side and bottom pasting.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for preliminary bonding trials in water-based paper adhesives.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your paper-bag adhesives are designed for side and bottom pasting.",
+      "evidenceUrl": "https://sumukhahitech.com/",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 79
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
