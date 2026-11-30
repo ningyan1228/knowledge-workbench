@@ -772,4 +772,6 @@ export const leadEmailFacts: Record<string, string> = {
   'asian-printing-ink-achau-haiphong': "Your PMG inks serve gravure and flexo printing on treated polyolefin films.",
   'sumukha-hitech-products-puducherry': "Your paper-bag adhesives are designed for side and bottom pasting.",
   'maharani-innovative-paints-faridabad': "Your Matt Tuff Coat is a water-based acrylic matt finish for wood.",
+  'armacoat-products-mumbai': "Your glass-flake epoxy coatings and linings serve onshore and offshore corrosion-protection applications.",
+  'chemecoat-paints-trichy': "Your epoxy coating range includes zinc-rich primers, MIO intermediates and industrial topcoats.",
 }

@@ -62633,4 +62633,203 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 82
     }
   }
+]).concat([
+  {
+    "id": "armacoat-products-mumbai",
+    "company": "Armacoat Products Private Limited",
+    "productId": "elo",
+    "country": "India",
+    "countryZh": "印度",
+    "city": "Mumbai, Maharashtra (own Dadar office city; approximate city marker, not factory GPS)",
+    "latitude": 19.076,
+    "longitude": 72.8777,
+    "fit": "可开发候选",
+    "signal": "自主设计、配方和制造防护涂层/衬里；玻璃鳞片改性无溶剂环氧等系列用于炼油、储罐、管线及海上工业防护。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "官网首页与About两份完整原文125行明确formulator/manufacturer及design/development/manufacture；实际系列为玻璃鳞片聚酯/乙烯基酯、无溶剂环氧防护衬里及成品底漆。有限已读业务未识别ELO/ESBO、环氧化植物油或同类增塑助剂外售；配方选择基础热固树脂和填料不等于向外销售ELO原料。不宣称审计全部SKU、SDS和集团。ARMACOAT/ARMAFLAKE/ARMASPRAY产品品牌与Mumbai办公账户共享预算；About人物曾任Shell、Denso等职务不是当前集团股权/分支证明，也不与美国商标检索中的同名分销服务强行合并。公开Gmail为公司通用业务入口，不是具名采购邮箱；公开移动电话不推断WhatsApp。ISO、性能寿命、客户批准和人物奖项未独立核证，不写入我方材料承诺。ELO仅按原始TDS作环氧功能/配方依赖柔韧初评；未知现用助剂、采购或配方相容。两次请求终身2/rem4主动停止。"
+    },
+    "contact": {
+      "label": "官网公开公司业务邮箱、业务电话及首页联系入口",
+      "email": "salesarmacoatproducts@gmail.com",
+      "phone": "+91 98200 48345",
+      "contactUrl": "https://armacoat.in/"
+    },
+    "source": {
+      "label": "Own Home and About: formulated/manufactured glass-flake epoxy protective coatings and linings",
+      "url": "https://armacoat.in/"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自主设计、配方和制造防护涂层/衬里；玻璃鳞片改性无溶剂环氧等系列用于炼油、储罐、管线及海上工业防护。 用户ELO原始TDS支持涂层配方用途，可由技术团队评估环氧功能添加剂的配方依赖柔韧相关性；采购、现用树脂/助剂、用量及我方材料相容未确认，不保证防腐效果或替代现配方。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "自主设计、配方和制造防护涂层/衬里；玻璃鳞片改性无溶剂环氧等系列用于炼油、储罐、管线及海上工业防护。",
+      "sourceName": "Own formulator/manufacturer Home and design/development/manufacture About,including glass-flake epoxy range; original user ELO TDS",
+      "sourceUrl": "https://armacoat.in/",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://armacoat.in/",
+      "contactPage": "https://armacoat.in/",
+      "generalEmail": "salesarmacoatproducts@gmail.com",
+      "generalPhone": "+91 98200 48345",
+      "generalEmailEvidence": {
+        "company": "Armacoat Products Private Limited",
+        "value": "salesarmacoatproducts@gmail.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Home corporate Contact block,corroborated in own About",
+            "url": "https://armacoat.in/",
+            "summary": "Own public corporate contact expressly lists salesarmacoatproducts@gmail.com. Company business route using Gmail,not guessed or a named purchasing identity; no deliverability claim."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "Armacoat Products Private Limited",
+        "value": "+91 98200 48345",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Home Contact Info business phone",
+            "url": "https://armacoat.in/",
+            "summary": "Own +91 98200 48 345 normalised as +91 98200 48345; public business mobile route,not inferred WhatsApp or named private purchasing channel."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own published office:No.9,2nd floor,Shivaji Mandir,Opp.Plaza Cinema,N.C.Kelkar Road,Dadar(West),Mumbai-400028,India. Approximate Mumbai city marker,not manufacturing-plant coordinates. No independent factory street,ultimate-owner or current certification audit claimed. Historical founder/formulator biographies and former Shell/Denso employment are not named procurement identities or group ownership.",
+      "sources": [
+        {
+          "label": "Own original https://armacoat.in/",
+          "url": "https://armacoat.in/"
+        },
+        {
+          "label": "Own original https://armacoat.in/about-us/",
+          "url": "https://armacoat.in/about-us/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "armacoat-products-mumbai",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Armacoat Products Private Limited Team,\n\nYour glass-flake epoxy coatings and linings serve onshore and offshore corrosion-protection applications.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your glass-flake epoxy coatings and linings serve onshore and offshore corrosion-protection applications.",
+      "evidenceUrl": "https://armacoat.in/",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 75
+    }
+  },
+  {
+    "id": "chemecoat-paints-trichy",
+    "company": "Chemecoat Paints India Private Limited",
+    "productId": "elo",
+    "country": "India",
+    "countryZh": "印度",
+    "city": "Trichy / Tiruchirappalli, Tamil Nadu (own manufacturing-origin city; approximate city marker)",
+    "latitude": 10.7905,
+    "longitude": 78.7047,
+    "fit": "可开发候选",
+    "signal": "官网明确Trichy防护涂料制造及自有产品开发/质控实验室；环氧系列包含富锌底漆、MIO中间漆及工业面漆。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "官网首页、Products及About三份完整原文244行明确防护涂料制造、自有开发和质控实验室，产品页列环氧富锌/氧化铁/磷酸锌底漆、MIO中间漆及面漆，并列PU、氯化橡胶成品涂料与海工防护产品。氯化橡胶是实际成品涂层类别，不误写成ELO/ESBO或同类原料。有限已读目录未识别环氧化植物油/增塑助剂供应，不宣称穷尽所有SKU、SDS及股权。Products页尾单独出现Youtag Private Limited，首页及About标题、制造叙述、联络邮箱/电话和页脚均为Chemecoat；不把这个未经证实页尾名当母公司/新增法人，也不隐去归属差异。保守同一个官网运营账户与来源池；正式显示名来自官网首页title，独立工商核验未完成且不宣称完成。公司Gmail与固话由三页重复发布，另一个rajspech邮箱不冒称具名研发/采购。未提交回电或联系表单。ELO只评估有依据的环氧功能与配方依赖柔韧，不推断采购、相容、防腐或食品认证。三次请求终身3/rem3停止。"
+    },
+    "contact": {
+      "label": "官网公开公司业务邮箱、业务电话及首页联系入口",
+      "email": "chemecoat2008@gmail.com",
+      "phone": "+91 431 2340180",
+      "contactUrl": "https://www.chemecoatpaints.in/"
+    },
+    "source": {
+      "label": "Own Products: epoxy zinc-rich primers,MIO intermediates and topcoats; Home/About separately confirm protective-coating manufacture and in-house development",
+      "url": "https://www.chemecoatpaints.in/products.html"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "官网明确Trichy防护涂料制造及自有产品开发/质控实验室；环氧系列包含富锌底漆、MIO中间漆及工业面漆。 用户ELO原始TDS支持涂层配方用途，可由技术团队评估环氧功能添加剂的配方依赖柔韧相关性；采购、现用树脂/助剂、用量及我方材料相容未确认，不保证防腐效果或替代现配方。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "官网明确Trichy防护涂料制造及自有产品开发/质控实验室；环氧系列包含富锌底漆、MIO中间漆及工业面漆。",
+      "sourceName": "Own epoxy Products original,protective-manufacturer Home and in-house development/QC About; original user ELO TDS",
+      "sourceUrl": "https://www.chemecoatpaints.in/products.html",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://www.chemecoatpaints.in/",
+      "contactPage": "https://www.chemecoatpaints.in/",
+      "generalEmail": "chemecoat2008@gmail.com",
+      "generalPhone": "+91 431 2340180",
+      "generalEmailEvidence": {
+        "company": "Chemecoat Paints India Private Limited",
+        "value": "chemecoat2008@gmail.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Home corporate Contact block,corroborated in own About",
+            "url": "https://www.chemecoatpaints.in/",
+            "summary": "Own public corporate contact expressly lists chemecoat2008@gmail.com. Company business route using Gmail,not guessed or a named purchasing identity; no deliverability claim."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "Chemecoat Paints India Private Limited",
+        "value": "+91 431 2340180",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Home Contact Land Line",
+            "url": "https://www.chemecoatpaints.in/",
+            "summary": "Own Land Line 0431-2340180 normalised as +91 431 2340180; public company office phone,not WhatsApp. Additional mobile numbers remain in originals without named ownership inference."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own Home expressly identifies Trichy,Tamil Nadu,India as manufacturing origin. Exact current facility street not established in the three read originals; no address borrowed from Search/vendor databases. Approximate Trichy city marker,not surveyed factory gate. Home title and About identify Chemecoat; product page alone has Youtag Private Limited copyright text,retained as inconsistent attribution with relationship unconfirmed,not proof of a different manufacturer or parent. No legal-registry/ultimate-owner certificate claim. No named procurement/R&D contact or personal ownership assigned to second listed mailbox.",
+      "sources": [
+        {
+          "label": "Own original https://www.chemecoatpaints.in/",
+          "url": "https://www.chemecoatpaints.in/"
+        },
+        {
+          "label": "Own original https://www.chemecoatpaints.in/products.html",
+          "url": "https://www.chemecoatpaints.in/products.html"
+        },
+        {
+          "label": "Own original https://www.chemecoatpaints.in/about-us.html",
+          "url": "https://www.chemecoatpaints.in/about-us.html"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "chemecoat-paints-trichy",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Chemecoat Paints India Private Limited Team,\n\nYour epoxy coating range includes zinc-rich primers, MIO intermediates and industrial topcoats.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your epoxy coating range includes zinc-rich primers, MIO intermediates and industrial topcoats.",
+      "evidenceUrl": "https://www.chemecoatpaints.in/products.html",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 76
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
