@@ -755,4 +755,5 @@ export const leadEmailFacts: Record<string, string> = {
   'har-adhesive-bedford': "You manufacture water-based adhesives for paper converting, tubes and cores.",
   'planatol-rohrdorf': "You manufacture dispersion adhesives for bookbinding and paper packaging at your Rohrdorf site.",
   'purepoxy-laval-apn-group': "Your PE 100 epoxy flooring protects concrete in manufacturing plants and warehouses.",
+  'swing-paints-montreal': "Your Circa 1850 AQUA Varnish is a water-based finish for interior wood surfaces.",
 }

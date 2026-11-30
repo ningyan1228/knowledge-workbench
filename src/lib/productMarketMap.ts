@@ -60916,4 +60916,94 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 74
     }
   }
+]).concat([
+  {
+    "id": "swing-paints-montreal",
+    "company": "Swing Paints Limited",
+    "productId": "nl-h-860",
+    "country": "Canada",
+    "countryZh": "加拿大",
+    "city": "Montreal, Quebec (own manufacturer city; approximate city marker, not surveyed plant GPS)",
+    "latitude": 45.5,
+    "longitude": -73.57,
+    "fit": "可开发候选",
+    "signal": "在蒙特利尔自主制造木器涂饰材料；Circa 1850 AQUA为室内木材用水性清漆，可刷涂或喷涂。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "已完整审读官网About、AQUA水性清漆、Contact和清漆／聚氨酯分类四份原文。Swing Paints在蒙特利尔制造木器涂饰材料，Circa 1850 AQUA明确为室内木材用水性清漆；相关清漆、聚氨酯和专用环氧产品为下游成品。实际已读木器业务未识别向配方企业外售同类水性CPP/CPO原料；排除结论限所读业务，不代表全部溶剂、SDS、品牌或股权已穷尽。脱漆剂中的氯化溶剂不等同氯化聚丙烯分散体。Circa1850、Gaudreault、Klenks等已披露关联品牌及美加办公室保守按同一账户去重，不因品牌或厂址重复计数。公开业务电话与联系页已核验，邮箱未核实。页面标注2022年修改，本次核验日期为实际访问日期。NL-H-860仅按用户Rev.01水性清漆／木器功能助剂、润湿和渗透方向初评，不承诺客户配方相容、固化、储存或采购需求，不移植成品气味、黄变、复涂及覆盖性能。"
+    },
+    "contact": {
+      "label": "官网公开业务电话及联系页；邮箱未核实",
+      "phone": "514-932-2157",
+      "contactUrl": "https://www.swingpaints.com/contact"
+    },
+    "source": {
+      "label": "Own AQUA water-based wood varnish and own Montreal manufacturing About",
+      "url": "https://www.swingpaints.com/product/1418/Circa-1850-AQUA-Varnish"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在蒙特利尔自主制造木器涂饰材料；Circa 1850 AQUA为室内木材用水性清漆，可刷涂或喷涂。 自主木器涂料制造、实际水性清漆及Rev.01水性清漆／木器助剂应用构成潜在配方评估链；只提出润湿／渗透初评，不代表已采购、现用CPP、颜料相容或性能保证。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "在蒙特利尔自主制造木器涂饰材料；Circa 1850 AQUA为室内木材用水性清漆，可刷涂或喷涂。",
+      "sourceName": "Own AQUA Varnish water-based interior wood application plus own About Montreal manufacturing and original NL-H-860 Rev01 TDS",
+      "sourceUrl": "https://www.swingpaints.com/product/1418/Circa-1850-AQUA-Varnish",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://www.swingpaints.com/",
+      "contactPage": "https://www.swingpaints.com/contact",
+      "generalPhone": "514-932-2157",
+      "generalPhoneEvidence": {
+        "company": "Swing Paints Limited",
+        "value": "514-932-2157",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact Montreal head-office public business telephone",
+            "url": "https://www.swingpaints.com/contact",
+            "summary": "Actual complete public Contact lists Swing Paints head office2100St-PatrickStreet,MontrealQuebecH3K1B2 with exact Tel.514-932-2157. Corporate route,not named/private phone or WhatsApp. Email anchors returned as protected placeholders; no exact mailbox curated."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Head office:2100 St-Patrick Street,Montreal,Québec H3K1B2,Canada. Own About separately locates manufacturing in Montreal beside the Lachine Canal; exact plant gate is not independently surveyed. US offices in LosAngeles and Etna belong to this same account. Coordinates45.5,-73.57 illustrate Montreal. Public pages print Last modified September20,2022; verifiedAt is current source-access date. Exact mailbox remains unverified.",
+      "sources": [
+        {
+          "label": "Own complete public business original https://swingpaints.com/about",
+          "url": "https://swingpaints.com/about"
+        },
+        {
+          "label": "Own complete public business original https://www.swingpaints.com/product/1418/Circa-1850-AQUA-Varnish",
+          "url": "https://www.swingpaints.com/product/1418/Circa-1850-AQUA-Varnish"
+        },
+        {
+          "label": "Own complete public business original https://www.swingpaints.com/contact",
+          "url": "https://www.swingpaints.com/contact"
+        },
+        {
+          "label": "Own complete public business original https://www.swingpaints.com/category/poly",
+          "url": "https://www.swingpaints.com/category/poly"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "swing-paints-montreal",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Swing Paints Limited Team,\n\nYour Circa 1850 AQUA Varnish is a water-based finish for interior wood surfaces.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Circa 1850 AQUA Varnish is a water-based finish for interior wood surfaces.",
+      "evidenceUrl": "https://www.swingpaints.com/product/1418/Circa-1850-AQUA-Varnish",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 80
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
