@@ -782,4 +782,5 @@ export const leadEmailFacts: Record<string, string> = {
   'hempro-color-sid': "Your Hemopox SF is a solvent-free two-component epoxy coating for protecting concrete and steel in industrial environments.",
   'serflo-villa-martelli': "Your water-based synthetic adhesives serve paper-bag and paper-and-cardboard packaging applications.",
   'selak-mogi-das-cruzes': "Your Revestlak range includes water-soluble industrial paints developed to customers’ technical specifications.",
+  'chimatech-sofia': "Your Chimaprime ZE is a two-component zinc-rich epoxy primer formulated to protect steel structures in industrial environments.",
 }

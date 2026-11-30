@@ -63656,4 +63656,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 81
     }
   }
+]).concat([
+  {
+    "id": "chimatech-sofia",
+    "company": "Chimatech JSC",
+    "productId": "elo",
+    "country": "Bulgaria",
+    "countryZh": "保加利亚",
+    "city": "Sofia (own company/contact city; approximate city marker)",
+    "latitude": 42.6977,
+    "longitude": 23.3219,
+    "fit": "可开发候选",
+    "signal": "在索非亚自有生产设施和分析实验室研发制造工业树脂及涂料；CHIMAPRIME ZE为钢结构防护用双组分富锌环氧底漆。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "四份完整自有原文About73、环氧保护系统122、合成环氧树脂目录89、具体CHIMAPRIME ZE74，共358实际原生行。明确自有生产设施、分析实验室和工业配方研发，非仅施工/销售。保留真实合成环氧/聚氨酯/乙烯基酯树脂外售与化妆品代工业务，不隐去树脂供应身份，也不把所有合成树脂配方厂误排为环氧化植物油同行。所读树脂目录分地坪、透明装饰、浇注、结构灌浆及石材加工合成体系；同时保留工业防腐/地坪、硅胶/硅油、溶剂与清洁制剂导航所示业务。合成聚合物树脂及硅油不是ELO/ESBO类环氧化植物油功能助剂。在这些有限已读自有制造/应用/树脂范围未识别同类ELO/ESBO/环氧化植物油或同类功能增塑原料外售，不以无关键词单独作证、不声称全部SKU/SDS或终极集团业务已审尽。Chimatech/ChimaTech/Химатех/AD/JSC、同域mail/index语言变体、关联化妆品域与Search所示Seboral品牌均保守同一账户来源池；历史扩展22项仅3个较早Search，另外均本轮记录，无旧公司GET，不另按品牌/设施计数。About1954研究所继承历史及1991成立为网站自述，不误说1954起现法人存在；公司索非亚公开地址为城市级近似标记，不编工厂精确GPS。CHIMAPRIME ZE锌含量、阴极保护、CE/ISO/食品水接触或产品性能均只属客户材料陈述，未独立认证，不能移植为我方ELO保证；没有打开PDF、ISO证书、图片或客户项目。marketing@chimatech.bg及+35929651313在四页实际重复公开，为公司营销部门业务入口，不冒称采购/技术个人、不猜WhatsApp。原始用户ELO TDS涂料/树脂改性、环氧功能及配方依赖柔韧方向仅支持技术初评，不承诺客户高锌体系相容、防腐改善/维持，不确认现用ELO、采购计划或需求。"
+    },
+    "contact": {
+      "label": "自有About及产品页公开营销部门业务邮箱、办公电话；非具名采购或技术人员",
+      "email": "marketing@chimatech.bg",
+      "phone": "+359 2 9651 313",
+      "contactUrl": "https://www.chimatech.bg/index.php/en/page/about-us"
+    },
+    "source": {
+      "label": "Own CHIMAPRIME ZE industrial steel epoxy primer; separate own About confirms facilities and laboratory manufacture",
+      "url": "https://www.chimatech.bg/index.php/en/product_category/industrial-coatings-and-protection/epoxy-protective-systems/zinc-epoxy-primer-chimaprime-ze"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在索非亚自有生产设施和分析实验室研发制造工业树脂及涂料；CHIMAPRIME ZE为钢结构防护用双组分富锌环氧底漆。 用户ELO原始TDS支持涂料与树脂改性环氧功能、配方依赖柔韧初评；未知其现用原料、需求或相容性，富锌底漆性能和稳定性须独立实验验证，不承诺防腐结果。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "在索非亚自有生产设施和分析实验室研发制造工业树脂及涂料；CHIMAPRIME ZE为钢结构防护用双组分富锌环氧底漆。",
+      "sourceName": "Own CHIMAPRIME ZE product and separate About facilities/laboratory manufacture; original user ELO TDS",
+      "sourceUrl": "https://www.chimatech.bg/index.php/en/product_category/industrial-coatings-and-protection/epoxy-protective-systems/zinc-epoxy-primer-chimaprime-ze",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://www.chimatech.bg/",
+      "contactPage": "https://www.chimatech.bg/index.php/en/page/about-us",
+      "generalEmail": "marketing@chimatech.bg",
+      "generalPhone": "+359 2 9651 313",
+      "generalEmailEvidence": {
+        "company": "Chimatech JSC",
+        "value": "marketing@chimatech.bg",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own About and actual industrial primer page public business footer",
+            "url": "https://www.chimatech.bg/index.php/en/page/about-us",
+            "summary": "marketing@chimatech.bg printed with Chimatech own company address and office telephone on all4 original pages; marketing-department route,not a named buyer or proof of deliverability."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "Chimatech JSC",
+        "value": "+359 2 9651 313",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own About actual business footer",
+            "url": "https://www.chimatech.bg/index.php/en/page/about-us",
+            "summary": "Exact office phone +359 2 9651 313 printed with Blvd.AsenYordanov14,Sofia1592,Bulgaria. Second mobile not adopted as WhatsApp or personal contact."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own About/product footer: Blvd. Asen Yordanov14,Sofia1592,Bulgaria. Approximate city marker,not surveyed factory GPS. Own production facilities/laboratory separately confirmed. Chimatech/AD/JSC/cosmetics and Seboral conservative onegroup pool; ultimate ownership not independently audited. Heritage1954 and founded1991 kept distinct as own statements. No certificate/food/water-contact or ownELO-use claim.",
+      "sources": [
+        {
+          "label": "Own original https://www.chimatech.bg/index.php/en/page/about-us",
+          "url": "https://www.chimatech.bg/index.php/en/page/about-us"
+        },
+        {
+          "label": "Own original https://www.chimatech.bg/index.php/en/product_category/industrial-coatings-and-protection/epoxy-protective-systems",
+          "url": "https://www.chimatech.bg/index.php/en/product_category/industrial-coatings-and-protection/epoxy-protective-systems"
+        },
+        {
+          "label": "Own original https://www.chimatech.bg/index.php/en/product_category/epoxy-resins",
+          "url": "https://www.chimatech.bg/index.php/en/product_category/epoxy-resins"
+        },
+        {
+          "label": "Own original https://www.chimatech.bg/index.php/en/product_category/industrial-coatings-and-protection/epoxy-protective-systems/zinc-epoxy-primer-chimaprime-ze",
+          "url": "https://www.chimatech.bg/index.php/en/product_category/industrial-coatings-and-protection/epoxy-protective-systems/zinc-epoxy-primer-chimaprime-ze"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "chimatech-sofia",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Chimatech JSC Team,\n\nYour Chimaprime ZE is a two-component zinc-rich epoxy primer formulated to protect steel structures in industrial environments.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Chimaprime ZE is a two-component zinc-rich epoxy primer formulated to protect steel structures in industrial environments.",
+      "evidenceUrl": "https://www.chimatech.bg/index.php/en/product_category/industrial-coatings-and-protection/epoxy-protective-systems/zinc-epoxy-primer-chimaprime-ze",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 78
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
