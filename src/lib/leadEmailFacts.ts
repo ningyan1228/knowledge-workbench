@@ -761,4 +761,5 @@ export const leadEmailFacts: Record<string, string> = {
   'ce-bradley-brattleboro': "Your wood-coating range includes water-based clear finishes alongside lacquers and sealers.",
   'honor-applied-materials-madurai': "You formulate water-based adhesives in Madurai for board lamination and BOPP/PVC film-to-board bonding.",
   'werefinish-pennsylvania': "Your Pennsylvania family business makes water-based stains and polyurethane finishes for furniture refinishing.",
+  'bestwood-woodcare-hucknall': "Your joinery coatings are predominantly water-based, and you manufacture bespoke primers for MDF and wood.",
 }

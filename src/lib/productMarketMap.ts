@@ -61504,4 +61504,114 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 82
     }
   }
+]).concat([
+  {
+    "id": "bestwood-woodcare-hucknall",
+    "company": "Bestwood Woodcare Limited (Multicolour / Bestwood)",
+    "productId": "nl-h-860",
+    "country": "United Kingdom",
+    "countryZh": "英国",
+    "city": "Hucknall, Nottinghamshire (approximate city marker)",
+    "latitude": 53.033,
+    "longitude": -1.201,
+    "fit": "可开发候选",
+    "signal": "在英国Hucknall自主制造MDF及木器底漆和定制涂料；细木工涂料主要为水性，另以Bestwood品牌制造木器油及护理涂层。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "完整审读Multicolour首页、About、Quality and production、Contact及其自有Bestwood品牌About五份原文，共245行。制造证据包括自制MDF/木材底漆、主要为水性的joinery涂料、自有Bestwood木器护理品、代工水性/溶剂型涂料、逐批实验室检查与Nottinghamshire自主制造灌装。有限实际业务范围为成品工业/装饰漆、木器油/涂层、底漆/面漆、工具和稀释剂；已读范围未发现外售水性氯化聚丙烯/聚烯烃分散体或同类附着促进原料。成品环氧/聚氨酯漆、原料采购和稀释剂供应不能自动当作所选CPP分散体竞争原料，亦不声称穷尽所有SKU/SDS或股权。Multicolour首页明确Bestwood为自制品牌，Bestwood页脚披露Bestwood Woodcare Limited；二者作为一个保守账户/额度，不另外计品牌、网站或工业部门。未独立取得Multicolour单独法人/股权登记，不猜集团母公司或具名采购人。Bestwood页公开sales@bestwood.co.uk及01159634396为公司业务邮箱/电话，不冒个人采购邮箱，不把电话当WhatsApp，不验证可投递性。地址按原文Unit F4,Enterprise Park,Wigwam Lane,Hucknall,Nottingham,NG15 7SZ保存，地图仅Hucknall城市近似点，不声称厂门坐标。旧Bestwood About仅历史Search命中，不扣原文请求，已查品牌与法人全量历史，当前共5/rem1；Jansen/Glossy/斯里兰卡Chemitrade的multicolour/bestwoodcare词命中不合并为本集团。NLH860仅依用户英文TDS Rev01水性木器涂料功能助剂用途提出初步附着试验，不把客户成品耐候/防腐/环保表现、测试标准转给我方，不承诺相容、透明、干燥、耐久或认证。需求/采购时间和发送状态均未知，不外联。"
+    },
+    "contact": {
+      "label": "自有Bestwood官网公开公司业务邮箱/电话及Multicolour联系页",
+      "email": "sales@bestwood.co.uk",
+      "phone": "+441159634396",
+      "contactUrl": "https://www.multicolour.co.uk/contact/"
+    },
+    "source": {
+      "label": "Own mostly-waterborne joinery coatings and manufacture of bespoke MDF/wood primers;own Bestwood factory",
+      "url": "https://www.multicolour.co.uk/about/"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在英国Hucknall自主制造MDF及木器底漆和定制涂料；细木工涂料主要为水性，另以Bestwood品牌制造木器油及护理涂层。 用户原始NLH860英文TDS Rev01支持水性木器涂料/清漆功能助剂，可向技术团队提出水性CPP分散体初步附着试验相关性评估；不等于现用、采购或已有相容性，仍须验证主树脂、分散、外观、成膜和最终稳定性。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "在英国Hucknall自主制造MDF及木器底漆和定制涂料；细木工涂料主要为水性，另以Bestwood品牌制造木器油及护理涂层。",
+      "sourceName": "Own Multicolour Home/About/production and own Bestwood factory/contact;user original NLH860 Rev01",
+      "sourceUrl": "https://www.multicolour.co.uk/about/",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://www.multicolour.co.uk/",
+      "contactPage": "https://www.multicolour.co.uk/contact/",
+      "generalEmail": "sales@bestwood.co.uk",
+      "generalEmailEvidence": {
+        "company": "Bestwood Woodcare Limited (Multicolour / Bestwood)",
+        "value": "sales@bestwood.co.uk",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Bestwood About and company contact-information footer",
+            "url": "https://bestwood.co.uk/pages/about-us",
+            "summary": "Lines10,45-51 explicitly publish sales@bestwood.co.uk beside Bestwood Woodcare Limited address and corporate telephone. Business sales route,not a named person or proof of current purchase or deliverability."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhone": "+441159634396",
+      "generalPhoneEvidence": {
+        "company": "Bestwood Woodcare Limited (Multicolour / Bestwood)",
+        "value": "+441159634396",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Bestwood corporate phone",
+            "url": "https://bestwood.co.uk/pages/about-us",
+            "summary": "Lines0,47-51 publish local01159634396,normalized to+441159634396 using UK country code;not a personal or WhatsApp contact."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Bestwood Woodcare Limited, Unit F4, Enterprise Park, Wigwam Lane, Hucknall, Nottingham, NG15 7SZ,United Kingdom. Own Bestwood About states factory manufacture in Nottinghamshire and contact address;Hucknall city approximate marker53.033,-1.201 is not a surveyed factory point. Own Multicolour site explicitly describes Bestwood as own manufactured woodcare brand. One conservative account for both sites/brand/industrial division;no independent Multicolour legal-name or shareholder assertion. No named procurement person,WhatsApp,RFQ or current demand verified. No form submission,cart/newsletter actions or external contact.",
+      "sources": [
+        {
+          "label": "Own complete business original https://www.multicolour.co.uk/",
+          "url": "https://www.multicolour.co.uk/"
+        },
+        {
+          "label": "Own complete business original https://www.multicolour.co.uk/about/",
+          "url": "https://www.multicolour.co.uk/about/"
+        },
+        {
+          "label": "Own complete business original https://www.multicolour.co.uk/quality-and-production/",
+          "url": "https://www.multicolour.co.uk/quality-and-production/"
+        },
+        {
+          "label": "Own complete business original https://www.multicolour.co.uk/contact/",
+          "url": "https://www.multicolour.co.uk/contact/"
+        },
+        {
+          "label": "Own complete business original https://bestwood.co.uk/pages/about-us",
+          "url": "https://bestwood.co.uk/pages/about-us"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "bestwood-woodcare-hucknall",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Bestwood Woodcare Limited (Multicolour / Bestwood) Team,\n\nYour joinery coatings are predominantly water-based, and you manufacture bespoke primers for MDF and wood.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for preliminary adhesion trials in water-based wood coatings.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your joinery coatings are predominantly water-based, and you manufacture bespoke primers for MDF and wood.",
+      "evidenceUrl": "https://www.multicolour.co.uk/about/",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 85
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
