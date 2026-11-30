@@ -63052,4 +63052,98 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 80
     }
   }
+]).concat([
+  {
+    "id": "slovlak-koseca",
+    "company": "SLOVLAK Košeca, a.s.",
+    "productId": "nl-h-860",
+    "country": "Slovakia",
+    "countryZh": "斯洛伐克",
+    "city": "Košeca (own manufacturer address; approximate town marker, not surveyed factory coordinates)",
+    "latitude": 48.999,
+    "longitude": 18.262,
+    "fit": "可开发候选",
+    "signal": "官网明确在Košeca自制油漆、清漆及木器涂层；AQUALAK是用于室内木制品、家具部件和木饰面的水性丙烯酸透明清漆。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "独立完整阅读Slovlak斯洛伐克About95行、Aqualak具体产品103行、Home108行、Wood目录81行及捷克子公司About41行，合计5份原文428行。About明确Košeca工厂自2009年由Slovlak Košeca独立公司继续生产，当前主营自制油漆、清漆和木器涂层；具体Aqualak是水性丙烯酸木器透明清漆，家具/饰面用途与水性来自同一产品正文，不把任意Slovlux溶剂型/油性产品混称水性。Home全部五个可见产品大类及About/木器具体范围均为成品涂料，包含亚麻油基Limba木材浸渍油、Aqualazur水性油性木器涂层、合成防腐漆、金属及混凝土漆；普通油、成品清漆和研发不自动构成同类氯化CPP/CPO功能原料外售。有限已读范围未识别同类水性氯化聚丙烯分散体/CPP-CPO附着促进原料销售证据；不声称穷尽全部SKU/SDS、未披露原料贸易或最终股权。捷克Slovlak,s.r.o.原文自述为Košeca制造商的子公司、从事销售分销，因此合并一个公司/集团来源账户，不能将捷克分销子公司另计客户。历史Barvy a laky Praha工厂从属仅为1958至1989历史，不据此合并现存其他涂料集团。COLORLAK AQUALAK V1419和Rogneda Eurotex Aqualak是历史宽关键词的其他厂家品牌命中，没有证据证明是Slovlak别名或持股关系，不凭同名强合并。Aqualak客户玩具/儿童家具表述及未读取的证书链接不移植为我方NLH860认证、食品或玩具安全承诺。自有斯洛伐克页脚反复明确slovlak@slovlak.sk及Továrenská545/01864Košeca，作为通用公司业务邮箱；未读取Contact正文，不采用其搜索片段中具名管理层/销售人员电话邮箱，不认定采购联系人。捷克电话不挪到斯洛伐克母公司；捷克遮盖邮箱不猜测。NLH860 Rev01原始TDS只支持水性木器及清漆配方润湿/渗透初评，未知现用CPP、采购需求、相容、透明度/储存稳定和改善幅度。5来源余1主动停止，不凑第六页，后续末额仅允许已观察canonicalURI单次正常TLS手动不跟随。"
+    },
+    "contact": {
+      "label": "官网页脚公开公司通用业务邮箱；官网联系页导航已观察，正文未读取",
+      "email": "slovlak@slovlak.sk",
+      "contactUrl": "https://www.slovlak.sk/kontakt"
+    },
+    "source": {
+      "label": "Own AQUALAK product: water-dilutable acrylic clear varnish for interior wooden furniture and panels; own About independently establishes Košeca manufacture",
+      "url": "https://www.slovlak.sk/p/71336/aqualak-vodourieditelny-akrylatovy-lak-na-drevo-1845"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "官网明确在Košeca自制油漆、清漆及木器涂层；AQUALAK是用于室内木制品、家具部件和木饰面的水性丙烯酸透明清漆。 用户NLH860 Rev01原始英文TDS列水性木器涂料和清漆功能助剂用途，可由技术团队初评水性CPP分散体润湿及渗透相关性；现用材料、需求、采购及相容未确认，需另行配方测试。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "官网明确在Košeca自制油漆、清漆及木器涂层；AQUALAK是用于室内木制品、家具部件和木饰面的水性丙烯酸透明清漆。",
+      "sourceName": "Own AQUALAK water-based acrylic wood-varnish product with About current Košeca manufacture; original user NLH860 English TDS Rev01",
+      "sourceUrl": "https://www.slovlak.sk/p/71336/aqualak-vodourieditelny-akrylatovy-lak-na-drevo-1845",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://www.slovlak.sk/",
+      "contactPage": "https://www.slovlak.sk/kontakt",
+      "generalEmail": "slovlak@slovlak.sk",
+      "generalEmailEvidence": {
+        "company": "SLOVLAK Košeca, a.s.",
+        "value": "slovlak@slovlak.sk",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Slovak manufacturer footer repeated on About, exact AQUALAK product, Home and wood category",
+            "url": "https://www.slovlak.sk/p/71336/aqualak-vodourieditelny-akrylatovy-lak-na-drevo-1845",
+            "summary": "Own footer expressly publishes SLOVLAK Košeca,a.s.,Továrenská545,01864Košeca and slovlak@slovlak.sk. General company mailbox only; no named procurement identity or deliverability claim. Contact navigation observed but its body not fetched; no personnel/email/phone imported from snippets."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own Slovak manufacturer footer: SLOVLAK Košeca,a.s.; Továrenská 545,01864 Košeca,Slovakia. Own About confirms continuing paint production in Košeca since2009 under independent Slovlak company. Own Czech About identifies Slovlak,s.r.o.,Nábřeží599,76001Zlín as this Slovak manufacturer subsidiary for sales/distribution,not another manufacturing account. Town coordinates approximate,not surveyed gate. Current ultimate ownership,registration/tax numbers,certification,capacity and named procurement roles not independently checked.",
+      "sources": [
+        {
+          "label": "Own original https://www.slovlak.sk/o-nas",
+          "url": "https://www.slovlak.sk/o-nas"
+        },
+        {
+          "label": "Own original https://www.slovlak.sk/p/71336/aqualak-vodourieditelny-akrylatovy-lak-na-drevo-1845",
+          "url": "https://www.slovlak.sk/p/71336/aqualak-vodourieditelny-akrylatovy-lak-na-drevo-1845"
+        },
+        {
+          "label": "Own original https://www.slovlak.sk/",
+          "url": "https://www.slovlak.sk/"
+        },
+        {
+          "label": "Own original https://www.slovlak.sk/farby-na-drevo",
+          "url": "https://www.slovlak.sk/farby-na-drevo"
+        },
+        {
+          "label": "Own original https://www.slovlak.cz/o-nas/",
+          "url": "https://www.slovlak.cz/o-nas/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "slovlak-koseca",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi SLOVLAK Košeca, a.s. Team,\n\nYour AQUALAK water-based acrylic varnish is intended for transparent coatings on interior wooden furniture and panels.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based wood-coating formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your AQUALAK water-based acrylic varnish is intended for transparent coatings on interior wooden furniture and panels.",
+      "evidenceUrl": "https://www.slovlak.sk/p/71336/aqualak-vodourieditelny-akrylatovy-lak-na-drevo-1845",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 84
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

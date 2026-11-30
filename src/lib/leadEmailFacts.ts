@@ -776,4 +776,5 @@ export const leadEmailFacts: Record<string, string> = {
   'chemecoat-paints-trichy': "Your epoxy coating range includes zinc-rich primers, MIO intermediates and industrial topcoats.",
   'veekay-industries-noida': "Your packaging adhesives include VPW 20 for side pasting master cartons and mono cartons.",
   'almetac-astigarraga': "Your adhesive portfolio covers paper bags and cardboard-box packaging, alongside water-based cold glues.",
+  'slovlak-koseca': "Your AQUALAK water-based acrylic varnish is intended for transparent coatings on interior wooden furniture and panels.",
 }
