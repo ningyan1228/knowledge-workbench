@@ -60491,4 +60491,209 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 74
     }
   }
+]).concat([
+  {
+    "id": "har-adhesive-bedford",
+    "company": "HAR Adhesive Technologies",
+    "productId": "nl-8260",
+    "country": "United States",
+    "countryZh": "美国",
+    "city": "Bedford,Ohio (published headquarters and own manufacturing city; United States country-level illustrative marker, not factory GPS)",
+    "latitude": 39.8,
+    "longitude": -98.6,
+    "fit": "可开发候选",
+    "signal": "在美国俄亥俄州Bedford及纽约州Cheektowaga自制水性胶黏剂，可调整或定制配方，应用于纸加工、纸管／纸芯、纸箱和书刊装订。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "完整审读About、水性胶专页、实际Contact、胶黏剂技术总览四份业务原文，共937行；另审读代理页和PrimerSDS页两份有限表示253行。About明确自制水性／热熔胶并兼代理；水性页及总览独立确认Bedford和Cheektowaga两处制造、配方调整／定制及纸加工／纸管等用途。总览区分自产水性胶与H.B.Fuller热熔胶供应，四类实际业务为水性、热熔、压敏及特种／反应型成品胶，列有EVA／茂金属／APAO／PE热熔胶、液体PU／PUR／氰基丙烯酸酯／环氧／硅胶／密封胶。PVA、淀粉／糊精、合成乳液胶与成品聚烯烃热熔胶不能仅按“乳液／聚烯烃”字样等同对配方厂外售的水性氯化聚烯烃／CPP／CPO附着促进原料。在上述实际已读制造及技术业务范围未识别同类CPO原料销售；不编造所选原料外购例外。代理页未返回实际厂家清单，PrimerSDS只有搜索和Create入口，未读任何底涂SDS，不把空列表当作无CPO的证明，也不声称全部代理／全部SKU／SDS或未披露业务穷尽。未点击Create、未创建SDS、未提交联系表单。H.B.Fuller／ITWDynatec仅为官网明确战略伙伴，不推定控股；HAR两厂及Cincinnati／Phoenix分销点、Champadco设备路由不拆账户。公司现用名已核，法定后缀／登记号／最终股权未独立确认。生产故障、停机、原料采购计划、成本与性能是网站面向客户的通用场景，不是HAR当前需求；客户成品性能不移植给NL8260。"
+    },
+    "contact": {
+      "label": "官网通用业务邮箱及电话；另有分别核验身份／具名业务邮箱的采购协调员和产品开发负责人",
+      "email": "harnetinfo@haradhesive.com",
+      "phone": "440-786-7185",
+      "contactUrl": "https://www.haradhesive.com/contact-us-today"
+    },
+    "source": {
+      "label": "Own water-based adhesives manufacture in Bedford/Cheektowaga with actual paper-converting and tubes/cores applications",
+      "url": "https://www.haradhesive.com/browse-by-adhesive-technology/water-based-adhesives"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在美国俄亥俄州Bedford及纽约州Cheektowaga自制水性胶黏剂，可调整或定制配方，应用于纸加工、纸管／纸芯、纸箱和书刊装订。 自主纸加工胶配方与NL8260用户原始TDS胶黏剂／纸张用途形成附着促进材料初评链。未确认当前CPO使用／采购需求、配方相容或粘接改善；不把技术服务面向客户的问题当作HAR自身项目。采购及技术角色仅按官网原文，不推定所选原料采购权限。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "在美国俄亥俄州Bedford及纽约州Cheektowaga自制水性胶黏剂，可调整或定制配方，应用于纸加工、纸管／纸芯、纸箱和书刊装订。",
+      "sourceName": "Own About and water-based manufacturer page,actual four-technology overview and business Contact; original user NL8260 paper/adhesive TDS verified",
+      "sourceUrl": "https://www.haradhesive.com/browse-by-adhesive-technology/water-based-adhesives",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://www.haradhesive.com/",
+      "contactPage": "https://www.haradhesive.com/contact-us-today",
+      "generalEmail": "harnetinfo@haradhesive.com",
+      "generalPhone": "440-786-7185",
+      "generalEmailEvidence": {
+        "company": "HAR Adhesive Technologies",
+        "value": "harnetinfo@haradhesive.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact Cleveland Headquarters actual email",
+            "url": "https://www.haradhesive.com/contact-us-today",
+            "summary": "Current own Contact lists harnetinfo@haradhesive.com beside60SouthParkStBedfordOH44146,corporate route not a named buyer or delivery guarantee. Equipment parts mailbox separatelylisted andnot relabelled as purchasing."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "HAR Adhesive Technologies",
+        "value": "440-786-7185",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact Headquarters exact corporate telephone",
+            "url": "https://www.haradhesive.com/contact-us-today",
+            "summary": "Exact440-786-7185 appears in Headquarters and sitefooter. Corporatebusinessline,not a guessed international rewrite or WhatsApp."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [
+        {
+          "name": "Geri Horvath",
+          "title": "Purchasing Coordinator",
+          "department": "Procurement",
+          "email": "geri.horvath@haradhesive.com",
+          "phone": "440-786-7185 (ext. 12)",
+          "identityEvidence": {
+            "company": "HAR Adhesive Technologies",
+            "name": "Geri Horvath",
+            "title": "Purchasing Coordinator",
+            "responsibilities": "Current official company Contact lists Purchasing Coordinator. No specific raw-material category,selected CPO procurement authority,purchasing-manager seniority,current demand or independent employment-registry/LinkedIn confirmation asserted.",
+            "currentEmployment": true,
+            "sources": [
+              {
+                "label": "Own current Contact employment/role block L266-272",
+                "url": "https://www.haradhesive.com/contact-us-today",
+                "summary": "Company own current Contact identifies Geri Horvath as Purchasing Coordinator. Current official website listing verified on retrieval date; undated page,not a separate employment registry or independent LinkedIn check."
+              }
+            ],
+            "verifiedAt": "2026-11-30"
+          },
+          "emailEvidence": {
+            "company": "HAR Adhesive Technologies",
+            "value": "geri.horvath@haradhesive.com",
+            "kind": "named-business",
+            "personName": "Geri Horvath",
+            "publicBusiness": true,
+            "sources": [
+              {
+                "label": "Own Contact exact named business email beside matching role/name",
+                "url": "https://www.haradhesive.com/contact-us-today",
+                "summary": "Geri Horvath and exact geri.horvath@haradhesive.com appear together under Purchasing Coordinator. Published corporate business address,not constructed from a naming pattern,not deliverability/current buying proof."
+              }
+            ],
+            "verifiedAt": "2026-11-30"
+          },
+          "phoneEvidence": {
+            "company": "HAR Adhesive Technologies",
+            "value": "440-786-7185 (ext. 12)",
+            "kind": "named-business",
+            "personName": "Geri Horvath",
+            "publicBusiness": true,
+            "sources": [
+              {
+                "label": "Own Contact Purchasing Coordinator explicit office extension",
+                "url": "https://www.haradhesive.com/contact-us-today",
+                "summary": "GeriHorvath office is exactly440-786-7185(ext.12). Public work extension only,not private/mobile/WhatsApp. Otherstaff centralnumbers not claimed as direct lines."
+              }
+            ],
+            "verifiedAt": "2026-11-30"
+          },
+          "source": {
+            "label": "Own current HAR Contact company name/role/channel blocks, separately evidenced",
+            "url": "https://www.haradhesive.com/contact-us-today"
+          },
+          "verifiedAt": "2026-11-30"
+        },
+        {
+          "name": "Nedal Eid",
+          "title": "Product Development, Application and Compliance Lead",
+          "department": "Technical",
+          "email": "Nedal.Eid@haradhesive.com",
+          "identityEvidence": {
+            "company": "HAR Adhesive Technologies",
+            "name": "Nedal Eid",
+            "title": "Product Development, Application and Compliance Lead",
+            "responsibilities": "Current official company Contact lists Product Development,Application and Compliance Lead. No specific NL8260/CPO responsibility,material buying authority,current demand or independent employment-registry/LinkedIn confirmation asserted.",
+            "currentEmployment": true,
+            "sources": [
+              {
+                "label": "Own current Contact employment/role block L296-302",
+                "url": "https://www.haradhesive.com/contact-us-today",
+                "summary": "Company own current Contact identifies Nedal Eid as Product Development, Application and Compliance Lead. Current official website listing verified on retrieval date; undated page,not a separate employment registry or independent LinkedIn check."
+              }
+            ],
+            "verifiedAt": "2026-11-30"
+          },
+          "emailEvidence": {
+            "company": "HAR Adhesive Technologies",
+            "value": "Nedal.Eid@haradhesive.com",
+            "kind": "named-business",
+            "personName": "Nedal Eid",
+            "publicBusiness": true,
+            "sources": [
+              {
+                "label": "Own Contact exact named business email beside matching role/name",
+                "url": "https://www.haradhesive.com/contact-us-today",
+                "summary": "Nedal Eid and exact Nedal.Eid@haradhesive.com appear together under Product Development, Application and Compliance Lead. Published corporate business address,not constructed from a naming pattern,not deliverability/current buying proof."
+              }
+            ],
+            "verifiedAt": "2026-11-30"
+          },
+          "source": {
+            "label": "Own current HAR Contact company name/role/channel blocks, separately evidenced",
+            "url": "https://www.haradhesive.com/contact-us-today"
+          },
+          "verifiedAt": "2026-11-30"
+        }
+      ],
+      "departmentEmails": [],
+      "address": "60 South Park Street,Bedford,OH44146,United States: published Cleveland Headquarters. Own water-based page separately confirms manufacturing in BedfordOH andCheektowagaNY; Contact BuffaloFacility3940BroadwaySt,CheektowagaNY14227. Twofacilities/CincinnatiPhoenixdistributiononeaccount.39.8,-98.6 illustratesUnitedStates,not plantGPS. Registry/taxID/legal suffix/ultimate equity unverified. Actual form andSend buttonread,not submitted. NamedPurchasingCoordinator GeriHorvath andProductDevelopmentLead NedalEid separatelyevidenced; no selectedmaterial authority/currentbuying/deliverability inferred. Otherstaff notcurated;equipmentparts mailbox notpurchasing. Dynamicpartner/SDSrows notread ortreatedasabsent.",
+      "sources": [
+        {
+          "label": "Own company/product business original https://www.haradhesive.com/about-har-adhesive-technologies",
+          "url": "https://www.haradhesive.com/about-har-adhesive-technologies"
+        },
+        {
+          "label": "Own company/product business original https://www.haradhesive.com/browse-by-adhesive-technology/water-based-adhesives",
+          "url": "https://www.haradhesive.com/browse-by-adhesive-technology/water-based-adhesives"
+        },
+        {
+          "label": "Own company/product business original https://www.haradhesive.com/contact-us-today",
+          "url": "https://www.haradhesive.com/contact-us-today"
+        },
+        {
+          "label": "Own company/product business original https://www.haradhesive.com/browse-adhesive-technology",
+          "url": "https://www.haradhesive.com/browse-adhesive-technology"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "har-adhesive-bedford",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Geri,\n\nYou manufacture water-based adhesives for paper converting, tubes and cores.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesive formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "You manufacture water-based adhesives for paper converting, tubes and cores.",
+      "evidenceUrl": "https://www.haradhesive.com/browse-by-adhesive-technology/water-based-adhesives",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 71
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

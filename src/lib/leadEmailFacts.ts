@@ -752,4 +752,5 @@ export const leadEmailFacts: Record<string, string> = {
   'hazzin-itajai': "Your HZ-POX Steel 3X is a two-component epoxy coating for steel structures and industrial machinery.",
   'specialty-adhesives-coatings-memphis': "Your paper-converting adhesive range covers tube winding and honeycomb laminating.",
   'pinturas-premier-bogota': "Your zinc-phosphate epoxy primer is a two-component coating for steel and aluminium.",
+  'har-adhesive-bedford': "You manufacture water-based adhesives for paper converting, tubes and cores.",
 }
