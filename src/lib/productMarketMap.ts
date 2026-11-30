@@ -61414,4 +61414,94 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 79
     }
   }
+]).concat([
+  {
+    "id": "werefinish-pennsylvania",
+    "company": "WeRefinish (The Restoration Studio LLC)",
+    "productId": "nl-h-860",
+    "country": "United States",
+    "countryZh": "美国",
+    "city": "Pennsylvania (state-level approximate marker; city and street/plant address not disclosed in read sources)",
+    "latitude": 40.88,
+    "longitude": -77.8,
+    "fit": "可开发候选",
+    "signal": "美国宾夕法尼亚州家族业务自主开发、制造水性木器着色剂及面漆；WoodShield水性聚氨酯木器面漆明确用于室内家具、橱柜和木作，另有水性琥珀色聚氨酯翻新面漆。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "完整审读官网翻新着色剂/套装制造页、WoodShield产品页、FAQ和首页；明确“所有WeRefinish水性着色剂和饰面由宾夕法尼亚州家族业务在美国制造”、产品由master finisher开发及实际水性聚氨酯家具/橱柜面漆，超过仅有家具翻新服务或成品转售的证据。经营范围含NEXTGEN着色剂/透明木器stain基液、VERSA调色剂和染料、聚氨酯面漆/toner等；不能把着色浓缩液或产品使用聚氨酯树脂误当作外售水性氯化聚丙烯/聚烯烃附着促进原料。已读有限当前业务未识别同类CPP/CPO分散体或相关附着促进原料对外供应；不声称全部SKU/SDS、全部原料成分或工商股权已穷尽。官网页脚The Restoration Studio LLC与WeRefinish及其自有品牌一个账户、一份终身额度；Heywood Wakefield是翻新适用的家具/历史饰面名称，不据此声称持有家具公司或另计集团。首页Rod仅公开名字和工艺经验，不猜全名、采购职务或把公司Yahoo邮箱归其个人。官网仅披露Pennsylvania州，地图采用清楚标注的州级近似点，不编造城市、街址、厂址或精确坐标。客户网页版权2024及用户评论均不改写为工厂核验日期或当前采购人。NLH860仅按用户Rev01水性木器涂料/清漆功能助剂用途提出初步附着试验；不许把其自交联、透明不黄变、耐划耐湿、低气味等客户产品表现转移给我方，也不保证混拼、透明性、固化或终端认证。"
+    },
+    "contact": {
+      "label": "官网FAQ明确公开的公司业务邮箱及联系表单；未核实电话",
+      "email": "werefinish@yahoo.com",
+      "contactUrl": "https://werefinish.com/faq/"
+    },
+    "source": {
+      "label": "Own WoodShield water-based polyurethane furniture/cabinet finish; own Pennsylvania family manufacture and product development",
+      "url": "https://werefinish.com/product/woodshield-wood-polyurethane/"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "美国宾夕法尼亚州家族业务自主开发、制造水性木器着色剂及面漆；WoodShield水性聚氨酯木器面漆明确用于室内家具、橱柜和木作，另有水性琥珀色聚氨酯翻新面漆。 用户原始NLH860英文TDS Rev01明确水性木器涂料/清漆功能助剂用途，可向其技术团队提出水性CPP分散体初步附着试验相关性评估；不表示客户现用、采购或已相容，仍须验证主树脂、分散、外观透明性及最终稳定性。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "美国宾夕法尼亚州家族业务自主开发、制造水性木器着色剂及面漆；WoodShield水性聚氨酯木器面漆明确用于室内家具、橱柜和木作，另有水性琥珀色聚氨酯翻新面漆。",
+      "sourceName": "Own WoodShield product, Pennsylvania family manufacture, product-development and FAQ contact originals;user original NLH860 Rev01 waterborne wood-coating application",
+      "sourceUrl": "https://werefinish.com/product/woodshield-wood-polyurethane/",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://werefinish.com/",
+      "contactPage": "https://werefinish.com/faq/",
+      "generalEmail": "werefinish@yahoo.com",
+      "generalEmailEvidence": {
+        "company": "WeRefinish (The Restoration Studio LLC)",
+        "value": "werefinish@yahoo.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own FAQ explicitly instructs customers to use this company contact mailbox",
+            "url": "https://werefinish.com/faq/",
+            "summary": "FAQ lines16-18 explicitly identifies werefinish@yahoo.com as the contact address;four own pages repeat it in the company footer. Public company business route despite consumer-mail domain,not a guessed address,named purchasing inbox or deliverability confirmation."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own source states family manufacture in Pennsylvania,USA. Exact city,registered street and factory address not disclosed in read sources;state-level approximate map marker40.88,-77.8,not surveyed factory coordinates. Own footer identifies The Restoration Studio LLC2024;conservative same account as WeRefinish,NEXTGEN,VERSA-COLOR andWoodShield. HeywoodWakefield is a refinishing application name,not an assumed acquired furniture company. Homepage mentions Rod without independently verified full identity,current procurement role or named business-mail ownership;general FAQ Yahoo mailbox is not assigned personally. No business phone,WhatsApp or specific factory address guessed. No form submission,review posting,cart action or external contact.",
+      "sources": [
+        {
+          "label": "Own complete business original https://werefinish.com/water-based-wood-stain-and-finishing-supplies/heywood-wakefield-refinishing-stain/",
+          "url": "https://werefinish.com/water-based-wood-stain-and-finishing-supplies/heywood-wakefield-refinishing-stain/"
+        },
+        {
+          "label": "Own complete business original https://werefinish.com/product/woodshield-wood-polyurethane/",
+          "url": "https://werefinish.com/product/woodshield-wood-polyurethane/"
+        },
+        {
+          "label": "Own complete business original https://werefinish.com/faq/",
+          "url": "https://werefinish.com/faq/"
+        },
+        {
+          "label": "Own complete business original https://werefinish.com/",
+          "url": "https://werefinish.com/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "werefinish-pennsylvania",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi WeRefinish (The Restoration Studio LLC) Team,\n\nYour Pennsylvania family business makes water-based stains and polyurethane finishes for furniture refinishing.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for preliminary adhesion trials in water-based wood coatings.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Pennsylvania family business makes water-based stains and polyurethane finishes for furniture refinishing.",
+      "evidenceUrl": "https://werefinish.com/product/woodshield-wood-polyurethane/",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 82
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

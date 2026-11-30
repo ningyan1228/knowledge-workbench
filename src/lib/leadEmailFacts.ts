@@ -760,4 +760,5 @@ export const leadEmailFacts: Record<string, string> = {
   'eukalin-eschweiler': "You develop and manufacture water-based dispersion adhesives for paper bags and folding cartons in Eschweiler.",
   'ce-bradley-brattleboro': "Your wood-coating range includes water-based clear finishes alongside lacquers and sealers.",
   'honor-applied-materials-madurai': "You formulate water-based adhesives in Madurai for board lamination and BOPP/PVC film-to-board bonding.",
+  'werefinish-pennsylvania': "Your Pennsylvania family business makes water-based stains and polyurethane finishes for furniture refinishing.",
 }
