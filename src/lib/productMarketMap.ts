@@ -62832,4 +62832,114 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 76
     }
   }
+]).concat([
+  {
+    "id": "veekay-industries-noida",
+    "company": "Veekay Industries (Veetac brand)",
+    "productId": "nl-8260",
+    "country": "India",
+    "countryZh": "印度",
+    "city": "Sector-6, Noida, Uttar Pradesh (own manufacturing-unit region; approximate Noida city marker)",
+    "latitude": 28.5355,
+    "longitude": 77.391,
+    "fit": "可开发候选",
+    "signal": "在印度Noida自有生产单元研发制造水性纸加工和包装胶黏剂；官网VPW 20成品明确用于主纸箱及单纸箱侧粘。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "独立完整阅读官网Packaging、About、Side Pasting/Carry Bag Adhesives、Products及Water Base Adhesive五份HTML原文共618原生行。About明确Noida三个制造单元和研发实验室，产品/包装页明确自制水性及热熔纸加工包装胶，VPW 20为主纸箱/单纸箱侧粘成品；没有把VPW具体牌号擅自定为水性，水性制造事实来自公司明确业务文本。所查分类与有限成品范围含UV涂层、乳液、Primers/Binder等，并无所售CPP/CPO或水性氯化聚烯烃附着促进原料的正面证据，第三次定向排除搜索为空亦不当作完整否定证明。Products只实际返回32产品中的首12项及分类，不声称穷尽SKU/SDS、所有乳液树脂化学体系或最终股权。About保留WordPress短代码但原生文字完整；未读图片、ISO证书、隐藏表单或页面未打开链接，不采用其认证及产能数值作准入或我方性能。Veetac/Veecure/Veecoat为官网品牌，同一Veekay账户和预算；搜索出现的OGR名称保守纳入同池，不宣称已核实法人股权。电线领域同名Veekay集团未证实关联，不强行合并。法律后缀Pvt Ltd仅见搜索而未实际读取主页，不作已核实法人名。About单位地址含E-57/58、页脚E-57差异留原文，Noida城市近似点非厂门坐标。公开Yahoo公司邮箱来自自有官网，泛用logistic@email.com占位串不采用；电话不推断WhatsApp，不把Rakesh Singla自动当现任采购或具名收件人。原始NL8260 TDS明确纸张及胶黏剂用途，仅建议水性纸胶附着/粘接配方初评；不表示现用我方材料、已有需求、相容、替代、食品接触或认证。终身实际5来源、余1，已停止抓取，无为填满额度而第六次请求。"
+    },
+    "contact": {
+      "label": "官网公开公司业务邮箱、业务电话及About联系入口",
+      "email": "veekayindustries@yahoo.com",
+      "phone": "+91 9811142799",
+      "contactUrl": "https://veetac.com/about-us/"
+    },
+    "source": {
+      "label": "Own Side Pasting original: VPW 20 for master/mono cartons; own About and Packaging establish water-based adhesive manufacture",
+      "url": "https://veetac.com/product/side-pasting-carry-bag-adhesives/"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在印度Noida自有生产单元研发制造水性纸加工和包装胶黏剂；官网VPW 20成品明确用于主纸箱及单纸箱侧粘。 用户NL8260原始英文TDS列纸张和胶黏剂用途，可由技术团队初评水性CPO附着促进材料在水性纸包装胶中的相关性；现有配方、购买、需求、相容与具体VPW牌号化学体系未确认。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "在印度Noida自有生产单元研发制造水性纸加工和包装胶黏剂；官网VPW 20成品明确用于主纸箱及单纸箱侧粘。",
+      "sourceName": "Own Side Pasting VPW 20 product original plus About manufacturing units/R&D and Packaging water-based paper-converting adhesive manufacture; original user NL8260 English TDS",
+      "sourceUrl": "https://veetac.com/product/side-pasting-carry-bag-adhesives/",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://veetac.com/",
+      "contactPage": "https://veetac.com/about-us/",
+      "generalEmail": "veekayindustries@yahoo.com",
+      "generalPhone": "+91 9811142799",
+      "generalEmailEvidence": {
+        "company": "Veekay Industries (Veetac brand)",
+        "value": "veekayindustries@yahoo.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own About contact blocks and product footer",
+            "url": "https://veetac.com/about-us/",
+            "summary": "Own About explicitly publishes veekayindustries@yahoo.com as company contact, repeated on original product footers. General corporate business mailbox,not a named procurement identity or deliverability claim. Generic logistic@email.com placeholder is not adopted."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "Veekay Industries (Veetac brand)",
+        "value": "+91 9811142799",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own About public company phone block",
+            "url": "https://veetac.com/about-us/",
+            "summary": "Own business contact explicitly lists +91-9811142799,normalised +91 9811142799. Additional public company numbers remain in original. No private personal ownership or WhatsApp identity inferred."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own About describes manufacturing units in Sector-6, Noida, India: Unit-I E-5 & 6; Unit-II C-38; Unit-III E-57 & 58; Noida-201301, Distt. Gautam Budh Nagar. Footer prints Plot No.E-5,E-6 & E-57 Sector 6. Address variations retained; same manufacturing account,not extra companies. Approximate Noida city marker,not surveyed factory coordinates. Veetac,Veecure,Veecoat are own listed brands. No current named purchaser,ultimate owner,legal suffix,ISO validity or certified capacity asserted.",
+      "sources": [
+        {
+          "label": "Own original https://veetac.com/product/packaging/",
+          "url": "https://veetac.com/product/packaging/"
+        },
+        {
+          "label": "Own original https://veetac.com/about-us/",
+          "url": "https://veetac.com/about-us/"
+        },
+        {
+          "label": "Own original https://veetac.com/product/side-pasting-carry-bag-adhesives/",
+          "url": "https://veetac.com/product/side-pasting-carry-bag-adhesives/"
+        },
+        {
+          "label": "Own original https://veetac.com/products/",
+          "url": "https://veetac.com/products/"
+        },
+        {
+          "label": "Own original https://veetac.com/product/water-base-adhesive/",
+          "url": "https://veetac.com/product/water-base-adhesive/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "veekay-industries-noida",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Veekay Industries (Veetac brand) Team,\n\nYour packaging adhesives include VPW 20 for side pasting master cartons and mono cartons.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for preliminary bonding trials in water-based paper adhesives.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your packaging adhesives include VPW 20 for side pasting master cartons and mono cartons.",
+      "evidenceUrl": "https://veetac.com/product/side-pasting-carry-bag-adhesives/",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 83
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

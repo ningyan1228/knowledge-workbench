@@ -774,4 +774,5 @@ export const leadEmailFacts: Record<string, string> = {
   'maharani-innovative-paints-faridabad': "Your Matt Tuff Coat is a water-based acrylic matt finish for wood.",
   'armacoat-products-mumbai': "Your glass-flake epoxy coatings and linings serve onshore and offshore corrosion-protection applications.",
   'chemecoat-paints-trichy': "Your epoxy coating range includes zinc-rich primers, MIO intermediates and industrial topcoats.",
+  'veekay-industries-noida': "Your packaging adhesives include VPW 20 for side pasting master cartons and mono cartons.",
 }
