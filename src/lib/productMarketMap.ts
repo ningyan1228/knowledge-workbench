@@ -62107,4 +62107,114 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 80
     }
   }
+]).concat([
+  {
+    "id": "royal-adhesive-industries-durban",
+    "company": "Royal Adhesive Industries",
+    "productId": "nl-8260",
+    "country": "South Africa",
+    "countryZh": "南非",
+    "city": "Westmead, Durban, KwaZulu-Natal (own head-office/manufacturing address; approximate Durban city marker)",
+    "latitude": -29.8587,
+    "longitude": 31.0218,
+    "fit": "可开发候选",
+    "signal": "在南非自有生产设施制造水性包装胶，WBA 311用于纸张与纸板粘接、瓦楞纸板复合及纸箱侧缝。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "完整阅读官网包装胶、About、联系、消费胶产品表及溶剂五份原文共912行。包装页明确专用水性胶生产设施，WBA 311为PVAc纸张/纸板及瓦楞板成品胶；About和联系页分别披露Westmead/Durban及Alrode/Gauteng自有制造，不能把全国设施拆作新公司。消费表含氯丁橡胶、聚氨酯、环氧、丁腈及PVAc成品胶，氯丁橡胶不等于氯化聚烯烃。溶剂页实际销售丙酮、清洗/硝基漆稀释剂、矿物松节油及煤油业务如实保留；这些不同种类化学品不等同所选CPO/CPP附着促进原料。已读有限业务未识别外售CPP/CPO或水性氯化聚烯烃附着促进原料；不是全部SKU、SDS或集团穷尽结论。Royal南非、两地制造设施及2005收购的RT Chemicals胶黏剂事业部保守同一账户/终身来源池，不宣称收购RT全公司；不与美国Royal/HB Fuller、印度Royal油墨、斯里兰卡Royal涂料凭同名合并。历史人物及收购年份不冒充现任采购联系人，官网ISO叙述不冒充本轮证书核验。只按NL8260原始TDS纸张附着及胶黏剂用途提出初评；不推断现用CPO、采购、相容、食品认证、附着改善幅度或替代任何现用胶。"
+    },
+    "contact": {
+      "label": "官网公开公司业务邮箱、制造总部电话及联系页",
+      "email": "enquiries@royaladhesives.co.za",
+      "phone": "+27 31 7008885",
+      "contactUrl": "https://www.royaladhesives.co.za/contact-us/"
+    },
+    "source": {
+      "label": "Own packaging adhesive page: dedicated water-based manufacture and WBA 311 paper-to-board products",
+      "url": "https://www.royaladhesives.co.za/packaging/"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在南非自有生产设施制造水性包装胶，WBA 311用于纸张与纸板粘接、瓦楞纸板复合及纸箱侧缝。 用户NL8260英文TDS列纸张附着和胶黏剂用途，可由技术团队初评水性CPO附着促进材料与实际水性纸包装胶的相关性；采购需求、用量、现有原料体系未确认，须另测主树脂、离子型、pH、分散稳定性和最终粘接。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "在南非自有生产设施制造水性包装胶，WBA 311用于纸张与纸板粘接、瓦楞纸板复合及纸箱侧缝。",
+      "sourceName": "Own dedicated water-based packaging adhesive facility, WBA 311 paper-board products, manufacturing timeline and current plant contact; original user NL8260 English TDS",
+      "sourceUrl": "https://www.royaladhesives.co.za/packaging/",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://www.royaladhesives.co.za/",
+      "contactPage": "https://www.royaladhesives.co.za/contact-us/",
+      "generalEmail": "enquiries@royaladhesives.co.za",
+      "generalPhone": "+27 31 7008885",
+      "generalEmailEvidence": {
+        "company": "Royal Adhesive Industries",
+        "value": "enquiries@royaladhesives.co.za",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own contact page: Durban and Johannesburg manufacturing offices share published corporate enquiries mailbox",
+            "url": "https://www.royaladhesives.co.za/contact-us/",
+            "summary": "Contact original explicitly publishes enquiries@royaladhesives.co.za for both own manufacturing locations. General corporate enquiries route; not a named purchasing or personal mailbox. No deliverability claim."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "Royal Adhesive Industries",
+        "value": "+27 31 7008885",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own contact page: Durban head office and manufacturing telephone",
+            "url": "https://www.royaladhesives.co.za/contact-us/",
+            "summary": "Head Office and Manufacturing (Durban),11 Westmead Rd,Westmead,KwaZulu-Natal,South Africa explicitly gives +27 (0)31 7008885. Normalised +27 31 7008885; not assigned to historical founder,management or purchasing. Telephone does not establish WhatsApp."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Head Office and Manufacturing (Durban): 11 Westmead Rd, Westmead, KwaZulu-Natal, South Africa. Own second Manufacturing (Johannesburg): Cnr Palmer & Van der Bijl Street, Alrode South, Gauteng, South Africa. Approximate Durban city marker, not surveyed factory coordinates. Both sites and acquired RT Chemicals adhesive division one account and budget. Current corporate enquiries mailbox verified; named procurement/R&D identity not verified. Historical David Buckingham, Eric/Heather Marzoppi and Ian Smith not assigned current procurement roles or personal business channels. No current certificate, ISO scope or CC suffix asserted from Search alone.",
+      "sources": [
+        {
+          "label": "Own packaging original: dedicated water-based production and WBA 311 paper-to-board applications",
+          "url": "https://www.royaladhesives.co.za/packaging/"
+        },
+        {
+          "label": "Own manufacturing and division-acquisition timeline",
+          "url": "https://www.royaladhesives.co.za/about-royal/"
+        },
+        {
+          "label": "Own current manufacturing office addresses, enquiries email and office phone",
+          "url": "https://www.royaladhesives.co.za/contact-us/"
+        },
+        {
+          "label": "Own finite consumer adhesive table: finished chloroprene/urethane/epoxy/PVAc products,not CPO input proof",
+          "url": "https://www.royaladhesives.co.za/consumer-products/"
+        },
+        {
+          "label": "Own finite solvents portfolio: different solvent/cleaning chemicals retained,not CPO/CPP supplier evidence",
+          "url": "https://www.royaladhesives.co.za/solvents/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "royal-adhesive-industries-durban",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Royal Adhesive Industries Team,\n\nYour WBA 311 water-based adhesive is produced for paper-to-board packaging.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for preliminary bonding trials in water-based paper adhesives.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your WBA 311 water-based adhesive is produced for paper-to-board packaging.",
+      "evidenceUrl": "https://www.royaladhesives.co.za/packaging/",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 78
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

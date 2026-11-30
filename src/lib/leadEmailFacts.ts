@@ -767,4 +767,5 @@ export const leadEmailFacts: Record<string, string> = {
   'annova-vernizes-itupeva': "Your APOLLO ORIGINAL is a water-based PU-acrylate varnish for wooden floors.",
   'duron-coatings-hyderabad': "Your Gajularamaram plant makes epoxy primers, floor coatings and tank linings for steel and concrete.",
   'shree-surya-coatings-nashik': "You manufacture SU-EPO-PRIME-10, a two-pack epoxy-polyamide zinc-phosphate primer for ferrous metals.",
+  'royal-adhesive-industries-durban': "Your WBA 311 water-based adhesive is produced for paper-to-board packaging.",
 }
