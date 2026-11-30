@@ -784,4 +784,5 @@ export const leadEmailFacts: Record<string, string> = {
   'selak-mogi-das-cruzes': "Your Revestlak range includes water-soluble industrial paints developed to customers’ technical specifications.",
   'chimatech-sofia': "Your Chimaprime ZE is a two-component zinc-rich epoxy primer formulated to protect steel structures in industrial environments.",
   'lumpack-valentin-alsina': "Your Primflex solvent-based inks are recommended for flexographic and gravure surface printing on polypropylene.",
+  'mavec-santiago': "Your water-based PVA adhesives include AA-0313 for paper bags, tubes and packaging.",
 }

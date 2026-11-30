@@ -63861,4 +63861,114 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 73
     }
   }
+]).concat([
+  {
+    "id": "mavec-santiago",
+    "company": "MAVEC Productos Industriales",
+    "productId": "nl-8260",
+    "country": "Chile",
+    "countryZh": "智利",
+    "city": "Santiago / Las Condes (published office city; approximate city marker, not manufacturing-site GPS)",
+    "latitude": -33.4489,
+    "longitude": -70.6693,
+    "fit": "可开发候选",
+    "signal": "在智利开发和制造工业胶；水性PVA AA-0313用于纸袋、纸管与包装，另经营欧洲热熔胶代理及包装耗材。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "五份完整自有原文Nosotros71、水性PVA109、商业联盟47、五线产品总览25、联系页60，共312实际原生行，0失败/跳转/改写，5累计/rem1。About明确工业胶商业经营和制造、热熔/植物/合成胶类别及开发适配；PVA明示各型号配方/客户工艺定制、工业纸转换及AA0313纸袋纸管包装/纸与纸板，按具体水性纸用胶配方初评NL8260。保留商业代理身份：联盟实际限定Grupodesa-SIMES欧洲制造HotMelt的智利独家代表，不声称欧洲热熔胶由Mavec自制，也不将代理关系视为股权母子公司或把外方厂房挪给Mavec；代理和自己的工业胶制造/研发陈述并存。完整五条现售业务为EVA热熔胶、水性PVA成品胶、淀粉植物胶、胶带/stretch包装、PP/PET捆扎及工具；成品PVA和淀粉/EVA胶不等同水性CPO/PO附着促进原料，PP捆扎带不是已证塑料底涂用途。有限全部五线入口和自身开发/商业范围未识别同类水性CPO或氯化聚烯烃分散体/附着促进原料外售，不仅据无关键词放行，不声称全部隐藏SKU/SDS或海外供应商目录已审尽。MAVEC产品工业/HotMelt两名称和同域新旧产品路径共一主体来源池，不拆品牌/办公地点计数。扩展22历史中3较早引用为CENEM泛目录偶见Mavec链接113和两次SpanishGrupodesa农业扣件Search；无Mavec公司专属GET，prior0有实际来源依据非仅缺index。当前官网没有打印法律后缀，不把Search协会Ltd登记当已核验法人注册；不制造股权关系。公开contacto@mavec.cl和+56994027373为公司通用入口，地址Badajoz100办公室502LasCondesSantiago明确办公场所，未核工厂详细位置/产能，地图仅Santiago近似城市。WhatsApp仅返回api.whatsapp.com链接标签，完整目标未核不从电话构造、不写WhatsApp字段；表单不提交，图片人物与实验室场景未用作设备/具名联系人证据。未借代理HotMelt认证或客户宣传性能作我方保证。用户原NL8260TDS仅支持水性CPO、纸基材和胶粘应用附着初评；不从PVA或淀粉推定配方相容、客户现用CPO/采购或粘接效果，稳定性/最终体系须独立验证。"
+    },
+    "contact": {
+      "label": "当前自有联系页公开公司通用邮箱、电话；非具名采购，WhatsApp完整目标未核",
+      "email": "contacto@mavec.cl",
+      "phone": "+56 9 9402 7373",
+      "contactUrl": "https://mavec.cl/contacto/"
+    },
+    "source": {
+      "label": "Own aqueous PVA AA0313 paper-bag/tube/packaging product; separate own industrial adhesive manufacture and formulation development statement",
+      "url": "https://mavec.cl/productos/adhesivos-sinteticos-pva/"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在智利开发和制造工业胶；水性PVA AA-0313用于纸袋、纸管与包装，另经营欧洲热熔胶代理及包装耗材。 原NL8260TDS列水性CPO分散体、纸基材及胶粘应用，可由配方团队进行初步粘接相关性评估；不确认现用树脂、采购、配方相容或性能，不将代理热熔胶业务当我方水性产品匹配。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "在智利开发和制造工业胶；水性PVA AA-0313用于纸袋、纸管与包装，另经营欧洲热熔胶代理及包装耗材。",
+      "sourceName": "Own aqueous PVA AA0313 product and independent About manufacture/development; disclosed HotMelt representation separated; original user NL8260 TDS",
+      "sourceUrl": "https://mavec.cl/productos/adhesivos-sinteticos-pva/",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://mavec.cl/",
+      "contactPage": "https://mavec.cl/contacto/",
+      "generalEmail": "contacto@mavec.cl",
+      "generalPhone": "+56 9 9402 7373",
+      "generalEmailEvidence": {
+        "company": "MAVEC Productos Industriales",
+        "value": "contacto@mavec.cl",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own current Contact exact business-email field,also on all5 original headers",
+            "url": "https://mavec.cl/contacto/",
+            "summary": "contacto@mavec.cl explicitly published under current company site/contact with office address and telephone. General corporate route,not named procurement or deliverability proof."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "MAVEC Productos Industriales",
+        "value": "+56 9 9402 7373",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact exact public number field",
+            "url": "https://mavec.cl/contacto/",
+            "summary": "Exact +56 9 9402 7373 publicly printed alongside company email/office. WhatsApp full target URL unverified; no construction from telephone or private person claim."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own Contact: Badajoz100,Oficina502,LasCondes,Santiago,Chile. Office explicitly,not verifiedfactorylocation; approximate city marker only. Own industrialadhesive manufacture/development role separately stated; no physicalplant/capacity/stockphoto claim. Grupodesa-SIMES HotMelt commercialrepresentation not parentownership or ownforeignplant. Current ownsite legal suffix not independently registered.",
+      "sources": [
+        {
+          "label": "Own original https://mavec.cl/nosotros/",
+          "url": "https://mavec.cl/nosotros/"
+        },
+        {
+          "label": "Own original https://mavec.cl/productos/adhesivos-sinteticos-pva/",
+          "url": "https://mavec.cl/productos/adhesivos-sinteticos-pva/"
+        },
+        {
+          "label": "Own original https://mavec.cl/alianzas/",
+          "url": "https://mavec.cl/alianzas/"
+        },
+        {
+          "label": "Own original https://mavec.cl/productos/",
+          "url": "https://mavec.cl/productos/"
+        },
+        {
+          "label": "Own original https://mavec.cl/contacto/",
+          "url": "https://mavec.cl/contacto/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "mavec-santiago",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi MAVEC Productos Industriales Team,\n\nYour water-based PVA adhesives include AA-0313 for paper bags, tubes and packaging.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesive formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your water-based PVA adhesives include AA-0313 for paper bags, tubes and packaging.",
+      "evidenceUrl": "https://mavec.cl/productos/adhesivos-sinteticos-pva/",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 76
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
