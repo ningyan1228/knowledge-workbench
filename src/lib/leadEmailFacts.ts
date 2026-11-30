@@ -764,4 +764,5 @@ export const leadEmailFacts: Record<string, string> = {
   'bestwood-woodcare-hucknall': "Your joinery coatings are predominantly water-based, and you manufacture bespoke primers for MDF and wood.",
   'hysol-indael-himsa-ciudad-mexico': "Your Mexico City facility develops epoxy paints and concrete coatings for demanding industrial conditions.",
   'suman-chemical-sachin-surat': "Your Chem-O-Bond CorB is a water-based adhesive for corrugated-board lamination and paper cores.",
+  'annova-vernizes-itupeva': "Your APOLLO ORIGINAL is a water-based PU-acrylate varnish for wooden floors.",
 }

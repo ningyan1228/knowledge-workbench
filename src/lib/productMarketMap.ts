@@ -61802,4 +61802,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 81
     }
   }
+]).concat([
+  {
+    "id": "annova-vernizes-itupeva",
+    "company": "ANNOVA Indústria de Tintas, Vernizes e Adesivos Ltda.",
+    "productId": "nl-h-860",
+    "country": "Brazil",
+    "countryZh": "巴西",
+    "city": "Itupeva, São Paulo (approximate city marker)",
+    "latitude": -23.1539,
+    "longitude": -47.0573,
+    "fit": "可开发候选",
+    "signal": "在巴西Itupeva自主开发制造水性木地板清漆和PU胶黏剂；APOLLO ORIGINAL为水性PU－丙烯酸清漆，配套有地板封闭底涂、胶及维护产品。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "已完整阅读公司About、两页自有目录及APOLLO ORIGINAL技术文件，共四份原文391行；首页超时保留为第1个失败来源，不把Search片段当已读首页，也未换协议、域名或工具重试。About明确2024迁入新的生产环境、扩大制造能力、化学工程及开发/制造，并称95%原料来自欧美；该比例仅为公司自述，不当作我方采购机会或CPO使用证明。技术文件明确水性PU－丙烯酸木地板清漆；两页目录为木地板清漆、封闭底涂、PVA/PU成品地板胶、垫层及清洁修复品。已读有限实际业务未识别向配方厂外售水性CPP/CPO/氯化聚丙烯分散体或同类附着促进原料；不因成品PU胶或polymer字样误排，也不声称全部SKU/SDS、网站或股权已穷尽。ANNOVA/AN NOVA、含或不含Tintas的法人写法及其APOLLO、INNOVARE、NEW PUR、NEWCOL、Sela系列自有产品共一个账户，不能按品牌增加客户或重置来源；无证据的同名Apollo等外部公司不并入。当前About/catalogue为Av.Gutemberg José Cobucci370A/PacaembuIII，技术文件为370/PacaembuII，两者都保留，不谎称完全一致；采用当前官网地址，不认定旧地址仍为厂门。CNPJ与2016许可仅Search出现，不升级为已查工商或现行许可。化学工程经验45年不是公司成立年份。NLH860只按用户英文TDS Rev01的水性木器涂料/清漆功能助剂、润湿渗透用途建议初评，不承诺与该PU－丙烯酸配方相容、透明度、干燥、耐磨、耐化学品、环保认证或现有需求。"
+    },
+    "contact": {
+      "label": "官网About及产品目录公开公司业务邮箱、电话和联系表单",
+      "email": "contato@annova.com.br",
+      "phone": "+551145933385",
+      "contactUrl": "https://annova.com.br/quemsomos/"
+    },
+    "source": {
+      "label": "Own APOLLO ORIGINAL technical sheet: water-based PU-acrylate wood-floor varnish; own About factory/development statement",
+      "url": "https://annova.com.br/wp-content/uploads/2024/09/Boletim-Tecnico-AN-2051.pdf"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在巴西Itupeva自主开发制造水性木地板清漆和PU胶黏剂；APOLLO ORIGINAL为水性PU－丙烯酸清漆，配套有地板封闭底涂、胶及维护产品。 用户原始NLH860英文TDS Rev01支持水性木器涂料/清漆中的功能助剂用途，可由其技术团队初评水性CPP分散体的润湿、渗透和附着相关性；未确认其现用CPP、采购计划或配方相容，仍须试验主树脂、离子型、分散、透明/外观、成膜及最终稳定性。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "在巴西Itupeva自主开发制造水性木地板清漆和PU胶黏剂；APOLLO ORIGINAL为水性PU－丙烯酸清漆，配套有地板封闭底涂、胶及维护产品。",
+      "sourceName": "Own APOLLO ORIGINAL technical sheet and Itupeva manufacturing/development About; user original NLH860 English TDS Rev01",
+      "sourceUrl": "https://annova.com.br/wp-content/uploads/2024/09/Boletim-Tecnico-AN-2051.pdf",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://annova.com.br/",
+      "contactPage": "https://annova.com.br/quemsomos/",
+      "generalEmail": "contato@annova.com.br",
+      "generalEmailEvidence": {
+        "company": "ANNOVA Indústria de Tintas, Vernizes e Adesivos Ltda.",
+        "value": "contato@annova.com.br",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own About corporate contact footer",
+            "url": "https://annova.com.br/quemsomos/",
+            "summary": "Own current ANNOVA About prints contato@annova.com.br with same company heading,current Itupeva address and office telephone. General corporate mailbox,not a named procurement contact; no deliverability or sending status claim."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhone": "+551145933385",
+      "generalPhoneEvidence": {
+        "company": "ANNOVA Indústria de Tintas, Vernizes e Adesivos Ltda.",
+        "value": "+551145933385",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own About corporate contact footer and own technical sheet",
+            "url": "https://annova.com.br/quemsomos/",
+            "summary": "Own About explicitly prints (11)4593-3385 next to ANNOVA and Itupeva address; own APOLLO ORIGINAL technical sheet repeats office phone. Normalized with Brazil +55,not inferred WhatsApp or personal purchasing phone."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Current own About/catalogue: Av. Gutemberg José Cobucci,370A,Pacaembu III,Itupeva–SP,13295-460,Brazil. Own APOLLO ORIGINAL technical sheet instead prints no370/Pacaembu II,same street/city/postcode/phone; older document difference retained,not silently harmonized. Approximate city marker -23.1539,-47.0573 is not surveyed factory coordinates. Current website legal footer omits Tintas,whereas own TDS names ANNOVA Indústria de Tintas,Vernizes e Adesivos Ltda.;one conservative company account. About states 2024factory relocation and manufacturing,not a verified incorporation year. Chemical engineering experience45years not company age. No named buyer,current RFQ,verifiedWhatsApp or parent company. Homepage timeout not retried;all evidence comes from specific successfully read URLs.",
+      "sources": [
+        {
+          "label": "Own APOLLO ORIGINAL one-page technical original: exact wood-floor PU-acrylate water varnish composition/use",
+          "url": "https://annova.com.br/wp-content/uploads/2024/09/Boletim-Tecnico-AN-2051.pdf"
+        },
+        {
+          "label": "Own About manufacturing/new factory and explicit public corporate channels",
+          "url": "https://annova.com.br/quemsomos/"
+        },
+        {
+          "label": "Own finished wood-floor product catalogue first page",
+          "url": "https://annova.com.br/produtos-annova/"
+        },
+        {
+          "label": "Own finished wood-floor product catalogue second page;different twelve products",
+          "url": "https://annova.com.br/produtos-annova/?product-page=2"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "annova-vernizes-itupeva",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi ANNOVA Indústria de Tintas, Vernizes e Adesivos Ltda. Team,\n\nYour APOLLO ORIGINAL is a water-based PU-acrylate varnish for wooden floors.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based wood coatings.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your APOLLO ORIGINAL is a water-based PU-acrylate varnish for wooden floors.",
+      "evidenceUrl": "https://annova.com.br/wp-content/uploads/2024/09/Boletim-Tecnico-AN-2051.pdf",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 84
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
