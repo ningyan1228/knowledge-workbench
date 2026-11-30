@@ -61006,4 +61006,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 80
     }
   }
+]).concat([
+  {
+    "id": "polymer-group-auckland",
+    "company": "Polymer Group Ltd",
+    "productId": "elo",
+    "country": "New Zealand",
+    "countryZh": "新西兰",
+    "city": "Auckland (own published company location; approximate city marker, not surveyed factory coordinates)",
+    "latitude": -36.85,
+    "longitude": 174.76,
+    "fit": "可开发候选",
+    "signal": "官网明确在新西兰Auckland配方及制造防护涂料；自有Endurabond CR技术资料列明工业地坪、罐体内衬及混凝土涂装用途。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "完整审读官网About、首页、Services及官网托管Endurabond CR技术资料，核实其在Auckland从事防护涂料、聚氨酯泡沫及特殊成品体系的配方和制造，也经营其他品牌的成品系统分销。Endurabond CR为两组分溶剂无添加环氧涂层，具体用于工业地坪、罐体内衬、二次围护以及水处理等场景，文件指明预处理混凝土基材。已读主营及产品分类覆盖泡沫、喷涂衬里、道路防滑、地坪、防水、防火、粘接和电气灌封；聚氨酯泡沫配套的预配多元醇体系不直接等同对配方厂外售ELO、ESBO、环氧化植物油或类似增塑稳定添加剂。上述有限实际业务中未识别同类环氧化植物油原料供应，未宣称全部SKU、全部SDS或全部集团经营已穷尽。ReZolution Mining Polymers为官网明确的公司部门，Endurabond、Enduracoat及Endurathane等自有体系保守同一公司和来源池；外部品牌成品分销不直接推断为股权并表或同类原料供应。历史同名Endura涂料及Enduracoatings镀层服务主体无同一经营归属依据，不按品牌词尾相似合并。ELO仅按用户TDS提出涂料树脂改性及柔韧相关性初评，不将客户成品的耐腐蚀、耐化学、固化、低刺激或耐磨性能移植为我方性能，不保证混配相容、已有使用、采购或用量。"
+    },
+    "contact": {
+      "label": "官网托管技术资料公开业务邮箱及电话（资料修订2022年2月）；官网联系入口",
+      "email": "sales@polymer.co.nz",
+      "phone": "+64 9 274 1400",
+      "contactUrl": "https://polymer.co.nz/contact-us/"
+    },
+    "source": {
+      "label": "Own Endurabond CR industrial epoxy flooring/tank-lining system data sheet; own Auckland formulation/manufacturing description",
+      "url": "https://polymer.co.nz/wp-content/uploads/2024/12/Endurabond-CR-System-TDS-Rev1.pdf"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "官网明确在新西兰Auckland配方及制造防护涂料；自有Endurabond CR技术资料列明工业地坪、罐体内衬及混凝土涂装用途。 用户原始ELO TDS中的反应性环氧基与涂料／树脂改性用途，支持针对工业防护涂层配方进行柔韧／树脂改性相关性初评；潜在需求不表示已确认使用或采购，也不保证固化相容或现有成品耐化学／防腐性能提升。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "官网明确在新西兰Auckland配方及制造防护涂料；自有Endurabond CR技术资料列明工业地坪、罐体内衬及混凝土涂装用途。",
+      "sourceName": "Own Endurabond CR system TDS Rev1 Feb2022 plus own About Auckland formulation/manufacture and completed-business service categories; user original ELO TDS",
+      "sourceUrl": "https://polymer.co.nz/wp-content/uploads/2024/12/Endurabond-CR-System-TDS-Rev1.pdf",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://polymer.co.nz/about-us/",
+      "contactPage": "https://polymer.co.nz/contact-us/",
+      "generalEmail": "sales@polymer.co.nz",
+      "generalPhone": "+64 9 274 1400",
+      "generalEmailEvidence": {
+        "company": "Polymer Group Ltd",
+        "value": "sales@polymer.co.nz",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own hosted Endurabond CR system data sheet corporate sales mailbox, Rev 1 Feb 2022",
+            "url": "https://polymer.co.nz/wp-content/uploads/2024/12/Endurabond-CR-System-TDS-Rev1.pdf",
+            "summary": "Own hosted PDF explicitly names POLYMER GROUP LTD and prints sales@polymer.co.nz with company domain, POBox204106Highbrook,Auckland2161. Accessed 2026-11-30; printed revision Feb2022, upload path2024/12 is not a new revision. Corporate sales route, not a named procurement contact or deliverability/current staffing confirmation."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "Polymer Group Ltd",
+        "value": "+64 9 274 1400",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own hosted Endurabond CR system TDS corporate telephone, printed Rev1 Feb2022",
+            "url": "https://polymer.co.nz/wp-content/uploads/2024/12/Endurabond-CR-System-TDS-Rev1.pdf",
+            "summary": "Own company PDF prints Telephone64-9-2741400; normalized as+6492741400. Company business telephone, not named buyer, mobile or WhatsApp. Printed revision is historical; current staff and line delivery not independently contacted."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own About identifies Auckland-based formulator/manufacturer/distributor. Own hosted Endurabond CR PDF prints POBox204106Highbrook,Auckland2161,NewZealand; this is a mailing address, not independently surveyed factory street. Approximate Auckland city map marker. Corporate sales email and telephone sourced to own PDF printed Rev1 Feb2022, accessed2026-11-30, not named purchasing/R&D roles or delivery confirmation. Own manufacturer/formulator business distinguished from finished-system distribution. ReZolution division and own coating/foam brands conservatively one company/group account and lifetime source pool; no external supplier ownership inferred from brand supply. No external contact or submitted form.",
+      "sources": [
+        {
+          "label": "Own business source https://polymer.co.nz/about-us/",
+          "url": "https://polymer.co.nz/about-us/"
+        },
+        {
+          "label": "Own business source https://polymer.co.nz/wp-content/uploads/2024/12/Endurabond-CR-System-TDS-Rev1.pdf",
+          "url": "https://polymer.co.nz/wp-content/uploads/2024/12/Endurabond-CR-System-TDS-Rev1.pdf"
+        },
+        {
+          "label": "Own business source https://polymer.co.nz/",
+          "url": "https://polymer.co.nz/"
+        },
+        {
+          "label": "Own business source https://polymer.co.nz/services/",
+          "url": "https://polymer.co.nz/services/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "polymer-group-auckland",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Polymer Group Ltd Team,\n\nYour Endurabond CR is a solventless epoxy coating system for industrial flooring and tank linings.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Endurabond CR is a solventless epoxy coating system for industrial flooring and tank linings.",
+      "evidenceUrl": "https://polymer.co.nz/wp-content/uploads/2024/12/Endurabond-CR-System-TDS-Rev1.pdf",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 77
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

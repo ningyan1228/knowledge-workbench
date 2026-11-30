@@ -756,4 +756,5 @@ export const leadEmailFacts: Record<string, string> = {
   'planatol-rohrdorf': "You manufacture dispersion adhesives for bookbinding and paper packaging at your Rohrdorf site.",
   'purepoxy-laval-apn-group': "Your PE 100 epoxy flooring protects concrete in manufacturing plants and warehouses.",
   'swing-paints-montreal': "Your Circa 1850 AQUA Varnish is a water-based finish for interior wood surfaces.",
+  'polymer-group-auckland': "Your Endurabond CR is a solventless epoxy coating system for industrial flooring and tank linings.",
 }
