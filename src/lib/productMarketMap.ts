@@ -61908,4 +61908,203 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 84
     }
   }
+]).concat([
+  {
+    "id": "duron-coatings-hyderabad",
+    "company": "Duron Coatings",
+    "productId": "elo",
+    "country": "India",
+    "countryZh": "印度",
+    "city": "Gajularamaram, Hyderabad, Telangana (approximate city marker)",
+    "latitude": 17.385,
+    "longitude": 78.4867,
+    "fit": "可开发候选",
+    "signal": "在印度Hyderabad的Gajularamaram自有工厂制造环氧底漆、地坪涂料及钢材/混凝土罐衬，另有PU、醇酸、特种漆和Heartwood木器成品。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "完整审读公司首页、About及当前全产品化学体系目录三份原文594行，证明Gajularamaram自有工厂逐牌号制造环氧/PU/醇酸/特种成品漆及Heartwood木器涂料。About如实保留1957年前身Andhra Paints曾制造双煮亚麻油与粉状涂料、2002家族接手、2000年代转向防护涂料的沿革，不抹去历史原料业务，也不宣称已取得全部旧油业务停止的工商证明。当前已读成品业务含环氧底漆、地坪、罐衬、油耐受瓷漆、煤焦油/氯化橡胶/硅酸锌等涂层；油耐受瓷漆不是外售亚麻油，成品醇酸漆也不是环氧植物油添加剂。有限已读当前业务未识别ELO、ESBO或环氧植物油/同类增塑添加剂销售；不是全部SKU/SDS、所有历史业务或股权穷尽结论。Duron、Andhra及自有Heartwood一个账户。新搜索出现Goldsealpaints及IndiaMART omsaiandhrapaints的同名Duron/Om Sai Andhra及同GSTIN描述，已追加全量历史检索：此前仅Search，不是公司GET；这些可能关联的历史域名/目录品牌保守共用额度，不升级为已核股权或另外新增公司。美国Duron Inc、秘鲁Pinturas Duron、洪都拉斯D’Duron及非洲Goldseal木器品无所有权证据不误合并。官网自述认证和1957沿革不是独立工商/认证验证；具名Proprietor/CEO不绑定通用邮箱或办公电话。ELO仅按用户英文TDS的环氧功能/配方相关柔韧评估提出相关性，不能承诺防腐、寿命、相容或采购。"
+    },
+    "contact": {
+      "label": "官网公开公司业务邮箱、办公电话及联系栏目",
+      "email": "duroncoatings@gmail.com",
+      "phone": "+919736706767",
+      "contactUrl": "https://duroncoatings.com/"
+    },
+    "source": {
+      "label": "Own current coating chemistry catalogue and About: manufacture every grade at Gajularamaram plant,epoxy steel/concrete primers/floors/tank linings",
+      "url": "https://duroncoatings.com/chemistries/"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在印度Hyderabad的Gajularamaram自有工厂制造环氧底漆、地坪涂料及钢材/混凝土罐衬，另有PU、醇酸、特种漆和Heartwood木器成品。 用户原始ELO英文TDS支持涂料、树脂改性及配方相关柔韧性，可由其技术团队评估环氧功能生物基添加剂与该实际防护涂料体系的相关性；不等于已使用ELO、已有采购或已确认相容，须另试主树脂、固化、外观、机械性能和最终稳定性。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "在印度Hyderabad的Gajularamaram自有工厂制造环氧底漆、地坪涂料及钢材/混凝土罐衬，另有PU、醇酸、特种漆和Heartwood木器成品。",
+      "sourceName": "Own current coating chemistry catalogue and About: manufacture every grade at Gajularamaram plant,epoxy steel/concrete primers/floors/tank linings; user original ELO English TDS",
+      "sourceUrl": "https://duroncoatings.com/chemistries/",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://duroncoatings.com/",
+      "contactPage": "https://duroncoatings.com/",
+      "generalEmail": "duroncoatings@gmail.com",
+      "generalEmailEvidence": {
+        "company": "Duron Coatings",
+        "value": "duroncoatings@gmail.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own corporate public contact footer",
+            "url": "https://duroncoatings.com/",
+            "summary": "Own homepage/footer explicitly prints duroncoatings@gmail.com beside Duron Coatings,Plot97,Road9,ALEAP Gajularamaram,Hyderabad. Public corporate Gmail,not named proprietor/CEO/procurement;deliverability and sending state unconfirmed."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhone": "+919736706767",
+      "generalPhoneEvidence": {
+        "company": "Duron Coatings",
+        "value": "+919736706767",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own corporate public contact footer",
+            "url": "https://duroncoatings.com/",
+            "summary": "Own corporate contact explicitly labels +91 97367 06767 as office. Separate +91 98669 55905 is technical-advisor route without verified named ownership,not assigned to CEO. WhatsApp label links wa.me but full target not retrieved;no URLconstructed."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Plot97,Road No.9,ALEAP Industrial Area,Gajularamaram,Hyderabad,Telangana500090,India (own current published plant/contact address; Hyderabad city approximate marker17.385,78.4867 is not factory-gate coordinates). Own company uses Duron Coatings;proprietor Kavitha Rajesh andCEO Rajesh Battula are named but no verified personal email/phone or procurement duties recorded. Former Andhra Paints1957oil/distemper business and2000s transition retained;not invented cessation or current oil sales. Heartwood ownwoodfinishoneaccount. Third-party/legacy Goldseal andOmSai directory association is private conservative dedup only,not public equity proof. No current certificate/registry/RFQ independently checked.",
+      "sources": [
+        {
+          "label": "Own complete company/product/manufacturing/contact original",
+          "url": "https://duroncoatings.com/"
+        },
+        {
+          "label": "Own complete company/product/manufacturing/contact original",
+          "url": "https://duroncoatings.com/about/"
+        },
+        {
+          "label": "Own complete company/product/manufacturing/contact original",
+          "url": "https://duroncoatings.com/chemistries/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "duron-coatings-hyderabad",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Duron Coatings Team,\n\nYour Gajularamaram plant makes epoxy primers, floor coatings and tank linings for steel and concrete.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Gajularamaram plant makes epoxy primers, floor coatings and tank linings for steel and concrete.",
+      "evidenceUrl": "https://duroncoatings.com/chemistries/",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 76
+    }
+  },
+  {
+    "id": "shree-surya-coatings-nashik",
+    "company": "Shree Surya Coatings / Shri Surya Industrial Coatings Pvt. Ltd.",
+    "productId": "elo",
+    "country": "India",
+    "countryZh": "印度",
+    "city": "Nashik, Maharashtra (own published head-office address; approximate city marker)",
+    "latitude": 19.9975,
+    "longitude": 73.7898,
+    "fit": "可开发候选",
+    "signal": "在印度Nashik的两个生产设施自主制造溶剂型工业防护漆；SU-EPO-PRIME-10为用于铁基材的双组分环氧－聚酰胺磷酸锌底漆，另有PU及环氧地坪体系。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "完整审读公司About和全产品页两份原文297行，About明确制造溶剂型工业防护漆、设计与化学团队及两个自有生产设施，产品页逐项列二组分环氧/聚酰胺底漆、中间漆/腻子/面漆、PU面漆、耐热、可剥、地坪、石材及定制玻璃/塑胶/橡胶成品涂层。有限已读业务未识别外售ELO、ESBO或环氧植物油/同类增塑添加剂；含Epoxy resin的成品漆描述不自动成为环氧油供应商。SU-PP-PRIME-80为可直接涂覆PP的成品附着促进底漆，不据此宣称销售CPP原料，也不新增其他产品匹配或借机研究暂停的1201。Shree Surya Coatings与Shri Surya Industrial Coatings Pvt Ltd为官网明确的两个设施名称，共用一集团/公司账户及来源额度，不重复计数；其他泛Surya公司不凭名字并入。官网ISO9001:2008文字、2018页脚及Search中的BHEL列表不能充当已核现行认证，1996仅官网自述。Director Rajendra Pawar公开身份不等于已核采购职责或具名邮箱；info邮箱及办公室电话都只按公司通用业务入口保存。现址为官网总部Dwarka Nashik，不把仅Search中的B-27设施地址提升为已读工厂原文。ELO只作用户TDS所支持环氧功能/柔韧初评，无防腐、耐磨、相容、认证或现有需求承诺。"
+    },
+    "contact": {
+      "label": "官网公开公司业务邮箱、办公电话及联系栏目",
+      "email": "info@shreesuryacoatings.com",
+      "phone": "+912532590131",
+      "contactUrl": "https://www.shreesuryacoatings.com/about-us.html"
+    },
+    "source": {
+      "label": "Own full finished coating products: SU-EPO-PRIME-10 epoxy-polyamide zinc phosphate primer; own About two manufacturing facilities and formulation/QC",
+      "url": "https://www.shreesuryacoatings.com/products.html"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在印度Nashik的两个生产设施自主制造溶剂型工业防护漆；SU-EPO-PRIME-10为用于铁基材的双组分环氧－聚酰胺磷酸锌底漆，另有PU及环氧地坪体系。 用户原始ELO英文TDS支持涂料、树脂改性及配方相关柔韧性，可由其技术团队评估环氧功能生物基添加剂与该实际防护涂料体系的相关性；不等于已使用ELO、已有采购或已确认相容，须另试主树脂、固化、外观、机械性能和最终稳定性。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "在印度Nashik的两个生产设施自主制造溶剂型工业防护漆；SU-EPO-PRIME-10为用于铁基材的双组分环氧－聚酰胺磷酸锌底漆，另有PU及环氧地坪体系。",
+      "sourceName": "Own full finished coating products: SU-EPO-PRIME-10 epoxy-polyamide zinc phosphate primer; own About two manufacturing facilities and formulation/QC; user original ELO English TDS",
+      "sourceUrl": "https://www.shreesuryacoatings.com/products.html",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://www.shreesuryacoatings.com/",
+      "contactPage": "https://www.shreesuryacoatings.com/about-us.html",
+      "generalEmail": "info@shreesuryacoatings.com",
+      "generalEmailEvidence": {
+        "company": "Shree Surya Coatings / Shri Surya Industrial Coatings Pvt. Ltd.",
+        "value": "info@shreesuryacoatings.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own corporate public contact footer",
+            "url": "https://www.shreesuryacoatings.com/about-us.html",
+            "summary": "Own About contact section explicitly prints info@shreesuryacoatings.com with Shree Surya Coatings head office inDwarka Nashik. General corporate mailbox,not DirectorRajendraPawar personal/department/procurement email;no deliverability/sent-status claim."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhone": "+912532590131",
+      "generalPhoneEvidence": {
+        "company": "Shree Surya Coatings / Shri Surya Industrial Coatings Pvt. Ltd.",
+        "value": "+912532590131",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own corporate public contact footer",
+            "url": "https://www.shreesuryacoatings.com/about-us.html",
+            "summary": "Own About/footer prints +91 253 2590131 and+91 253 6564958 as company office routes. Save firstselected as general office telephone,not personalDirector contact or WhatsApp."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Head office:1&2,Lavkush–A,Maneksha Nagar,Dwarka,Nashik,Maharashtra422011,India (own About/product footer). Own About explicitly identifies two manufacturing facilities Shree Surya Coatings andShri Surya Industrial Coatings Pvt Ltd,oneconservativeaccount. Factory B-27/STICE address appeared only inSearch BHEL directory,not adopted as independently read factory address. Approximate Nashik city marker19.9975,73.7898,not surveyed factory coordinates. DirectorRajendraPawar identity andcompanyfoundation1996/ISO9001:2008are own statements,not upgraded to named procurement ownership or current certification.",
+      "sources": [
+        {
+          "label": "Own complete company/product/manufacturing/contact original",
+          "url": "https://www.shreesuryacoatings.com/about-us.html"
+        },
+        {
+          "label": "Own complete company/product/manufacturing/contact original",
+          "url": "https://www.shreesuryacoatings.com/products.html"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "shree-surya-coatings-nashik",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Shree Surya Coatings / Shri Surya Industrial Coatings Pvt. Ltd. Team,\n\nYou manufacture SU-EPO-PRIME-10, a two-pack epoxy-polyamide zinc-phosphate primer for ferrous metals.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "You manufacture SU-EPO-PRIME-10, a two-pack epoxy-polyamide zinc-phosphate primer for ferrous metals.",
+      "evidenceUrl": "https://www.shreesuryacoatings.com/products.html",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 80
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

@@ -765,4 +765,6 @@ export const leadEmailFacts: Record<string, string> = {
   'hysol-indael-himsa-ciudad-mexico': "Your Mexico City facility develops epoxy paints and concrete coatings for demanding industrial conditions.",
   'suman-chemical-sachin-surat': "Your Chem-O-Bond CorB is a water-based adhesive for corrugated-board lamination and paper cores.",
   'annova-vernizes-itupeva': "Your APOLLO ORIGINAL is a water-based PU-acrylate varnish for wooden floors.",
+  'duron-coatings-hyderabad': "Your Gajularamaram plant makes epoxy primers, floor coatings and tank linings for steel and concrete.",
+  'shree-surya-coatings-nashik': "You manufacture SU-EPO-PRIME-10, a two-pack epoxy-polyamide zinc-phosphate primer for ferrous metals.",
 }
