@@ -62217,4 +62217,106 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 78
     }
   }
+]).concat([
+  {
+    "id": "au-viet-avipaint-tien-giang",
+    "company": "Công ty TNHH Thương Mại Sản Xuất Sơn Âu Việt (Avipaint)",
+    "productId": "elo",
+    "country": "Vietnam",
+    "countryZh": "越南",
+    "city": "Châu Thành, Tiền Giang (published contact address; approximate Mỹ Tho regional city marker)",
+    "latitude": 10.36,
+    "longitude": 106.359,
+    "fit": "可开发候选",
+    "signal": "在越南制造工业防护涂料，Avisafe环氧底漆、中间漆和面漆用于钢结构、船舶及化工等工业环境。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "官网Dịch vụ完整原文明确Avipaint为工业漆制造商，列Avita醇酸、Avisafe环氧、Avipro聚氨酯、Avitank储罐、Avizinc富锌、Avitech特种成品漆；Avisafe200P底漆/300P多用途/250F面漆及船舶、钢结构、化工环境应用已有原文，不依赖末次改写页。首页原文再次确认制造角色，产品分类完整返回148行，列船舶、工业、环氧地坪、储罐、耐热、富锌等成品漆门类；该分类页不是全部SKU或配方资料。已读有限成品经营范围未识别ELO、ESBO、环氧化植物油或同类增塑/稳定添加剂的制造外售；这是有边界的同行排除，不宣称集团、SDS及所有原料目录穷尽。About94行主要为未查看的profile图片及页脚，不冒充已读公司手册、工厂图像、产能或证书。末次Avisafe详情跳转并返回改写摘要97行，按原请求和跳转计2来源、不能作原文；全公司本轮5请求/6来源，终身额度已满，禁止再读canonical或换协议/服务重试。SơnÂuViệt/Avipaint、网站披露的营业标识0307216418及自有品牌共一个账户；旧肥料搜索把厂用涂料列出，不当包膜肥客户。土耳其Navimare的Navizinc为子串假命中，不与Avizinc合并；Sota托管profile不证明股权或集团。官网2009许可日期仅为网站披露，不宣称本轮完成工商登记核验；联系地址保留TiềnGiang/ChâuThành原文，不自行改写行政区。仅按ELO用户原始TDS活性环氧功能/树脂改性与配方依赖柔韧性提出初评，不承诺防腐、耐化学、寿命、相容、采购或替代。"
+    },
+    "contact": {
+      "label": "官网公开公司业务邮箱、办公室电话及业务页联系栏目",
+      "email": "avipaint@avipaint.com.vn",
+      "phone": "+84 273 3937 433",
+      "contactUrl": "https://www.avipaint.com.vn/dich-vu/Dich-vu.html"
+    },
+    "source": {
+      "label": "Own industrial-coating manufacture and Avisafe epoxy primer/intermediate/finish applications",
+      "url": "https://www.avipaint.com.vn/dich-vu/Dich-vu.html"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在越南制造工业防护涂料，Avisafe环氧底漆、中间漆和面漆用于钢结构、船舶及化工等工业环境。 用户原始ELO英文TDS支持涂料及树脂改性用途，可提出活性环氧功能添加剂的配方依赖柔韧性和树脂改性初评；不表示现用、实际采购、配方相容或防护性能保证，须由技术团队独立验证。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "在越南制造工业防护涂料，Avisafe环氧底漆、中间漆和面漆用于钢结构、船舶及化工等工业环境。",
+      "sourceName": "Own service and home originals identify industrial-coating manufacture and Avisafe epoxy range; own finite finished-product category index; user original ELO TDS",
+      "sourceUrl": "https://www.avipaint.com.vn/dich-vu/Dich-vu.html",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://www.avipaint.com.vn/",
+      "contactPage": "https://www.avipaint.com.vn/dich-vu/Dich-vu.html",
+      "generalEmail": "avipaint@avipaint.com.vn",
+      "generalEmailEvidence": {
+        "company": "Công ty TNHH Thương Mại Sản Xuất Sơn Âu Việt (Avipaint)",
+        "value": "avipaint@avipaint.com.vn",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own complete industrial coating service original corporate footer",
+            "url": "https://www.avipaint.com.vn/dich-vu/Dich-vu.html",
+            "summary": "Footer L101-L113 explicitly pairs legal company name,public business mailbox avipaint@avipaint.com.vn,telephone and TanHuong industrial-zone contact address. Corporate general mailbox,not named procurement or deliverability confirmation."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhone": "+84 273 3937 433",
+      "generalPhoneEvidence": {
+        "company": "Công ty TNHH Thương Mại Sản Xuất Sơn Âu Việt (Avipaint)",
+        "value": "+84 273 3937 433",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own industrial coating service original footer office telephone",
+            "url": "https://www.avipaint.com.vn/dich-vu/Dich-vu.html",
+            "summary": "Own footer explicitly lists0273 3937 433. Normalised with Vietnam+84 by dropping domestic0. Adjacent0273 3937 432 is fax and not selected. General office route,not purchaser mobile or WhatsApp."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Lô CII-4, Đường D5, KCN Tân Hương, Xã Tân Hương, Châu Thành, Tiền Giang, Vietnam,as published in own corporate footer. Approximate Mỹ Tho regional city marker10.3600,106.3590,not surveyed industrial-zone/factory coordinates. Own company/business identifier0307216418 and Avita/Avisafe/Avipro/Avitank/Avizinc/Avitech brands one account. Legal name retained from site,registry status/date not independently verified. No parent inferred from Sota profile hosting or unrelated AuViet/Navimare names. No named procurement person,email deliverability,WhatsApp,capacity or certification claim;image profile not inspected.",
+      "sources": [
+        {
+          "label": "Own complete service original: actual manufacture,epoxy range,applications and corporate contact footer",
+          "url": "https://www.avipaint.com.vn/dich-vu/Dich-vu.html"
+        },
+        {
+          "label": "Own complete home original: manufacture role and corporate contact",
+          "url": "https://www.avipaint.com.vn/"
+        },
+        {
+          "label": "Own complete category index,finite finished-coating perimeter only;not fullSKU/formula inventory",
+          "url": "https://www.avipaint.com.vn/san-pham.html"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "au-viet-avipaint-tien-giang",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Công ty TNHH Thương Mại Sản Xuất Sơn Âu Việt (Avipaint) Team,\n\nYour Avisafe range includes epoxy primers and coatings for industrial steelwork and marine applications.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Avisafe range includes epoxy primers and coatings for industrial steelwork and marine applications.",
+      "evidenceUrl": "https://www.avipaint.com.vn/dich-vu/Dich-vu.html",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 84
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
