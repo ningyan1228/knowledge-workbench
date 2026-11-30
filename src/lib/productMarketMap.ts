@@ -61112,4 +61112,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 77
     }
   }
+]).concat([
+  {
+    "id": "eukalin-eschweiler",
+    "company": "EUKALIN Spezial-Klebstoff Fabrik GmbH",
+    "productId": "nl-8260",
+    "country": "Germany",
+    "countryZh": "德国",
+    "city": "Eschweiler (own published laboratory/production location and corporate address; approximate city marker, not surveyed factory coordinates)",
+    "latitude": 50.82,
+    "longitude": 6.27,
+    "fit": "可开发候选",
+    "signal": "在德国Eschweiler自有一体化研发、生产及仓储场所制造水性分散胶，实际用于纸袋、折叠纸盒、信封及印后加工。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "完整审读官网首页、分散胶、公司历史与联系页。其九类产品为分散胶、常规及压敏热熔胶、UV-C压敏热熔胶、PUR热熔胶、冷封胶、热封分散胶、水性胶及动物胶等下游粘接／施胶成品体系；分散胶页明确聚合物在水中分散、纸袋／折叠纸盒／信封用途、自有Eschweiler研发生产及按黏度、固化时间等定制配方，不是仅凭“dispersion”词推定氯化聚烯烃原料身份。已读实际主营及应用未识别对配方厂外售CPP/CPO或水性氯化聚烯烃附着促进原料；有限公开经营排除，不声称全部SKU、SDS、美国收购资产全组合或登记股权已穷尽。公司原文称独立家族经营，旧名Gebrüder Wachler KG、EUKALIN Corp.美国分支及公司披露2022年Adhesives Specialists和2025年Baker Titan资产收购，保守一个集团账户与终身来源池；不凭资产交易声称收购全部股权或另计美国工厂。历史Cattie原文的“adhesive specialists”是通用人员描述，无同一主体证据；BakerTitan旧命中仅发现搜索，不重置其他公司的来源额度。NL-8260仅依用户TDS纸张附着及胶黏剂用途提出水性胶配方初评；不把客户热熔胶、冷封／食品包装体系概括为已相容，不承诺我方食品接触／GMP／ISO认证、附着提升幅度、现用原料或采购计划。"
+    },
+    "contact": {
+      "label": "官网公开公司通用邮箱、业务电话及联系页",
+      "email": "kontakt@eukalin.de",
+      "phone": "+49 2403 6450-5115",
+      "contactUrl": "https://www.eukalin.de/kontakt/"
+    },
+    "source": {
+      "label": "Own water-based dispersion adhesive manufacture in Eschweiler for paper bags/folding cartons; own company and product portfolio",
+      "url": "https://www.eukalin.de/klebstoffe/dispersionsklebstoffe/"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在德国Eschweiler自有一体化研发、生产及仓储场所制造水性分散胶，实际用于纸袋、折叠纸盒、信封及印后加工。 用户NL-8260原始英文TDS明确纸张附着和胶黏剂用途，可供其技术团队初评水性氯化聚烯烃作为附着促进材料的配方相关性；不表示其正在使用、采购或现有胶配方已相容，试验仍须核树脂、离子型、稳定性和最终粘接。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "在德国Eschweiler自有一体化研发、生产及仓储场所制造水性分散胶，实际用于纸袋、折叠纸盒、信封及印后加工。",
+      "sourceName": "Own dispersion-adhesive page: water dispersion, paper bags/folding cartons/envelopes, Eschweiler integrated lab and manufacture; original user NL8260 TDS paper/adhesive scope",
+      "sourceUrl": "https://www.eukalin.de/klebstoffe/dispersionsklebstoffe/",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://www.eukalin.de/",
+      "contactPage": "https://www.eukalin.de/kontakt/",
+      "generalEmail": "kontakt@eukalin.de",
+      "generalPhone": "+49 2403 6450-5115",
+      "generalEmailEvidence": {
+        "company": "EUKALIN Spezial-Klebstoff Fabrik GmbH",
+        "value": "kontakt@eukalin.de",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact header explicitly published company mailbox",
+            "url": "https://www.eukalin.de/kontakt/",
+            "summary": "Contact header lines4/35 explicitly prints kontakt@eukalin.de alongside own Eschweiler company address and general telephone. Lower named-person/order mail slots are protected email, not decoded, guessed, or reassigned to this general inbox. No personal purchasing/R&D ownership or deliverability claim."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "EUKALIN Spezial-Klebstoff Fabrik GmbH",
+        "value": "+49 2403 6450-5115",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own German Contact business telephone",
+            "url": "https://www.eukalin.de/kontakt/",
+            "summary": "Own Contact explicitly prints Telefon+4924036450-5115 withErnst-Abbe-Straße10,D-52249Eschweiler. General corporate telephone, not private mobile/WhatsApp or named purchasing contact."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own Contact: Ernst-Abbe-Straße10,D-52249Eschweiler,GERMANY. Own dispersion-page FAQ confirms lab, production and storage together atEschweiler. Approximate city map marker, not factory survey. USContact739RobleRoadAllentownPA18109 and older CordovaTN regional address retained as disclosed group routes, not duplicate customers or a newly inferred current headquarters move. CompanyAbout describes independent familybusiness and dated US subsidiary/asset deals; conservative singleaccount includes GebrüderWachler,EU KALINCorp,AdhesivesSpecialists andBakerTitan/AMB LLCSearch alias, without registry/equity percentage claim. Public Kontakt&Beratung adviserAnikaHardacker and regional representatives have protected mail slots; no purchasing/R&D remit or named business-email verified. General kontakt@eukalin.de is explicitly printed and not assigned to any named person. No protected-address decoding, guessed inbox, form submission or external contact.",
+      "sources": [
+        {
+          "label": "Own complete business original https://www.eukalin.de/",
+          "url": "https://www.eukalin.de/"
+        },
+        {
+          "label": "Own complete business original https://www.eukalin.de/klebstoffe/dispersionsklebstoffe/",
+          "url": "https://www.eukalin.de/klebstoffe/dispersionsklebstoffe/"
+        },
+        {
+          "label": "Own complete business original https://www.eukalin.de/unternehmen/",
+          "url": "https://www.eukalin.de/unternehmen/"
+        },
+        {
+          "label": "Own complete business original https://www.eukalin.de/kontakt/",
+          "url": "https://www.eukalin.de/kontakt/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "eukalin-eschweiler",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi EUKALIN Spezial-Klebstoff Fabrik GmbH Team,\n\nYou develop and manufacture water-based dispersion adhesives for paper bags and folding cartons in Eschweiler.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesive formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "You develop and manufacture water-based dispersion adhesives for paper bags and folding cartons in Eschweiler.",
+      "evidenceUrl": "https://www.eukalin.de/klebstoffe/dispersionsklebstoffe/",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 80
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

@@ -757,4 +757,5 @@ export const leadEmailFacts: Record<string, string> = {
   'purepoxy-laval-apn-group': "Your PE 100 epoxy flooring protects concrete in manufacturing plants and warehouses.",
   'swing-paints-montreal': "Your Circa 1850 AQUA Varnish is a water-based finish for interior wood surfaces.",
   'polymer-group-auckland': "Your Endurabond CR is a solventless epoxy coating system for industrial flooring and tank linings.",
+  'eukalin-eschweiler': "You develop and manufacture water-based dispersion adhesives for paper bags and folding cartons in Eschweiler.",
 }
