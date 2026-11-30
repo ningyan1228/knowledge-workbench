@@ -64183,4 +64183,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 79
     }
   }
+]).concat([
+  {
+    "id": "polykoat-mosquera",
+    "company": "PolyKoat",
+    "productId": "elo",
+    "country": "Colombia",
+    "countryZh": "哥伦比亚",
+    "city": "Mosquera / Funza (two own-site business addresses; approximate Mosquera city marker, factory location unverified)",
+    "latitude": 4.71,
+    "longitude": -74.23,
+    "fit": "可开发候选",
+    "signal": "在哥伦比亚自主设计、配方及制造环氧、聚氨酯和丙烯酸工业地坪涂层；TOP EP-5015为工业地坪和自流平系统使用的双组分有色环氧面漆。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "完整自有首页293/具体TOP EP5015页244/完整可见产品目录307/联系页215，共4独立业务原文1059原生行，均无失败、跳转或改写。首页另证自主设计、配方和制造环氧/PU/丙烯酸聚合物地坪和工业表面防护材料；TOP EP5015具体为100%固体、双组分、有色环氧自流平中面层/工业地坪面层，不是仅销售或涂装服务。真实外售合成树脂体系保留：可见14项分别4底漆、3有色面漆、3密封清漆和4防水膜/聚脲；目录逐项用途均为已经配制的表面涂层/地坪/防水体系，不能仅因名称resina就当ELO/ESBO环氧化植物油功能原料同行。有限完整所读制造及成品范围未识别ELO/ESBO/同类生物基增塑环氧化油外售，不仅用无关键词判定、不宣称全部SKU/SDS/最终集团业务已审尽。未打开客户TDS/PDF/图片或应用照片，不声称实验室是自有设施、工厂产能/注册证书或实际外购已核。联系正文Funza Carrera14#15-33与页尾/全站Mosquera Calle20N5-94同时保留，都是当前官网业务地址，未证明迁址、总部/分厂关系或哪处生产，不造第二公司；近似Mosquera城市标记非工厂GPS。全站公开ventas@polykoat.co与3213416258/3176563888，联系正文另两电话不覆盖同页页尾号码；选销售邮箱及当前反复公开3213416258作为业务通道，不冒具名采购。dgonzalez邮箱不推姓名/职务、不精选个人；WhatsApp只wa.me标签未返完整目标，不从号码构造链接。PolyKoat品牌/大小写/域名/全部型号/Funza-Mosquera/业务渠道保守同一终身池；扩展18历史引用仅1较早泛Search、17本轮记录，无旧GET，prior0不是缺index即认0；法人后缀与最终股权未独立审计。原始用户ELOTDS仅支持涂料/树脂改性环氧功能、配方依赖柔韧初评，不把客户100%固体、化学/耐磨/黄变/pH/强度性能或配比转作我方承诺，客户现用/采购/固化相容未知。"
+    },
+    "contact": {
+      "label": "官网公开销售业务邮箱与多页重复业务电话；联系正文和页尾地址电话差异保留",
+      "email": "ventas@polykoat.co",
+      "phone": "+57 321 341 6258",
+      "contactUrl": "https://www.polykoat.co/cont%C3%A1cto"
+    },
+    "source": {
+      "label": "Own TOP EP5015 two-component industrial epoxy flooring finish and separate own home design/formulation/manufacture",
+      "url": "https://www.polykoat.co/topep-5015"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在哥伦比亚自主设计、配方及制造环氧、聚氨酯和丙烯酸工业地坪涂层；TOP EP-5015为工业地坪和自流平系统使用的双组分有色环氧面漆。 用户ELO原TDS支持涂料/树脂改性环氧功能及配方依赖柔韧试评；实际采购、现用和固化/相容未知，不承诺化学或耐磨防护结果。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "在哥伦比亚自主设计、配方及制造环氧、聚氨酯和丙烯酸工业地坪涂层；TOP EP-5015为工业地坪和自流平系统使用的双组分有色环氧面漆。",
+      "sourceName": "Own exact TOP EP5015 industrial floor product; separate own design/formulation/manufacture, finite complete product catalogue and current contact; original user ELO TDS",
+      "sourceUrl": "https://www.polykoat.co/topep-5015",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://www.polykoat.co/",
+      "contactPage": "https://www.polykoat.co/cont%C3%A1cto",
+      "generalEmail": "ventas@polykoat.co",
+      "generalPhone": "+57 321 341 6258",
+      "generalEmailEvidence": {
+        "company": "PolyKoat",
+        "value": "ventas@polykoat.co",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own actual contact page sales channel and repeated company header",
+            "url": "https://www.polykoat.co/cont%C3%A1cto",
+            "summary": "ventas@polykoat.co explicitly printed under customer-service contact and current header on all4 own originals. Salesdepartment,not a named buyer/deliverability assurance. Different dgonzalezfooter not inferred as personal procurement."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "PolyKoat",
+        "value": "+57 321 341 6258",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own contact header and footer repeated throughout actual product catalogue",
+            "url": "https://www.polykoat.co/cont%C3%A1cto",
+            "summary": "3213416258 printed with business contact; +57 prefix explicitly printed in samepage header. Spacing normalized only. Contactbody separately3108703297/3176551926 andFunzaaddress; differingnumbers retained,not overwritten. No constructedWhatsApp."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Current own contactbody: Carrera14#15-33,Centro,Funza,Cundinamarca; samepagefooter andotherpages: Calle20N5-94,Mosquera,Cundinamarca,Colombia. Both businessaddresses retained,not assumedfactorybranches/HQ/relocation. ApproximateMosquera citymarker,not exactfactoryGPS. PolyKoat is currentownbrand/companyclaim,no externalregistry/legal-suffix/ultimateownershipaudit.",
+      "sources": [
+        {
+          "label": "Own original https://www.polykoat.co/",
+          "url": "https://www.polykoat.co/"
+        },
+        {
+          "label": "Own original https://www.polykoat.co/topep-5015",
+          "url": "https://www.polykoat.co/topep-5015"
+        },
+        {
+          "label": "Own original https://www.polykoat.co/productos",
+          "url": "https://www.polykoat.co/productos"
+        },
+        {
+          "label": "Own original https://www.polykoat.co/cont%C3%A1cto",
+          "url": "https://www.polykoat.co/cont%C3%A1cto"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "polykoat-mosquera",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi PolyKoat Team,\n\nYour TOP EP-5015 is a pigmented, two-component epoxy finish for self-leveling systems and industrial floors.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your TOP EP-5015 is a pigmented, two-component epoxy finish for self-leveling systems and industrial floors.",
+      "evidenceUrl": "https://www.polykoat.co/topep-5015",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 75
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
