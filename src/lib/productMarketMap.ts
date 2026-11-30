@@ -63550,4 +63550,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 77
     }
   }
+]).concat([
+  {
+    "id": "selak-mogi-das-cruzes",
+    "company": "Selak Tintas e Vernizes Industriais",
+    "productId": "nl-h-860",
+    "country": "Brazil",
+    "countryZh": "巴西",
+    "city": "Mogi das Cruzes, Sao Paulo (own business/manufacturing-operator city; approximate city marker)",
+    "latitude": -23.5229,
+    "longitude": -46.1883,
+    "fit": "可开发候选",
+    "signal": "当前自有官网明确研发和制造定制工业涂料；公开Selak目录第3页Revestlak列水溶型工业漆及水溶型/溶剂型产品开发。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "自有官网制造叙述、木材清漆及关联技术文章三份完整HTML489原生行，另取得自有公开20页目录原件并离线读取19页非空文本6608字符；封面与第3页实际渲染目视。目录PDF元数据制作于2021，未查明首次出版日或2026最新版本/库存，不将核验日期冒充资料发行日。当前官网明确研发、自主制造和配方/颜色定制并仍列Revestlak产品线；目录第3页明确TINTA HIDROSSOLUVEL及开发水溶型和溶剂型工业漆，按此精确应用评估NLH860。木材Firelak清漆与文章真实存在，但两页未明水性，本轮不登记水性木器/水性清漆匹配；阻燃/烟气/食品或其他认证、实际试验报告和图像客户案例均未核验，不借为我方性能或相容承诺。已读目录包括工业成品涂料、底漆、地坪/泳池/玻璃/纸张/导电抗静电和防火成品体系；未识别同类水性CPP/CPO或氯化聚烯烃原料输入外售，有限目录/官网范围非全部SDS或最终集团股权审计。旧协会名称Selak Ind.ComercioEmulsoes与同域名保守同一主体，不从emulsoes字样判定CPO化学原料同行或新增公司。Selak/Revestlak/Firelak/自有链接博客同一账户与来源池，不与俄罗斯同名Firelak搜索结果合并。目录旧街名Taboao doParatei151与当前官网JulioLerario151(exTaboao doParatei)照原文保留，不编迁厂；公司地址为MogiDasCruzes。仅采用当前Home的tintas@selak.com.br及办公电话，不采目录旧comercial邮箱或PDF作者私人元数据。官网WhatsApp链接未核完整目标URL，不由电话号码构造账号；静态表单成功提示不代表本轮实际提交。原始NLH860Rev01支持水性工业调和漆功能助剂及颜料润湿/渗透初评，不保证任何客户树脂或颜料配方相容，不推定现用CPP、采购、需求或任何阻燃性能维持。"
+    },
+    "contact": {
+      "label": "当前官网公开公司通用业务邮箱、办公电话；未核完整WhatsApp目标或具名采购",
+      "email": "tintas@selak.com.br",
+      "phone": "+55 11 5667-6144",
+      "contactUrl": "https://www.selak.com.br/"
+    },
+    "source": {
+      "label": "Own Selak catalogue page3 Revestlak water-soluble industrial paints; current own Home independently confirms custom formulation and manufacture",
+      "url": "https://www.selak.com.br/_files/ugd/9af46b_42ba51b67806461b898dd44cfc944068.pdf"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "当前自有官网明确研发和制造定制工业涂料；公开Selak目录第3页Revestlak列水溶型工业漆及水溶型/溶剂型产品开发。 用户NLH860Rev01原始TDS列水性工业调和漆功能助剂及颜料润湿方向，可由技术团队初评配方相关性；不确认当前采购、现用CPP、客户颜料/树脂相容或防火/木器性能，实际稳定性及最终用途要求须独立验证。",
+    "targetCompanyTypeId": "nlh860-industrial-paints-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-industrial-paints",
+      "statement": "当前自有官网明确研发和制造定制工业涂料；公开Selak目录第3页Revestlak列水溶型工业漆及水溶型/溶剂型产品开发。",
+      "sourceName": "Own catalogue p3 Revestlak water-soluble industrial paints,metadata2021/no issue-date or latest-revision claim; current own Home custom manufacture; user original NLH860Rev01 TDS",
+      "sourceUrl": "https://www.selak.com.br/_files/ugd/9af46b_42ba51b67806461b898dd44cfc944068.pdf",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://www.selak.com.br/",
+      "contactPage": "https://www.selak.com.br/",
+      "generalEmail": "tintas@selak.com.br",
+      "generalPhone": "+55 11 5667-6144",
+      "generalEmailEvidence": {
+        "company": "Selak Tintas e Vernizes Industriais",
+        "value": "tintas@selak.com.br",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Current own Home business-contact header and footer",
+            "url": "https://www.selak.com.br/",
+            "summary": "Current actual nativeHome publishes tintas@selak.com.br with company/address. General corporate business route,not named buyer or deliverability proof. Oldcommercial catalogue mailbox and author metadata not adopted."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "Selak Tintas e Vernizes Industriais",
+        "value": "+55 11 5667-6144",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Current own Home Atendimento office telephone",
+            "url": "https://www.selak.com.br/",
+            "summary": "Exact currentHome prints(11)5667-6144 for MogiDasCruzesSP,Brazil; normalized+55 11 5667-6144. No personal identity or constructed WhatsApp URL."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Current Home: Estrada Júlio Lerário151(exTaboão doParateí),Mogi dasCruzesSP,CEP08772-010,Brazil. Approximate city marker,not factory GPS. Catalogue old streetlabel retained,not invented relocation. Selak/Revestlak/Firelak/own linkedblog one pool; legal suffix and ultimateownership unconfirmed. Catalogue with2021 creationmetadata not latest2026edition or productstock guarantee. Own currentmanufacture and activeRevestlak family separately verified; water-based Firelakwood varnish unconfirmed,not additional productmatch.",
+      "sources": [
+        {
+          "label": "Own original https://www.selak.com.br/",
+          "url": "https://www.selak.com.br/"
+        },
+        {
+          "label": "Own original https://www.selak.com.br/firelak-retardante-incolor",
+          "url": "https://www.selak.com.br/firelak-retardante-incolor"
+        },
+        {
+          "label": "Own original https://www.selak.com.br/post/firelak-retardante-de-chama-para-madeira",
+          "url": "https://www.selak.com.br/post/firelak-retardante-de-chama-para-madeira"
+        },
+        {
+          "label": "Own original catalogue,p3 industrial water-soluble paint; all text read,metadataage retained",
+          "url": "https://www.selak.com.br/_files/ugd/9af46b_42ba51b67806461b898dd44cfc944068.pdf"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "selak-mogi-das-cruzes",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Selak Tintas e Vernizes Industriais Team,\n\nYour Revestlak range includes water-soluble industrial paints developed to customers’ technical specifications.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for pigment-wetting trials in water-based industrial paint formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Revestlak range includes water-soluble industrial paints developed to customers’ technical specifications.",
+      "evidenceUrl": "https://www.selak.com.br/_files/ugd/9af46b_42ba51b67806461b898dd44cfc944068.pdf",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 81
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
