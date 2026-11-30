@@ -60696,4 +60696,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 71
     }
   }
+]).concat([
+  {
+    "id": "planatol-rohrdorf",
+    "company": "Planatol GmbH",
+    "productId": "nl-8260",
+    "country": "Germany",
+    "countryZh": "德国",
+    "city": "Rohrdorf (own production site and published business address; Germany country-level illustrative marker, not factory GPS)",
+    "latitude": 51,
+    "longitude": 10,
+    "fit": "可开发候选",
+    "signal": "在德国Rohrdorf自主制造分散胶和PUR胶，面向书刊装订、纸袋、纸箱与印刷品覆膜等纸加工应用。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "已完整审读官网About原文208行，以及实际纸加工产品页、Contact和胶黏剂总览三份静态原文369074字节；另保存并计入纸加工页及总览原生抓取420失败两次。About明示德国两生产地点：Rohrdorf制造分散胶／PUR胶和施胶设备，Herford制造EVA热熔胶及颗粒／粉末胶；总览确认自主研发、制造及销售标准／定制胶黏剂。纸加工完整正文说明书刊装订、折页、覆膜、纸箱／瓦楞、纸袋和包装封合等，区分实际使用的分散胶、PSA、EVA／茂金属热熔胶、PUR及Planamelt成品胶体系；分散胶在此为供具体粘接／施胶工艺使用的成品胶，并非只列未说明化学类型的原料分散体名称。实际已读业务范围未识别对配方厂外售水性氯化聚烯烃／CPP／CPO附着促进原料，不因“Dispersionen”、成品聚烯烃热熔胶、施胶设备或历史BASF Kaurit胶分销就推定同类原料供应；也不编造外购例外或Kaurit具体化学组成。同行排除限实际已读公司及胶黏剂业务，不声称木工／工业应用全部SKU、全部SDS、Blue Cap全组合或完整股权已穷尽。官网About及多个实际页面均明示Bluecap AG集团；历史Wetzel合并、Sifag／法国分销、Biolink及Gämmerler、德国两厂保守共用同一账户和终身六来源，不新增品牌／厂址ID。没有把城市共址当股权，Brillux Herford和Monopol瑞士Oberrohrdorferstrasse只是历史检索误匹配。未读取母公司完整股权／登记和当前各历史品牌持股比例，不把2017或历史收购日期当当前股权确认。NL8260依自身原始TDS的纸张＋胶黏剂用途进行初步相关性评估；公司具体水／溶剂路线、离子型、混拼稳定性、选定接头及当前采购未证实。原文未明示的客户水性属性不补写，不把我方水性材料描述成可直接加入任何热熔／溶剂体系。客户FDA／BfR、温度、速度、用量和性能不移植给NL8260。"
+    },
+    "contact": {
+      "label": "官网公开公司邮箱及业务电话；无经核验的具名采购／技术负责人",
+      "email": "info@planatol.de",
+      "phone": "+49 (0) 8031 720-0",
+      "contactUrl": "https://www.planatol.de/kontakt/"
+    },
+    "source": {
+      "label": "Own manufacturer About and full actual paper/bookbinding/packaging adhesive business",
+      "url": "https://www.planatol.de/klebstoffe/papier-und-verpackung/"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在德国Rohrdorf自主制造分散胶和PUR胶，面向书刊装订、纸袋、纸箱与印刷品覆膜等纸加工应用。 用户NL8260原始英文TDS明列纸张附着和胶黏剂用途，支持由其纸加工分散胶配方团队先核TDS的潜在原料评估。该准入依据是实际纸加工胶制造／配方与TDS应用链，不要求已有采购单，也不推断现用CPO、当前需要、更换计划或相容。具体客户水／溶剂路线、离子型及稳定性留待技术初评，不建议直接加入热熔或任何溶剂配方。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "在德国Rohrdorf自主制造分散胶和PUR胶，面向书刊装订、纸袋、纸箱与印刷品覆膜等纸加工应用。",
+      "sourceName": "Own About current Rohrdorf dispersion/PUR manufacture; complete actual paper/bookbinding/packaging product original and adhesive-manufacturer overview; original NL8260 TDS paper/adhesive scope",
+      "sourceUrl": "https://www.planatol.de/klebstoffe/papier-und-verpackung/",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://www.planatol.de/",
+      "contactPage": "https://www.planatol.de/kontakt/",
+      "generalEmail": "info@planatol.de",
+      "generalPhone": "+49 (0) 8031 720-0",
+      "generalEmailEvidence": {
+        "company": "Planatol GmbH",
+        "value": "info@planatol.de",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own actual Contact Germany corporate mailbox and mailto",
+            "url": "https://www.planatol.de/kontakt/",
+            "summary": "Full current public Contact names Planatol GmbH with Fabrikstr.30–32 D-83101Rohrdorf and info@planatol.de; exact mailto agrees. General company business route,not named purchasing owner or deliverability proof. France/Italy andequipment routes not relabelled as additional companies."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "Planatol GmbH",
+        "value": "+49 (0) 8031 720-0",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact Germany published corporate phone",
+            "url": "https://www.planatol.de/kontakt/",
+            "summary": "Exact displayed+49(0)8031720-0 and tel:+4980317200 published with PlanatolGmbHRohrdorf. Corporate business telephone,not a named/private mobile or WhatsApp."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Planatol GmbH, Fabrikstr.30–32,D-83101Rohrdorf,Germany. OwnAbout independently identifiesRohrdorf production; exactstreet comesContact,not surveyedfactorygate/capacity. Herford branchHoheWarth15-21D-32052 andFrance/Italy branches are same account,not new companies. Ownpages stateBluecapAG group; ultimate equity/current full historicalbrandownership not registry-audited. Coordinates51,10illustrateGermany,not exact office/factoryGPS. ContactformrequiresJavaScript; actual corporateemail/telephone separatelyvisible andverified,formnotfilled/submitted. No namedcontact obtained fromactualContact. Actual customerwater/solventchemistry not stated in acceptedoriginals; do not add waterborne customer claim or transfer supplierTDSperformance/certifications.",
+      "sources": [
+        {
+          "label": "Own complete original business https://www.planatol.de/unternehmen/ueber-uns/",
+          "url": "https://www.planatol.de/unternehmen/ueber-uns/"
+        },
+        {
+          "label": "Own complete original business https://www.planatol.de/klebstoffe/papier-und-verpackung/",
+          "url": "https://www.planatol.de/klebstoffe/papier-und-verpackung/"
+        },
+        {
+          "label": "Own complete original business https://www.planatol.de/kontakt/",
+          "url": "https://www.planatol.de/kontakt/"
+        },
+        {
+          "label": "Own complete original business https://www.planatol.de/klebstoffe/",
+          "url": "https://www.planatol.de/klebstoffe/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "planatol-rohrdorf",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Planatol GmbH Team,\n\nYou manufacture dispersion adhesives for bookbinding and paper packaging at your Rohrdorf site.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesive formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "You manufacture dispersion adhesives for bookbinding and paper packaging at your Rohrdorf site.",
+      "evidenceUrl": "https://www.planatol.de/klebstoffe/papier-und-verpackung/",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 76
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

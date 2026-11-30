@@ -753,4 +753,5 @@ export const leadEmailFacts: Record<string, string> = {
   'specialty-adhesives-coatings-memphis': "Your paper-converting adhesive range covers tube winding and honeycomb laminating.",
   'pinturas-premier-bogota': "Your zinc-phosphate epoxy primer is a two-component coating for steel and aluminium.",
   'har-adhesive-bedford': "You manufacture water-based adhesives for paper converting, tubes and cores.",
+  'planatol-rohrdorf': "You manufacture dispersion adhesives for bookbinding and paper packaging at your Rohrdorf site.",
 }
