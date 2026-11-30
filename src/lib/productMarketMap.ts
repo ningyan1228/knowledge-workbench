@@ -63342,4 +63342,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 82
     }
   }
+]).concat([
+  {
+    "id": "hempro-color-sid",
+    "company": "Hempro-Color d.o.o. Sid",
+    "productId": "elo",
+    "country": "Serbia",
+    "countryZh": "塞尔维亚",
+    "city": "Sid / Šid (own factory/contact city; approximate city marker)",
+    "latitude": 45.1283,
+    "longitude": 19.2264,
+    "fit": "可开发候选",
+    "signal": "官网明确在塞尔维亚Šid自有制造合成树脂、涂料和清漆并开展实验室与产品开发；HEMOPOX SF明示为工业混凝土及钢材保护用无溶剂双组分环氧涂层。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "五次请求485实际原生行：About88、工业金属涂料120、合成树脂目录140和具体HEMOPOX SF98为四份有效业务原文446行；Products总入口39行仅导航与页脚，如实记有限呈现，不能称为完整全部SKU目录。自有About明确合成树脂、涂料/清漆制造及实验室投入、树脂开发；树脂目录实际列出RADACRYL1项、RADALKID3项及RADOPOL4项，正文界定丙烯酸/醇酸/聚酯聚合物树脂。保留其真实原料树脂外售业务，不将树脂厂自动当纯成品漆厂；这些已读聚合物基料不等同ELO/ESBO或环氧化植物油功能增塑助剂。金属目录与具体SF清楚是双组分工业环氧成品涂层，SF用于混凝土和钢材，非仅施工或经销。所读有限制造、8项树脂和实际涂料范围未识别外售ELO/ESBO、环氧化植物油或同类环氧功能增塑助剂；不以无关键词单独作排除，不声称所有原料SKU/SDS、母公司全部外部业务或最终股权已审尽。About说2021年转属RCI SRB，保守并为同一账户/来源池，品牌Hemopox/Hemoflex/Hemodur/RADACRYL/RADALKID/RADOPOL不拆公司；集团扩展8份历史只有此前4个Search及本轮source1/私有复核，没有旧母集团公司GET。厂区面积、产能、ISO及毒性/食品适用为客户网站自述，不作独立认证或我方ELO性能；About同页树脂合成能力5000和3000吨存在冲突，均不用于规模或需求估算。未读任何产品SDS/TDS下载或第三方认证，也未用图库照片作设备/案例核验。官网原文同页独立公布通用邮箱office@hempro-color.com、公司电话+38122712322及Šid地址，不捏造联系人、WhatsApp或邮箱可达性。ELO仅按用户原始TDS涂料/树脂改性、环氧功能及配方依赖柔韧初评；不保证与该无溶剂环氧配方相容、不移植食品/化学耐受/无毒认证，不声称当前采购、现用油、痛点或需求。5/rem1，保留最后额度，不为凑数抓联系页。"
+    },
+    "contact": {
+      "label": "官网About及产品页实际公布公司通用业务邮箱、电话；非具名采购",
+      "email": "office@hempro-color.com",
+      "phone": "+381 22 712 322",
+      "contactUrl": "https://www.hempro-color.com/about/"
+    },
+    "source": {
+      "label": "Own Hemopox SF solvent-free two-component industrial epoxy coating for concrete and steel; own About separately verifies manufacture and laboratory development",
+      "url": "https://www.hempro-color.com/proizvod/epoksidni-premaz-za-beton-i-celik/"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "官网明确在塞尔维亚Šid自有制造合成树脂、涂料和清漆并开展实验室与产品开发；HEMOPOX SF明示为工业混凝土及钢材保护用无溶剂双组分环氧涂层。 用户ELO原始TDS支持涂料/树脂改性、环氧功能及配方依赖柔韧相关性，可由技术团队初步评估；尚未确认现用油、采购、用量、相容或工业/食品合规，不保证配方结果。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "官网明确在塞尔维亚Šid自有制造合成树脂、涂料和清漆并开展实验室与产品开发；HEMOPOX SF明示为工业混凝土及钢材保护用无溶剂双组分环氧涂层。",
+      "sourceName": "Own HEMOPOX SF product and separate About manufacturing/laboratory statement; original user ELO TDS",
+      "sourceUrl": "https://www.hempro-color.com/proizvod/epoksidni-premaz-za-beton-i-celik/",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://www.hempro-color.com/",
+      "contactPage": "https://www.hempro-color.com/about/",
+      "generalEmail": "office@hempro-color.com",
+      "generalPhone": "+381 22 712 322",
+      "generalEmailEvidence": {
+        "company": "Hempro-Color d.o.o. Sid",
+        "value": "office@hempro-color.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own About company contact footer,also on all five returned originals",
+            "url": "https://www.hempro-color.com/about/",
+            "summary": "About explicitly identifies HemproColor Sid and prints office@hempro-color.com with company address. General corporate business route,not named procurement,technical identity or deliverability assurance."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "Hempro-Color d.o.o. Sid",
+        "value": "+381 22 712 322",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own About business contact footer",
+            "url": "https://www.hempro-color.com/about/",
+            "summary": "Exact public company telephone +381 22 712 322 printed under own company name and Sid address. No private identity or WhatsApp inferred."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own About and product footers: Đure Jakšića31,22240Šid,Serbia. About separately identifies own manufacturing facilities and since2021RCI SRB ownership; no exactplantGPS or ultimate-parent/comprehensive subsidiaries claim. Approximate own city marker only. Same-page resin capacity5000versus3000tonnes conflict retained,not adopted as verified capacity; no certificate/food approval/realproject audit.",
+      "sources": [
+        {
+          "label": "Own original https://www.hempro-color.com/about/",
+          "url": "https://www.hempro-color.com/about/"
+        },
+        {
+          "label": "Own original https://www.hempro-color.com/kategorija-proizvoda/industrijski-premazi/metal/",
+          "url": "https://www.hempro-color.com/kategorija-proizvoda/industrijski-premazi/metal/"
+        },
+        {
+          "label": "Own original https://www.hempro-color.com/kategorija-proizvoda/smole/",
+          "url": "https://www.hempro-color.com/kategorija-proizvoda/smole/"
+        },
+        {
+          "label": "Own original https://www.hempro-color.com/proizvod/epoksidni-premaz-za-beton-i-celik/",
+          "url": "https://www.hempro-color.com/proizvod/epoksidni-premaz-za-beton-i-celik/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "hempro-color-sid",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Hempro-Color d.o.o. Sid Team,\n\nYour Hemopox SF is a solvent-free two-component epoxy coating for protecting concrete and steel in industrial environments.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Hemopox SF is a solvent-free two-component epoxy coating for protecting concrete and steel in industrial environments.",
+      "evidenceUrl": "https://www.hempro-color.com/proizvod/epoksidni-premaz-za-beton-i-celik/",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 79
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
