@@ -64081,4 +64081,106 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 80
     }
   }
+]).concat([
+  {
+    "id": "novasim-buzau",
+    "company": "Novasim Manufacturing SRL",
+    "productId": "elo",
+    "country": "Romania",
+    "countryZh": "罗马尼亚",
+    "city": "Buzău (own company/factory city; approximate city marker)",
+    "latitude": 45.15,
+    "longitude": 26.82,
+    "fit": "可开发候选",
+    "signal": "在罗马尼亚布泽乌自有工厂研发制造环氧及醇酸工业涂料；ECOSTICK双组分环氧涂料用于混凝土地坪、车库、工业厂房和仓库的室内防护。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "Vopsinel完整首页350行明确所有产品在Buzau自有工厂研发制造，具体ECOSTICK双组分环氧地坪、工业厂房/仓库/车库用途单列。集团Novasim首页完整203行另证工业化学涂料制造，同时如实保留铁路/OilGas精密CNC金属加工、普通机床及铝黄铜铸造业务，非只卖涂料。其产品与服务链接实际返回同一首页203行，计一次请求、不冒新独立文档或未披露跳转。实际化学线为工业防腐/环氧/装饰涂料/底漆及稀释剂和胶粘剂，Vopsinel导航具体溶剂D506/D509/石油溶剂及POLIADEZ-PRENADEZ成品胶、色卡/礼卡与B2B分销；溶剂辅助品及下游成品胶不是自动认定ELO/ESBO/环氧化植物油原料。有限完整所读公司业务及可见成品范围未识别同类环氧化植物油/生物基增塑功能原料外售，不仅用无关键词排除，不声称所有SKU/SDS或终极集团全面核验。产品页第一次只取得L0-553、补读L126-127及149-654，两次原始请求均扣额，共407重叠行一致，离线合并覆盖0至654全部655行；两份片段各标partial-original，合计一个完整产品文档，不虚记两完整独立文档或新GET。产品明确薄膜涂料非自流平；正文6h与附表240min、85m2和90m2等指标不一致保留，不用于我方性能或客户配方保证。具体ST-EPX-02 PDF未打开、图片/评价/购物流程非工厂审计或采购证据，未提交表单、加购物车或订阅。自述合并TEHNOSTAR与ALCHIM PRO EXPERT、NOVASIM/VOPSINEL/ECOSTICK/fabricadevopsea、所有域名和1160514同一来源池/一家客户。扩展3200历史命中主要ALCEA旧Italchimica、ToverALCHIMIA/Baralchim及保护化学发现注记/快照拷贝，均非本集团历史GET；Novasim较早只Search，无正式同主体。office [at] novasim.ro明确公开替代at表达规范为office@novasim.ro非猜测拼接；+40-338-401000公开公司总机。Search返回Imprint错误office@ex.comnovasim.ro未采用、Vopsinel邮件受保护不猜。WhatsApp只标签未得完整href，不从电话构造，不精选个人。Bazalt15Buzau业务地址及厂所在城市分别支持，仅近似城市标记，不冒精确厂房坐标或外部法人注册。TDS只支持ELO环氧功能、涂料/树脂改性配方依赖柔韧初评，未知实际使用/采购、固化和相容、耐磨耐酸防腐与水性适配，不借客户性能作我方承诺。"
+    },
+    "contact": {
+      "label": "集团官网公开业务邮箱及总机；非具名采购，未验证完整WhatsApp目标",
+      "email": "office@novasim.ro",
+      "phone": "+40 338 401000",
+      "contactUrl": "https://novasim.ro/"
+    },
+    "source": {
+      "label": "Own Vopsinel factory and exact ECOSTICK industrial epoxy floor coating; separate Novasim group manufacturing disclosure",
+      "url": "https://vopsinel.ro/"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在罗马尼亚布泽乌自有工厂研发制造环氧及醇酸工业涂料；ECOSTICK双组分环氧涂料用于混凝土地坪、车库、工业厂房和仓库的室内防护。 用户ELO原始TDS支持涂料/树脂改性环氧功能与配方依赖柔韧初评；客户现用、采购和固化相容未知，不保证地坪耐磨、防腐或化学性能。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "在罗马尼亚布泽乌自有工厂研发制造环氧及醇酸工业涂料；ECOSTICK双组分环氧涂料用于混凝土地坪、车库、工业厂房和仓库的室内防护。",
+      "sourceName": "Own full Vopsinel home manufacturer and two-component industrial epoxy floor product; separate Novasim group home and complete original product assembled from two charged partial reads",
+      "sourceUrl": "https://vopsinel.ro/",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://novasim.ro/",
+      "contactPage": "https://novasim.ro/",
+      "generalEmail": "office@novasim.ro",
+      "generalPhone": "+40 338 401000",
+      "generalEmailEvidence": {
+        "company": "Novasim Manufacturing SRL",
+        "value": "office@novasim.ro",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Novasim group home explicit company business email",
+            "url": "https://novasim.ro/",
+            "summary": "Printed E: office [at] novasim.ro beside own Bazalt15 Buzau address and office phone; literal public at notation normalized to @,not guessed mailbox or named buyer. Vopsinel masked email and malformed Search Imprint string not adopted."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "Novasim Manufacturing SRL",
+        "value": "+40 338 401000",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Novasim group home business footer",
+            "url": "https://novasim.ro/",
+            "summary": "Exact Tel: +40-338-401000, normalized spacing only, public company office route. Not personal procurement or automatically WhatsApp."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own Novasim business footer: Bazalt15,120167 Buzau,Romania; Vopsinel separately states ownfactory inBuzau. Approximate city marker,not surveyed plantGPS. Own mergedTEHNOSTAR/ALCHIMPROEXPERT and brands conservative oneaccount,not externalregistry audit or exhaustiveultimateownership. MetalCNC/foundry andcoatings/solvents/adhesives businesses retained. No personalrepresentative/consumerreviews curated as buyer.",
+      "sources": [
+        {
+          "label": "Own original https://vopsinel.ro/",
+          "url": "https://vopsinel.ro/"
+        },
+        {
+          "label": "Own original https://vopsinel.ro/produs/vopsea-epoxidica-ecostick-pentru-pardoseala/",
+          "url": "https://vopsinel.ro/produs/vopsea-epoxidica-ecostick-pentru-pardoseala/"
+        },
+        {
+          "label": "Own original https://novasim.ro/",
+          "url": "https://novasim.ro/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "novasim-buzau",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Novasim Manufacturing SRL Team,\n\nYour ECOSTICK two-component epoxy floor coating is intended for concrete floors in garages, industrial halls and warehouses.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your ECOSTICK two-component epoxy floor coating is intended for concrete floors in garages, industrial halls and warehouses.",
+      "evidenceUrl": "https://vopsinel.ro/",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 79
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

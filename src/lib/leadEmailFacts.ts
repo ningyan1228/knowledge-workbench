@@ -786,4 +786,5 @@ export const leadEmailFacts: Record<string, string> = {
   'lumpack-valentin-alsina': "Your Primflex solvent-based inks are recommended for flexographic and gravure surface printing on polypropylene.",
   'mavec-santiago': "Your water-based PVA adhesives include AA-0313 for paper bags, tubes and packaging.",
   'zynthex-san-antonio': "Your water-based polyurethane-acrylic floor finish is designed for interior wooden floors, parquet and stairs.",
+  'novasim-buzau': "Your ECOSTICK two-component epoxy floor coating is intended for concrete floors in garages, industrial halls and warehouses.",
 }
