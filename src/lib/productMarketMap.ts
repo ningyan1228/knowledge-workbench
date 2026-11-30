@@ -62527,4 +62527,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 79
     }
   }
+]).concat([
+  {
+    "id": "maharani-innovative-paints-faridabad",
+    "company": "Maharani Innovative Paints Pvt. Ltd.",
+    "productId": "nl-h-860",
+    "country": "India",
+    "countryZh": "印度",
+    "city": "Faridabad, Haryana (own corporate/contact-office city; approximate city marker, not factory coordinates)",
+    "latitude": 28.4089,
+    "longitude": 77.3178,
+    "fit": "可开发候选",
+    "signal": "自有官网明确制造工业涂料并设研发；木器系列Matt Tuff Coat明确为水性丙烯酸哑光木器涂层。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-11-30",
+      "conclusion": "五次官网请求636行，木器、Company Overview、Contact及General Industry四份有效业务原文510行。Infrastructure126行主要为未读取图片，不作为工厂、产能、生产线或设备证据；制造及研发来自Company Overview明确文字。实际木器目录区分水性Matt Tuff Coat与未说明水性的PU Glossy Tuff Coat，不混写两者。General Industry列NC清漆、木器封闭底漆、双组分PU/环氧成品涂料及稀释剂；丙烯酸多元醇/异氰酸酯/环氧树脂是配方描述，不能写成该公司外售同类CPP/CPO原料。有限已读范围未识别CPP/CPO或水性氯化聚丙烯附着促进原料外售，不宣称穷尽全部SKU、SDS或最终股权。官网明确Maharani Innovative为Maharani Paints全资子公司并沿用历史C.DASS制造叙述，保守一个账户/来源池；官网Dai Nippon Toryo为技术合作，不当作持股，也不与Nippon Paint同名合并。Prithla/Pune仅出现于搜索中的旧宣传册，不冒充本轮原文厂址核验。当前自有办公地址、通用邮箱及电话分别有原文，不创造现任采购联系人；页内静态成功提示不代表本轮提交表单。官网IATF/ISO和客户图标未核证或读取，不移植为我方材料认证/客户案例。用户NLH860 Rev01仅支持水性木器配方润湿/渗透初评；未知采购、现用CPP、相容、成膜/外观/储存稳定及性能保证。历史发现及协会目录不重计为公司GET，累计5/rem1主动停止，不为凑预算读取第六页。"
+    },
+    "contact": {
+      "label": "官网公开公司业务邮箱、办公电话及联系页",
+      "email": "info@maharanipaints.com",
+      "phone": "+91 129 4163454",
+      "contactUrl": "https://maharanipaints.com/contact-us"
+    },
+    "source": {
+      "label": "Own wood-coating original: Matt Tuff Coat water-based acrylic matt wood finish; own company overview separately confirms manufacture/R&D",
+      "url": "https://maharanipaints.com/wood-coating?token=OQ%3D%3D"
+    },
+    "checkedAt": "2026-11-30",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自有官网明确制造工业涂料并设研发；木器系列Matt Tuff Coat明确为水性丙烯酸哑光木器涂层。 用户NLH860 Rev01原始英文TDS列水性木器涂料和清漆功能助剂用途，可由技术团队初评水性CPP分散体润湿及渗透相关性；尚未确认采购、现用原料或相容，不能代替透明度、成膜、颜料分散及稳定性试验。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "自有官网明确制造工业涂料并设研发；木器系列Matt Tuff Coat明确为水性丙烯酸哑光木器涂层。",
+      "sourceName": "Own Matt Tuff Coat water-based acrylic wood product and manufacturer/R&D company overview; original user NLH860 English TDS Rev01",
+      "sourceUrl": "https://maharanipaints.com/wood-coating?token=OQ%3D%3D",
+      "verifiedAt": "2026-11-30"
+    },
+    "profile": {
+      "website": "https://maharanipaints.com/",
+      "contactPage": "https://maharanipaints.com/contact-us",
+      "generalEmail": "info@maharanipaints.com",
+      "generalPhone": "+91 129 4163454",
+      "generalEmailEvidence": {
+        "company": "Maharani Innovative Paints Pvt. Ltd.",
+        "value": "info@maharanipaints.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact Us business address and general mailbox",
+            "url": "https://maharanipaints.com/contact-us",
+            "summary": "Own contact original expressly publishes info@maharanipaints.com with same company title and Faridabad contact address. General business route, not named procurement/R&D or assured deliverability."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "generalPhoneEvidence": {
+        "company": "Maharani Innovative Paints Pvt. Ltd.",
+        "value": "+91 129 4163454",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact Us corporate-office footer",
+            "url": "https://maharanipaints.com/contact-us",
+            "summary": "Own corporate office explicitly prints Tel:0129-4163454. Normalised +91 129 4163454; company office telephone only, not a named buyer or inferred WhatsApp."
+          }
+        ],
+        "verifiedAt": "2026-11-30"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own Contact Us main address: Plot No 6F, Additional Industrial Area, NIT, Faridabad-121001, Haryana, India. Own Corporate Office footer:5L-156,N.I.T.,Faridabad-121001,Haryana. Delhi registered-office footer:DTJ-131,DLF Tower B,Jasola,New Delhi-110025,India. Distinct disclosed office labels preserved, not forced into one factory address or counted separately. Approximate Faridabad city marker, not surveyed plant GPS. Parent Maharani Paints, historical C.DASS name, brand/branch operations one account. Technical collaboration with Dai Nippon Toryo is not stated ownership. No current named purchasing identity or independent corporate/ISO certificate audit asserted.",
+      "sources": [
+        {
+          "label": "Own original https://maharanipaints.com/wood-coating?token=OQ%3D%3D",
+          "url": "https://maharanipaints.com/wood-coating?token=OQ%3D%3D"
+        },
+        {
+          "label": "Own original https://maharanipaints.com/company-overview",
+          "url": "https://maharanipaints.com/company-overview"
+        },
+        {
+          "label": "Own original https://maharanipaints.com/contact-us",
+          "url": "https://maharanipaints.com/contact-us"
+        },
+        {
+          "label": "Own original https://maharanipaints.com/general-industry?token=Mw%3D%3D",
+          "url": "https://maharanipaints.com/general-industry?token=Mw%3D%3D"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "maharani-innovative-paints-faridabad",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Maharani Innovative Paints Pvt. Ltd. Team,\n\nYour Matt Tuff Coat is a water-based acrylic matt finish for wood.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based wood-coating formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Matt Tuff Coat is a water-based acrylic matt finish for wood.",
+      "evidenceUrl": "https://maharanipaints.com/wood-coating?token=OQ%3D%3D",
+      "verifiedAt": "2026-11-30",
+      "bodyWordCount": 82
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

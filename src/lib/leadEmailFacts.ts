@@ -771,4 +771,5 @@ export const leadEmailFacts: Record<string, string> = {
   'au-viet-avipaint-tien-giang': "Your Avisafe range includes epoxy primers and coatings for industrial steelwork and marine applications.",
   'asian-printing-ink-achau-haiphong': "Your PMG inks serve gravure and flexo printing on treated polyolefin films.",
   'sumukha-hitech-products-puducherry': "Your paper-bag adhesives are designed for side and bottom pasting.",
+  'maharani-innovative-paints-faridabad': "Your Matt Tuff Coat is a water-based acrylic matt finish for wood.",
 }
