@@ -66006,4 +66006,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 83
     }
   }
+]).concat([
+  {
+    "id": "gluteka-monterrey",
+    "company": "Gluteka Adhesivos",
+    "productId": "nl-8260",
+    "country": "Mexico",
+    "countryZh": "墨西哥",
+    "city": "Monterrey, Nuevo León (own published contact/plant locality; approximate city marker, not factory GPS)",
+    "latitude": 25.6866,
+    "longitude": -100.3161,
+    "fit": "可开发候选",
+    "signal": "官网明确从Monterrey工厂自主研发、制造水性工业胶；纸板胶用于瓦楞纸箱、包装及纸张转换，并按工艺定制PVA、苯乙烯-丙烯酸及淀粉基成品配方。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-01",
+      "conclusion": "四完整官网原文明确自配水性成品胶、实验室/工业放大及Monterrey工厂；Products以ready-to-use/custom finished adhesives呈现PVA、styrene-acrylic和starch三类胶，未在已读范围发现外售CPP/CPO原料。所选输入同行排除限于实际四页和公开主营，不宣称审尽隐藏SKU、所有SDS、最终股权。仅按NL-8260原TDS纸张/胶用途初评，不将未明确种类的塑料膜扩为PP，不声称客户现用CPO、采购或相容。客户性能/认证自述及纸板页5kg与200kg订量矛盾不作为我方承诺或事实短句。Gluteka品牌及同名邮箱域名合为一账户，法律后缀未独立核实，不虚构注册名、具名采购。联系页公开纯文本ventas2@gluteka.net归属来源已保存，无mailto也未猜邮箱。发送状态未知，开发信草稿保存不标发，不提交表单、不访问视频/社交/WhatsApp，不写CRM。"
+    },
+    "contact": {
+      "label": "公司官网公开业务邮箱、电话及联系页；未确认具名采购",
+      "email": "ventas2@gluteka.net",
+      "phone": "+52 81 8340 9131",
+      "contactUrl": "https://glutekaadhesivos.com.mx/contacto/"
+    },
+    "source": {
+      "label": "Own actual waterborne carton-adhesive manufacture and paper-converting applications",
+      "url": "https://glutekaadhesivos.com.mx/pegamento-para-carton/"
+    },
+    "checkedAt": "2026-12-01",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "官网明确从Monterrey工厂自主研发、制造水性工业胶；纸板胶用于瓦楞纸箱、包装及纸张转换，并按工艺定制PVA、苯乙烯-丙烯酸及淀粉基成品配方。 可按用户NL-8260原TDS纸张/胶黏剂用途进行水性附着促进材料初评；客户现用CPO、配方相容、法规要求和原料采购未确认。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "官网明确从Monterrey工厂自主研发、制造水性工业胶；纸板胶用于瓦楞纸箱、包装及纸张转换，并按工艺定制PVA、苯乙烯-丙烯酸及淀粉基成品配方。",
+      "sourceName": "Own Nosotros current manufacturing/custom lab/plant; Productos ready-use waterborne PVA/styrene-acrylic/starch glues; specific carton use; original NL-8260 paper/adhesive scope",
+      "sourceUrl": "https://glutekaadhesivos.com.mx/pegamento-para-carton/",
+      "verifiedAt": "2026-12-01"
+    },
+    "profile": {
+      "website": "https://glutekaadhesivos.com.mx/",
+      "contactPage": "https://glutekaadhesivos.com.mx/contacto/",
+      "generalEmail": "ventas2@gluteka.net",
+      "generalEmailEvidence": {
+        "company": "Gluteka Adhesivos",
+        "value": "ventas2@gluteka.net",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact exact public company email in static paragraph",
+            "url": "https://glutekaadhesivos.com.mx/contacto/",
+            "summary": "Actual company contact header openly prints ventas2@gluteka.net in unprotected HTML paragraphs alongside Gluteka address/phones. The displayed mailbox uses a different brand domain from the website; ownership supported by the current company Contact publication, not guessed DNS or a constructed address. No mailto link exists; no named buyer, department authority or deliverability inferred. alexisv mailbox remains raw evidence only, not a named contact."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "generalPhone": "+52 81 8340 9131",
+      "generalPhoneEvidence": {
+        "company": "Gluteka Adhesivos",
+        "value": "+52 81 8340 9131",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact company telephone",
+            "url": "https://glutekaadhesivos.com.mx/contacto/",
+            "summary": "Exact published 818-340-9131 normalized to +52 81 8340 9131; belongs to printed company contact address in Monterrey. Secondary81-2032-7268 retained in originals only. No call or inferred WhatsApp."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Av. Bernardo Reyes #5270,Col.San José,Monterrey,Nuevo León,CP64270,Mexico. Actual published company business address; About separately names a Monterrey plant, not independently measured factory coordinates. Approximate Monterrey city marker. Own operating brand Gluteka; legal company suffix not independently registry-verified.",
+      "sources": [
+        {
+          "label": "Own manufacturing,lab scale-up and Monterrey plant",
+          "url": "https://glutekaadhesivos.com.mx/nosotros/"
+        },
+        {
+          "label": "Own finished waterborne PVA,styrene-acrylic and starch adhesive range",
+          "url": "https://glutekaadhesivos.com.mx/productos/"
+        },
+        {
+          "label": "Own waterborne carton-adhesive manufacture and corrugated/paper applications",
+          "url": "https://glutekaadhesivos.com.mx/pegamento-para-carton/"
+        },
+        {
+          "label": "Own literal public business mail,address and telephone",
+          "url": "https://glutekaadhesivos.com.mx/contacto/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "gluteka-monterrey",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Gluteka Adhesivos Team,\n\nYou manufacture water-based adhesives for corrugated cartons, paper converting and packaging applications.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesive formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "You manufacture water-based adhesives for corrugated cartons, paper converting and packaging applications.",
+      "evidenceUrl": "https://glutekaadhesivos.com.mx/pegamento-para-carton/",
+      "verifiedAt": "2026-12-01",
+      "bodyWordCount": 75
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

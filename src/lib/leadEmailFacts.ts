@@ -805,4 +805,5 @@ export const leadEmailFacts: Record<string, string> = {
   'afm-safecoat-san-diego': "Your Safecoat Acrylacq Gloss is a clear, water-based alternative to solvent-based lacquer.",
   'adhesive-products-albany': "Your carton adhesives cover coated stocks, window gluing and laminating for packaging applications.",
   'chroma-australia-sydney': "Your Jo Sonja range includes water-based polyurethane varnishes for indoor and outdoor decorative painting projects.",
+  'gluteka-monterrey': "You manufacture water-based adhesives for corrugated cartons, paper converting and packaging applications.",
 }
