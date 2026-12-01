@@ -29,7 +29,9 @@ function materialIntroduction(lead: PublicLead) {
     ? `We supply NL-H-860, a water-based CPP dispersion for ${application === 'nlh860-plastic-bonding' ? 'plastic' : 'rubber'} adhesion trials.`
     : 'We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.'
   if (lead.productId === 'nl-w1201') return 'We supply NL-W1201, a water-based polyolefin dispersion for primer and adhesion-promoting formulations.'
-  if (lead.productId === 'cpp-cpo') return 'We supply MAH-modified CPP/CPO for PP adhesion-formulation trials.'
+  if (lead.productId === 'cpp-cpo') return application === 'cpp-elastomer-metal-adhesion' && lead.targetCompanyTypeId === 'cpp-metal-primer-formulator'
+    ? 'We supply NL-MD100-20, a MAH-modified CPP grade for metal-adhesion formulation trials.'
+    : 'We supply MAH-modified CPP/CPO for PP adhesion-formulation trials.'
   if (lead.productId === 'fertilizer-coating') return 'We supply a reactive raw material for polyurethane fertilizer-coating formulations.'
   return application === 'elo-pvc-plasticizer' ? 'We supply ELO, a bio-based additive for secondary-plasticizer trials in PVC formulations.' : 'We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.'
 }

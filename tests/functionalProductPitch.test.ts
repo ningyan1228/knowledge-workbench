@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { publicLeads } from '../src/lib/productMarketMap'
+import { publicLeads, targetCompanyTypes } from '../src/lib/productMarketMap'
+import { buildBriefIntroductionDraft, validBriefIntroductionDraft } from '../src/lib/briefIntroductionDraft'
 import { functionalProductPitch } from '../src/lib/functionalProductPitch'
 
 describe('sourced functions follow the product and application', () => {
@@ -37,5 +38,23 @@ describe('sourced functions follow the product and application', () => {
       expect(topic, lead.id).toContain('评估')
       expect(topic, lead.id).not.toMatch(/保证|已相容|已采购/)
     }
+  })
+  it('keeps the guide-supported metal primer route grade-specific in cards and stored drafts', () => {
+    const pp = publicLeads.find(lead => lead.productId === 'cpp-cpo' && lead.companyEvidence.applicationId === 'cpp-pp-printing-ink')!
+    const metal = { ...pp, targetCompanyTypeId: 'cpp-metal-primer-formulator', companyEvidence: { ...pp.companyEvidence, applicationId: 'cpp-elastomer-metal-adhesion' } }
+    const pitch = functionalProductPitch(metal)!
+    expect(pitch.introduction).toContain('NL-MD100-20')
+    expect(pitch.introduction).toContain('metal-adhesion formulation trials')
+    expect(pitch.introduction).not.toMatch(/\bPP adhesion|guarantee|corrosion protection/)
+    expect(pitch.cardEvaluation).toContain('金属附着')
+    expect(pitch.limits).toContain('No confirmed customer binder chemistry')
+    expect(targetCompanyTypes.find(type => type.id === metal.targetCompanyTypeId)?.applicationReferences)
+      .toEqual([{ layer: 'tds-verified', applicationId: 'cpp-elastomer-metal-adhesion' }])
+    const fact = 'Your primer lists aluminium and steel substrates.'
+    const draft = buildBriefIntroductionDraft(metal, fact)
+    expect(validBriefIntroductionDraft(draft, metal, fact)).toBe(true)
+    expect(draft.body).toContain('NL-MD100-20')
+    expect(draft.body).not.toContain('PP adhesion-formulation')
+    expect(functionalProductPitch(pp)?.introduction).toContain('PP adhesion evaluation')
   })
 })

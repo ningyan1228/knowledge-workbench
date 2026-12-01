@@ -798,4 +798,5 @@ export const leadEmailFacts: Record<string, string> = {
   'kolora-ink-quezon-city': "Your Kolorflex acrylic water-based inks are used for kraft liners, white boards and tissue papers.",
   'antler-general-industries-piliyandala': "Your company manufactures fabric-printing inks for local businesses and international clients.",
   'pinturas-prisma-santa-teresa-del-tuy': "Your P55 zinc-chromate primer uses alkyd resins for iron, steel and galvanized structures.",
+  'hb-body-sindos': "Your P340 PLASTOFIX primer lists stainless steel, aluminium, bare steel and galvanized substrates.",
 }

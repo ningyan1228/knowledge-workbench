@@ -46,6 +46,12 @@ export function functionalProductPitch(lead: PublicLead): FunctionalProductPitch
     }
   }
   if (lead.productId === 'cpp-cpo') {
+    if (application === 'cpp-elastomer-metal-adhesion' && lead.targetCompanyTypeId === 'cpp-metal-primer-formulator') return {
+      introduction: 'We supply NL-MD100-20, a MAH-modified chlorinated polypropylene grade for metal-adhesion formulation trials.',
+      cardEvaluation: 'NL-MD100-20；金属附着与溶剂配方评估',
+      productFacts: ['The supplied selection guide lists metal adhesion for NL-MD100-20.', 'The grade is explicitly MAH-grafted; the guide lists toluene and xylene as good solvents.'],
+      limits: 'NL-MD100-20 evaluation only. No confirmed customer binder chemistry, direct replacement, solvent compatibility, adhesion or corrosion-performance guarantee.',
+    }
     if (!['cpp-pp-tpo-primer', 'cpp-pp-printing-ink', 'cpp-pp-tpo-adhesive', 'cpp-pp-adhesion'].includes(application)) return null
     return {
       introduction: 'We supply MAH-modified CPP/CPO grades for PP adhesion evaluation, with low-viscosity and selected ester-soluble options.',

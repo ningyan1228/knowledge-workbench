@@ -220,6 +220,7 @@ export const marketExtendedApplications: MarketExtendedApplication[] = [
 
 export const targetCompanyTypes: TargetCompanyType[] = [
   ...waterborneTargetTypes,
+  {"id":"cpp-metal-primer-formulator","productId":"cpp-cpo","name":"金属底漆配方商（NL-MD100-20）","nameEn":"Metal primer formulator — NL-MD100-20","kind":"target","applicationReferences":[{"layer":"tds-verified","applicationId":"cpp-elastomer-metal-adhesion"}]},
   { id: 'cpp-plastic-primer-formulator', productId: 'cpp-cpo', name: 'PP／TPO 塑料底漆配方商', nameEn: 'PP / TPO plastic primer formulator', kind: 'target', applicationReferences: [{ layer: 'market-extended', applicationId: 'cpp-pp-tpo-primer' }] },
   { id: 'cpp-solvent-ink-manufacturer', productId: 'cpp-cpo', name: 'PP 溶剂型油墨生产商', nameEn: 'PP solvent ink manufacturer', kind: 'target', applicationReferences: [{ layer: 'market-extended', applicationId: 'cpp-pp-printing-ink' }] },
   { id: 'cpp-laminating-adhesive-formulator', productId: 'cpp-cpo', name: 'PP／TPO 复合胶配方商', nameEn: 'PP / TPO laminating adhesive formulator', kind: 'target', applicationReferences: [{ layer: 'market-extended', applicationId: 'cpp-pp-tpo-adhesive' }] },
@@ -65271,6 +65272,112 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "evidenceUrl": "https://www.pinturasprisma.net/web/content/15525?unique=41e5614f4e17640a58e7e41805ea3e47200cd634&download=true",
       "verifiedAt": "2026-12-01",
       "bodyWordCount": 77
+    }
+  }
+]).concat([
+  {
+    "id": "hb-body-sindos",
+    "company": "HB BODY S.A.",
+    "productId": "cpp-cpo",
+    "country": "Greece",
+    "countryZh": "希腊",
+    "city": "Sindos, Thessaloniki (own published industrial-area locality; approximate city marker)",
+    "latitude": 40.67,
+    "longitude": 22.8,
+    "fit": "可开发候选",
+    "signal": "自制汽车修补漆；P340底漆原始TDS明确用于不锈钢、铝、裸钢及镀锌金属表面。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-01",
+      "conclusion": "既有HB BODY私有行原位准入，不另造集团；旧root302未跟随1次完整空正文原档和SHA保留，本批5次承接终身6STOP。当前P340完整504native、其同页原HTML280433bytes重复一次计费、实际观察到的P340 TDS单GET禁跳转PDF493072bytes单页全提取并目视、Company376native和Additives原HTML178137bytes；5次4份唯一当前业务文档，原生880行含导航，原HTML458570bytes，不把重复说独立来源。Company明示1982起自主设计/生产汽车修补品、生产线/R&D、EU制造和原料QC，2002IliasVassiliadis更名HB BODY、UK/Spain/Bulgaria子公司归一保守集团池；不是经销或施工代替自制。P340是ready-to-use1K塑料/金属附着底漆，原表明确Stainlesssteel/Aluminium/Baresteel/Galvanized；塑料只写汽车塑件除纯PE，不推出已证PP/TPO。材料匹配仅据用户原七牌号指南第5页MD10020金属附着，不把通用金属范围当该客户某一合金/固化体系已有相容，也不从VOC/清洗剂推P340所用具体CPO化学或采购。完整所读集团业务/成品分类为汽车修补漆、底漆、填料、硬化剂、稀释剂、抛光、密封和辅料；自有Additives8项确有accelerator/texture/matting/flex/anti-silicone/aqua-blending/anti-slip/solvent-basecoat-blending，保留真实添加剂销售，按其各自施工调配功能区分所选MAH改性CPP原料，未将genericAdditive或803Flex按名称等同CPO、也不隐去其输入业务。P340为配制底漆成品，非仅因adhesionpromoter名称就断言它卖我方树脂原料。有限可见制造/用途/目录排除所选CPO原料同行，不宣称全部隐藏SKU/SDS/最终股权已审计。info@hbbody.com为该产品页明确供业务联系公开邮箱，另hbbody@集团邮箱原文保留不冒采购；电话+302310790000及Sindos地址与法人同页。静态联系表单预置YOURAPPLICATIONHASBEENSENT仅UI模板，不代表提交/发送；没有按钮点击或表单/邮件外联，不猜WhatsApp和具名采购。原始TDSJULY2025/元数据20250709与本次核验日期分开。指南是七牌号选型资料而非完整逐牌号TDS，MD10020明确MAH和金属附着/甲苯二甲苯，只作该牌号金属附着配方初评，不推防腐、数值提升、直接替代或确认采购。新金属客户类型和卡片/草稿专用分支只取既有TDS应用，原PP路线及已发历史保持。"
+    },
+    "contact": {
+      "label": "官网P340公开业务邮箱及集团电话；非具名采购",
+      "email": "info@hbbody.com",
+      "phone": "+30 2310 790 000",
+      "contactUrl": "https://hbbody.com/en/product/p340-plastofix/"
+    },
+    "source": {
+      "label": "Own P340 original TDS metal-substrate table and separate own manufacturing / additive-range evidence",
+      "url": "https://hbbody.com/wp-content/uploads/2025/07/WEB-340000-TDS-GB.pdf"
+    },
+    "checkedAt": "2026-12-01",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自制汽车修补漆；P340底漆原始TDS明确用于不锈钢、铝、裸钢及镀锌金属表面。 按用户指南NL-MD100-20金属附着方向开展牌号专属初评；不推P340已用CPP、PP已核实或实际采购，相容及附着效果须测试。",
+    "targetCompanyTypeId": "cpp-metal-primer-formulator",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "cpp-elastomer-metal-adhesion",
+      "statement": "自制汽车修补漆；P340底漆原始TDS明确用于不锈钢、铝、裸钢及镀锌金属表面。",
+      "sourceName": "Own P340 TDS No109 July2025 explicitly lists stainless/aluminium/bare/galvanized metal; separate Company own design/production; user seven-grade guide page5 NL-MD100-20 metal adhesion",
+      "sourceUrl": "https://hbbody.com/wp-content/uploads/2025/07/WEB-340000-TDS-GB.pdf",
+      "verifiedAt": "2026-12-01"
+    },
+    "profile": {
+      "website": "https://hbbody.com/en/home/",
+      "contactPage": "https://hbbody.com/en/product/p340-plastofix/",
+      "generalEmail": "info@hbbody.com",
+      "generalEmailEvidence": {
+        "company": "HB BODY S.A.",
+        "value": "info@hbbody.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own exact P340 public product-business contact",
+            "url": "https://hbbody.com/en/product/p340-plastofix/",
+            "summary": "Complete current original product page explicitly Contact us to give you an offer (info@hbbody.com). Public company business mailbox,not named raw-material buyer and not deliverability tested. Separate hbbody@hbbody.com footer retained as unselected general route."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "generalPhone": "+30 2310 790 000",
+      "generalPhoneEvidence": {
+        "company": "HB BODY S.A.",
+        "value": "+30 2310 790 000",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own legal company footer phone and industrial-area address",
+            "url": "https://hbbody.com/en/company/",
+            "summary": "HB BODY S.A., INDUSTRIAL AREA SINDOS,P.C.57022,THESSALONIKI,GREECE,+302310790000. General switchboard,not WhatsApp or named buyer."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "HB BODY S.A., Industrial Area Sindos,P.C.57022,Thessaloniki,Greece. Own published industrial-area business address; approximate city point,not independently surveyed plant GPS or ultimate corporate ownership. Own manufacture and subsidiary histories are company statements,not new commissioning in2026. Static sent-success text is template only; no contact form submitted.",
+      "sources": [
+        {
+          "label": "Own P340 finished primer and public product contact",
+          "url": "https://hbbody.com/en/product/p340-plastofix/"
+        },
+        {
+          "label": "Own actual P340 original one-page technical sheet",
+          "url": "https://hbbody.com/wp-content/uploads/2025/07/WEB-340000-TDS-GB.pdf"
+        },
+        {
+          "label": "Own complete company current manufacture and group history",
+          "url": "https://hbbody.com/en/company/"
+        },
+        {
+          "label": "Own complete eight-additive sold range and functions",
+          "url": "https://hbbody.com/en/category/additives/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "hb-body-sindos",
+      "productId": "cpp-cpo",
+      "subject": "MAH-modified CPP/CPO — a brief introduction",
+      "body": "Hi HB BODY S.A. Team,\n\nYour P340 PLASTOFIX primer lists stainless steel, aluminium, bare steel and galvanized substrates.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-MD100-20, a MAH-modified CPP grade for metal-adhesion formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your P340 PLASTOFIX primer lists stainless steel, aluminium, bare steel and galvanized substrates.",
+      "evidenceUrl": "https://hbbody.com/wp-content/uploads/2025/07/WEB-340000-TDS-GB.pdf",
+      "verifiedAt": "2026-12-01",
+      "bodyWordCount": 76
     }
   }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
