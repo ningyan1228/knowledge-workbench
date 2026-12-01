@@ -793,4 +793,5 @@ export const leadEmailFacts: Record<string, string> = {
   'abk-caseros': "Your own water-based vinyl adhesives serve paper-bag assembly, cardboard-box closing and bookbinding.",
   'agl-tullan-miguel-hidalgo': "Your AquaTull water-based flexographic inks serve tissue paper, folding cartons and corrugated-box printing.",
   'globalnavy-palmela': "Your GlobalDur GN107 Epoxy Flexible is a solvent-free epoxy coating for glass-fibre lamination on steel or concrete.",
+  'primaperkasa-intiswadaya-jakarta': "Your Primainx printing-ink range includes water-based inks manufactured in-house.",
 }

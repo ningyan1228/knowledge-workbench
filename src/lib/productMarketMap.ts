@@ -64799,4 +64799,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 82
     }
   }
+]).concat([
+  {
+    "id": "primaperkasa-intiswadaya-jakarta",
+    "company": "PT. Primaperkasa Intiswadaya",
+    "productId": "nl-h-860",
+    "country": "Indonesia",
+    "countryZh": "印度尼西亚",
+    "city": "Jakarta (own company-contact locality; approximate city marker, factory street unverified)",
+    "latitude": -6.2,
+    "longitude": 106.82,
+    "fit": "可开发候选",
+    "signal": "自主研发制造胶黏剂、色料和涂层；Primainx 油墨系列包含水性和溶剂型油墨。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-01",
+      "conclusion": "5实际请求终身5/rem1，4个独立完整自有业务原文：Primainx墨112/About66/胶85/Primatone色料覆涂74=337独立原生行；Products导航实际回同一墨URL及同业务正文112行，单独计额但不冒充新原文，返回总449native，0失败、跳转或改写。Primainx专页明确自身制造水性和溶剂墨，About独立研发/制造公司身份，胶页另证自有本地制造设施。印刷页同时列处理PP/OPP/PE/PVC/PET/尼龙/铝箔/纸和凹印/柔印，但没有逐墨型—基材/工艺配对，不能据并列清单拼成已核PP溶剂墨，因此本轮CPP/CPO和NL8260的PP油墨匹配均不通过；H860原TDS独立明列水性油墨，水性制造本身足够形成单独应用链，不借用泛PP事实或恢复1201。真实其他业务保留：AsokaPrima为PVC管及管件溶剂胶，另有木/金属/混凝土/玻璃用双组分环氧胶；Primatone是PU/PVC合成革的溶剂/水性着色及覆涂配方，并非据PVC/PU或colourant字样猜成原料CPO分散体。制造企业向下游出售色料配方的事实不隐藏；完整所读墨/胶/合成革着色与覆涂功能范围及公司四大产品类别未识别外售水性氯化PP/聚烯烃分散体或同类附着促进原料，基于这些实际功能作有限所选输入排除，不靠无关键词单独放行。第四ArchitecturalCoatings仅导航类别未读其完整页面，不假称全业务/每个SKU/SDS/原料配方/最终股权审尽，亦不借建筑色料页制造工业调和漆或木涂附加匹配。Primatone自述Nike1996供应商身份只保存原文，未独立认证，不用于我方宣称。About正文和四原文业务联系块同样明确Jakarta/Indonesia地址、marketing@primaperkasa.com和+62-21-5680340；邮箱为公开市场部门非具名采购，无投递成功或WhatsApp证明。独立Contact链接未读，不假说提交过表单；About为实际业务联系方式源页。地址未证工厂门牌，仅Jakarta城市近似标记；1993注册属公司自述未查工商。co.id/.com及Primainx/Primatone/AsokaPrima按一公司集团来源池，3712宽名历史全文复读及19项精确域名/品牌/电话核对无旧请求，非缺index即prior0；CzechPolymerColor源史内泛PolycolorPrimaPerkasa为另一发现词不自动合并，Colorpak旧未知额度停止0GET。H860只说颜料润湿/渗透初评，不承诺PP或合成革附着、颜料/树脂相容、食品包装合规、客户采购或现有CPP使用。"
+    },
+    "contact": {
+      "label": "自有About业务联系块公开市场部门邮箱及公司电话；非具名采购、非已核独立表单",
+      "email": "marketing@primaperkasa.com",
+      "phone": "+62-21-5680340",
+      "contactUrl": "https://primaperkasa.co.id/about-us/"
+    },
+    "source": {
+      "label": "Own Primainx printing-ink manufacture explicitly includes water-based inks; separate own company development/manufacturing identity",
+      "url": "https://primaperkasa.co.id/printing-inks/"
+    },
+    "checkedAt": "2026-12-01",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自主研发制造胶黏剂、色料和涂层；Primainx 油墨系列包含水性和溶剂型油墨。 用户H860原Rev01明列水性油墨功能助剂，可进行颜料润湿/渗透初评；所列PP基材未与水性/溶剂墨逐型关联，不作其PP墨体系、采购或配方相容承诺。",
+    "targetCompanyTypeId": "nlh860-waterborne-inks-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-waterborne-inks",
+      "statement": "自主研发制造胶黏剂、色料和涂层；Primainx 油墨系列包含水性和溶剂型油墨。",
+      "sourceName": "Own Primainx direct water-based ink manufacture and independent About; original user NLH860 Rev01 TDS. No inferred PP-solvent pairing.",
+      "sourceUrl": "https://primaperkasa.co.id/printing-inks/",
+      "verifiedAt": "2026-12-01"
+    },
+    "profile": {
+      "website": "https://primaperkasa.co.id/",
+      "contactPage": "https://primaperkasa.co.id/about-us/",
+      "generalEmail": "marketing@primaperkasa.com",
+      "generalPhone": "+62-21-5680340",
+      "generalEmailEvidence": {
+        "company": "PT. Primaperkasa Intiswadaya",
+        "value": "marketing@primaperkasa.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own About named company and current public business contact block",
+            "url": "https://primaperkasa.co.id/about-us/",
+            "summary": "marketing@primaperkasa.com explicitly printed under Jakarta/Indonesia address on co.id own site. Same-domain family company marketing route, not a named purchasing person or deliverability validation."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "generalPhoneEvidence": {
+        "company": "PT. Primaperkasa Intiswadaya",
+        "value": "+62-21-5680340",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own About public business telephone",
+            "url": "https://primaperkasa.co.id/about-us/",
+            "summary": "Exact +62-21-5680340 beside company address; additional +62-21-5680366 and +62-21-5603100 retained in raw originals. No WhatsApp account or personal role inferred."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own company-contact block: Jalan Kamboja Raya #33, Jakarta 11430, Indonesia. Adhesive page states local manufacturing facility but not this exact street as factory location. Approximate Jakarta city marker. Company says registered12Feb1993; not independently checked registry. About contains actual business channels; independent Contact form not opened or submitted.",
+      "sources": [
+        {
+          "label": "Own accepted distinct business original https://primaperkasa.co.id/printing-inks/",
+          "url": "https://primaperkasa.co.id/printing-inks/"
+        },
+        {
+          "label": "Own accepted distinct business original https://primaperkasa.co.id/about-us/",
+          "url": "https://primaperkasa.co.id/about-us/"
+        },
+        {
+          "label": "Own accepted distinct business original https://primaperkasa.co.id/adhesives/",
+          "url": "https://primaperkasa.co.id/adhesives/"
+        },
+        {
+          "label": "Own accepted distinct business original https://primaperkasa.co.id/toner-and-surface-coating/",
+          "url": "https://primaperkasa.co.id/toner-and-surface-coating/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "primaperkasa-intiswadaya-jakarta",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi PT. Primaperkasa Intiswadaya Team,\n\nYour Primainx printing-ink range includes water-based inks manufactured in-house.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Primainx printing-ink range includes water-based inks manufactured in-house.",
+      "evidenceUrl": "https://primaperkasa.co.id/printing-inks/",
+      "verifiedAt": "2026-12-01",
+      "bodyWordCount": 76
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
