@@ -797,4 +797,5 @@ export const leadEmailFacts: Record<string, string> = {
   'kelvin-marketing-valenzuela': "Your water-based adhesives serve paper bags, cartons, core tubes and bookbinding.",
   'kolora-ink-quezon-city': "Your Kolorflex acrylic water-based inks are used for kraft liners, white boards and tissue papers.",
   'antler-general-industries-piliyandala': "Your company manufactures fabric-printing inks for local businesses and international clients.",
+  'pinturas-prisma-santa-teresa-del-tuy': "Your P55 zinc-chromate primer uses alkyd resins for iron, steel and galvanized structures.",
 }

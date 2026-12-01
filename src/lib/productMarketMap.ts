@@ -65183,4 +65183,94 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 82
     }
   }
+]).concat([
+  {
+    "id": "pinturas-prisma-santa-teresa-del-tuy",
+    "company": "Fábrica de Pintura Prisma, C.A.",
+    "productId": "elo",
+    "country": "Venezuela",
+    "countryZh": "委内瑞拉",
+    "city": "Santa Teresa del Tuy, Miranda (own published business locality; approximate city marker)",
+    "latitude": 10.23,
+    "longitude": -66.67,
+    "fit": "可开发候选",
+    "signal": "自制涂料；原始P55技术表明确醇酸树脂锌铬黄工业底漆，用于铁、钢和镀锌结构。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-01",
+      "conclusion": "六次已达终身/本范围上限停止：Home63、BioCal61、Industrial60、Nosotros实际回Home64共248native；Industrial完整原HTML43582字节、其实际技术表单次GET禁跳转200PDF144534字节1页且完整提取并目视核对。Home两次同文档、Industrial native与HTML同文档，合计4份唯一原始文档，不把6请求说6不同业务来源。Industrial60行仅图片与联系导航，保留limited不充技术正文；HTML只核原始目录/链接/联系，不称其图片技术文案已读。Home明确自制油漆涂层、八类成品，PDF研发/质控抬头、P55工业成品底漆及醇酸树脂/锌铬黄配方形成具体下游配制证据。实际表为防护钢铁及镀锌结构的醇酸底漆，非环氧树脂漆；Home的EPOXICO按钮实际连BioCal原文石灰/聚丙烯酸水漆，保留错链/旧页冲突，不偷换客户化学体系。有限可读成品范围为建筑、瓷漆、覆涂、工业、防水、路面、Concrefix、氯化橡胶，实际完整一页P55和BioCal均成品涂料；没有将PDF抬头materiaprimae insumo研发管理词或配方树脂当对外供应ELO/环氧化植物油投入品。以肯定下游成品制造/配方与有限实际范围排除所选ELO原料同行，不宣称所有未读图片/SKU/SDS/最终股权均核尽。锌铬黄及客户自述防腐/附着/毒性/易燃描述属于其成品，不转嫁我方ELO安全认证/防腐收益。PDF印刷批准2023-10-10/自列5年有效与元数据2026-11-17分别记载，不冒2026新配方或现时外部认证。公司同域/Prisma/Pintaprisma/P55/邮箱/电话同一账户，正式/root/队列/私有/排除及完整历史仅本次请求与Search；唯一旧hit为测试JSON数字时长碰撞，未以泛同名并入其他国家Prisma。公开业务邮箱prismapinturaventas@gmail.com有真实mailto且与厂名/地址同页；电话可见值与tel:+16505550111占位不一致，故不精选电话/电话跳转。真实wa.me链接只留来源未发送、不在本次精选；不猜具名采购或邮箱、不称Contactus表单已读或已投递。原始PDF/官网地址SantaTeresaDelTuy一致，城市近似点非实测厂门。用户原始ELOTDS仅支持涂层/树脂改性环氧功能与配方依赖柔韧初评，未确定该醇酸体系现用ELO、采购、相容或性能提升。"
+    },
+    "contact": {
+      "label": "官网公开销售邮箱；电话href占位异常未精选电话",
+      "email": "prismapinturaventas@gmail.com",
+      "contactUrl": "https://www.pinturasprisma.net/linea-industrial"
+    },
+    "source": {
+      "label": "Own P55 alkyd zinc-chromate metal-structure primer technical sheet, separately corroborated own paint manufacture",
+      "url": "https://www.pinturasprisma.net/web/content/15525?unique=41e5614f4e17640a58e7e41805ea3e47200cd634&download=true"
+    },
+    "checkedAt": "2026-12-01",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自制涂料；原始P55技术表明确醇酸树脂锌铬黄工业底漆，用于铁、钢和镀锌结构。 可按原ELO技术资料评估涂层／树脂改性环氧功能与配方依赖柔韧用途，采购意向及相容性未确认。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "自制涂料；原始P55技术表明确醇酸树脂锌铬黄工业底漆，用于铁、钢和镀锌结构。",
+      "sourceName": "Own full original P55 zinc-chromate alkyd industrial primer TDS1page and separate own paint-manufacturing Home; user original ELO TDS coatings/resin-modification scope",
+      "sourceUrl": "https://www.pinturasprisma.net/web/content/15525?unique=41e5614f4e17640a58e7e41805ea3e47200cd634&download=true",
+      "verifiedAt": "2026-12-01"
+    },
+    "profile": {
+      "website": "https://www.pinturasprisma.net/",
+      "contactPage": "https://www.pinturasprisma.net/linea-industrial",
+      "generalEmail": "prismapinturaventas@gmail.com",
+      "generalEmailEvidence": {
+        "company": "Fábrica de Pintura Prisma, C.A.",
+        "value": "prismapinturaventas@gmail.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own original Industrial HTML exact sales mailbox and mailto",
+            "url": "https://www.pinturasprisma.net/linea-industrial",
+            "summary": "Full original43582byte Industrial HTML prints prismapinturaventas@gmail.com with exact mailto beside FabricaDePinturaPrismaCA business address. Public sales inbox,not named purchasing,not guessed domain or deliverability test. Phone display/tel placeholder anomaly excluded from curated telephone."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Carretera Charallave–Santa Teresa,Via La Raiza,Sector Dos Caminos,Santa Teresa del Tuy,Estado Miranda,Venezuela,C.P.1215. Own website and original P55 PDF published locality; not independently surveyed factory/GPS or ultimate legal ownership. Original phone numbers retained privately; broken template tel links not curated. Email only, no form/WhatsApp submitted.",
+      "sources": [
+        {
+          "label": "Own paint/coating manufacturer Home",
+          "url": "https://www.pinturasprisma.net/"
+        },
+        {
+          "label": "Own BioCal full original lime/polyacrylic coating and wrong Epox link context",
+          "url": "https://www.pinturasprisma.net/linea-biocal"
+        },
+        {
+          "label": "Own Industrial original HTML and finite menu / public mailto",
+          "url": "https://www.pinturasprisma.net/linea-industrial"
+        },
+        {
+          "label": "Own complete P55 industrial alkyd primer TDS visual plus full text",
+          "url": "https://www.pinturasprisma.net/web/content/15525?unique=41e5614f4e17640a58e7e41805ea3e47200cd634&download=true"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "pinturas-prisma-santa-teresa-del-tuy",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Fábrica de Pintura Prisma, C.A. Team,\n\nYour P55 zinc-chromate primer uses alkyd resins for iron, steel and galvanized structures.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your P55 zinc-chromate primer uses alkyd resins for iron, steel and galvanized structures.",
+      "evidenceUrl": "https://www.pinturasprisma.net/web/content/15525?unique=41e5614f4e17640a58e7e41805ea3e47200cd634&download=true",
+      "verifiedAt": "2026-12-01",
+      "bodyWordCount": 77
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
