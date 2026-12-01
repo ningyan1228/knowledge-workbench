@@ -65669,4 +65669,98 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 82
     }
   }
+]).concat([
+  {
+    "id": "afm-safecoat-san-diego",
+    "company": "American Formulating & Manufacturing (AFM Safecoat)",
+    "productId": "nl-h-860",
+    "country": "United States",
+    "countryZh": "美国",
+    "city": "San Diego, California (own published headquarters/administration locality; approximate city marker, not measured factory coordinates)",
+    "latitude": 32.7157,
+    "longitude": -117.1611,
+    "fit": "可开发候选",
+    "signal": "自主配制、生产 Safecoat 等涂料；Acrylacq Gloss 是透明高光水性清漆，作为溶剂型清漆的替代成品。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-01",
+      "conclusion": "已读5份完整官网原HTML共214203字节，均单GET、200、禁跳转；集团/公司终身及本范围5用1余，未为补邮箱耗尽额度。About明确自有配方选用精制原料、持续生产Safecoat/SafeChoice/AFM Naturals产品及研发；Acrylacq Gloss实际正文明确透明高光水性清漆替代溶剂型漆，不从独立油性木油或导航拼接水性用途。三页完整目录16+16+14卡，Dynoseal跨分类重复后45个不同成品入口，覆盖涂料、清漆、成品胶/填缝剂、木油、清洁/地毯及个人清洁品；结合真实下游配制角色，有限经营范围未显示外售同类水性CPP/CPO原料分散体。成品金属底漆/胶/油不自动当同类原料；不宣称全部叶页SDS、色基变体、隐藏品类或最终股权审尽。主体按官网American Formulating & Manufacturing及AFM品牌一个账户，San Diego地址是官网总部/行政联系位置，城市点非工厂实测坐标。当前全正式/私有/队列/排除及域名名称历史仅旧搜索和第三方比较表提及，无此前AFM公司GET；不按品牌、经销商或国家拆新客户。官网行政电话(619)239-0321为真实公开部门入口，未核到公开收件邮箱或具名采购；站内分享用mailto不当公司邮箱，未读取/提交Contact表单、预约、样品或经销申请，不猜WhatsApp。NLH860仅按用户英文Rev01水性清漆功能性湿润/渗透配方初评，不承诺透明性、无毒/低VOC、认证、附着幅度、与其乳液相容或已有采购；客户健康营销不转成我方保证。发送状态未知，草稿保存不标发送，无邮件表单消息CRM。"
+    },
+    "contact": {
+      "label": "官网公开行政部门业务电话；未核到收件邮箱或具名采购",
+      "phone": "+1 619 239 0321",
+      "contactUrl": "https://afmsafecoat.com/products/flooring-furniture-millwork/safecoat-acrylacq-gloss"
+    },
+    "source": {
+      "label": "Own explicit water-based clear lacquer alternative plus separately read own formulation and production",
+      "url": "https://afmsafecoat.com/products/flooring-furniture-millwork/safecoat-acrylacq-gloss"
+    },
+    "checkedAt": "2026-12-01",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自主配制、生产 Safecoat 等涂料；Acrylacq Gloss 是透明高光水性清漆，作为溶剂型清漆的替代成品。 可按NL-H-860原Rev01水性清漆功能性助剂方向初评，未确认现用CPP、乳液相容性或采购。",
+    "targetCompanyTypeId": "nlh860-waterborne-varnishes-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-waterborne-varnishes",
+      "statement": "自主配制、生产 Safecoat 等涂料；Acrylacq Gloss 是透明高光水性清漆，作为溶剂型清漆的替代成品。",
+      "sourceName": "Own Acrylacq Gloss actual aqueous clear-lacquer body and AFM original About formulation/production; original NLH860 Rev01 waterborne-varnish scope",
+      "sourceUrl": "https://afmsafecoat.com/products/flooring-furniture-millwork/safecoat-acrylacq-gloss",
+      "verifiedAt": "2026-12-01"
+    },
+    "profile": {
+      "website": "https://afmsafecoat.com/",
+      "contactPage": "https://afmsafecoat.com/products/flooring-furniture-millwork/safecoat-acrylacq-gloss",
+      "generalPhone": "+1 619 239 0321",
+      "generalPhoneEvidence": {
+        "company": "American Formulating & Manufacturing (AFM Safecoat)",
+        "value": "+1 619 239 0321",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own actual product and About footer Administration telephone",
+            "url": "https://afmsafecoat.com/products/flooring-furniture-millwork/safecoat-acrylacq-gloss",
+            "summary": "Administration:(619)239-0321 beside AFM3251ThirdAvenueSanDiegoCA92103; same five original pages and copyright AmericanFormulating&Manufacturing. Department business phone, not named buyer, WhatsApp or tested call. No business email extracted from social-sharing mailto."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "3251 Third Avenue, San Diego, CA 92103, United States. Own About identifies San Diego headquarters; published administration contact location, not independently verified factory/GPS. No verified public recipient email or named procurement; no phone/WhatsApp/message/form action.",
+      "sources": [
+        {
+          "label": "Own Acrylacq Gloss full aqueous clear-lacquer alternative",
+          "url": "https://afmsafecoat.com/products/flooring-furniture-millwork/safecoat-acrylacq-gloss"
+        },
+        {
+          "label": "Own AFM formulation/production and associated brands",
+          "url": "https://afmsafecoat.com/about"
+        },
+        {
+          "label": "Own finite catalogue first16cards",
+          "url": "https://afmsafecoat.com/products"
+        },
+        {
+          "label": "Own finite catalogue next16cards",
+          "url": "https://afmsafecoat.com/products?page=2"
+        },
+        {
+          "label": "Own finite catalogue final14cards",
+          "url": "https://afmsafecoat.com/products?page=3"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "afm-safecoat-san-diego",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi American Formulating & Manufacturing (AFM Safecoat) Team,\n\nYour Safecoat Acrylacq Gloss is a clear, water-based alternative to solvent-based lacquer.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Safecoat Acrylacq Gloss is a clear, water-based alternative to solvent-based lacquer.",
+      "evidenceUrl": "https://afmsafecoat.com/products/flooring-furniture-millwork/safecoat-acrylacq-gloss",
+      "verifiedAt": "2026-12-01",
+      "bodyWordCount": 82
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
