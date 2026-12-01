@@ -64905,4 +64905,98 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 76
     }
   }
+]).concat([
+  {
+    "id": "kelvin-marketing-valenzuela",
+    "company": "Kelvin Adhesives (Kelvin Marketing)",
+    "productId": "nl-8260",
+    "country": "Philippines",
+    "countryZh": "菲律宾",
+    "city": "Valenzuela City, Metro Manila (own published office locality; approximate city marker, not verified factory coordinates)",
+    "latitude": 14.7,
+    "longitude": 120.98,
+    "fit": "可开发候选",
+    "signal": "配制水性白胶用于纸袋、纸箱、纸管与装订；技术团队可开发定制胶黏剂配方。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-01",
+      "conclusion": "5份独立自有原文：包装用途110/About109/成品目录102/Home136共457native，以及联系页单GET禁跳转HTTP200完整原HTML71625bytes。包装页把water-based白胶与纸袋/纸管/纸箱/装订具体配对；Home明确技术团队可创制和开发胶黏剂配方、采购原料及质控，目录说明自有成品由原料选择到质控形成，证明下游配制角色，不仅SEO标题/贸易公司名称。About如实记载1984起原料贸易、1991起提供胶黏剂，不把历史贸易洗掉，也不据此推断现在外售同类CPO；KelvinMarketing自列OurOffice，不冒已测绘自营工厂位置。完整有限可见目录为水性白胶、橡胶胶、E500环氧胶、Griplok木胶/防水/石膏/腻子添加剂与定制成品胶，已读包装与配方用途将其定位下游配制成品；这些环氧/橡胶或建筑添加剂名称不是已证水性氯化聚烯烃/CPP附着促进原料。有限读取未识别外售所选CPO同类原料，不以关键词缺失单独放行，不宣称隐藏SKU/全部SDS/现时原料分销/最终股权已审计。只按用户NL8260原TDS纸张/胶黏剂附着方向初评；不从木胶产品套我方木基材，也不假定客户现在用CPO、我方可直接替换或改善数值。客户RoHS/高初粘/流变/耐久营销不是我方认证与效果。官网明确KelvinMarketing/KelvinAdhesives/Griplok及同域名办公室同池，21精确历史旧痕仅water-oct30ainSearch，其余当前5实际来源及其存档/预留/查询/脚本/元数据，不多扣正文副本也不把缺index当prior0。公开联系页有未提交询价/留言表单、OurOffice及+632.8.9839335；HTML reCAPTCHA过期提示保留，未声称可提交成功。无公开邮箱/明确WhatsApp链接，不猜邮箱、不把Mobile作WhatsApp；网页分享mailto不是业务邮箱。联系电话原样保留，无具名采购人；城市近似点非厂门。终身5余1，本范围总来源额度已用尽，未补第7来源或外联。"
+    },
+    "contact": {
+      "label": "官网公开联系表单页面与公司办公电话；未找到公开邮箱，不构造WhatsApp",
+      "phone": "+632.8.9839335",
+      "contactUrl": "https://kelvinadhesives.com/contact/"
+    },
+    "source": {
+      "label": "Own water-based white-glue packaging applications, own custom-formulation and quality-control statements",
+      "url": "https://kelvinadhesives.com/adhesives-for-packaging-and-labels/"
+    },
+    "checkedAt": "2026-12-01",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "配制水性白胶用于纸袋、纸箱、纸管与装订；技术团队可开发定制胶黏剂配方。 NL8260原TDS支持纸张/胶黏剂附着试评；客户现用原料、采购需求及我方材料在其配方的相容性与效果待技术评估，不作性能保证。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "配制水性白胶用于纸袋、纸箱、纸管与装订；技术团队可开发定制胶黏剂配方。",
+      "sourceName": "Own water-based packaging white-glue application list and separate technical-team custom-formulation/quality-control evidence; original user NL8260 TDS paper/adhesives scope",
+      "sourceUrl": "https://kelvinadhesives.com/adhesives-for-packaging-and-labels/",
+      "verifiedAt": "2026-12-01"
+    },
+    "profile": {
+      "website": "https://kelvinadhesives.com/",
+      "contactPage": "https://kelvinadhesives.com/contact/",
+      "generalPhone": "+632.8.9839335",
+      "generalPhoneEvidence": {
+        "company": "Kelvin Adhesives (Kelvin Marketing)",
+        "value": "+632.8.9839335",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own complete Contact original OurOffice KELVINMARKETING",
+            "url": "https://kelvinadhesives.com/contact/",
+            "summary": "Actual own Contact fullHTML prints OurOffice/KELVINMARKETING,2070CandidoSt.MapulangLupaValenzuelaCityMetroManilaPhilippines,Phone:+632.8.9839335 and separateMobile. Exact businessphone retained,not named purchasing contact or inferredWhatsApp. PublicSendAMessage form remained unsubmitted; captchaexpired text not claimed successful."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "OurOffice:KELVINMARKETING,2070CandidoSt.MapulangLupa,ValenzuelaCity,MetroManila,Philippines. Publishedoffice,not independently verifiedfactory/GPS or legalregistration/ultimateownership. Generalcontactformpage/printedbusinessphone only; no verifiedpublicemail orWhatsApp. Readonlyformnot submitted.",
+      "sources": [
+        {
+          "label": "Own paired aqueous packaging adhesive application",
+          "url": "https://kelvinadhesives.com/adhesives-for-packaging-and-labels/"
+        },
+        {
+          "label": "Own About history including raw-material trader origin",
+          "url": "https://kelvinadhesives.com/aboutkelvinadhesives/"
+        },
+        {
+          "label": "Own finite full finished-adhesive range",
+          "url": "https://kelvinadhesives.com/products/"
+        },
+        {
+          "label": "Own technical-team formulation and raw-material selection/quality control",
+          "url": "https://kelvinadhesives.com/"
+        },
+        {
+          "label": "Own complete unsubmitted Contact office and business channels",
+          "url": "https://kelvinadhesives.com/contact/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "kelvin-marketing-valenzuela",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Kelvin Adhesives (Kelvin Marketing) Team,\n\nYour water-based adhesives serve paper bags, cartons, core tubes and bookbinding.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesive formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your water-based adhesives serve paper bags, cartons, core tubes and bookbinding.",
+      "evidenceUrl": "https://kelvinadhesives.com/adhesives-for-packaging-and-labels/",
+      "verifiedAt": "2026-12-01",
+      "bodyWordCount": 76
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

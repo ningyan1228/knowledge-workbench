@@ -794,4 +794,5 @@ export const leadEmailFacts: Record<string, string> = {
   'agl-tullan-miguel-hidalgo': "Your AquaTull water-based flexographic inks serve tissue paper, folding cartons and corrugated-box printing.",
   'globalnavy-palmela': "Your GlobalDur GN107 Epoxy Flexible is a solvent-free epoxy coating for glass-fibre lamination on steel or concrete.",
   'primaperkasa-intiswadaya-jakarta': "Your Primainx printing-ink range includes water-based inks manufactured in-house.",
+  'kelvin-marketing-valenzuela': "Your water-based adhesives serve paper bags, cartons, core tubes and bookbinding.",
 }
