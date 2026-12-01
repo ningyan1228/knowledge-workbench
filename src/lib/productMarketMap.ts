@@ -65470,4 +65470,86 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 78
     }
   }
+]).concat([
+  {
+    "id": "expertack-sfax",
+    "company": "ExperTack",
+    "productId": "nl-8260",
+    "country": "Tunisia",
+    "countryZh": "突尼斯",
+    "city": "Sfax (own published business office locality; approximate city marker, not surveyed factory coordinates)",
+    "latitude": 34.74,
+    "longitude": 10.76,
+    "fit": "可开发候选",
+    "signal": "自制技术胶黏剂；水性纸盒胶用于纸板覆合、折叠糊盒机和涂覆或覆膜纸盒搭口粘接。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-01",
+      "conclusion": "2份完整自有原HTML203518bytes皆单GET禁跳转200：Home126041和纸盒应用77477，无失败/重复。Home明确2009创立、突尼斯胶黏剂制造及技术胶、客户项目设计到应用、研发和定制解决方案，并列生产/技术商务/质量/R&D等职能，未读取具名人员，不将WordPress作者ExperTack2019或职能标题当采购负责人。纸盒页具体说明colles aqueuses、水性纸板覆合胶、自动高频plieuses-colleuses糊盒机、涂覆/覆膜纸盒搭口及改性乙烯基单/双面瓦楞胶，形成自制下游胶黏剂和纸/纸板用途正据；涂层/覆膜化学未披露，不推PP/TPO/PE，也不把另一独立热熔胶菜单拼接作这款水性胶体系。有限完整Home/纸盒应用及可见产品菜单是纸加工、卫生用品、印刷、纸管、纸袋信封、纸盒、木材家具、皮鞋和热熔成品胶解决方案，研发定制围绕成品粘接应用，不将改性乙烯基黏结组分或供应商/高校合作表述当对外销售水性CPO/CPP原料；已读范围未识别同类氯化聚烯烃附着促进原料外售，以明确成品配制角色与有限业务范围作所选输入品排除，不宣称全部未读SDS/隐藏目录/最终持股已审尽。官网历史2021更新时间及2009创立不冒2026新工厂；网页AAA占位、重复团队区块和空人员名保留限制，不将其当实地工厂审计。办公地址AppartementA13ResidenceFERSI/MahdiaKM2/AlBostene3099Sfax，不冒厂门坐标，城市近似点。全正式/root/私有/排除/队列、完整域名/名称/电话/邮箱历史仅旧Search和本轮来源/副本，没有此前公司GET；ExperTack同域、法英语言、电话邮箱一个账户，未据同城或业务相似推定与其他企业共同持股或母子关系。footer原文明文contact@expertack.com与CONTACTINFO同段且两份原文一致，取公开公司邮箱，不依赖头部数字实体/反爬解码或猜邮箱，不冒具名采购；phone +21674215644原样核实，未精选额外phone/WhatsApp。未读取联系表单；联系入口指向含真实公司业务信息的纸盒原文页，不称已看ContactURL表单或已提交。只按用户NL8260原始TDS纸张/胶黏剂附着用途初评，未确认客户现用CPO、采购、我方与PVAc/改性乙烯基体系的相容、VOC/耐久/剥离提升或认证。共享发送未知，准备草稿不标未发/已发，无邮件表单消息CRM。"
+    },
+    "contact": {
+      "label": "官网公开公司邮箱；未读取联系表单，不推断WhatsApp",
+      "email": "contact@expertack.com",
+      "contactUrl": "https://expertack.com/nossolutions/transformation-de-papier/emballage-en-carton/"
+    },
+    "source": {
+      "label": "Own complete water-based carton adhesive application paired with separate own adhesive manufacturing and R&D evidence",
+      "url": "https://expertack.com/nossolutions/transformation-de-papier/emballage-en-carton/"
+    },
+    "checkedAt": "2026-12-01",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自制技术胶黏剂；水性纸盒胶用于纸板覆合、折叠糊盒机和涂覆或覆膜纸盒搭口粘接。 NL8260原TDS支持纸张/胶黏剂附着试评；客户现用原料、乳液相容性及采购意向待核，不作性能保证。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "自制技术胶黏剂；水性纸盒胶用于纸板覆合、折叠糊盒机和涂覆或覆膜纸盒搭口粘接。",
+      "sourceName": "Own complete aqueous carton adhesives/application and own technical-adhesive manufacturing/custom R&D original; user original NL8260 TDS paper/adhesives scope",
+      "sourceUrl": "https://expertack.com/nossolutions/transformation-de-papier/emballage-en-carton/",
+      "verifiedAt": "2026-12-01"
+    },
+    "profile": {
+      "website": "https://expertack.com/",
+      "contactPage": "https://expertack.com/nossolutions/transformation-de-papier/emballage-en-carton/",
+      "generalEmail": "contact@expertack.com",
+      "generalEmailEvidence": {
+        "company": "ExperTack",
+        "value": "contact@expertack.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own original Home and carton-adhesive CONTACT INFO cleartext mailbox",
+            "url": "https://expertack.com/nossolutions/transformation-de-papier/emballage-en-carton/",
+            "summary": "Both complete own originals print contact@expertack.com in CONTACTINFO alongside Sfax business-office address and phones. General company mailbox,not named purchasing contact; no guess,protected-field decoding or deliverability test."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Appartement A13, Résidence FERSI, Route Mahdia km2, Al Bostene,3099 Sfax,Tunisia. Own published business office, not factory/GPS verification or independently surveyed legal suffix/ultimate control. Public company mailbox only; no contact form/WhatsApp submitted or sending-state inference.",
+      "sources": [
+        {
+          "label": "Own manufacturing/custom-formulation/R&D and finite finished-adhesive menus",
+          "url": "https://expertack.com/"
+        },
+        {
+          "label": "Own complete water-based carton adhesive applications and company public mailbox",
+          "url": "https://expertack.com/nossolutions/transformation-de-papier/emballage-en-carton/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "expertack-sfax",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi ExperTack Team,\n\nYour water-based adhesives serve carton lamination and folder-gluers, including coated or laminated carton flaps.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesive formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your water-based adhesives serve carton lamination and folder-gluers, including coated or laminated carton flaps.",
+      "evidenceUrl": "https://expertack.com/nossolutions/transformation-de-papier/emballage-en-carton/",
+      "verifiedAt": "2026-12-01",
+      "bodyWordCount": 76
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
