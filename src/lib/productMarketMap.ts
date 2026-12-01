@@ -64289,4 +64289,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 75
     }
   }
+]).concat([
+  {
+    "id": "colora-ink-cali",
+    "company": "Colora Ink S.A.S.",
+    "productId": "nl-h-860",
+    "country": "Colombia",
+    "countryZh": "哥伦比亚",
+    "city": "Cali (own published business city; approximate city marker, factory street unverified)",
+    "latitude": 3.45,
+    "longitude": -76.53,
+    "fit": "可开发候选",
+    "signal": "哥伦比亚Cali自制水性柔印油墨及定制颜色；FLEXO AGUA ABSORBENT明确用于吸收性纸和纸板，另列低吸收基材HD系列。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-01",
+      "conclusion": "5次真实公司请求268原生行，0失败/跳转/改写；Home与Nosotros点击返回同一80行首页，两次均扣额，独立文档仅4份188行，不能当5个独立来源或两条独立制造证据。完整水性墨44行明确自制特殊颜色、吸收性纸纸板用FLEXO AGUA ABSORBENT及低吸收HD系列；首页另明自制水性柔印/offset/安全油墨、定制配方和建筑乙烯基漆，不是仅印刷或经销。官网真实供应醇酸树脂和松香衍生物保留：这些明确化学类别不是选定水性氯化聚丙烯/聚烯烃分散体；不能因所有resinas词判同行，也不能隐藏原料销售。独立胶黏剂24行明确淀粉来源天然/可食组分和PVA成品胶；水墨的Bases/Extender仅该水墨产品组中的品类，未将其擅自认作纯CPP/CPO树脂输入或承诺其化学组成。有限所读官网业务/产品用途未识别同类CPP/CPO/水性聚烯烃附着输入外售；此结论综合明确制造、产品应用及实际披露树脂/胶类别，不只靠无CPO关键词。清洗剂/offset/全部SDS和隐藏定制项目未逐项读尽，最终股权和外部工商存续未审，不声称所有SKU原料边界穷尽。公司名称后缀及Cali来自当前官网页尾，城市标记非工厂门址；无街道/厂房产能/注册号猜测。管理商业邮箱在5次正文重复且联系页明确归属公司，只作部门业务邮箱，不推具名采购/经理。原文两手机号均保留，不从电话生成WhatsApp；因页面未列国家码，本轮只保存原文3137671499而不合成未公开+57作为证据。12项历史只有旧泛Search、明确0GET的CPP范围排查和其复制上下文，旧因水性不匹配溶剂CPP未抓，不是既有客户，prior0有历史核对而非缺index即判0。同域/ColoraInk/ColoraInkSAS/Cali/所有品类同一终身池5/rem1。H860用户Rev01仅支持水性油墨功能助剂的颜料润湿/渗透初评，不移用客户附着/干燥/环保/颜色性能，不保证纸品配方相容或实际采购。"
+    },
+    "contact": {
+      "label": "官网公开商业管理部门邮箱和原文业务手机号；非具名采购，未构造WhatsApp",
+      "email": "gerenciacomercial@coloraink.com",
+      "phone": "3137671499",
+      "contactUrl": "https://coloraink.com/index.php/contacto/"
+    },
+    "source": {
+      "label": "Own manufacture of aqueous flexographic inks for absorbent paper and cardboard",
+      "url": "https://coloraink.com/index.php/tintas-base-agua/"
+    },
+    "checkedAt": "2026-12-01",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "哥伦比亚Cali自制水性柔印油墨及定制颜色；FLEXO AGUA ABSORBENT明确用于吸收性纸和纸板，另列低吸收基材HD系列。 用户NLH860原始Rev01列水性油墨功能性助剂，可由配方团队初评颜料润湿/渗透相关性；客户是否使用或采购CPP及最终油墨相容性未知，不保证印刷附着/颜色/干燥改善。",
+    "targetCompanyTypeId": "nlh860-waterborne-inks-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-waterborne-inks",
+      "statement": "哥伦比亚Cali自制水性柔印油墨及定制颜色；FLEXO AGUA ABSORBENT明确用于吸收性纸和纸板，另列低吸收基材HD系列。",
+      "sourceName": "Own exact aqueous FLEXO AGUA ABSORBENT paper/carton product and explicit custom colour manufacture; original user H860 Rev01 TDS",
+      "sourceUrl": "https://coloraink.com/index.php/tintas-base-agua/",
+      "verifiedAt": "2026-12-01"
+    },
+    "profile": {
+      "website": "https://coloraink.com/",
+      "contactPage": "https://coloraink.com/index.php/contacto/",
+      "generalEmail": "gerenciacomercial@coloraink.com",
+      "generalPhone": "3137671499",
+      "generalEmailEvidence": {
+        "company": "Colora Ink S.A.S.",
+        "value": "gerenciacomercial@coloraink.com",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own current contact page and exact repeated business email",
+            "url": "https://coloraink.com/index.php/contacto/",
+            "summary": "gerenciacomercial@coloraink.com explicitly printed with Colora Ink S.A.S. and Cali business mobiles, repeated on all read originals. Commercial management department,not named buyer or deliverability proof."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "generalPhoneEvidence": {
+        "company": "Colora Ink S.A.S.",
+        "value": "3137671499",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own actual current contact page company mobiles",
+            "url": "https://coloraink.com/index.php/contacto/",
+            "summary": "3137671499 and 3188840167 printed as company business mobiles. First exact original retained; country code/WhatsApp/person not inferred."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Cali-Colombia is the own published business city. No street, precise plant location or external legal registry audit. Second public mobile3188840167 retained in source. Own site legal name ColoraInkSAS is an operator claim,not independently verified registration/ultimateownership. Approximate city marker.",
+      "sources": [
+        {
+          "label": "Own original https://coloraink.com/",
+          "url": "https://coloraink.com/"
+        },
+        {
+          "label": "Own original https://coloraink.com/index.php/tintas-base-agua/",
+          "url": "https://coloraink.com/index.php/tintas-base-agua/"
+        },
+        {
+          "label": "Own original https://coloraink.com/index.php/contacto/",
+          "url": "https://coloraink.com/index.php/contacto/"
+        },
+        {
+          "label": "Own original https://coloraink.com/index.php/pegantes/",
+          "url": "https://coloraink.com/index.php/pegantes/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "colora-ink-cali",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Colora Ink S.A.S. Team,\n\nYou manufacture water-based flexographic inks for absorbent paper and cardboard, including custom colours.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "You manufacture water-based flexographic inks for absorbent paper and cardboard, including custom colours.",
+      "evidenceUrl": "https://coloraink.com/index.php/tintas-base-agua/",
+      "verifiedAt": "2026-12-01",
+      "bodyWordCount": 80
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
