@@ -801,4 +801,5 @@ export const leadEmailFacts: Record<string, string> = {
   'hb-body-sindos': "Your P340 PLASTOFIX primer lists stainless steel, aluminium, bare steel and galvanized substrates.",
   'berd-paints-yerevan': "Your BERD water-dispersion acrylic paints use travertine powder and water for walls and ceilings.",
   'expertack-sfax': "Your water-based adhesives serve carton lamination and folder-gluers, including coated or laminated carton flaps.",
+  'torginol-paints-georgetown': "Your Torga Shield is a water-based clear coating for interior and exterior Torgatex textured finishes.",
 }

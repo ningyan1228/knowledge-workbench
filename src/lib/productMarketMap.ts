@@ -65552,4 +65552,121 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 76
     }
   }
+]).concat([
+  {
+    "id": "torginol-paints-georgetown",
+    "company": "Torginol Paints Inc.",
+    "productId": "nl-h-860",
+    "country": "Guyana",
+    "countryZh": "圭亚那",
+    "city": "Georgetown, Ruimveldt (own factory locality; approximate city marker, not measured factory coordinates)",
+    "latitude": 6.8,
+    "longitude": -58.16,
+    "fit": "可开发候选",
+    "signal": "自制 Torga／Arbo 涂料；Torga Shield 是用于 Torgatex 纹理饰面的内外用水性透明保护罩面。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-01",
+      "conclusion": "同一GuyanaContinental/Torginol集团6次来源含1次父域fetch失败已达终身/本scope上限STOP，不另开品牌/分公司预算。5完整原HTML1703946bytes：Watercategory346349、Shield355551、About323762、Relatedpage1 348235/page2 330049，全为单GET禁跳转200，无重复文档、无公司JS/素材下载执行。Shield实际产品正文明确water-based/semi-gloss protective clear coating、内外Torgatex纹理成品罩面及自来水清洗工具，配合水性目录真实产品归类，可按用户原NLH860Rev01水性清漆/罩光油方向试评；不从导航将独立木器/油性工业产品拼作水性木漆，不猜现用CPP/PP或透明配方含颜料炭黑。About明确TorginolPaintsInc在1960创立、SwarnKumarPuri、ContinentalGroupOfCompanies成员、自制Torga/Arbo装饰/工业/家具涂料及涂料相关产品，页脚直接标FACTORY与GuyanaGeorgetownRuimveldt9-12IndustrialEstate。1960为官网历史，不冒2026新投产，城市点非工厂GPS。完整水性页9成品及两页Related共13可见项目包括填料、亚麻油腻子/腻子油、颜料、溶剂/清洗/脱漆防霉用品，保留非纯成品化工业务；其功能是成品修补/着色/稀释/清洁，不将未环氧化腻子油或一般颜料溶剂等同所选水性CPP/聚烯烃功能分散体。以实际自制水性罩面与明确有限可读经营/相关投入品范围作所选原料同行排除，不宣称所有未读SKU/SDS/最终持股或父集团全部事业已审尽。父集团HTTPS域名一次TypeErrorfetchfailed未返回HTTP/body，失败计1冻结，不猜DNS/TLS原因，不换host/provider/协议重试；官网父域链接host含%20空格异常保留，未访问错误host/执行链接。主体以已读Torginol制造部门与已披露集团关系为边界，失败父域不伪装作集团产品核验，也不臆测父集团经营所选CPO。全正式/root/私有/排除/队列及精确域名/公司名称/电话/集团全历史未有该Guyana原网页GET；旧其他国家同词线索是搜索层面非已证股权，当前独立法定式运营名/所在地/工厂/创办人/集团与TorgaArbo品牌分别核实，不只按国家改名制造新增，已知集团与各门店/分销点同一账户。公开supports@torginolpaints.com在五原文正文及真实mailto一致，明确TechnicalSupport业务入口，作为共享技术部门邮箱，不冒销售/采购负责人或具名收件人；未精选电话/WhatsApp，未读取Contact表单，产品页直接有技术联系与工厂地址，未点击登录/找回密码/购物车或发请求。用户原Rev01仅支持水性清漆功能性湿润/渗透配方初评，实际乳液相容与最终稳定性须验证，不承诺透明度/水藻防霉/防水/光泽/干燥/耐候提升、低氯/阴离子/MAH或客户采购。共享发送未知，草稿不标发送，无外联CRM。"
+    },
+    "contact": {
+      "label": "官网公开技术支持部门邮箱；未确认具名采购，不推定WhatsApp",
+      "email": "supports@torginolpaints.com",
+      "contactUrl": "https://torginolpaints.com/product/torga-shield-overglaze/"
+    },
+    "source": {
+      "label": "Own full water-based clear protective overglaze for textured finishes; separately verified own paint manufacture",
+      "url": "https://torginolpaints.com/product/torga-shield-overglaze/"
+    },
+    "checkedAt": "2026-12-01",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自制 Torga／Arbo 涂料；Torga Shield 是用于 Torgatex 纹理饰面的内外用水性透明保护罩面。 可按H860原Rev01水性清漆/罩光油功能性助剂用途初评，客户现用原料、乳液相容和采购未确认。",
+    "targetCompanyTypeId": "nlh860-waterborne-varnishes-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-waterborne-varnishes",
+      "statement": "自制 Torga／Arbo 涂料；Torga Shield 是用于 Torgatex 纹理饰面的内外用水性透明保护罩面。",
+      "sourceName": "Own Shield explicit aqueous protective clear coating and Torginol manufacture original; user NLH860 Rev01 water-based varnish functional-additive scope",
+      "sourceUrl": "https://torginolpaints.com/product/torga-shield-overglaze/",
+      "verifiedAt": "2026-12-01"
+    },
+    "profile": {
+      "website": "https://torginolpaints.com/",
+      "contactPage": "https://torginolpaints.com/product/torga-shield-overglaze/",
+      "generalEmail": "supports@torginolpaints.com",
+      "generalEmailEvidence": {
+        "company": "Torginol Paints Inc.",
+        "value": "supports@torginolpaints.com",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own full Shield original explicit Technical Support mailbox and mailto",
+            "url": "https://torginolpaints.com/product/torga-shield-overglaze/",
+            "summary": "Actual product body explicitly labels ForTechnicalSupport supports@torginolpaints.com and contains exact mailto; repeated on own About and both finite related-product pages beside Guyana factory address. Shared technical department business mailbox, not named buyer, procurement or generic sales. No deliverability or message test."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "departmentEmails": [
+        {
+          "department": "Technical",
+          "email": "supports@torginolpaints.com",
+          "source": {
+            "label": "Own Technical Support",
+            "url": "https://torginolpaints.com/product/torga-shield-overglaze/"
+          },
+          "emailEvidence": {
+            "company": "Torginol Paints Inc.",
+            "value": "supports@torginolpaints.com",
+            "kind": "department",
+            "publicBusiness": true,
+            "sources": [
+              {
+                "label": "Own full Shield original explicit Technical Support mailbox and mailto",
+                "url": "https://torginolpaints.com/product/torga-shield-overglaze/",
+                "summary": "Actual product body explicitly labels ForTechnicalSupport supports@torginolpaints.com and contains exact mailto; repeated on own About and both finite related-product pages beside Guyana factory address. Shared technical department business mailbox, not named buyer, procurement or generic sales. No deliverability or message test."
+              }
+            ],
+            "verifiedAt": "2026-12-01"
+          }
+        }
+      ],
+      "contacts": [],
+      "address": "FACTORY:9-12 Industrial Estate,Ruimveldt,Georgetown,Guyana. Own published factory locality; approximate Georgetown marker,not independent factory/GPS or ultimateownership audit. Torginol own About names Continental Group of Companies; failed parent-site request disclosed,not claimed successful. Technical business email only,no verified named procurement or WhatsApp/form action.",
+      "sources": [
+        {
+          "label": "Own current aqueous coating category nine products",
+          "url": "https://torginolpaints.com/product-category/decorative-coatings/decorative-water-based-coating/"
+        },
+        {
+          "label": "Own Shield actual water-based clear protective coating and technical mail",
+          "url": "https://torginolpaints.com/product/torga-shield-overglaze/"
+        },
+        {
+          "label": "Own Torginol manufacture,Continental membership,Torga/Arbo brands and factory",
+          "url": "https://torginolpaints.com/about-us/"
+        },
+        {
+          "label": "Own finite related products first ten items",
+          "url": "https://torginolpaints.com/product-category/paint-related-products/"
+        },
+        {
+          "label": "Own finite related products remaining three items",
+          "url": "https://torginolpaints.com/product-category/paint-related-products/page/2/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "torginol-paints-georgetown",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Torginol Paints Inc. Team,\n\nYour Torga Shield is a water-based clear coating for interior and exterior Torgatex textured finishes.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Torga Shield is a water-based clear coating for interior and exterior Torgatex textured finishes.",
+      "evidenceUrl": "https://torginolpaints.com/product/torga-shield-overglaze/",
+      "verifiedAt": "2026-12-01",
+      "bodyWordCount": 82
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
