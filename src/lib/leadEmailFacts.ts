@@ -789,4 +789,5 @@ export const leadEmailFacts: Record<string, string> = {
   'novasim-buzau': "Your ECOSTICK two-component epoxy floor coating is intended for concrete floors in garages, industrial halls and warehouses.",
   'polykoat-mosquera': "Your TOP EP-5015 is a pigmented, two-component epoxy finish for self-leveling systems and industrial floors.",
   'colora-ink-cali': "You manufacture water-based flexographic inks for absorbent paper and cardboard, including custom colours.",
+  'recubria-bajos-de-haina': "Your Epoxy Coat 100SL is a high-gloss, self-leveling epoxy coating for industrial flooring systems.",
 }

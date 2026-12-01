@@ -64395,4 +64395,114 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 80
     }
   }
+]).concat([
+  {
+    "id": "recubria-bajos-de-haina",
+    "company": "Recubria SRL",
+    "productId": "elo",
+    "country": "Dominican Republic",
+    "countryZh": "多米尼加共和国",
+    "city": "Bajos de Haina (own published company contact locality; approximate city marker, exact factory street unverified)",
+    "latitude": 18.42,
+    "longitude": -70.03,
+    "fit": "可开发候选",
+    "signal": "在多米尼加自主开发配方及制造工业表面涂层；Epoxy Coat 100SL为工业地坪系列中的高光自流平环氧涂层。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-01",
+      "conclusion": "完整自有首页110/公司历史与制造114/全部产品组入口82/具体环氧聚天冬氨酸成品系列134/公司联系79，五独立原文519原生行，0失败/跳转/改写，终身5/rem1。首页明确工厂配方，About明确2010起自开发配方、2013迁多米尼加、2018由服务单位转工厂及当前1700m2厂房/8800m2工业场地自述，不只施工承包商或经销；厂房面积/实验室/ISO为官网自述未实地/证书独立审验。制造与目前业务身份有独立页面，具体EpoxyCoat100SL高光100%固体自流平成品列工业地坪系列。Home18年/About19年陈述差异保留，不写成当前法人存续年数。真实施工服务、工具耗材、通用溶剂/清洗、砂浆抹灰胶和助剂外售都保留，不把企业假写纯成品漆厂。读到的七产品组用途为工业表面完成系统、施工辅料和工具，具体环氧页列9项：EpoxyCoat100SL、100AS、Novolac100SN、Primer20VP/25VP、Compound101SL、AcrylicSealer45VP、Polyaspartic100HS、UniversalSolvent90SP；其中100AS明确Próximamente未当已投产销售。UniversalSolvent90SP明确稀释环氧/聚天冬氨酸/PU/聚脲，非环氧化植物油生物基增塑稳定添加剂；成品环氧树脂涂层/胶不因epoxy词即当ELO/ESBO同行。有限完整所读业务制造与具体成品/辅料范围未识别ELO/ESBO/环氧化油或同类生物基增塑稳定原料供应，不靠无关键词单独放行；未逐项全部清洗剂/抹灰助剂SDS或隐藏SKU/最终股权，不能宣称全集团原料已审尽。联系正文明确info@recubria.com与+1(849)294-9009，页尾全站反复info@recubria.com.com(info@recubria.co.com)是实际异常并保留，不由错字推邮箱；选正文独立公开正常同域通用邮箱，不承诺投递成功。另公开西语8296614599/英语8098762915并标wa.link，只保留电话事实，无完整目标不构造WhatsApp。CalleFedericoGarciaGodoy51BajosdeHaina为公司联系地址；About仅厂房在多米尼加，不能把该街道当已核厂门GPS，城市近似标记。RecubriaSRL同域和原委内瑞拉起源/多米尼加搬迁当一集团来源池，不制造另一国家客户；历史24项扩展核对未发现早期GET，非缺index就认prior0。用户原ELOTDS仅支持涂料/树脂改性环氧功能及配方依赖柔韧试评，不把客户高固体、导电、无菌、化学/热冲击/耐磨及ISO营销说成我方性能/认证，未知客户现用材料/采购/固化相容。"
+    },
+    "contact": {
+      "label": "当前官网联系正文的通用业务邮箱/电话；页尾异常邮箱保留未采用，无具名采购或WhatsApp构造",
+      "email": "info@recubria.com",
+      "phone": "+1 (849) 294-9009",
+      "contactUrl": "https://www.recubria.com/contactus"
+    },
+    "source": {
+      "label": "Own exact Epoxy Coat100SL self-leveling industrial floor coating and separate factory/formulation statement",
+      "url": "https://www.recubria.com/subcategoria-productos-epoxicos-poliasparticos-y-mas"
+    },
+    "checkedAt": "2026-12-01",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在多米尼加自主开发配方及制造工业表面涂层；Epoxy Coat 100SL为工业地坪系列中的高光自流平环氧涂层。 用户ELO原TDS支持涂料/树脂改性中的环氧功能及配方依赖柔韧初评；实际采购、现用原料及环氧固化相容未知，不保证工业地坪耐磨/防护改善。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "在多米尼加自主开发配方及制造工业表面涂层；Epoxy Coat 100SL为工业地坪系列中的高光自流平环氧涂层。",
+      "sourceName": "Own exact EpoxyCoat100SL flooring product; separate company formulation/manufacture in Dominican Republic; original user ELO TDS",
+      "sourceUrl": "https://www.recubria.com/subcategoria-productos-epoxicos-poliasparticos-y-mas",
+      "verifiedAt": "2026-12-01"
+    },
+    "profile": {
+      "website": "https://www.recubria.com/",
+      "contactPage": "https://www.recubria.com/contactus",
+      "generalEmail": "info@recubria.com",
+      "generalPhone": "+1 (849) 294-9009",
+      "generalEmailEvidence": {
+        "company": "Recubria SRL",
+        "value": "info@recubria.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own actual contact body explicitly labels Recubria SRL, address, phones and valid same-domain business email",
+            "url": "https://www.recubria.com/contactus",
+            "summary": "Contact body independently prints info@recubria.com; sitefooter separately malformed info@recubria.com.com(info@recubria.co.com), retained not corrected into the selected email. General company route,not named buyer/deliverability proof."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "generalPhoneEvidence": {
+        "company": "Recubria SRL",
+        "value": "+1 (849) 294-9009",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own actual company contact body business number",
+            "url": "https://www.recubria.com/contactus",
+            "summary": "Exact +1 (849) 294-9009 under Recubria SRL contactaddress; other Spanish8296614599 and English8098762915 companyphones retained in originals. No personal role or guessedWhatsApp."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own current companycontact: C.FedericoGarciaGodoy#51,BajosdeHaina,DominicanRepublic; exact postal text9100 0 retained as printed,not corrected/independentregistry verified. About says Dominican manufacturingplant after2013 relocation,not separately proven thisstreet isfactoryGPS. Venezuela-origin and Dominicanoperation sameentity/group account,notnewcountryclients. Home18/About19years retained as inconsistent ownexperience claims,not legalage.",
+      "sources": [
+        {
+          "label": "Own original https://www.recubria.com/",
+          "url": "https://www.recubria.com/"
+        },
+        {
+          "label": "Own original https://www.recubria.com/sobre-nosotros",
+          "url": "https://www.recubria.com/sobre-nosotros"
+        },
+        {
+          "label": "Own original https://www.recubria.com/productos",
+          "url": "https://www.recubria.com/productos"
+        },
+        {
+          "label": "Own original https://www.recubria.com/subcategoria-productos-epoxicos-poliasparticos-y-mas",
+          "url": "https://www.recubria.com/subcategoria-productos-epoxicos-poliasparticos-y-mas"
+        },
+        {
+          "label": "Own original https://www.recubria.com/contactus",
+          "url": "https://www.recubria.com/contactus"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "recubria-bajos-de-haina",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Recubria SRL Team,\n\nYour Epoxy Coat 100SL is a high-gloss, self-leveling epoxy coating for industrial flooring systems.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Epoxy Coat 100SL is a high-gloss, self-leveling epoxy coating for industrial flooring systems.",
+      "evidenceUrl": "https://www.recubria.com/subcategoria-productos-epoxicos-poliasparticos-y-mas",
+      "verifiedAt": "2026-12-01",
+      "bodyWordCount": 75
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
