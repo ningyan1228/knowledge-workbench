@@ -65896,4 +65896,114 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 78
     }
   }
+]).concat([
+  {
+    "id": "chroma-australia-sydney",
+    "company": "Chroma Australia Pty Ltd",
+    "productId": "nl-h-860",
+    "country": "Australia",
+    "countryZh": "澳大利亚",
+    "city": "Mount Kuring-gai, Sydney, NSW (own contact locality; approximate Sydney city marker, not factory GPS)",
+    "latitude": -33.8688,
+    "longitude": 151.2093,
+    "fit": "可开发候选",
+    "signal": "官网明确持续在悉尼制造艺术涂料；Jo Sonja 水性聚氨酯清漆用于室内外艺术/装饰绘画项目，提供Gloss、Satin和Matte。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-01",
+      "conclusion": "5次普通单GET禁跳转200，保存5完整原HTML956842字节，无JS执行、附属资源、重试或跳转。About正文明确澳美生产设施；History正文称仍在Sydney制造并介绍Chroma Australia原名Chroma Acrylics及后来成立Chroma Inc.，保守共一个账户及终身额度，不按美国分支或Atelier/Jo Sonja/Chromacryl品牌另计。历史1965和Jim Cobb仅为官网历史，不当当前具名采购、员工或2026产能证明。Jo Sonja原文独立确认water based polyurethane varnishes、Gloss/Satin/Matte及室内外用途，未把油画媒介、所有艺术油墨或所有底涂都称水性。实际完整AU导航呈艺术丙烯/油彩、教育颜料、成品底料、绘画媒介和清漆；疑似原料的Atelier Binder Medium另读正文，系可直接用/兑水封闭画布棉布、隔离罩光用的水性丙烯艺术媒介，与外售水性氯化聚丙烯原料分散体不能等同。结合已读明确成品制造及有限主营范围完成所选CPP/CPO输入同行排除；不宣称审尽每个隐藏SKU、SDS、美国产品线或最终股权。初始全库全历史6痕仅本轮Search/计划，扩组加入Chroma Acrylics/Chromacryl后所有痕仍仅本轮5公司GET及其本地派生记录；正式/root/私有/排除/queue均无旧主体，不因缺索引直接当0。Contact正文及实际mailto确认Marketing公共部门邮箱，非采购负责人；业务电话和地址单独归属。只按用户NL-H-860原始英文Rev01水性清漆功能助剂用途初评，不把客户AP non-toxic/快干/耐久宣称转成我方认证、无黄变、户外性能或相容保证，不声称客户现用CPP、采购、配方替换或pigment需求。清漆可澄清无颜料，草稿仅保守wetting/penetration trials，不杜撰颜料润湿必要性。Sydney地图点为公开联系地所在城市近似点，非工厂测量GPS。当前5用1余，链条完成不补第6联系人/SDS；发送未知，草稿保存不标发，不提交表单订阅、不外联、不写CRM。"
+    },
+    "contact": {
+      "label": "官网Marketing部门公共邮箱、业务电话及联系页；未确认具名采购",
+      "email": "marketing@chromaonline.com",
+      "phone": "+61 2 9457 9922",
+      "contactUrl": "https://chromaonline.com/au/contact-us/"
+    },
+    "source": {
+      "label": "Own continuing Sydney manufacture and Jo Sonja water-based polyurethane varnishes",
+      "url": "https://chromaonline.com/jo-sonja-au/products/chromas-jo-sonja-polyurethane-water-based-varnishes/"
+    },
+    "checkedAt": "2026-12-01",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "官网明确持续在悉尼制造艺术涂料；Jo Sonja 水性聚氨酯清漆用于室内外艺术/装饰绘画项目，提供Gloss、Satin和Matte。 可按原始NL-H-860 Rev.01水性清漆功能助剂范围做材料润湿/渗透初评，现用CPP、配方相容、原料需求及采购均未确认。",
+    "targetCompanyTypeId": "nlh860-waterborne-varnishes-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-waterborne-varnishes",
+      "statement": "官网明确持续在悉尼制造艺术涂料；Jo Sonja 水性聚氨酯清漆用于室内外艺术/装饰绘画项目，提供Gloss、Satin和Matte。",
+      "sourceName": "Own About/History actual Sydney manufacture plus Jo Sonja water-based polyurethane varnish body; original NL-H-860 Rev.01 varnish functional-additive scope",
+      "sourceUrl": "https://chromaonline.com/jo-sonja-au/products/chromas-jo-sonja-polyurethane-water-based-varnishes/",
+      "verifiedAt": "2026-12-01"
+    },
+    "profile": {
+      "website": "https://chromaonline.com/au/",
+      "contactPage": "https://chromaonline.com/au/contact-us/",
+      "generalEmail": "marketing@chromaonline.com",
+      "generalEmailEvidence": {
+        "company": "Chroma Australia Pty Ltd",
+        "value": "marketing@chromaonline.com",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact us exact company Marketing email and mailto",
+            "url": "https://chromaonline.com/au/contact-us/",
+            "summary": "Contact body names Chroma Australia Pty. Ltd.,17 Mundowi Road,PO Box3B,MT.Kuring-gai NSW2080,phone+61 2 9457 9922 and marketing@chromaonline.com with exact mailto. Shared Marketing route, not named purchasing or technical staff; no delivery test."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "generalPhone": "+61 2 9457 9922",
+      "generalPhoneEvidence": {
+        "company": "Chroma Australia Pty Ltd",
+        "value": "+61 2 9457 9922",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact us Australian business telephone",
+            "url": "https://chromaonline.com/au/contact-us/",
+            "summary": "Exact public company phone +61 2 9457 9922 printed alongside Chroma Australia and its Mount Kuring-gai address. Not a named buyer or inferred WhatsApp; no call."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Chroma Australia Pty. Ltd.:17 Mundowi Road,PO Box3B,MT.Kuring-gai,NSW2080,Australia. Actual published business address; Sydney marker approximate,not measured factory GPS. Chroma Inc./US facilities and own brands share one associated account; historical founder not current buyer identity.",
+      "sources": [
+        {
+          "label": "Own Australian/US manufacturing facilities and current art-material range",
+          "url": "https://chromaonline.com/au/about-us/"
+        },
+        {
+          "label": "Own Jo Sonja water-based polyurethane varnishes product body",
+          "url": "https://chromaonline.com/jo-sonja-au/products/chromas-jo-sonja-polyurethane-water-based-varnishes/"
+        },
+        {
+          "label": "Own Australian company address and public Marketing mailbox",
+          "url": "https://chromaonline.com/au/contact-us/"
+        },
+        {
+          "label": "Own continuing Sydney manufacture and Chroma Inc. association",
+          "url": "https://chromaonline.com/au/about-us/history/"
+        },
+        {
+          "label": "Own Atelier acrylic artist sealer/size and isolation-medium role",
+          "url": "https://chromaonline.com/atelieracrylic-au/products/atelier-binder-medium/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "chroma-australia-sydney",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Chroma Australia Pty Ltd Team,\n\nYour Jo Sonja range includes water-based polyurethane varnishes for indoor and outdoor decorative painting projects.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Jo Sonja range includes water-based polyurethane varnishes for indoor and outdoor decorative painting projects.",
+      "evidenceUrl": "https://chromaonline.com/jo-sonja-au/products/chromas-jo-sonja-polyurethane-water-based-varnishes/",
+      "verifiedAt": "2026-12-01",
+      "bodyWordCount": 83
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
