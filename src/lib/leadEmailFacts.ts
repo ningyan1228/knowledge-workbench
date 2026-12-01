@@ -796,4 +796,5 @@ export const leadEmailFacts: Record<string, string> = {
   'primaperkasa-intiswadaya-jakarta': "Your Primainx printing-ink range includes water-based inks manufactured in-house.",
   'kelvin-marketing-valenzuela': "Your water-based adhesives serve paper bags, cartons, core tubes and bookbinding.",
   'kolora-ink-quezon-city': "Your Kolorflex acrylic water-based inks are used for kraft liners, white boards and tissue papers.",
+  'antler-general-industries-piliyandala': "Your company manufactures fabric-printing inks for local businesses and international clients.",
 }

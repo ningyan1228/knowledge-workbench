@@ -65077,4 +65077,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 84
     }
   }
+]).concat([
+  {
+    "id": "antler-general-industries-piliyandala",
+    "company": "Antler General Industries (Pvt) Ltd. (Antler Group)",
+    "productId": "nl-h-860",
+    "country": "Sri Lanka",
+    "countryZh": "斯里兰卡",
+    "city": "Piliyandala (own published group business locality; approximate city marker, not surveyed factory coordinates)",
+    "latitude": 6.8,
+    "longitude": 79.92,
+    "fit": "可开发候选",
+    "signal": "集团自制织物丝网印墨；EDB当前产品范围明确列出水性丝网印墨。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-01",
+      "conclusion": "独立读取5次：旧EDB所指AGI深路径工具无法访问1次已计费冻结，不更换工具重试；实际观察到的新/our-business62行、/about-us55行、/contactus52行共169行自有正文，及斯里兰卡出口发展局EDB该公司563行第三方原文。四份唯一完整业务文档共732native行含导航，不把EDB563行说成公司官网、也不把旧路径失败当制造否定。集团官网明确AGI为面向当地及国际客户的自制织物/丝网油墨分支，EDB当前Products/Services Range明确Water Based Screen Printing Inks并再次说明AGI当前自制，故不是仅1995年引进水墨的历史故事或TradeIndia/Ecopal搜索片段；未借姊妹织物印花公司的施工能力充当AGI制墨。集团官网有限完整业务范围为织物印花服务、AGI印墨、Britol清洁剂、IT和AntlerInk/控股，About保留1978AgraChemical制造PVC墨/管胶的真实历史、2014 offset墨计划不冒现时新增工厂。以这组肯定的下游自制品和完整有限范围区分所选水性聚丙烯/氯化聚丙烯分散体投入品，未识别该范围供应同类CPO原料；不是宣称全部隐含SKU/SDS/OEM或终极股权审计，也不把历史PVC墨/管胶、generic rubber binder原词直接推CPO成分。EDB及Marketplace容量/合规/无毒/耐水等自述未独立验证，不转成我方效果。AntlerGroup/AGI/AgraChemicalSriLanka/AntlerFabricPrinters/Britol/AntlerInk/IT/控股一保守集团池，只增1家；印度AgraChemical、法国Ecopals、马来西亚Decopal仅词碰撞，未强并。全部精确当前公开/root/私有/排除/队列及完整历史核对，旧Antler痕迹仅Search，旧Decopal正文非该公司。终身5次余1包含失败，范围5余1，不补无需要第6次。联系仅选官网Contactus明确集团通用邮箱info@antlergroup.com及分机范围电话，面向集团业务非具名采购；页面有受reCAPTCHA保护的未提交字段，未测试可投递成功，不把EDB平台表单或IT邮箱当AGI邮箱。Piliyandala公开业务地址与城市近似点，不称已测绘工厂。仅按用户H860Rev01水性印墨、颜料润湿/渗透及附着方向潜在初评，不声称现用我方CPP、直接相容、纺织认证/性能数值或已采购。"
+    },
+    "contact": {
+      "label": "官网集团通用业务邮箱及联系页；无具名采购或WhatsApp核验",
+      "email": "info@antlergroup.com",
+      "phone": "+94 112615844-6 / 112614981-3",
+      "contactUrl": "https://www.antlergroup.com/contactus"
+    },
+    "source": {
+      "label": "Own group ink manufacturing and EDB water-based screen-printing ink product range",
+      "url": "https://www.srilankabusiness.com/exporters-directory/company-profiles/antler-general-industries-pvt-ltd/"
+    },
+    "checkedAt": "2026-12-01",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "集团自制织物丝网印墨；EDB当前产品范围明确列出水性丝网印墨。 可评估H860在水性印墨中的功能用途；客户配方、采购意向及相容性待技术初评。",
+    "targetCompanyTypeId": "nlh860-waterborne-inks-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-waterborne-inks",
+      "statement": "集团自制织物丝网印墨；EDB当前产品范围明确列出水性丝网印墨。",
+      "sourceName": "Own group About explicit AGI fabric ink manufacture; separate Sri Lanka EDB current Water Based Screen Printing Inks product range establishes aqueous application",
+      "sourceUrl": "https://www.antlergroup.com/about-us",
+      "verifiedAt": "2026-12-01"
+    },
+    "profile": {
+      "website": "https://www.antlergroup.com/",
+      "contactPage": "https://www.antlergroup.com/contactus",
+      "generalEmail": "info@antlergroup.com",
+      "generalEmailEvidence": {
+        "company": "Antler General Industries (Pvt) Ltd. (Antler Group)",
+        "value": "info@antlergroup.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own group Contactus explicit business email",
+            "url": "https://www.antlergroup.com/contactus",
+            "summary": "Complete own Contactus52native lines prints Antler Group of Companies,170MadapathaRoadPiliyandala and info@antlergroup.com. Actual group general business mailbox,not named purchasing/AGI-specific employee. Not IT info.aits mailbox or protected EDB address."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "generalPhone": "+94 112615844-6 / 112614981-3",
+      "generalPhoneEvidence": {
+        "company": "Antler General Industries (Pvt) Ltd. (Antler Group)",
+        "value": "+94 112615844-6 / 112614981-3",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own group Contactus general phone ranges",
+            "url": "https://www.antlergroup.com/contactus",
+            "summary": "Printed +94 112615844-6 / 112614981-3 phone ranges retained without inventing individual expanded numbers or WhatsApp."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Antler Group of Companies,170,Madapatha Road,Piliyandala,Sri Lanka. Own published group business address also corroborated by EDB; not surveyed plant GPS or independent legal registration. General group mailbox and own contact page only; no verified named buyer or WhatsApp. Form not submitted.",
+      "sources": [
+        {
+          "label": "Own complete group business portfolio and AGI screen-printing manufacture",
+          "url": "https://www.antlergroup.com/our-business"
+        },
+        {
+          "label": "Sri Lanka EDB complete AGI manufacturer and explicit water-based screen-printing ink range",
+          "url": "https://www.srilankabusiness.com/exporters-directory/company-profiles/antler-general-industries-pvt-ltd/"
+        },
+        {
+          "label": "Own complete group history and current fabric ink manufacture",
+          "url": "https://www.antlergroup.com/about-us"
+        },
+        {
+          "label": "Own complete group business contact email and telephone",
+          "url": "https://www.antlergroup.com/contactus"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "antler-general-industries-piliyandala",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Antler General Industries (Pvt) Ltd. (Antler Group) Team,\n\nYour company manufactures fabric-printing inks for local businesses and international clients.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your company manufactures fabric-printing inks for local businesses and international clients.",
+      "evidenceUrl": "https://www.antlergroup.com/about-us",
+      "verifiedAt": "2026-12-01",
+      "bodyWordCount": 82
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
