@@ -64505,4 +64505,98 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 75
     }
   }
+]).concat([
+  {
+    "id": "abk-caseros",
+    "company": "ABK S.R.L.",
+    "productId": "nl-8260",
+    "country": "Argentina",
+    "countryZh": "阿根廷",
+    "city": "Caseros, Buenos Aires (own published company business locality; approximate city marker, exact factory street unverified)",
+    "latitude": -34.61,
+    "longitude": -58.56,
+    "fit": "可开发候选",
+    "signal": "官网单页明确区分自制与经销胶；ABK自主配制水性乙烯基、淀粉/糊精和混合胶，具体自制乙烯基胶用于纸袋、纸箱封合和装订，并自述实验室质控研发及客户配方调整。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-01",
+      "conclusion": "完整自有单页119原生行含Empresa/自制FabricaciónABK三类成品胶/明确分开的Henkel经销成品胶/联系方式，1独立原文、0失败跳转改写，终身1/rem5，非把导航或搜索片段当产品。L11-19明确实际经营同时有自制水性乙烯基、植物与混合胶、实验室质控研发/定制，以及第三方Henkel官方分销；不能假写纯制造商，也不把分销关系作Henkel股权或用其集团工厂制造证明ABK。L23-56具体自制水性胶用于纸/纸板/纸箱，乙烯基乳液制成胶用于纸袋组装/纸箱封合/装订；不从笼统塑料词推PP/OPP/PE或把经销AQUENCE木工D3D4借作ABK自制及NL8260木基材。三类自制是已配制使用胶，乙烯基乳液是其配方原料而非据此反推ABK外售乳液原料；植物淀粉/糊精、乙烯基/混合成品胶不是CPO/CPP附着促进原料同类。经销TECHNOMELT明确EVA/橡胶/茂金属热熔成品胶，AQUENCE明确水性合成/酪蛋白成品胶，真实第三方分销保留，不把全部Henkel目录/集团业务移植到ABK。完整所读单页列示范围未识别外售水性氯化聚烯烃/CPP附着原料；有限可见产品功能和明确体系审查，非仅无关键词放行，不宣称隐藏SKU/全部供应商SDS/最终股权已查尽。用户原NL8260TDS支持paper与adhesives及附着初评，客户实际原料/采购/相容性/强度改善未知；不声称现用CPO或有痛点。L105-115当前同站公司通用邮箱abk@abk.com.ar和办公电话+54-11-47502910及Caseros地址公开；无具名采购、未验证投递性，销售/行政WhatsApp明确不同号码但完整目标未展开，只在原文/身份去重保留，不按办公电话构造WhatsApp或抓联系人。DrRebizzo5683为官网公司业务地址，不独立断言厂门GPS；Caseros城市近似点。扩展11历史为当前一次来源/预留、泛Search与历史预检无旧公司GET；同域/品牌/办公电话一池prior0，并非缺index即认0。"
+    },
+    "contact": {
+      "label": "官网通用业务邮箱与办公电话；无具名采购，WhatsApp原文另列未构造跳转",
+      "email": "abk@abk.com.ar",
+      "phone": "+54-11-47502910",
+      "contactUrl": "https://www.abk.com.ar/"
+    },
+    "source": {
+      "label": "Own complete single-page company, separate self-manufactured water-based vinyl paper/carton adhesives and business contact",
+      "url": "https://www.abk.com.ar/"
+    },
+    "checkedAt": "2026-12-01",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "官网单页明确区分自制与经销胶；ABK自主配制水性乙烯基、淀粉/糊精和混合胶，具体自制乙烯基胶用于纸袋、纸箱封合和装订，并自述实验室质控研发及客户配方调整。 NL8260原TDS支持纸张/胶黏剂附着试评，客户原料采购及与乙烯基/淀粉/其他体系相容性须评估，不承诺强度/速度/耐水改善。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "官网单页明确区分自制与经销胶；ABK自主配制水性乙烯基、淀粉/糊精和混合胶，具体自制乙烯基胶用于纸袋、纸箱封合和装订，并自述实验室质控研发及客户配方调整。",
+      "sourceName": "Own actual Fabricación ABK aqueous vinyl adhesive products for paper bags/cardboard boxes/bookbinding; own lab/formulation statement; original user NL8260 TDS",
+      "sourceUrl": "https://www.abk.com.ar/",
+      "verifiedAt": "2026-12-01"
+    },
+    "profile": {
+      "website": "https://www.abk.com.ar/",
+      "contactPage": "https://www.abk.com.ar/",
+      "generalEmail": "abk@abk.com.ar",
+      "generalPhone": "+54-11-47502910",
+      "generalEmailEvidence": {
+        "company": "ABK S.R.L.",
+        "value": "abk@abk.com.ar",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own public company-contact section",
+            "url": "https://www.abk.com.ar/",
+            "summary": "L105-115 explicitly ABK S.R.L., Caserosbusinessaddress, officephone and abk@abk.com.ar. General company mailbox,not named buyer or deliverability verification."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "generalPhoneEvidence": {
+        "company": "ABK S.R.L.",
+        "value": "+54-11-47502910",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own actual business telephone",
+            "url": "https://www.abk.com.ar/",
+            "summary": "Exact Tel.: +54-11-47502910 in owncontactsection; sales/adminWhatsApp separate different numbers in originals,not used as officephone WhatsApp or privateperson."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own company businesscontact: Dr.Rebizzo5683,(1678)Caseros,Pcia.deBuenosAires,Argentina. Publishedlocalitynot independentlyauditedfactoryGPS. Ownmanufacture separate from genuine third-party adhesive distribution; no ownershipgroup inference from distribution.",
+      "sources": [
+        {
+          "label": "Own complete company, selfmanufactured and separately distributed downstreamfinishedadhesives and currentbusinesscontact",
+          "url": "https://www.abk.com.ar/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "abk-caseros",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi ABK S.R.L. Team,\n\nYour own water-based vinyl adhesives serve paper-bag assembly, cardboard-box closing and bookbinding.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesive formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your own water-based vinyl adhesives serve paper-bag assembly, cardboard-box closing and bookbinding.",
+      "evidenceUrl": "https://www.abk.com.ar/",
+      "verifiedAt": "2026-12-01",
+      "bodyWordCount": 75
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

@@ -790,4 +790,5 @@ export const leadEmailFacts: Record<string, string> = {
   'polykoat-mosquera': "Your TOP EP-5015 is a pigmented, two-component epoxy finish for self-leveling systems and industrial floors.",
   'colora-ink-cali': "You manufacture water-based flexographic inks for absorbent paper and cardboard, including custom colours.",
   'recubria-bajos-de-haina': "Your Epoxy Coat 100SL is a high-gloss, self-leveling epoxy coating for industrial flooring systems.",
+  'abk-caseros': "Your own water-based vinyl adhesives serve paper-bag assembly, cardboard-box closing and bookbinding.",
 }
