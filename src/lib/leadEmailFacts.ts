@@ -795,4 +795,5 @@ export const leadEmailFacts: Record<string, string> = {
   'globalnavy-palmela': "Your GlobalDur GN107 Epoxy Flexible is a solvent-free epoxy coating for glass-fibre lamination on steel or concrete.",
   'primaperkasa-intiswadaya-jakarta': "Your Primainx printing-ink range includes water-based inks manufactured in-house.",
   'kelvin-marketing-valenzuela': "Your water-based adhesives serve paper bags, cartons, core tubes and bookbinding.",
+  'kolora-ink-quezon-city': "Your Kolorflex acrylic water-based inks are used for kraft liners, white boards and tissue papers.",
 }

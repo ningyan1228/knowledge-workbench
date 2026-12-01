@@ -64999,4 +64999,82 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 76
     }
   }
+]).concat([
+  {
+    "id": "kolora-ink-quezon-city",
+    "company": "Kolora Ink and Chemical Corporation",
+    "productId": "nl-h-860",
+    "country": "Philippines",
+    "countryZh": "菲律宾",
+    "city": "Quezon City, Metro Manila (own company/facility business locality; approximate city marker, not surveyed factory coordinates)",
+    "latitude": 14.65,
+    "longitude": 121.03,
+    "fit": "可开发候选",
+    "signal": "自主制造油墨；Kolorflex 丙烯酸水性油墨用于牛皮纸衬里、白纸板及纸巾。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-01",
+      "conclusion": "完整自有单页564native含历史、实际产品、实验室/生产/仓储、树脂厂及ContactUs；另当前单GET禁跳转HTTP200原HTML387117bytes同页再读核实真实联系锚点/集团/完整目录，不冒第二个独立文档或额外原生行。当前Kolorflex水性丙烯酸墨明确牛皮纸衬里/白纸板/纸巾应用，不仅1983水墨历史；不从Supra溶剂PP墨的基材偷移到水墨，也不借日本技术伙伴的制造证明。自有目录为溶剂凹柔印成品墨、Kolorflex水墨、Zenith油性平印墨、金属罐涂层及色母/瓶盖衬垫配混料，属于下游配制成品；ChlorinatedPolypropyleneBaseLaminatingInks为CPP基复合成品墨，不是据名称就判CPO原料外售。公司明确采购全球供应商原料并建树脂厂满足自身产品树脂需求，保留自制树脂/化工及聚合物业务，不将内部自用树脂说成完全不产树脂，也不擅自断言具体树脂化学或外购量。结合完整已读成品用途及原料自用描述，有限范围未识别外售NLH860同类水性氯化聚烯烃/CPP分散体；非仅无关键词放行，非隐藏SKU/全部SDS/最终股权全面审计。官网历史自列PremiereAdhesives、TwinAces及AsahiResources分支，按保守一集团计数和来源池；1995子公司成立是历史自述，不冒现时工商穿透，食品Asahi不因名称等同日本AsahiKasei。TokyoPrintingInk/T&KTOKA为技术转移合作，不据此作股权合并或借其品牌制造。既往Premiere独立私有研究的1实际来源本次承接，不重开6，现2请求/累计3余3，原研究行原位接续并保留旧版本。用户原Rev01H860仅按水性墨颜料润湿/渗透试评，不写客户已用我方/现有采购/相容保证/食品或低迁移认证。实际ContactUs锚点https://koloraink.com#contact及id=contact、公司全名/地址/办公电话公开，是真实官网联系页面入口；原HTML无留言表单、公开邮箱或明确WhatsApp，不冒可投递表单/猜邮箱/把电话当WhatsApp。官网QuezonCity业务设施位置为城市近似点非实测厂门；厂史1989/1995和产品2013科技协议日期不冒2026最新投产。"
+    },
+    "contact": {
+      "label": "官网 Contact Us 联系页面锚点及公开办公电话；无公开邮箱、留言表单或明确WhatsApp",
+      "phone": "(632) 8-371-6398",
+      "contactUrl": "https://koloraink.com#contact"
+    },
+    "source": {
+      "label": "Own current Kolorflex acrylic water-based ink products for kraft liners, white boards and tissue papers; own manufacturing and internal resin-production context",
+      "url": "https://koloraink.com/"
+    },
+    "checkedAt": "2026-12-01",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自主制造油墨；Kolorflex 丙烯酸水性油墨用于牛皮纸衬里、白纸板及纸巾。 用户NL-H-860 Rev01支持水性墨的颜料润湿/渗透功能初评；客户当前原料、我方在其丙烯酸体系中的相容性和采购需求尚未确认。",
+    "targetCompanyTypeId": "nlh860-waterborne-inks-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-waterborne-inks",
+      "statement": "自主制造油墨；Kolorflex 丙烯酸水性油墨用于牛皮纸衬里、白纸板及纸巾。",
+      "sourceName": "Own complete current WaterInks/Kolorflex product and manufacturing text, original user NLH860 Rev01 functional additive scope",
+      "sourceUrl": "https://koloraink.com/",
+      "verifiedAt": "2026-12-01"
+    },
+    "profile": {
+      "website": "https://koloraink.com/",
+      "contactPage": "https://koloraink.com#contact",
+      "generalPhone": "(632) 8-371-6398",
+      "generalPhoneEvidence": {
+        "company": "Kolora Ink and Chemical Corporation",
+        "value": "(632) 8-371-6398",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own ContactUs section with exact printed corporate business phone and original HTML anchor",
+            "url": "https://koloraink.com#contact",
+            "summary": "Complete own current page ContactUs prints KOLORAINKANDCHEMICALCORP,#54JudgeJuanLunaSt.BungadSFDMQuezonCity,TEL:(632)8-371-6398. Exact phone retained,not named procurement. FullHTMLhas realhttps://koloraink.com#contact href andmatchingid=contact; noemail/form/WhatsApp guessed or submission claim."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "#54JudgeJuanLunaSt.Bungad/SanFranciscodelMonte,QuezonCity,MetroManila,Philippines. Own corporate/facility business address,approximatecitymarker not surveyedGPS. Historical own group subsidiaries PremiereAdhesivesCarmona/TwinAcesQuezonCity/AsahiResources counted conservativelywithin samegroup,not new separatecustomer; current ultimateownershipnotexternallyaudited. PublicContactUspagewithprintedtelephone,noemailorformverified.",
+      "sources": [
+        {
+          "label": "Own complete single-page current ink products, manufacture, internal-use resin plants, historical subsidiaries and ContactUs",
+          "url": "https://koloraink.com/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "kolora-ink-quezon-city",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Kolora Ink and Chemical Corporation Team,\n\nYour Kolorflex acrylic water-based inks are used for kraft liners, white boards and tissue papers.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Kolorflex acrylic water-based inks are used for kraft liners, white boards and tissue papers.",
+      "evidenceUrl": "https://koloraink.com/",
+      "verifiedAt": "2026-12-01",
+      "bodyWordCount": 84
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
