@@ -64599,4 +64599,94 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 75
     }
   }
+]).concat([
+  {
+    "id": "agl-tullan-miguel-hidalgo",
+    "company": "AGL Tullan (Tintas y Pinturas Tullan)",
+    "productId": "nl-h-860",
+    "country": "Mexico",
+    "countryZh": "墨西哥",
+    "city": "Mexico City, Miguel Hidalgo (own company-contact locality; approximate city marker, factory street unverified)",
+    "latitude": 19.4,
+    "longitude": -99.18,
+    "fit": "可开发候选",
+    "signal": "官网明确自创制造水性油墨、涂料及清漆；AquaTull完整印刷系列列水性柔印餐巾纸/生活用纸墨、折叠纸盒墨及瓦楞纸箱后印墨，并有配方与印刷适用性说明。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-01",
+      "conclusion": "5请求终身5/rem1，1第三方YouTube发现视频读取失败计额、未用其片段作制造原文，不重试；4独立完整自有原文Kali53/AquaTull248/Empresa29/Contacto22=352原生行，0跳转/改写，无额外联系补抓。Kali页明确自创制造水性油墨/涂料/清漆/覆涂；Empresa明确TintasyPinturasTullan设计水性柔印/凹印墨、印后清漆和水性覆涂，对应自有AquaTull专页的具体生活用纸墨、白纸板折叠盒墨、窄幅纸/处理塑膜墨及瓦楞箱后印墨，非单纯印刷施工/经销或从品牌相似推制造。真实墨用清漆、extender/reductor及单颜料色浆配方组成、印后清漆/热封清漆/印刷PrimerAquatull和辅料范围保留，不能假写纯完整墨厂；配方指南提单颜料分散体不等于已证自制/外售聚烯烃分散体。Primer为柔印/凹印/胶印中纸/纸板/已处理塑膜的配套印刷涂层，非仅据primer词就当原料CPO同行；真实辅料用途逐列为辊版清洗、pH调整、快慢干溶剂，不移作我方CPP原料。完整所读水性印刷系列显示下游墨/终端印刷清漆底涂及上述功能配套，未识别水性氯化聚烯烃/CPP分散体或同类附着促进原料外售；基于完整所读具体功能范围的有限输入排除，不靠无关键词单独放行，不推断原料化学或宣称隐藏SKU/全部SDS/最终股权已审尽。Cuiloa艺术线仅官网导航与发现视频，未当其具体墨型/安全/制造原文，也不借Kali建筑涂料写水性工业调和漆匹配；只正式匹配原TDS明列水性油墨。原H860Rev01支持颜料润湿/渗透试评，不承诺客户墨/颜料/树脂相容、印刷阻塞/耐磨/食品接触或重金属合规。厂商FDA/CONEG等宣传无独立验证，不借作我方认证。Contacto明确MexicoDF/MiguelHidalgo地址和55 7577 4116，公司业务电话未自增+52；邮箱仅[email protected]受保护占位符，不解猜邮箱、不标可批量邮件。无具名联系人/表单提交/WhatsApp构造。联系街道为公司地址非已核厂门GPS，城市近似标记。AGLTullan/TintasyPinturasTullan/AquaTull/Cuiloa同一品牌账户，法定后缀未核不补SA；Coyote仅视频发现不另造主体。17扩展历史含旧Search/镜像预检及当前5来源，另有Azeri文tullanti废水词误命中非此公司，不缺index即prior0。"
+    },
+    "contact": {
+      "label": "官网联系页与公开业务电话；邮箱受保护占位符未核实，不可批量邮件",
+      "phone": "55 7577 4116",
+      "contactUrl": "https://agltullan.com/contacto/"
+    },
+    "source": {
+      "label": "Own complete AquaTull water-based tissue, folding-carton and corrugated-box printing inks; separate own manufacture/design statement",
+      "url": "https://agltullan.com/linea-aquatull/"
+    },
+    "checkedAt": "2026-12-01",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "官网明确自创制造水性油墨、涂料及清漆；AquaTull完整印刷系列列水性柔印餐巾纸/生活用纸墨、折叠纸盒墨及瓦楞纸箱后印墨，并有配方与印刷适用性说明。 原用户H860Rev01明列水性油墨功能助剂及颜料润湿/渗透试评；实际采购/现用材料、配方/颜料相容和最终印刷稳定性未确认，不构成性能或合规保证。",
+    "targetCompanyTypeId": "nlh860-waterborne-inks-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-waterborne-inks",
+      "statement": "官网明确自创制造水性油墨、涂料及清漆；AquaTull完整印刷系列列水性柔印餐巾纸/生活用纸墨、折叠纸盒墨及瓦楞纸箱后印墨，并有配方与印刷适用性说明。",
+      "sourceName": "Own complete AquaTull specific aqueous printing-ink systems; independent own Kali manufacture and Empresa design statement; original user NLH860 Rev01 TDS",
+      "sourceUrl": "https://agltullan.com/linea-aquatull/",
+      "verifiedAt": "2026-12-01"
+    },
+    "profile": {
+      "website": "https://agltullan.com/",
+      "contactPage": "https://agltullan.com/contacto/",
+      "generalPhone": "55 7577 4116",
+      "generalPhoneEvidence": {
+        "company": "AGL Tullan (Tintas y Pinturas Tullan)",
+        "value": "55 7577 4116",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contacto original public business number and address",
+            "url": "https://agltullan.com/contacto/",
+            "summary": "Exact Tel:55 7577 4116 beside HeroesdePadierna112/Escandon1/MiguelHidalgo11800MexicoDF. No printed+52prefix invented, no personalrole or WhatsApp. Emailonly protectedplaceholder, not verified corporateemail."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Own companycontact Héroes de Padierna #112, Col.Escandón1Sección, Del.MiguelHidalgo,C.P.11800,MéxicoD.F. Exacthistoricaldesignationretained; businesscontactnotindependentlyprovenfactoryGPS. CurrentownbrandAGLTullan/TintasyPinturasTullan, no inventedlegalSA suffix.",
+      "sources": [
+        {
+          "label": "Own accepted original https://agltullan.com/linea-kali-aquatull/",
+          "url": "https://agltullan.com/linea-kali-aquatull/"
+        },
+        {
+          "label": "Own accepted original https://agltullan.com/linea-aquatull/",
+          "url": "https://agltullan.com/linea-aquatull/"
+        },
+        {
+          "label": "Own accepted original https://agltullan.com/empresa/",
+          "url": "https://agltullan.com/empresa/"
+        },
+        {
+          "label": "Own accepted original https://agltullan.com/contacto/",
+          "url": "https://agltullan.com/contacto/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "agl-tullan-miguel-hidalgo",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi AGL Tullan (Tintas y Pinturas Tullan) Team,\n\nYour AquaTull water-based flexographic inks serve tissue paper, folding cartons and corrugated-box printing.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your AquaTull water-based flexographic inks serve tissue paper, folding cartons and corrugated-box printing.",
+      "evidenceUrl": "https://agltullan.com/linea-aquatull/",
+      "verifiedAt": "2026-12-01",
+      "bodyWordCount": 83
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
