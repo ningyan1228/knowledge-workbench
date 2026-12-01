@@ -66112,4 +66112,94 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 75
     }
   }
+]).concat([
+  {
+    "id": "tri-art-manufacturing-kingston",
+    "company": "Tri-Art Manufacturing",
+    "productId": "nl-h-860",
+    "country": "Canada",
+    "countryZh": "加拿大",
+    "city": "Kingston, Ontario (own factory/contact locality; approximate city marker, not measured factory GPS)",
+    "latitude": 44.2312,
+    "longitude": -76.486,
+    "fit": "可开发候选",
+    "signal": "官网明确在加拿大Kingston自配、制造艺术涂料与油墨；Impressions专属目录明示水性印刷油墨，适用于油毡/木板版画和丝网印刷。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-01",
+      "conclusion": "已读当前制造历史、成品艺术媒介、联系页及Impressions目录，证实Kingston自制配方和水性印刷墨。Acrylic Polymers在实际导航中定义为艺术调色/罩染用流体媒介，Additives为缓干/遮盖/丝印基料，按已读成品角色完成所选CPP/CPO原料同行排除，不宣称审尽所有隐藏SKU、SDS或最终股权。Top Coat只确认艺术保护面层，未独立证实水性，所以不新增清漆匹配。只按原始NL-H-860 Rev.01水性油墨助剂用途初评，不承诺相容、性能或采购。Tri-Art及自有Art Noise、Rheotech、UVFX、Impressions合为一账户；代销绘画工具品牌不冒自有集团。加拿大工厂与业务地址有原文，网页货币/地区选择不当企业所在国。公开support邮箱为公司入口，非具名采购；不编电话/WhatsApp，不发信或提交表单。"
+    },
+    "contact": {
+      "label": "公司官网公开support邮箱及工厂联系页；未确认具名采购或业务电话",
+      "email": "support@tri-art.ca",
+      "contactUrl": "https://www.tri-art.ca/pages/contact"
+    },
+    "source": {
+      "label": "Own Impressions water-based acrylic block/screen printing inks and actual Kingston manufacture",
+      "url": "https://www.tri-art.ca/collections/impressions-acrylic-printing-ink"
+    },
+    "checkedAt": "2026-12-01",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "官网明确在加拿大Kingston自配、制造艺术涂料与油墨；Impressions专属目录明示水性印刷油墨，适用于油毡/木板版画和丝网印刷。 可按用户NL-H-860原始英文Rev.01水性油墨功能助剂用途做润湿/渗透与配方初评；客户现用CPP、原料采购和配方相容未确认。",
+    "targetCompanyTypeId": "nlh860-waterborne-inks-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-waterborne-inks",
+      "statement": "官网明确在加拿大Kingston自配、制造艺术涂料与油墨；Impressions专属目录明示水性印刷油墨，适用于油毡/木板版画和丝网印刷。",
+      "sourceName": "Own Kingston manufacturing history and Impressions collection explicit water-based printing ink body; original NL-H-860 Rev.01 water-based ink additive scope",
+      "sourceUrl": "https://www.tri-art.ca/collections/impressions-acrylic-printing-ink",
+      "verifiedAt": "2026-12-01"
+    },
+    "profile": {
+      "website": "https://www.tri-art.ca/",
+      "contactPage": "https://www.tri-art.ca/pages/contact",
+      "generalEmail": "support@tri-art.ca",
+      "generalEmailEvidence": {
+        "company": "Tri-Art Manufacturing",
+        "value": "support@tri-art.ca",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact literal public company email with factory address",
+            "url": "https://www.tri-art.ca/pages/contact",
+            "summary": "Visible static footer names Tri-Art Mfg.,18 St Remy Place,Kingston Ontario Canada K7K6C4 and support@tri-art.ca in one paragraph. Real unprotected public business route; no actual mailto link to that address (mailto:$2 is a script placeholder and is not evidence). General company route, not named buyer or inferred procurement. No delivery test."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Factory/contact:18 St Remy Place,Kingston,Ontario,Canada K7K6C4. Actual own Contact labels St Remy Place Factory; approximate Kingston city marker,not measured GPS. The 290 Princess St address in generic return policy is not substituted as current factory. Site currency/region selector is not the company country. No legal suffix independently registry-verified.",
+      "sources": [
+        {
+          "label": "Own current Kingston manufacture,formulation,lab and own brands",
+          "url": "https://www.tri-art.ca/pages/our-history"
+        },
+        {
+          "label": "Own Top Coat finished-artist-medium page; not waterborne-varnish qualification",
+          "url": "https://www.tri-art.ca/products/tri-art-mediums-top-coat-soft-gloss"
+        },
+        {
+          "label": "Own company Contact/factory address and exact public email",
+          "url": "https://www.tri-art.ca/pages/contact"
+        },
+        {
+          "label": "Own Impressions water-based block/screen printing ink collection and application body",
+          "url": "https://www.tri-art.ca/collections/impressions-acrylic-printing-ink"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "tri-art-manufacturing-kingston",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Tri-Art Manufacturing Team,\n\nYour Impressions range includes water-based acrylic inks for block printing and screen printing.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Impressions range includes water-based acrylic inks for block printing and screen printing.",
+      "evidenceUrl": "https://www.tri-art.ca/collections/impressions-acrylic-printing-ink",
+      "verifiedAt": "2026-12-01",
+      "bodyWordCount": 79
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
