@@ -65380,4 +65380,94 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 76
     }
   }
+]).concat([
+  {
+    "id": "berd-paints-yerevan",
+    "company": "BERD Paints (own operating brand)",
+    "productId": "elo",
+    "country": "Armenia",
+    "countryZh": "亚美尼亚",
+    "city": "Yerevan (own published business locality; approximate city marker, not verified factory coordinates)",
+    "latitude": 40.18,
+    "longitude": 44.51,
+    "fit": "可开发候选",
+    "signal": "自制以石灰华粉和水为基础的丙烯酸分散涂料，用于墙面、天花板及木材。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-01",
+      "conclusion": "本公司5个实际读取记录保守计6来源当量，终身/本范围6STOP，不补第7来源。首次native57行明确rewritten summary并披露encoded route到canonical route跳转，原始wrapper只记1但预算按请求加所披露跳转保守记2；改写英语摘要不作制造/技术原文。其后4次普通单GET禁跳转皆200，共102292字节完整原HTML：About14867、Home36403、Other25544、实际已观察HTTPS清漆详情25478。About与native属同一文档重复收费，4份唯一可接受原文，不把6当量说6独立原文。原始亚美尼亚语About自称我们的涂料以新工艺生产、丙烯酸水分散、石灰华粉/水及黏结聚合物配制，并明确墙面/天花板/木材用途；这是实际下游涂料配制正据，不是仅经销分类或Search制造商标签。2017研发和2019产品上市为官网历史自述，不冒2026新投产；生态/成分比例/产品性能营销不转我方认证与保证。Home展示水分散/乳胶漆、成品清漆、石材胶、石材膏；Other一页6件全部可读为2种包装成品清漆、2种混凝土界面底涂、2种防霉成品。清漆详情明确石材/混凝土/水泥/石膏/石灰装饰防护、即用且不可另加溶剂；不是外售亚麻油/ELO/环氧化植物油原料。已读有限业务范围和具体配制角色未识别同类ELO投入品外售，不宣称全部46油漆SKU、未读SDS、其余类别或最终股权已穷尽。自制丙烯酸涂料及独立清漆成品范围支持按原ELO TDS通用涂料/树脂改性评估方向筛选潜在下游；不要求客户已用ELO或环氧树脂，不将organic清漆名称猜作醇酸/环氧配方，不从矿物水漆推断ELO可直接分散、稀释、即加即用、既有采购或保证改善。公开公司名仅BERD自身运营品牌，不编法人后缀或具名负责人；Berd网站www/nonwww、产品/包装/语言/相同电话和地址一个账户，不把亚美尼亚Berd地名、第三方同名品牌或其它涂料企业猜集团。全正式/root/私有/排除/队列与域名/名称/电话完整历史仅旧Search和当前来源/脚本副本，无此前公司GET，prior0来自完整清账而非缺索引。官网tel:+37491262611与各页+37491262611一致，清漆页明确大宗采购电话联系，是实际公开业务入口；没有业务邮箱、未读取可提交联系表单，登录/购物车/评价按钮不当询价表单，不猜邮箱或WhatsApp。地址为YerevanArabkir27街1/6官方联络位置，Spyur名录只作发现对照，法人/厂门GPS未独立实测。共享发送状态未知；草稿保存不标已发，无邮件、表单、消息、CRM。"
+    },
+    "contact": {
+      "label": "官网公开业务电话；清漆页注明大宗采购电话联系，未找到公开邮箱",
+      "phone": "+374 91 26 26 11",
+      "contactUrl": "https://berd.am/index.php?product_id=76&route=product%2Fproduct"
+    },
+    "source": {
+      "label": "Own complete original Armenian acrylic water-dispersion paint manufacture/formulation and wall/ceiling applications",
+      "url": "https://berd.am/index.php?information_id=4&route=information/information"
+    },
+    "checkedAt": "2026-12-01",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自制以石灰华粉和水为基础的丙烯酸分散涂料，用于墙面、天花板及木材。 可按ELO原TDS涂料/树脂改性方向讨论环氧功能和配方依赖柔韧试评，未确认现用ELO、乳液体系相容性或采购。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "自制以石灰华粉和水为基础的丙烯酸分散涂料，用于墙面、天花板及木材。",
+      "sourceName": "Own complete original About manufacture and acrylic/travertine/water formulation; user original ELO TDS coatings scope, no existing ELO or epoxy use inferred",
+      "sourceUrl": "https://berd.am/index.php?information_id=4&route=information/information",
+      "verifiedAt": "2026-12-01"
+    },
+    "profile": {
+      "website": "https://berd.am/",
+      "contactPage": "https://berd.am/index.php?product_id=76&route=product%2Fproduct",
+      "generalPhone": "+374 91 26 26 11",
+      "generalPhoneEvidence": {
+        "company": "BERD Paints (own operating brand)",
+        "value": "+374 91 26 26 11",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own original About/Home contact footer exact phone and tel anchor; varnish bulk-orders telephone instruction",
+            "url": "https://berd.am/index.php?product_id=76&route=product%2Fproduct",
+            "summary": "Complete own original product page expressly directs bulk purchases to telephone; printed +37491262611 matches own About/Home footer and tel:+37491262611. General company business phone, not named buyer, mobile/WhatsApp or test call. No email or contact form inferred."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Yerevan 0051, Arabkir 27th street, Building1/6, Armenia. Own published business contact location, not independently measured plant/GPS or verified legal suffix/ultimate ownership. Public company phone and bulk-order phone instruction only; no verified public business email, WhatsApp or submitted form.",
+      "sources": [
+        {
+          "label": "Own original Armenian paint manufacturing and formulation",
+          "url": "https://berd.am/index.php?information_id=4&route=information/information"
+        },
+        {
+          "label": "Own actual Home finished coating/adhesive/varnish range",
+          "url": "https://berd.am/"
+        },
+        {
+          "label": "Own full one-page Other category six finished products",
+          "url": "https://berd.am/index.php?route=product/category&path=63"
+        },
+        {
+          "label": "Own actual ready-to-use stone varnish and bulk telephone business channel",
+          "url": "https://berd.am/index.php?product_id=76&route=product%2Fproduct"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "berd-paints-yerevan",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi BERD Paints (own operating brand) Team,\n\nYour BERD water-dispersion acrylic paints use travertine powder and water for walls and ceilings.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your BERD water-dispersion acrylic paints use travertine powder and water for walls and ceilings.",
+      "evidenceUrl": "https://berd.am/index.php?information_id=4&route=information/information",
+      "verifiedAt": "2026-12-01",
+      "bodyWordCount": 78
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
