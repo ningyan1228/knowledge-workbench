@@ -803,4 +803,5 @@ export const leadEmailFacts: Record<string, string> = {
   'expertack-sfax': "Your water-based adhesives serve carton lamination and folder-gluers, including coated or laminated carton flaps.",
   'torginol-paints-georgetown': "Your Torga Shield is a water-based clear coating for interior and exterior Torgatex textured finishes.",
   'afm-safecoat-san-diego': "Your Safecoat Acrylacq Gloss is a clear, water-based alternative to solvent-based lacquer.",
+  'adhesive-products-albany': "Your carton adhesives cover coated stocks, window gluing and laminating for packaging applications.",
 }

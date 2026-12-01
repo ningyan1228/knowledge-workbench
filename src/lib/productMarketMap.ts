@@ -65763,4 +65763,137 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 82
     }
   }
+]).concat([
+  {
+    "id": "adhesive-products-albany",
+    "company": "Adhesive Products Inc. (API)",
+    "productId": "nl-8260",
+    "country": "United States",
+    "countryZh": "美国",
+    "city": "Albany, California (own published API contact locality; approximate city marker, not measured factory coordinates)",
+    "latitude": 37.8869,
+    "longitude": -122.2977,
+    "fit": "可开发候选",
+    "signal": "自主制造、定制配制水性胶黏剂与多聚合物白胶；纸盒胶业务涵盖涂布纸板、窗口粘接及复合应用。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-01",
+      "conclusion": "5次普通单GET禁跳转200，保存5完整原HTML297114字节；API与Atwood各分支共用终身来源，当前5用1余，链条完成后不再补抓。Products明示自主制造水性/热熔/蛋白基胶，About明确本地及进口原料、自主制造和定制配方；Liquid正文单独明示waterborne及多聚合物white glues，纸盒页另述涂布/高上光纸板、窗口胶与复合，不把热熔胶或所有纸盒产品说成同一水性配方。有限可读主营为成品胶、包装胶带/标签与胶枪配套；成品胶配方使用树脂/植物性材料，不等于外售水性CPP/CPO原料分散体。结合实际制造和所读范围完成所选输入同行排除，不宣称所有色号/牌号/SDS、隐藏SKU或最终股权审尽。官网1953收购Atwood并称全资子公司，当前联系页API Albany与Atwood Seattle分别列示，统一一个账户；1878、三工厂及Shattuck家族姓名为网站历史，不冒2026产能/当前员工或具名采购。全库正式/root/私有/排除/队列和域名、全称、Atwood原文历史仅13个Search/索引痕，Milamar的adhesive products including为无关短语，未有旧API/Atwood公司GET，不因软件API缩写或多地址拆客户。联系页sales@adhesiveproductsinc.com正文及真实mailto归属API Albany，按共享Sales部门入口，非个人采购；公开5105267616与tel及联系页对应。未发送邮件或提交页面/订阅/产品开发表单，未访问员工保险入口/地图，不猜WhatsApp。只按NL8260原TDS纸张/胶黏剂用途作附着促进初评；客户自称approved for packaging的材料表述不转成我方食品接触认证或保证，也不承诺其PVA/天然树脂/涂布UV体系相容、粘接提升或采购。公开城市点为官网Albany行政地点近似坐标，非实测工厂。发送状态未知，草稿保存不标发，无外联CRM。"
+    },
+    "contact": {
+      "label": "官网销售部门公开邮箱、公司业务电话及联系页；无具名采购确认",
+      "email": "sales@adhesiveproductsinc.com",
+      "phone": "+1 510 526 7616",
+      "contactUrl": "https://www.adhesiveproductsinc.com/pages/get-a-quote-california-washington-oregon"
+    },
+    "source": {
+      "label": "Own custom waterborne adhesive manufacturing and coated-carton bonding applications",
+      "url": "https://www.adhesiveproductsinc.com/pages/markets/packaging/folding-boxes-and-cartons"
+    },
+    "checkedAt": "2026-12-01",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自主制造、定制配制水性胶黏剂与多聚合物白胶；纸盒胶业务涵盖涂布纸板、窗口粘接及复合应用。 可按用户NL-8260原TDS纸张/胶黏剂用途做水性附着促进材料初评，现用CPO、配方相容、包装合规要求和采购未确认。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "自主制造、定制配制水性胶黏剂与多聚合物白胶；纸盒胶业务涵盖涂布纸板、窗口粘接及复合应用。",
+      "sourceName": "Own Liquid waterborne/custom white-glue manufacture plus FoldingBoxesCartons actual coated-stock/window/laminating applications; user original NL8260 paper/adhesive scope",
+      "sourceUrl": "https://www.adhesiveproductsinc.com/pages/markets/packaging/folding-boxes-and-cartons",
+      "verifiedAt": "2026-12-01"
+    },
+    "profile": {
+      "website": "https://www.adhesiveproductsinc.com/",
+      "contactPage": "https://www.adhesiveproductsinc.com/pages/get-a-quote-california-washington-oregon",
+      "generalEmail": "sales@adhesiveproductsinc.com",
+      "generalEmailEvidence": {
+        "company": "Adhesive Products Inc. (API)",
+        "value": "sales@adhesiveproductsinc.com",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own current Contact page exact API sales email and mailto",
+            "url": "https://www.adhesiveproductsinc.com/pages/get-a-quote-california-washington-oregon",
+            "summary": "Contact body lists Adhesive Products Inc.,520ClevelandAveAlbanyCA94710,Phone5105267616,Email sales@adhesiveproductsinc.com, with exact mailto. Atwood Seattle is a separate address of the disclosed wholly owned subsidiary. Shared Sales department, not named procurement or personal identity. No delivery test."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "generalPhone": "+1 510 526 7616",
+      "generalPhoneEvidence": {
+        "company": "Adhesive Products Inc. (API)",
+        "value": "+1 510 526 7616",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact and repeated header telephone",
+            "url": "https://www.adhesiveproductsinc.com/pages/get-a-quote-california-washington-oregon",
+            "summary": "API Albany business phone(510)526-7616 explicitly on Contact and matching tel anchor on all five originals. Public company phone, not named buyer or inferred WhatsApp; no call."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "departmentEmails": [
+        {
+          "department": "Sales",
+          "email": "sales@adhesiveproductsinc.com",
+          "source": {
+            "label": "Own API Sales contact mailbox",
+            "url": "https://www.adhesiveproductsinc.com/pages/get-a-quote-california-washington-oregon"
+          },
+          "emailEvidence": {
+            "company": "Adhesive Products Inc. (API)",
+            "value": "sales@adhesiveproductsinc.com",
+            "kind": "department",
+            "publicBusiness": true,
+            "sources": [
+              {
+                "label": "Own current Contact page exact API sales email and mailto",
+                "url": "https://www.adhesiveproductsinc.com/pages/get-a-quote-california-washington-oregon",
+                "summary": "Contact body lists Adhesive Products Inc.,520ClevelandAveAlbanyCA94710,Phone5105267616,Email sales@adhesiveproductsinc.com, with exact mailto. Atwood Seattle is a separate address of the disclosed wholly owned subsidiary. Shared Sales department, not named procurement or personal identity. No delivery test."
+              }
+            ],
+            "verifiedAt": "2026-12-01"
+          }
+        }
+      ],
+      "contacts": [],
+      "address": "API:520 Cleveland Avenue, Albany, California94710,UnitedStates. Atwood subsidiary:945 S Doris St,Seattle,Washington98108. Actual published business locations; Albany city marker is approximate,not independently measured plant/GPS. Atwood/API one group budget,not separate customer; historical leadership names are not current buyer identities.",
+      "sources": [
+        {
+          "label": "Own finished adhesive/tape/glue-gun product range and self manufacture",
+          "url": "https://www.adhesiveproductsinc.com/pages/products"
+        },
+        {
+          "label": "Own manufacturing/custom formulation and Atwood wholly owned relationship",
+          "url": "https://www.adhesiveproductsinc.com/pages/adhesive-manufacturing-company-california-washington-oregon"
+        },
+        {
+          "label": "Own explicit waterborne and polymer-base white-glue manufacture",
+          "url": "https://www.adhesiveproductsinc.com/pages/products/adhesives/liquid-adhesives-california-washington"
+        },
+        {
+          "label": "Own coated-carton/window/laminating adhesive applications",
+          "url": "https://www.adhesiveproductsinc.com/pages/markets/packaging/folding-boxes-and-cartons"
+        },
+        {
+          "label": "Own current API Sales mailbox,telephone and API/Atwood locations",
+          "url": "https://www.adhesiveproductsinc.com/pages/get-a-quote-california-washington-oregon"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "adhesive-products-albany",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Adhesive Products Inc. (API) Team,\n\nYour carton adhesives cover coated stocks, window gluing and laminating for packaging applications.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesive formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your carton adhesives cover coated stocks, window gluing and laminating for packaging applications.",
+      "evidenceUrl": "https://www.adhesiveproductsinc.com/pages/markets/packaging/folding-boxes-and-cartons",
+      "verifiedAt": "2026-12-01",
+      "bodyWordCount": 78
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
