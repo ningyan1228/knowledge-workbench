@@ -792,4 +792,5 @@ export const leadEmailFacts: Record<string, string> = {
   'recubria-bajos-de-haina': "Your Epoxy Coat 100SL is a high-gloss, self-leveling epoxy coating for industrial flooring systems.",
   'abk-caseros': "Your own water-based vinyl adhesives serve paper-bag assembly, cardboard-box closing and bookbinding.",
   'agl-tullan-miguel-hidalgo': "Your AquaTull water-based flexographic inks serve tissue paper, folding cartons and corrugated-box printing.",
+  'globalnavy-palmela': "Your GlobalDur GN107 Epoxy Flexible is a solvent-free epoxy coating for glass-fibre lamination on steel or concrete.",
 }

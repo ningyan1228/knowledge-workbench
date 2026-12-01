@@ -64689,4 +64689,114 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 83
     }
   }
+]).concat([
+  {
+    "id": "globalnavy-palmela",
+    "company": "GlobalNavy – Tintas e Revestimentos, Lda",
+    "productId": "elo",
+    "country": "Portugal",
+    "countryZh": "葡萄牙",
+    "city": "Palmela (own published factory/head-office locality; approximate city marker)",
+    "latitude": 38.57,
+    "longitude": -8.9,
+    "fit": "可开发候选",
+    "signal": "葡萄牙官网独立说明自有涂料、清漆及覆涂制造和研发；GlobalDur GN107 Epoxy Flexible是用于钢或混凝土玻纤层压的无溶剂柔性环氧涂层体系。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-01",
+      "conclusion": "5个独立完整自有原文：公司84/全产品表203/联系129/研发78/具体GN107EF113=607原生行，0失败、跳转或改写，终身5/rem1。公司明确生产而非只经销；独立联系页明确葡萄牙Palmela工厂及总部，具体GN107EF列玻纤层压于钢/混凝土、海洋/防护/游艇领域及罐体/管道覆涂和修补用途，支持下游配方及制造。公司研发页页脚2024/provider标2年前抓取，与其他页2026日期差异保留，不冒称2026实地工厂或当前证书审验。完整产品表从GN001TH至GNZS02SP逐行复核，除成品涂料，也实际销售环氧/聚氨酯固化促进剂、硅砂/硅粉、触变剂、稀释剂及环氧/聚氨酯/聚脲/乙烯基酯树脂产品，不能隐去这些输入/辅料业务或假写纯成品漆厂。GN107EF独立页明确终端层压覆涂/罐体修补功能；表中GN120ER用于多层地坪/砂浆、GN114IR与GN134UE用于注入、GN600EV用于罐体玻纤层压，属于具体施工树脂体系，不因resina/epoxy词直接判ELO同行。GN100CA/200CA明确固化加速，GNTIXO1/2明确触变，GN027/028/060/064明确无机硅料，GlobalThin为具体溶剂稀释剂；这些已公开功能与所选环氧化植物油/生物基增塑稳定原料不同。有限完整已读产品和制造范围未识别ELO、ESBO、环氧化油或同类生物基增塑稳定原料外售，不以关键词缺失单独放行；未穷尽每个SKU/SDS、未披露化学组成或最终股权。氯化橡胶成品底漆不作CPP/CPO原料或新产品匹配。联系原文同一法人旁公开sales@globalnavy.net及+351265107979，邮箱为部门销售入口非具名采购，电话不构造WhatsApp；公司联系页坐标为其自述，本轮仅Palmela城市近似标记非实测厂门。GlobalNavy/GlobalDur/GlobalThin/GlobalThane/GlobalCryl/GlobalKyd/GlobalNyl/GlobalEster/GlobalSafe/GlobalTix/GlobalSyl同域品牌共一账户和来源池，Neuce仅搜索同现非关联证据，越南语言旗不等于越南制造实体。扩展域名、品牌及电话/邮箱历史逐项分类无旧公司请求，非缺index即prior0。仅据用户ELO原TDS支持环氧功能及配方依赖柔韧试评，不保证客户固化相容、防腐、浸水耐性、船用认证或实际采购。"
+    },
+    "contact": {
+      "label": "官网工厂及总部公开销售邮箱、业务电话和联系页；非具名采购",
+      "email": "sales@globalnavy.net",
+      "phone": "+351 265 107 979",
+      "contactUrl": "https://globalnavy.net/pt-pt/contactos/"
+    },
+    "source": {
+      "label": "Own GN107EF glass-fibre lamination coating; separate own paint manufacturing and Palmela factory contact",
+      "url": "https://globalnavy.net/pt-pt/gn107ef/"
+    },
+    "checkedAt": "2026-12-01",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "葡萄牙官网独立说明自有涂料、清漆及覆涂制造和研发；GlobalDur GN107 Epoxy Flexible是用于钢或混凝土玻纤层压的无溶剂柔性环氧涂层体系。 原用户ELO TDS支持涂层/树脂改性中的环氧功能及配方依赖柔韧试评；现用原料、采购、固化相容及防护性能未知，须技术初评。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "葡萄牙官网独立说明自有涂料、清漆及覆涂制造和研发；GlobalDur GN107 Epoxy Flexible是用于钢或混凝土玻纤层压的无溶剂柔性环氧涂层体系。",
+      "sourceName": "Own GN107EF end-use coating, independent manufacture and Palmela factory contact; original user ELO TDS",
+      "sourceUrl": "https://globalnavy.net/pt-pt/gn107ef/",
+      "verifiedAt": "2026-12-01"
+    },
+    "profile": {
+      "website": "https://globalnavy.net/",
+      "contactPage": "https://globalnavy.net/pt-pt/contactos/",
+      "generalEmail": "sales@globalnavy.net",
+      "generalPhone": "+351 265 107 979",
+      "generalEmailEvidence": {
+        "company": "GlobalNavy – Tintas e Revestimentos, Lda",
+        "value": "sales@globalnavy.net",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own contact original: named legal company factory/head offices and sales business inbox",
+            "url": "https://globalnavy.net/pt-pt/contactos/",
+            "summary": "sales@globalnavy.net printed beside GLOBALNAVY – Tintas e Revestimentos, Lda at Palmela, Portugal. Department sales route, not a named purchasing contact or deliverability validation."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "generalPhoneEvidence": {
+        "company": "GlobalNavy – Tintas e Revestimentos, Lda",
+        "value": "+351 265 107 979",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own factory/head-office contact telephone",
+            "url": "https://globalnavy.net/pt-pt/contactos/",
+            "summary": "Exact +351 265 107 979 (chamada para a rede fixa nacional) under factory/head-office address. Not WhatsApp or a named buyer."
+          }
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "FÁBRICA E ESCRITÓRIOS CENTRAIS: GLOBALNAVY – Tintas e Revestimentos, Lda, Parque Industrial de Carrascas, Estrada Nacional 252, 2950-402 Palmela, Portugal. Own original also publishes coordinates; use approximate city marker, not independently surveyed factory location. No external registry, ISO certificate or ultimate-owner verification claimed.",
+      "sources": [
+        {
+          "label": "Own accepted original https://globalnavy.net/pt-pt/sobre/",
+          "url": "https://globalnavy.net/pt-pt/sobre/"
+        },
+        {
+          "label": "Own accepted original https://globalnavy.net/pt-pt/produtos/",
+          "url": "https://globalnavy.net/pt-pt/produtos/"
+        },
+        {
+          "label": "Own accepted original https://globalnavy.net/pt-pt/contactos/",
+          "url": "https://globalnavy.net/pt-pt/contactos/"
+        },
+        {
+          "label": "Own accepted original https://globalnavy.net/pt-pt/investigacao-e-desenvolvimento/",
+          "url": "https://globalnavy.net/pt-pt/investigacao-e-desenvolvimento/"
+        },
+        {
+          "label": "Own accepted original https://globalnavy.net/pt-pt/gn107ef/",
+          "url": "https://globalnavy.net/pt-pt/gn107ef/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "globalnavy-palmela",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi GlobalNavy – Tintas e Revestimentos, Lda Team,\n\nYour GlobalDur GN107 Epoxy Flexible is a solvent-free epoxy coating for glass-fibre lamination on steel or concrete.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your GlobalDur GN107 Epoxy Flexible is a solvent-free epoxy coating for glass-fibre lamination on steel or concrete.",
+      "evidenceUrl": "https://globalnavy.net/pt-pt/gn107ef/",
+      "verifiedAt": "2026-12-01",
+      "bodyWordCount": 82
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
