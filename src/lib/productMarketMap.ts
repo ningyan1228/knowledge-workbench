@@ -67244,4 +67244,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 81
     }
   }
+]).concat([
+  {
+    "id": "eradur-helsingborg",
+    "company": "Eradur AB",
+    "productId": "elo",
+    "country": "Sweden",
+    "countryZh": "瑞典",
+    "city": "Helsingborg (approximate city marker)",
+    "latitude": 56.0465,
+    "longitude": 12.6945,
+    "fit": "可开发候选",
+    "signal": "瑞典 Eradur 自行开发和制造工业无缝地坪涂层。官网环氧系列用于混凝土重载地面防护，目录将 Eradur Primer G 列为特为混凝土地面配制的环氧底涂。",
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "瑞典 Eradur 自行开发和制造工业无缝地坪涂层。官网环氧系列用于混凝土重载地面防护，目录将 Eradur Primer G 列为特为混凝土地面配制的环氧底涂。 可依据 ELO TDS 讨论环氧功能型添加剂在防护涂层配方的柔韧性初评，配方相容性和性能由客户验证。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "瑞典涂料行业协会列 Eradur AB 为制造商，官网明示自制工业无缝地坪涂层。已核环氧产品与目录，涉及配套成品底涂、面漆、彩砂地坪粘结组分和修补料。所核公开经营范围未见供应 ELO、ESBO 或同类改性植物油原料。未披露该底涂组成、是否使用 ELO 或采购计划。协会链接的旧域名明确转至当前公司站点，联系邮箱仍由新站官网发布。"
+    },
+    "contact": {
+      "label": "官网公开公司邮箱与总机",
+      "email": "info@eradur.com",
+      "phone": "042-29 22 50",
+      "contactUrl": "https://www.eradur.se/"
+    },
+    "source": {
+      "label": "Eradur Epoxi — Primer G commercial catalogue",
+      "url": "https://www.eradur.se/dokument/epoxi-43167"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "瑞典 Eradur 自行开发和制造工业无缝地坪涂层。官网环氧系列用于混凝土重载地面防护，目录将 Eradur Primer G 列为特为混凝土地面配制的环氧底涂。",
+      "sourceName": "Eradur original epoxy catalogue, flooring product page and factory homepage",
+      "sourceUrl": "https://www.eradur.se/dokument/epoxi-43167",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://www.eradur.se/",
+      "contactPage": "https://www.eradur.se/",
+      "generalEmail": "info@eradur.com",
+      "generalPhone": "042-29 22 50",
+      "generalEmailEvidence": {
+        "company": "Eradur AB",
+        "value": "info@eradur.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Eradur 官网业务联系栏",
+            "url": "https://www.eradur.se/",
+            "summary": "官网公示公司通用邮件链接，与公布的公司地址及总机同栏。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "generalPhoneEvidence": {
+        "company": "Eradur AB",
+        "value": "042-29 22 50",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Eradur 官网联系栏",
+            "url": "https://www.eradur.se/",
+            "summary": "公司站点业务联系栏目公布总机。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Granitgatan 11, 254 68 Helsingborg, Sweden",
+      "sources": [
+        {
+          "label": "SVEFF 行业协会制造商名录",
+          "url": "https://www.sveff.se/om-sveff/vara-medlemmar-1"
+        },
+        {
+          "label": "瑞典生产厂商声明与公开联系入口",
+          "url": "https://www.eradur.se/"
+        },
+        {
+          "label": "混凝土工业防护环氧地坪",
+          "url": "https://www.eradur.se/produkter/epoxi"
+        },
+        {
+          "label": "环氧地坪技术目录：Eradur Primer G",
+          "url": "https://www.eradur.se/dokument/epoxi-43167"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "eradur-helsingborg",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Eradur AB Team,\n\nYour epoxy flooring range includes Eradur Primer G, a primer formulated for concrete surfaces.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your epoxy flooring range includes Eradur Primer G, a primer formulated for concrete surfaces.",
+      "evidenceUrl": "https://www.eradur.se/dokument/epoxi-43167",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 75
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

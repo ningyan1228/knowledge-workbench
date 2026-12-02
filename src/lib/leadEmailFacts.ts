@@ -817,4 +817,5 @@ export const leadEmailFacts: Record<string, string> = {
   'hanns-eggen-brueggen': "Your Eggen-Lack GL-01-40 water-based gloss varnish is listed for paper and cardboard.",
   'aerochem-chile-santiago': "Your two-component AEROPOXY anticorrosive epoxy primer is formulated for steel structures and industrial equipment.",
   'sung-dong-chemical-gimhae': "Your SP-350S is a water-based adhesive for dry lamination of OPP film to paper.",
+  'eradur-helsingborg': "Your epoxy flooring range includes Eradur Primer G, a primer formulated for concrete surfaces.",
 }
