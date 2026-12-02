@@ -66308,4 +66308,103 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 77
     }
   }
+]).concat([
+  {
+    "id": "quimica-passol-pudahuel",
+    "company": "Química Passol SA",
+    "productId": "nl-h-860",
+    "country": "Chile",
+    "countryZh": "智利",
+    "city": "Pudahuel,Santiago (published pickup-warehouse locality; approximate city marker, not factory location)",
+    "latitude": -33.4333,
+    "longitude": -70.7167,
+    "fit": "可开发候选",
+    "signal": "自主制造涂料及木材保护产品；Madessol 为水性浸渍型木材保护剂，用于露台、立面、户外家具及木结构，不形成表面漆膜。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "独立复核5份完整官网HTML：FAQ、公司历史、7项Barniz/Stain目录、具体Madessol产品及Contact。FAQ明确Fabricamos与100%Chilean制造，历史页明确产品开发，结合自身Madessol配方产品建立下游制造链；不凭零售店、颜色、商品名或泛行业标签入库。所读主营覆盖成品涂料、木器浸渍剂、商品溶剂/稀释剂及配套工具；通用溶剂/烧碱等销售不自动等于同类水性CPP/CPO分散体供应。已读范围未见所选CPO/CPP分散体原料对外供应，有限范围排除，不宣称审尽隐藏SKU、SDS或最终股权。仅按原NL-H-860Rev01水性木器涂料功能助剂用途评估润湿/渗透；不把客户不成膜Madessol改称清漆，不把其他Stain的油性介质借来，不推定相容、采购或现用CPP。客户UV、防虫/防真菌、防裂、干燥/用量及认证自述不借为我方承诺。公司起源Viña del Mar；当前Antillanca Norte560,Pudahuel为FAQ明示的提货仓库，不称工厂地址或工厂GPS。Passol/Madessol/Química Passol SA合一账户；相似LinkedIn公司链接、Gamma零售品牌关键词、LIZCAL配套工具不证明股权/集团关联，不另造客户或重置额度。"
+    },
+    "contact": {
+      "label": "官网信息/销售联系表单及公开售后邮箱；非已核采购邮箱",
+      "email": "postventa@passol.cl",
+      "contactUrl": "https://passol.cl/pages/contact"
+    },
+    "source": {
+      "label": "Own Madessol explicitly water-based penetrating wood protector; own FAQ manufacture and History development",
+      "url": "https://passol.cl/collections/barniz-y-stain/products/madessol-impregante-1-galon"
+    },
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自主制造涂料及木材保护产品；Madessol 为水性浸渍型木材保护剂，用于露台、立面、户外家具及木结构，不形成表面漆膜。 可依用户NL-H-860Rev01英文TDS木器涂料用途进行水性配方润湿/渗透功能助剂初评；不是已确认需求、用料或相容结论。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "自主制造涂料及木材保护产品；Madessol 为水性浸渍型木材保护剂，用于露台、立面、户外家具及木结构，不形成表面漆膜。",
+      "sourceName": "Own FAQ explicit coating manufacture; History product development; actual Madessol Base:Agua/no-film penetrating wood product; original NL-H-860 Rev01 water-based wood coating scope",
+      "sourceUrl": "https://passol.cl/collections/barniz-y-stain/products/madessol-impregante-1-galon",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://passol.cl/",
+      "contactPage": "https://passol.cl/pages/contact",
+      "generalEmail": "postventa@passol.cl",
+      "generalEmailEvidence": {
+        "company": "Química Passol SA",
+        "value": "postventa@passol.cl",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact footer exact openly printed company business email",
+            "url": "https://passol.cl/pages/contact",
+            "summary": "Own static footer prints Química Passol SA and postventa@passol.cl in an unprotected paragraph. No mailto link exists and none was invented. Company ownership is own publication; no named person, procurement identity or deliverability inferred."
+          },
+          {
+            "label": "Own FAQ explains post-sales/order-support mailbox purpose",
+            "url": "https://passol.cl/pages/preguntas-frecuentes-passol",
+            "summary": "FAQ directs returns and damaged/missing orders to Postventa@passol.cl. This is an actual customer-service/post-sales route, not a verified procurement or technical inbox. General Contact page separately offers Necesito Información and Contactar Ventas, says NO COTIZACIONES; no form submitted or suitability for supplier offers assumed."
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Antillanca Norte 560, Pudahuel, Santiago, Chile. Product page specifies Módulo4; FAQ explicitly says pickup warehouse only, no showroom. Not independently verified factory address/GPS. Company origin Viña del Mar is historical; city marker approximates current disclosed Pudahuel pickup locality. Own footer legal-style name Química Passol SA, not independently registry-verified.",
+      "sources": [
+        {
+          "label": "Own explicit manufacture and aqueous wood product FAQ",
+          "url": "https://passol.cl/pages/preguntas-frecuentes-passol"
+        },
+        {
+          "label": "Own development of wood/decorative/industrial coatings",
+          "url": "https://passol.cl/pages/nuestra-historia"
+        },
+        {
+          "label": "Own finite wood-product collection with separate water/solvent product identity",
+          "url": "https://passol.cl/collections/barniz-y-stain"
+        },
+        {
+          "label": "Own actual water-based Madessol penetrating wood protector",
+          "url": "https://passol.cl/collections/barniz-y-stain/products/madessol-impregante-1-galon"
+        },
+        {
+          "label": "Own information/sales Contact form and literal public service mailbox",
+          "url": "https://passol.cl/pages/contact"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "quimica-passol-pudahuel",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Química Passol SA Team,\n\nYour Madessol range includes water-based penetrating wood protectors for decks, facades and garden furniture.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Madessol range includes water-based penetrating wood protectors for decks, facades and garden furniture.",
+      "evidenceUrl": "https://passol.cl/collections/barniz-y-stain/products/madessol-impregante-1-galon",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 81
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

@@ -808,4 +808,5 @@ export const leadEmailFacts: Record<string, string> = {
   'gluteka-monterrey': "You manufacture water-based adhesives for corrugated cartons, paper converting and packaging applications.",
   'tri-art-manufacturing-kingston': "Your Impressions range includes water-based acrylic inks for block printing and screen printing.",
   'quimicas-scorpio-ecatepec': "Your water-based adhesives include PVA products for paper, corrugated board and spiral cardboard tubes.",
+  'quimica-passol-pudahuel': "Your Madessol range includes water-based penetrating wood protectors for decks, facades and garden furniture.",
 }
