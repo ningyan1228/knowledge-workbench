@@ -67036,4 +67036,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 82
     }
   }
+]).concat([
+  {
+    "id": "aerochem-chile-santiago",
+    "company": "Sociedad Comercial Aerochem Chile y Cía. Ltda.",
+    "productId": "elo",
+    "country": "Chile",
+    "countryZh": "智利",
+    "city": "Santiago (approximate city marker)",
+    "latitude": -33.4489,
+    "longitude": -70.6693,
+    "fit": "可开发候选",
+    "signal": "智利公司官网证实自设生产部门及开发防护涂料。其 AEROPOXY ANTICORROSIVO 2K 为钢结构和工业设备用双组分环氧防腐底漆，官网列明聚酰胺固化。",
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "智利公司官网证实自设生产部门及开发防护涂料。其 AEROPOXY ANTICORROSIVO 2K 为钢结构和工业设备用双组分环氧防腐底漆，官网列明聚酰胺固化。 可按 ELO 原始 TDS 中的涂料应用，初步讨论环氧功能型添加剂对配方柔韧性的评估。实际相容性和性能需客户验证。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "核对智利官网公司页、工业线及特殊产品目录。Aerochem 自设生产部门，经营钢材防腐底漆、配套面漆及清洗、除漆、稀释、修补等成品。所核页面未发现对外供应 ELO、ESBO 或同类环氧油原料。智利官网列其本地法人、创办历史和工业防腐产品。墨西哥 Nervion 同名谱系实际列航空底漆，所核公司、站点与具体产品不同。当前证据未显示两者同集团。"
+    },
+    "contact": {
+      "label": "官网公司通用邮箱、总机与咨询表单",
+      "email": "contacto@aerochem.cl",
+      "phone": "+56 2 2212 3342",
+      "contactUrl": "https://aerochem.cl/"
+    },
+    "source": {
+      "label": "Aerochem PRO Industrial — AEROPOXY ANTICORROSIVO 2K",
+      "url": "https://aerochem.cl/linea-aerochem-pro-industrial/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "智利公司官网证实自设生产部门及开发防护涂料。其 AEROPOXY ANTICORROSIVO 2K 为钢结构和工业设备用双组分环氧防腐底漆，官网列明聚酰胺固化。",
+      "sourceName": "Aerochem PRO Industrial and published company profile",
+      "sourceUrl": "https://aerochem.cl/linea-aerochem-pro-industrial/",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://aerochem.cl/",
+      "contactPage": "https://aerochem.cl/",
+      "generalEmail": "contacto@aerochem.cl",
+      "generalPhone": "+56 2 2212 3342",
+      "generalEmailEvidence": {
+        "company": "Sociedad Comercial Aerochem Chile y Cía. Ltda.",
+        "value": "contacto@aerochem.cl",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Aerochem 官网联系方式",
+            "url": "https://aerochem.cl/",
+            "summary": "官网联系区 E-mail 栏直接列出的同域公司邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "generalPhoneEvidence": {
+        "company": "Sociedad Comercial Aerochem Chile y Cía. Ltda.",
+        "value": "+56 2 2212 3342",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Aerochem 官网联系方式",
+            "url": "https://aerochem.cl/",
+            "summary": "官网联系区 Teléfono 栏直接列出的通用总机。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Alonso de Córdova 6008, Of. 201, Las Condes, Santiago, Chile",
+      "sources": [
+        {
+          "label": "企业自设生产部门与法人名称",
+          "url": "https://aerochem.cl/nuestra-empresa/"
+        },
+        {
+          "label": "钢结构和工业设备用双组分环氧底漆",
+          "url": "https://aerochem.cl/linea-aerochem-pro-industrial/"
+        },
+        {
+          "label": "官网公开公司联系方式",
+          "url": "https://aerochem.cl/"
+        },
+        {
+          "label": "特殊成品目录与同行排除",
+          "url": "https://aerochem.cl/catalogo-de-productos-especiales/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "aerochem-chile-santiago",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Sociedad Comercial Aerochem Chile y Cía. Ltda. Team,\n\nYour two-component AEROPOXY anticorrosive epoxy primer is formulated for steel structures and industrial equipment.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your two-component AEROPOXY anticorrosive epoxy primer is formulated for steel structures and industrial equipment.",
+      "evidenceUrl": "https://aerochem.cl/linea-aerochem-pro-industrial/",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 80
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

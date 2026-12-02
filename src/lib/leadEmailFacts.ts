@@ -815,4 +815,5 @@ export const leadEmailFacts: Record<string, string> = {
   'pinturas-america-ecuador': "Your BAROXINC and OXIFER primers use alkyd binders for metal structures, machinery and pipework.",
   'vican-manufacturing-johannesburg': "Your automotive Plastic Primer is formulated for polypropylene and other plastics and can be recoated with your 1K and 2K topcoats.",
   'hanns-eggen-brueggen': "Your Eggen-Lack GL-01-40 water-based gloss varnish is listed for paper and cardboard.",
+  'aerochem-chile-santiago': "Your two-component AEROPOXY anticorrosive epoxy primer is formulated for steel structures and industrial equipment.",
 }
