@@ -68407,4 +68407,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 73
     }
   }
+]).concat([
+  {
+    "id": "flychem-industries-bahadurgarh",
+    "company": "Flychem Industries",
+    "productId": "nl-8260",
+    "country": "India",
+    "countryZh": "印度",
+    "city": "Bahadurgarh, Haryana (approximate India marker)",
+    "latitude": 20.5937,
+    "longitude": 78.9629,
+    "fit": "可开发候选",
+    "signal": "印度 Flychem Industries 自制包装功能涂层。其 FLYCOAT 水性系列列明用于纸张和纸板的 CT-OPV-G 上光涂层，以及用于纸板的 CT-PR-B 封闭底涂。",
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "印度 Flychem Industries 自制包装功能涂层。其 FLYCOAT 水性系列列明用于纸张和纸板的 CT-OPV-G 上光涂层，以及用于纸板的 CT-PR-B 封闭底涂。 NL-8260 的 TDS 将纸张列为基材，并支持用于涂料的附着力配方评估。可向该公司技术团队询问纸张或纸板涂层初评；其具体配方用料、相容性和采购需求未获证实。",
+    "targetCompanyTypeId": "nl8260-paper-coatings-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "官网制造说明、产品目录、FLYCOAT、FLYADD 与采购说明共同核对。FLYCOAT 是用于印刷及包装加工的成品水性功能涂层，官网披露为丙烯酸和共聚物分散体系。FLYADD 是在聚烯烃载体上配制的加工用母粒，其他已列外售原料包括颜料、染料和油墨用树脂等。所查公开范围内未发现其供应与 NL-8260 同类的水性氯化聚烯烃附着力促进剂原料。"
+    },
+    "contact": {
+      "label": "官网公开销售邮箱与公司电话",
+      "email": "sales@flychem.in",
+      "phone": "+91 87440 99104",
+      "contactUrl": "https://www.flychem.in/about/"
+    },
+    "source": {
+      "label": "Flychem 官网 FLYCOAT 水性纸张及纸板涂层",
+      "url": "https://www.flychem.in/products/flycoat/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-paper-coatings",
+      "statement": "印度 Flychem Industries 自制包装功能涂层。其 FLYCOAT 水性系列列明用于纸张和纸板的 CT-OPV-G 上光涂层，以及用于纸板的 CT-PR-B 封闭底涂。",
+      "sourceName": "Flychem FLYCOAT 产品、公司制造说明及采购说明",
+      "sourceUrl": "https://www.flychem.in/products/flycoat/",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://www.flychem.in/",
+      "contactPage": "https://www.flychem.in/about/",
+      "generalEmail": "sales@flychem.in",
+      "generalPhone": "+91 87440 99104",
+      "generalEmailEvidence": {
+        "company": "Flychem Industries",
+        "value": "sales@flychem.in",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Flychem 官网页脚",
+            "url": "https://www.flychem.in/about/",
+            "summary": "公司官网同页公布 Flychem 名称、地址与销售邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "generalPhoneEvidence": {
+        "company": "Flychem Industries",
+        "value": "+91 87440 99104",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Flychem 官网页脚",
+            "url": "https://www.flychem.in/about/",
+            "summary": "官网公布的公司商务电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "055, Industrial Area MIE Part-A, Bahadurgarh, Jhajjar, Haryana 124507, India",
+      "sources": [
+        {
+          "label": "FLYCOAT 水性包装及纸张涂层",
+          "url": "https://www.flychem.in/products/flycoat/"
+        },
+        {
+          "label": "Flychem 公司、制造范围及商务联系",
+          "url": "https://www.flychem.in/about/"
+        },
+        {
+          "label": "FLYADD 加工母粒目录",
+          "url": "https://www.flychem.in/products/flyadd/"
+        },
+        {
+          "label": "Flychem 制造品种及外购原料边界",
+          "url": "https://www.flychem.in/about/sourcing/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "flychem-industries-bahadurgarh",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Flychem Industries Team,\n\nYour FLYCOAT range includes a water-based gloss overprint varnish for paper and board and a sealing primer for board.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for coating formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your FLYCOAT range includes a water-based gloss overprint varnish for paper and board and a sealing primer for board.",
+      "evidenceUrl": "https://www.flychem.in/products/flycoat/",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 82
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
