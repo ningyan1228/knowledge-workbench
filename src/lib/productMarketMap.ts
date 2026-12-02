@@ -68627,4 +68627,276 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 80
     }
   }
+]).concat([
+  {
+    "id": "ajp-int-vieux-conde",
+    "company": "AJP INT",
+    "productId": "nl-8260",
+    "country": "France",
+    "countryZh": "法国",
+    "city": "Vieux-Condé, Nord（市镇中心示意）",
+    "latitude": 50.4732,
+    "longitude": 3.5614,
+    "fit": "可开发候选",
+    "signal": "AJP INT 在自有涂布设备上加工 PP 等塑料薄膜，并为印刷用途施涂附着底涂。公司披露可处理水性和溶剂型体系，并由内部化学人员开发涂层。",
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "NL-8260 面向 PP 等基材的水性附着配方初评。现用 PP 底涂配方、相容性和采购计划均待客户确认。",
+    "targetCompanyTypeId": "nl8260-pp-tpo-coatings-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "复核官网塑料薄膜、纸张涂布和加工服务。公司对薄膜施涂底涂并开发膜材涂层。已核查的服务与产品页面未载有同类水性氯化聚烯烃附着原料的供应。"
+    },
+    "contact": {
+      "label": "官网联系表单及同页销售部公开业务电话。",
+      "phone": "+33 3 27 09 00 88",
+      "contactUrl": "https://ajp-int.com/contactez-nous"
+    },
+    "source": {
+      "label": "官网产品或应用原文",
+      "url": "https://ajp-int.com/enduction/enduction-plastique-2/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-pp-tpo-coatings",
+      "statement": "AJP INT 在自有涂布设备上加工 PP 等塑料薄膜，并为印刷用途施涂附着底涂。公司披露可处理水性和溶剂型体系，并由内部化学人员开发涂层。",
+      "sourceName": "公司官网产品或工艺",
+      "sourceUrl": "https://ajp-int.com/enduction/enduction-plastique-2/",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://ajp-int.com/",
+      "contactPage": "https://ajp-int.com/contactez-nous",
+      "generalPhone": "+33 3 27 09 00 88",
+      "generalPhoneEvidence": {
+        "company": "AJP INT",
+        "value": "+33 3 27 09 00 88",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网公开业务联系方式",
+            "url": "https://ajp-int.com/contactez-nous",
+            "summary": "官网联系表单及同页销售部公开业务电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "895C rue René Beth, 59690 Vieux-Condé, France",
+      "sources": [
+        {
+          "label": "官网产品或应用原文",
+          "url": "https://ajp-int.com/enduction/enduction-plastique-2/"
+        },
+        {
+          "label": "公司自制工艺与产品范围",
+          "url": "https://ajp-int.com/enduction/"
+        },
+        {
+          "label": "官网公开业务联系方式",
+          "url": "https://ajp-int.com/contactez-nous"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "ajp-int-vieux-conde",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi AJP INT Team,\n\nYou coat polypropylene films in-house and apply adhesion primers to plastic films to support printing.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for coating formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "You coat polypropylene films in-house and apply adhesion primers to plastic films to support printing.",
+      "evidenceUrl": "https://ajp-int.com/enduction/enduction-plastique-2/",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 78
+    }
+  },
+  {
+    "id": "pelletco-floridablanca",
+    "company": "Pelletco S.A.S.",
+    "productId": "elo",
+    "country": "Colombia",
+    "countryZh": "哥伦比亚",
+    "city": "Floridablanca, Santander（市镇中心示意）",
+    "latitude": 7.064722,
+    "longitude": -73.089722,
+    "fit": "可开发候选",
+    "signal": "Pelletco 在哥伦比亚生产 PVC 配混料，其鞋用技术表明确列有柔性 PVC 粒料。",
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "可评估 ELO 作为柔性 PVC 的辅助增塑剂。市场扩展依据为 PVC 增塑研究，客户现用配方、材料适配及采购计划尚待确认。",
+    "targetCompanyTypeId": "pvc-compound-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "官网业务与产品技术资料显示其生产成品和定制 PVC 配混料。已核查页面未载有单独供应 ELO 或同类环氧化油增塑原料的业务。"
+    },
+    "contact": {
+      "label": "官网 Floridablanca 业务地址、公开电话和联系表单。",
+      "phone": "+57 301 485 1243",
+      "contactUrl": "https://pelletco.com.co/contacto/"
+    },
+    "source": {
+      "label": "官网产品或应用原文",
+      "url": "https://pelletco.com.co/wp-content/uploads/2022/04/FICHA-TECNICA-SUELAS-PARA-ZAPATOS-.pdf#page=1"
+    },
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "elo-pvc-plasticizer",
+      "statement": "Pelletco 在哥伦比亚生产 PVC 配混料，其鞋用技术表明确列有柔性 PVC 粒料。",
+      "sourceName": "公司官网产品或工艺",
+      "sourceUrl": "https://pelletco.com.co/wp-content/uploads/2022/04/FICHA-TECNICA-SUELAS-PARA-ZAPATOS-.pdf#page=1",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://pelletco.com.co/",
+      "contactPage": "https://pelletco.com.co/contacto/",
+      "generalPhone": "+57 301 485 1243",
+      "generalPhoneEvidence": {
+        "company": "Pelletco S.A.S.",
+        "value": "+57 301 485 1243",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网公开业务联系方式",
+            "url": "https://pelletco.com.co/contacto/",
+            "summary": "官网 Floridablanca 业务地址、公开电话和联系表单。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Calle 210 Nº 9-731 Parque Industrial Río Frío, Bodega Nº12, Floridablanca, Santander, Colombia",
+      "sources": [
+        {
+          "label": "官网产品或应用原文",
+          "url": "https://pelletco.com.co/wp-content/uploads/2022/04/FICHA-TECNICA-SUELAS-PARA-ZAPATOS-.pdf#page=1"
+        },
+        {
+          "label": "公司自制工艺与产品范围",
+          "url": "https://pelletco.com.co/"
+        },
+        {
+          "label": "官网公开业务联系方式",
+          "url": "https://pelletco.com.co/contacto/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "pelletco-floridablanca",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Pelletco S.A.S. Team,\n\nYour technical sheet identifies a flexible PVC pellet compound made for footwear applications.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, a bio-based additive for secondary-plasticizer trials in PVC formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your technical sheet identifies a flexible PVC pellet compound made for footwear applications.",
+      "evidenceUrl": "https://pelletco.com.co/wp-content/uploads/2022/04/FICHA-TECNICA-SUELAS-PARA-ZAPATOS-.pdf#page=1",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 76
+    }
+  },
+  {
+    "id": "peletizar-bogota",
+    "company": "Peletizar",
+    "productId": "elo",
+    "country": "Colombia",
+    "countryZh": "哥伦比亚",
+    "city": "Bogotá D.C.（城市示意）",
+    "latitude": 4.598889,
+    "longitude": -74.080833,
+    "fit": "可开发候选",
+    "signal": "Peletizar 自制供挤出和注塑使用的柔性 PVC 配混料，挤出用途含电缆和软管。",
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "可评估 ELO 作为柔性 PVC 的辅助增塑剂。市场扩展依据为 PVC 增塑研究，客户现用配方、材料适配及采购计划尚待确认。",
+    "targetCompanyTypeId": "pvc-compound-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "官网披露 PVC 配混料、定配服务及颜料色母。已核查页面未载有 ELO 或同类环氧化油增塑原料供应；公司使用其官网运营名称 Peletizar。"
+    },
+    "contact": {
+      "label": "公司官网在波哥大业务地址旁列出企业销售邮箱、业务电话和联系表单。",
+      "phone": "+57 301 5365672",
+      "contactUrl": "https://www.peletizar.com.co/",
+      "email": "Ventas@peletizar.com.co"
+    },
+    "source": {
+      "label": "官网产品或应用原文",
+      "url": "https://www.peletizar.com.co/compuesto-pvc/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "elo-pvc-plasticizer",
+      "statement": "Peletizar 自制供挤出和注塑使用的柔性 PVC 配混料，挤出用途含电缆和软管。",
+      "sourceName": "公司官网产品或工艺",
+      "sourceUrl": "https://www.peletizar.com.co/compuesto-pvc/",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://www.peletizar.com.co/",
+      "contactPage": "https://www.peletizar.com.co/",
+      "generalPhone": "+57 301 5365672",
+      "generalPhoneEvidence": {
+        "company": "Peletizar",
+        "value": "+57 301 5365672",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网公开业务联系方式",
+            "url": "https://www.peletizar.com.co/",
+            "summary": "公司官网在波哥大业务地址旁列出企业销售邮箱、业务电话和联系表单。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Cra. 72L #35B 23 Sur, Barrio Carvajal, Bogotá, Colombia",
+      "sources": [
+        {
+          "label": "官网产品或应用原文",
+          "url": "https://www.peletizar.com.co/compuesto-pvc/"
+        },
+        {
+          "label": "公司自制工艺与产品范围",
+          "url": "https://www.peletizar.com.co/"
+        },
+        {
+          "label": "官网公开业务联系方式",
+          "url": "https://www.peletizar.com.co/"
+        }
+      ],
+      "generalEmail": "Ventas@peletizar.com.co",
+      "generalEmailEvidence": {
+        "company": "Peletizar",
+        "value": "Ventas@peletizar.com.co",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网公开业务联系方式",
+            "url": "https://www.peletizar.com.co/",
+            "summary": "公司官网在波哥大业务地址旁列出企业销售邮箱、业务电话和联系表单。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      }
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "peletizar-bogota",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Peletizar Team,\n\nYou manufacture flexible PVC compounds for extrusion, including compounds for electrical cables and hoses.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, a bio-based additive for secondary-plasticizer trials in PVC formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "You manufacture flexible PVC compounds for extrusion, including compounds for electrical cables and hoses.",
+      "evidenceUrl": "https://www.peletizar.com.co/compuesto-pvc/",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 76
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
