@@ -823,4 +823,5 @@ export const leadEmailFacts: Record<string, string> = {
   'antonine-printing-inks-motherwell': "Your Pacific water-based flexographic inks are formulated for use on polypropylene films.",
   'adw-uniepal-wyry': "Your UNIEPAL-DREW AQUA 1-K is a single-component water-based varnish for indoor wooden floors and stairs.",
   'shiv-shakti-plastics-hyderabad': "You manufacture GP-70 PVC garden hose compounds and weigh plasticizers and stabilizers in your compounding process.",
+  'laguerre-encres-saint-etienne-du-rouvray': "Your BALTIC range is a water-based flexographic ink range for synthetic films, including industrial films.",
 }

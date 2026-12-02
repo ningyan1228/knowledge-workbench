@@ -67856,4 +67856,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 83
     }
   }
+]).concat([
+  {
+    "id": "laguerre-encres-saint-etienne-du-rouvray",
+    "company": "Groupe LAGUERRE (LAGUERRE Encres)",
+    "productId": "nl-h-860",
+    "country": "France",
+    "countryZh": "法国",
+    "city": "Saint-Étienne-du-Rouvray, Normandy (approximate locality marker)",
+    "latitude": 49.383,
+    "longitude": 1.101,
+    "fit": "可开发候选",
+    "signal": "法国 Laguerre 自行开发和制造液体油墨。其 BALTIC 系列为用于工业合成薄膜的水性柔印油墨，ODYSSÉE 系列用于合成承印材料的水性柔印附着应用。",
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "法国 Laguerre 自行开发和制造液体油墨。其 BALTIC 系列为用于工业合成薄膜的水性柔印油墨，ODYSSÉE 系列用于合成承印材料的水性柔印附着应用。 NL-H-860 Rev.01 支持水性油墨配方的颜料润湿和渗透评估。双方具体体系相容性及采购需求待确认。",
+    "targetCompanyTypeId": "nlh860-waterborne-inks-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "核对集团原始 Inks & Print、Coatings 和 Specialties 目录。集团确有成品油墨涂料及化学助剂业务，所核的专业助剂见乳化、分散、润湿、流变和水处理路线，未见对外供应水性氯化聚丙烯分散体或相同聚烯烃附着促进原料。Brancher 液体油墨业务由 Laguerre 收购，归同一研究记录。"
+    },
+    "contact": {
+      "label": "官网业务邮箱、总机与联系页",
+      "email": "contact@laguerre.fr",
+      "phone": "+33 2 35 72 50 03",
+      "contactUrl": "https://laguerre-groupe.fr/contact/"
+    },
+    "source": {
+      "label": "Laguerre official Inks & Print BALTIC and ODYSSÉE",
+      "url": "https://laguerre-groupe.fr/inks-print/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-waterborne-inks",
+      "statement": "法国 Laguerre 自行开发和制造液体油墨。其 BALTIC 系列为用于工业合成薄膜的水性柔印油墨，ODYSSÉE 系列用于合成承印材料的水性柔印附着应用。",
+      "sourceName": "Groupe LAGUERRE official Inks & Print catalogue",
+      "sourceUrl": "https://laguerre-groupe.fr/inks-print/",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://laguerre-groupe.fr/",
+      "contactPage": "https://laguerre-groupe.fr/contact/",
+      "generalEmail": "contact@laguerre.fr",
+      "generalPhone": "+33 2 35 72 50 03",
+      "generalEmailEvidence": {
+        "company": "Groupe LAGUERRE (LAGUERRE Encres)",
+        "value": "contact@laguerre.fr",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "集团公开业务联系页",
+            "url": "https://laguerre-groupe.fr/contact/",
+            "summary": "同页列明集团通用邮箱、总部和生产地址。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "generalPhoneEvidence": {
+        "company": "Groupe LAGUERRE (LAGUERRE Encres)",
+        "value": "+33 2 35 72 50 03",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "集团官网总机",
+            "url": "https://laguerre-groupe.fr/contact/",
+            "summary": "集团业务联系页列法国总机。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Impasse du Quesnet, 76800 Saint-Étienne-du-Rouvray, France",
+      "sources": [
+        {
+          "label": "BALTIC 和 ODYSSÉE 水性柔印墨",
+          "url": "https://laguerre-groupe.fr/inks-print/"
+        },
+        {
+          "label": "集团成品涂料目录",
+          "url": "https://laguerre-groupe.fr/coatings/"
+        },
+        {
+          "label": "集团专业化学品目录",
+          "url": "https://laguerre-groupe.fr/specialties/"
+        },
+        {
+          "label": "自有法国工业场地及公开联系",
+          "url": "https://laguerre-groupe.fr/contact/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "laguerre-encres-saint-etienne-du-rouvray",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Groupe LAGUERRE (LAGUERRE Encres) Team,\n\nYour BALTIC range is a water-based flexographic ink range for synthetic films, including industrial films.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your BALTIC range is a water-based flexographic ink range for synthetic films, including industrial films.",
+      "evidenceUrl": "https://laguerre-groupe.fr/inks-print/",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 83
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
