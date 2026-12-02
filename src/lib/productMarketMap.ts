@@ -68060,4 +68060,94 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 81
     }
   }
+]).concat([
+  {
+    "id": "isamu-paint-osaka",
+    "company": "Isamu Paint Co., Ltd. (イサム塗料株式会社)",
+    "productId": "nl-8260",
+    "country": "Japan",
+    "countryZh": "日本",
+    "city": "Osaka, Osaka Prefecture (approximate headquarters city marker)",
+    "latitude": 34.6937,
+    "longitude": 135.5023,
+    "fit": "可开发候选",
+    "signal": "日本 Isamu Paint 官网列出 Pure WS 单组分水性汽车 PP 保险杠底漆，专用于汽车 PP 保险杠。公司披露涂料制造业务，以及滋贺自有工厂和研究所。",
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "日本 Isamu Paint 官网列出 Pure WS 单组分水性汽车 PP 保险杠底漆，专用于汽车 PP 保险杠。公司披露涂料制造业务，以及滋贺自有工厂和研究所。 NL-8260 的 TDS 支持 PP 水性涂料的附着配方评估，具体配方相容性、采购需求和认证须另行确认。",
+    "targetCompanyTypeId": "nl8260-pp-tpo-coatings-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "综合核对官方业务范围、工厂页、目录及 Pure WS 产品原文。公司披露涂料、溶剂和配套原材料等经营业务，所核公开产品类别为汽车、工业、建筑涂料及成品气雾剂，Pure WS 为可施工的成品底漆。所核目录内未发现水性氯化聚烯烃分散体或同类配方原料对外销售；未把成品底漆与原料分散体等同，也未将概括的配套原材料业务忽略。结论限所查公开范围。"
+    },
+    "contact": {
+      "label": "官网产品咨询入口和总部总机",
+      "phone": "+81 6 6458 0036",
+      "contactUrl": "https://www.isamu.co.jp/product/automotive-paint/primer/purews_bumperprimer/"
+    },
+    "source": {
+      "label": "Isamu official Pure WS bumper primer product details",
+      "url": "https://www.isamu.co.jp/product/automotive-paint/primer/purews_bumperprimer/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-pp-tpo-coatings",
+      "statement": "日本 Isamu Paint 官网列出 Pure WS 单组分水性汽车 PP 保险杠底漆，专用于汽车 PP 保险杠。公司披露涂料制造业务，以及滋贺自有工厂和研究所。",
+      "sourceName": "Isamu original Pure WS bumper primer product specifications and company operations",
+      "sourceUrl": "https://www.isamu.co.jp/product/automotive-paint/primer/purews_bumperprimer/",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://www.isamu.co.jp/",
+      "contactPage": "https://www.isamu.co.jp/product/automotive-paint/primer/purews_bumperprimer/",
+      "generalPhone": "+81 6 6458 0036",
+      "generalPhoneEvidence": {
+        "company": "Isamu Paint Co., Ltd. (イサム塗料株式会社)",
+        "value": "+81 6 6458 0036",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网大阪总部总机",
+            "url": "https://www.isamu.co.jp/company/summary/",
+            "summary": "公司概要在法名及总部地址之后明确列营业总机。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "2-15-24 Sagisu, Fukushima-ku, Osaka 553-0002, Japan",
+      "sources": [
+        {
+          "label": "Pure WS 水性单组分 PP 保险杠底漆与产品咨询入口",
+          "url": "https://www.isamu.co.jp/product/automotive-paint/primer/purews_bumperprimer/"
+        },
+        {
+          "label": "日本法人及涂料制造业务",
+          "url": "https://www.isamu.co.jp/company/summary/"
+        },
+        {
+          "label": "所列自有滋贺工厂及研究所",
+          "url": "https://www.isamu.co.jp/company/company-list/"
+        },
+        {
+          "label": "成品涂料目录及类别",
+          "url": "https://www.isamu.co.jp/product/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "isamu-paint-osaka",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Isamu Paint Co., Ltd. (イサム塗料株式会社) Team,\n\nYour Pure WS Bumper Primer is a one-component water-based primer for automotive polypropylene bumpers.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for coating formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Pure WS Bumper Primer is a one-component water-based primer for automotive polypropylene bumpers.",
+      "evidenceUrl": "https://www.isamu.co.jp/product/automotive-paint/primer/purews_bumperprimer/",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 80
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

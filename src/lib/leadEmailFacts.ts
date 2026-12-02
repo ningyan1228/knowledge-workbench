@@ -825,4 +825,5 @@ export const leadEmailFacts: Record<string, string> = {
   'shiv-shakti-plastics-hyderabad': "You manufacture GP-70 PVC garden hose compounds and weigh plasticizers and stabilizers in your compounding process.",
   'laguerre-encres-saint-etienne-du-rouvray': "Your BALTIC range is a water-based flexographic ink range for synthetic films, including industrial films.",
   'agaplast-olsztynek': "You develop and manufacture plasticized PVC compounds for technical hoses, garden hoses, seals and cable sheathing.",
+  'isamu-paint-osaka': "Your Pure WS Bumper Primer is a one-component water-based primer for automotive polypropylene bumpers.",
 }
