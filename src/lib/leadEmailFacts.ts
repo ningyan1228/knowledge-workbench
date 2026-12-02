@@ -820,4 +820,5 @@ export const leadEmailFacts: Record<string, string> = {
   'eradur-helsingborg': "Your epoxy flooring range includes Eradur Primer G, a primer formulated for concrete surfaces.",
   'aypol-polchem-tuzla': "Your CP.300.XX series is a water-based indoor parquet varnish for wooden floors, stairs and paneling.",
   'fortis-adhesives-dandenong-south': "Your Fortis Coat 824 SL is a self-levelling epoxy system for industrial and commercial concrete floors.",
+  'antonine-printing-inks-motherwell': "Your Pacific water-based flexographic inks are formulated for use on polypropylene films.",
 }

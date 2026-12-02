@@ -67550,4 +67550,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 79
     }
   }
+]).concat([
+  {
+    "id": "antonine-printing-inks-motherwell",
+    "company": "Antonine Printing Inks Ltd",
+    "productId": "nl-8260",
+    "country": "United Kingdom",
+    "countryZh": "英国",
+    "city": "Motherwell, Scotland (approximate city marker)",
+    "latitude": 55.789,
+    "longitude": -3.991,
+    "fit": "可开发候选",
+    "signal": "Antonine 官网证实自行生产柔印／凹印油墨，英国总部位于苏格兰 Motherwell。现行目录的 Pacific 水性柔印油墨技术页明确列出 PP 薄膜用途。",
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "Antonine 官网证实自行生产柔印／凹印油墨，英国总部位于苏格兰 Motherwell。现行目录的 Pacific 水性柔印油墨技术页明确列出 PP 薄膜用途。 可按 NL-8260 原始 TDS 讨论水性 PP 薄膜油墨的附着力初评，具体配方、界面与印刷条件需客户验证。",
+    "targetCompanyTypeId": "nl8260-pp-opp-inks-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "核对公司官网的自制业务、当前产品范围、Pacific 技术页与公开联系页。所列为成品印刷油墨，各独立办事处及调墨设备业务按同一公司归并。所核公开范围没有识别到外售水性氯化聚烯烃或同类 PP/OPP 附着力促进原料。旧 Spectrum 技术页单独保留，现行匹配选用目录直接链接的 Pacific 技术文件。"
+    },
+    "contact": {
+      "label": "官网英国总部通用邮箱、总机与咨询入口",
+      "email": "info@antonine-inks.co.uk",
+      "phone": "+44 1698 735700",
+      "contactUrl": "https://www.antonine-inks.co.uk/contact-us/"
+    },
+    "source": {
+      "label": "Antonine Pacific water-based flexographic inks, issue 5",
+      "url": "https://www.antonine-inks.co.uk/wp/wp-content/uploads/2024/09/wat_pacific.pdf"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-pp-opp-inks",
+      "statement": "Antonine 官网证实自行生产柔印／凹印油墨，英国总部位于苏格兰 Motherwell。现行目录的 Pacific 水性柔印油墨技术页明确列出 PP 薄膜用途。",
+      "sourceName": "Antonine Ink Product Range and Pacific technical sheet",
+      "sourceUrl": "https://www.antonine-inks.co.uk/wp/wp-content/uploads/2024/09/wat_pacific.pdf",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://www.antonine-inks.co.uk/",
+      "contactPage": "https://www.antonine-inks.co.uk/contact-us/",
+      "generalEmail": "info@antonine-inks.co.uk",
+      "generalPhone": "+44 1698 735700",
+      "generalEmailEvidence": {
+        "company": "Antonine Printing Inks Ltd",
+        "value": "info@antonine-inks.co.uk",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网英国总部联系页",
+            "url": "https://www.antonine-inks.co.uk/contact-us/",
+            "summary": "该页 Head Office 联系区原文直接列公司同域通用邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "generalPhoneEvidence": {
+        "company": "Antonine Printing Inks Ltd",
+        "value": "+44 1698 735700",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网英国总部联系页",
+            "url": "https://www.antonine-inks.co.uk/contact-us/",
+            "summary": "英国总部电话按国际格式保存。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Newhouse Industrial Estate, Motherwell, Scotland ML1 5RX, United Kingdom",
+      "sources": [
+        {
+          "label": "官网制造与公司简介",
+          "url": "https://www.antonine-inks.co.uk/"
+        },
+        {
+          "label": "当前产品目录",
+          "url": "https://www.antonine-inks.co.uk/product-range/"
+        },
+        {
+          "label": "Pacific 水性 PP 薄膜柔印油墨技术页",
+          "url": "https://www.antonine-inks.co.uk/wp/wp-content/uploads/2024/09/wat_pacific.pdf"
+        },
+        {
+          "label": "英国总部联系渠道",
+          "url": "https://www.antonine-inks.co.uk/contact-us/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "antonine-printing-inks-motherwell",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Antonine Printing Inks Ltd Team,\n\nYour Pacific water-based flexographic inks are formulated for use on polypropylene films.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for ink formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Pacific water-based flexographic inks are formulated for use on polypropylene films.",
+      "evidenceUrl": "https://www.antonine-inks.co.uk/wp/wp-content/uploads/2024/09/wat_pacific.pdf",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 77
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
