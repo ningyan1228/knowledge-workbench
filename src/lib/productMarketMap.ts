@@ -68513,4 +68513,118 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 82
     }
   }
+]).concat([
+  {
+    "id": "rexor-sas-paladru",
+    "company": "Rexor SAS",
+    "productId": "nl-h-860",
+    "country": "France",
+    "countryZh": "法国",
+    "city": "Villages du Lac de Paladru, Isère",
+    "latitude": 45.4767,
+    "longitude": 5.555812,
+    "fit": "可开发候选",
+    "signal": "法国 Rexor SAS 自行配制涂布及复合用的清漆和胶黏剂。官网的薄膜复合工艺明确包括水性胶施涂、干燥、复合及压延。",
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "法国 Rexor SAS 自行配制涂布及复合用的清漆和胶黏剂。官网的薄膜复合工艺明确包括水性胶施涂、干燥、复合及压延。 NL-H-860 Rev.01 支持塑料粘接的配方初评。Rexor 的水性复合胶路线可作为验证方向，具体基材、配方用料、相容性及采购需求尚待确认。",
+    "targetCompanyTypeId": "nlh860-plastic-bonding-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "复核公司自制涂布及复合用成品胶黏剂和清漆、集团关系与公开产品范围。官网所列集团关联是 JPF Netherlands／Jindal Poly Films，相关产品页披露柔性薄膜、薄膜挤出、金属化及成品功能复合。所查官方范围未发现供应与本品同类的水性氯化聚丙烯分散体原料。"
+    },
+    "contact": {
+      "label": "法国厂址页公开企业邮箱、电话与官网联系表单",
+      "email": "contact@rexor.com",
+      "phone": "+33 4 76 32 61 00",
+      "contactUrl": "https://www.rexor.com/nous-contacter/"
+    },
+    "source": {
+      "label": "Rexor 官网薄膜复合工艺",
+      "url": "https://www.rexor.com/complexage/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-plastic-bonding",
+      "statement": "法国 Rexor SAS 自行配制涂布及复合用的清漆和胶黏剂。官网的薄膜复合工艺明确包括水性胶施涂、干燥、复合及压延。",
+      "sourceName": "Rexor 官方复合工艺和厂内配方",
+      "sourceUrl": "https://www.rexor.com/complexage/",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://www.rexor.com/",
+      "contactPage": "https://www.rexor.com/nous-contacter/",
+      "generalEmail": "contact@rexor.com",
+      "generalPhone": "+33 4 76 32 61 00",
+      "generalEmailEvidence": {
+        "company": "Rexor SAS",
+        "value": "contact@rexor.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Rexor 官网法国厂址页",
+            "url": "https://www.rexor.com/nous-trouver/",
+            "summary": "公司厂址页在其名称、法国地址及公司电话旁公开该公司邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "generalPhoneEvidence": {
+        "company": "Rexor SAS",
+        "value": "+33 4 76 32 61 00",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Rexor 官网法国厂址页",
+            "url": "https://www.rexor.com/nous-trouver/",
+            "summary": "页脚列法国地址及企业电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "172 rue Saint Michel, 38850 Villages du Lac de Paladru, France",
+      "sources": [
+        {
+          "label": "Rexor 自配涂布及复合用涂层和胶黏剂",
+          "url": "https://www.rexor.com/formulation/"
+        },
+        {
+          "label": "Rexor 薄膜复合及水性胶路线",
+          "url": "https://www.rexor.com/complexage/"
+        },
+        {
+          "label": "Rexor 涂布基材及干燥环节",
+          "url": "https://www.rexor.com/enduction/"
+        },
+        {
+          "label": "官网联系表单",
+          "url": "https://www.rexor.com/nous-contacter/"
+        },
+        {
+          "label": "法国厂址和公开联系渠道",
+          "url": "https://www.rexor.com/nous-trouver/"
+        },
+        {
+          "label": "Rexor 与 JPF Netherlands／Jindal Poly Films 的公开集团关系",
+          "url": "https://www.rexor.com/rexor/jindal-polyfilms/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "rexor-sas-paladru",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Rexor SAS Team,\n\nYour film lamination process includes an aqueous adhesive route, and your site describes in-house formulation of laminating adhesives.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for plastic adhesion trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your film lamination process includes an aqueous adhesive route, and your site describes in-house formulation of laminating adhesives.",
+      "evidenceUrl": "https://www.rexor.com/complexage/",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 80
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

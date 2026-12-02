@@ -830,4 +830,5 @@ export const leadEmailFacts: Record<string, string> = {
   'eurocompound-fontevivo': "You formulate plasticized PVC compounds and list PVC compounds for power cable production.",
   'texxor-argentina-buenos-aires': "Your solvent-based adhesion primer is designed for difficult substrates including polypropylene and thermoplastic polyolefin.",
   'flychem-industries-bahadurgarh': "Your FLYCOAT range includes a water-based gloss overprint varnish for paper and board and a sealing primer for board.",
+  'rexor-sas-paladru': "Your film lamination process includes an aqueous adhesive route, and your site describes in-house formulation of laminating adhesives.",
 }
