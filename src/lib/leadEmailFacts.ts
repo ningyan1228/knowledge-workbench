@@ -824,4 +824,5 @@ export const leadEmailFacts: Record<string, string> = {
   'adw-uniepal-wyry': "Your UNIEPAL-DREW AQUA 1-K is a single-component water-based varnish for indoor wooden floors and stairs.",
   'shiv-shakti-plastics-hyderabad': "You manufacture GP-70 PVC garden hose compounds and weigh plasticizers and stabilizers in your compounding process.",
   'laguerre-encres-saint-etienne-du-rouvray': "Your BALTIC range is a water-based flexographic ink range for synthetic films, including industrial films.",
+  'agaplast-olsztynek': "You develop and manufacture plasticized PVC compounds for technical hoses, garden hoses, seals and cable sheathing.",
 }

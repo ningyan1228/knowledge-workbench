@@ -67962,4 +67962,102 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 83
     }
   }
+]).concat([
+  {
+    "id": "agaplast-olsztynek",
+    "company": "Agaplast sp. z o.o.",
+    "productId": "elo",
+    "country": "Poland",
+    "countryZh": "波兰",
+    "city": "Olsztynek, Warmian-Masurian Voivodeship (approximate locality marker)",
+    "latitude": 53.583,
+    "longitude": 20.284,
+    "fit": "可开发候选",
+    "signal": "波兰 Agaplast 自行开发和生产增塑型软质 PVC 粒料，官网列出技术软管、园艺软管、密封件和线缆护套用途，并明确为客户的加工条件定制配方。",
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "波兰 Agaplast 自行开发和生产增塑型软质 PVC 粒料，官网列出技术软管、园艺软管、密封件和线缆护套用途，并明确为客户的加工条件定制配方。 ELO 技术资料列增塑和稳定用途，已有独立研究支持对 PVC 二级增塑路线作初评。具体配方适配性与采购情况待确认。",
+    "targetCompanyTypeId": "pvc-compound-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "核对官网软质配混料产品原文及公司联系页可见产品范围，成品覆盖 PVC 和 HFFR 配混粒料、线缆填料、型材及软管等。所核范围未见销售 ELO、ESBO 或同类环氧化植物油增塑原料。官网软质粒料、线缆配混料和软管均归 Agaplast 同一经营主体。"
+    },
+    "contact": {
+      "label": "官网公司邮箱、总机和联系页",
+      "email": "agaplast@agaplast.pl",
+      "phone": "+48 89 519 26 31",
+      "contactUrl": "https://agaplast.pl/kontakt/"
+    },
+    "source": {
+      "label": "Agaplast original plasticized soft PVC compound product page",
+      "url": "https://agaplast.pl/produkt/granulaty-miekkie-pvc/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "elo-pvc-plasticizer",
+      "statement": "波兰 Agaplast 自行开发和生产增塑型软质 PVC 粒料，官网列出技术软管、园艺软管、密封件和线缆护套用途，并明确为客户的加工条件定制配方。",
+      "sourceName": "Agaplast official soft PVC compounds and formulation process",
+      "sourceUrl": "https://agaplast.pl/produkt/granulaty-miekkie-pvc/",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://agaplast.pl/",
+      "contactPage": "https://agaplast.pl/kontakt/",
+      "generalEmail": "agaplast@agaplast.pl",
+      "generalPhone": "+48 89 519 26 31",
+      "generalEmailEvidence": {
+        "company": "Agaplast sp. z o.o.",
+        "value": "agaplast@agaplast.pl",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Agaplast 官网联系页",
+            "url": "https://agaplast.pl/kontakt/",
+            "summary": "经营主体与通用邮箱同页，公开 KRS 进一步支持主体归属。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "generalPhoneEvidence": {
+        "company": "Agaplast sp. z o.o.",
+        "value": "+48 89 519 26 31",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Agaplast 官网公司号码",
+            "url": "https://agaplast.pl/kontakt/",
+            "summary": "官网联系页在公司主体段落和法律说明列明此号码。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "ul. Krzysztofa Mrongowiusza 29, 11-015 Olsztynek, Poland",
+      "sources": [
+        {
+          "label": "自制软质 PVC 粒料及定制配方",
+          "url": "https://agaplast.pl/produkt/granulaty-miekkie-pvc/"
+        },
+        {
+          "label": "官方经营主体与业务联系方式",
+          "url": "https://agaplast.pl/kontakt/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "agaplast-olsztynek",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Agaplast sp. z o.o. Team,\n\nYou develop and manufacture plasticized PVC compounds for technical hoses, garden hoses, seals and cable sheathing.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, a bio-based additive for secondary-plasticizer trials in PVC formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "You develop and manufacture plasticized PVC compounds for technical hoses, garden hoses, seals and cable sheathing.",
+      "evidenceUrl": "https://agaplast.pl/produkt/granulaty-miekkie-pvc/",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 81
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
