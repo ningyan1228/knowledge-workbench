@@ -816,4 +816,5 @@ export const leadEmailFacts: Record<string, string> = {
   'vican-manufacturing-johannesburg': "Your automotive Plastic Primer is formulated for polypropylene and other plastics and can be recoated with your 1K and 2K topcoats.",
   'hanns-eggen-brueggen': "Your Eggen-Lack GL-01-40 water-based gloss varnish is listed for paper and cardboard.",
   'aerochem-chile-santiago': "Your two-component AEROPOXY anticorrosive epoxy primer is formulated for steel structures and industrial equipment.",
+  'sung-dong-chemical-gimhae': "Your SP-350S is a water-based adhesive for dry lamination of OPP film to paper.",
 }

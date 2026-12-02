@@ -67142,4 +67142,106 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 80
     }
   }
+]).concat([
+  {
+    "id": "sung-dong-chemical-gimhae",
+    "company": "Sung Dong Chemical Co. (주식회사 성동산업)",
+    "productId": "nl-8260",
+    "country": "South Korea",
+    "countryZh": "韩国",
+    "city": "Gimhae (approximate city marker)",
+    "latitude": 35.2285,
+    "longitude": 128.8894,
+    "fit": "可开发候选",
+    "signal": "韩国金海市的韩国官网证实其生产工业胶黏剂和涂料，且具有水性胶黏剂制造。官网产品表将 SP-350S 明列为用于 OPP 薄膜与纸张干式复合的水性胶。",
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "韩国金海市的韩国官网证实其生产工业胶黏剂和涂料，且具有水性胶黏剂制造。官网产品表将 SP-350S 明列为用于 OPP 薄膜与纸张干式复合的水性胶。 可按 NL-8260 TDS 评估水性复合胶对 OPP 的附着，具体混配和验证由客户完成。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "官网证实经营自主生产的水性工业胶黏剂及涂料。核对可见产品目录，胶黏剂和纸张涂层等为下游制品，目录亦列丙烯酸乳液、VAE、醋酸乙烯及 SBS 等体系。公司介绍中丙烯酸乳液制造与水性氯化聚烯烃原料为不同体系。已阅公开目录中未见供应水性 CPO 或同类氯化聚烯烃原料。SP-350S 配方组成及兼容性未披露。"
+    },
+    "contact": {
+      "label": "官网客服通用邮箱和总机",
+      "email": "sdc251984@naver.com",
+      "phone": "055-329-4114",
+      "contactUrl": "https://sungdongchemical.co.kr/Support/index.html"
+    },
+    "source": {
+      "label": "Sung Dong product table — SP-350S, Water-based Adhesive",
+      "url": "https://sungdongchemical.co.kr/Product/index.html"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "韩国金海市的韩国官网证实其生产工业胶黏剂和涂料，且具有水性胶黏剂制造。官网产品表将 SP-350S 明列为用于 OPP 薄膜与纸张干式复合的水性胶。",
+      "sourceName": "Sung Dong Chemical published product table and own manufacturing profile",
+      "sourceUrl": "https://sungdongchemical.co.kr/Product/index.html",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://sungdongchemical.co.kr/",
+      "contactPage": "https://sungdongchemical.co.kr/Support/index.html",
+      "generalEmail": "sdc251984@naver.com",
+      "generalPhone": "055-329-4114",
+      "generalEmailEvidence": {
+        "company": "Sung Dong Chemical Co. (주식회사 성동산업)",
+        "value": "sdc251984@naver.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网客服邮件入口",
+            "url": "https://sungdongchemical.co.kr/Support/index.html",
+            "summary": "公司客服区域邮件链接公开指向此通用地址，联系方式与官网另两页一致。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "generalPhoneEvidence": {
+        "company": "Sung Dong Chemical Co. (주식회사 성동산업)",
+        "value": "055-329-4114",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网客服总机",
+            "url": "https://sungdongchemical.co.kr/Support/index.html",
+            "summary": "公司客服区域直接发布此总机。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "경남 김해시 금관대로804번길 104(명법동), 대한민국",
+      "sources": [
+        {
+          "label": "公司产品表 SP-350S 水性 OPP／纸张干式复合胶",
+          "url": "https://sungdongchemical.co.kr/Product/index.html"
+        },
+        {
+          "label": "公司主体、沿革与水性胶黏剂生产",
+          "url": "https://sungdongchemical.co.kr/About/index.html"
+        },
+        {
+          "label": "官网客服公开邮件和总机",
+          "url": "https://sungdongchemical.co.kr/Support/index.html"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "sung-dong-chemical-gimhae",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Sung Dong Chemical Co. (주식회사 성동산업) Team,\n\nYour SP-350S is a water-based adhesive for dry lamination of OPP film to paper.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesive formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your SP-350S is a water-based adhesive for dry lamination of OPP film to paper.",
+      "evidenceUrl": "https://sungdongchemical.co.kr/Product/index.html",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 81
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
