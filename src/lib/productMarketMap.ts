@@ -66407,4 +66407,106 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 81
     }
   }
+]).concat([
+  {
+    "id": "nationwide-protective-coatings-sarasota",
+    "company": "Nationwide Protective Coating Mfrs., Inc.",
+    "productId": "elo",
+    "country": "United States",
+    "countryZh": "美国",
+    "city": "Sarasota,Florida (own published structured business address; approximate city marker, not independently verified plant GPS)",
+    "latitude": 27.3364,
+    "longitude": -82.5307,
+    "fit": "可开发候选",
+    "signal": "自主配方制造工业防护涂料；ENVIROPOXY 5900 为双组分水性工业环氧地坪体系，另有工业墙面涂料和金属底漆。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "独立复核3份完整官网正文：PrivateLabel自有配方/生产/批次质控、IndustrialProtective成品目录、Contact公司公开业务入口。目录包含ENVIROPOXY5900双组分水性工业环氧地坪、丙烯酸/聚氨酯工业墙面、成品金属底漆等；网站主营及完整导航呈现成品建筑/工业涂料与配方代工，原料用于制造的文字不等于对外销售同类ELO/ESBO。所读范围未见ELO、ESBO、环氧植物油或同类生物基增塑剂外售，结论限实际公开主营/所查页，不宣称审尽全部隐藏SKU/SDS或最终股权。ELO只按原TDS涂料/树脂改性与环氧功能助剂的配方柔韧性初评，不把客户水性双组分环氧体系写成现用ELO或相容，不承诺防腐、化学耐受、耐候、防水、节能、VOC或客户25年质保。既有客户是否采购和水性体系分散/相容及最终性能均需试验确认。公司法律/品牌名以自身footer披露NationwideProtectiveCoatingManufacturers/MfrsInc与NationwideCoatings/NPCMI合一，PERM系列成品不另建客户，不与无关联的Nationwide服务公司或其他PERMA品牌合并。公开info邮箱、电话分别有自身Contact/footer证据，未猜采购/技术负责人。Contact中JSON-LD为公开结构化地址元数据，仅离线解析未执行脚本；地址不是独立确认的工厂GPS。"
+    },
+    "contact": {
+      "label": "官网公开通用业务邮箱、电话及联系页；未核具名采购",
+      "email": "info@nationwidecoatings.com",
+      "phone": "+1 941 753 7500",
+      "contactUrl": "https://www.nationwidecoatings.com/contact-nationwide"
+    },
+    "source": {
+      "label": "Own industrial ENVIROPOXY5900 waterborne two-component epoxy floor system; own formulation/manufacture",
+      "url": "https://www.nationwidecoatings.com/p/industrial-coatings-epoxies"
+    },
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自主配方制造工业防护涂料；ENVIROPOXY 5900 为双组分水性工业环氧地坪体系，另有工业墙面涂料和金属底漆。 可依用户ELO原TDS涂料/树脂改性用途，讨论环氧功能助剂的配方柔韧性初评；不确认现用ELO、原料采购、体系相容或任何性能保证。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "自主配方制造工业防护涂料；ENVIROPOXY 5900 为双组分水性工业环氧地坪体系，另有工业墙面涂料和金属底漆。",
+      "sourceName": "Own private-label actual formulation/manufacture and industrial protective coating catalogue with ENVIROPOXY5900; original ELO TDS coating/resin-modification application",
+      "sourceUrl": "https://www.nationwidecoatings.com/p/industrial-coatings-epoxies",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://www.nationwidecoatings.com/",
+      "contactPage": "https://www.nationwidecoatings.com/contact-nationwide",
+      "generalEmail": "info@nationwidecoatings.com",
+      "generalEmailEvidence": {
+        "company": "Nationwide Protective Coating Mfrs., Inc.",
+        "value": "info@nationwidecoatings.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact exact openly printed business email in static footer anchor",
+            "url": "https://www.nationwidecoatings.com/contact-nationwide",
+            "summary": "Current Contact footer literally prints info@nationwidecoatings.com inside <a class=\"request-info\"> without href/mailto; visible business email, not constructed or decoded from protected content. Same footer discloses website owner NATIONWIDE PROTECTIVE COATING MANUFACTURERS,INC. Own public LocalBusiness metadata separately agrees with mailbox. No click/script/form execution, named identity, purchasing authority or deliverability inferred."
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "generalPhone": "+1 941 753 7500",
+      "generalPhoneEvidence": {
+        "company": "Nationwide Protective Coating Mfrs., Inc.",
+        "value": "+1 941 753 7500",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact direct company phone",
+            "url": "https://www.nationwidecoatings.com/contact-nationwide",
+            "summary": "Exact visible941.753.7500,also stated in own public LocalBusiness metadata as+1-941-753-7500. Direct business telephone, not inferred WhatsApp or personal phone. Toll-free1.800.423.7264 retained in originals, no calls."
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "7106 24th Ct. E, Sarasota, FL34243, United States. Own published business address; factory location not independently confirmed. Approximate Sarasota city marker.",
+      "sources": [
+        {
+          "label": "Own custom formulation,manufacture,batch quality control",
+          "url": "https://www.nationwidecoatings.com/private-label-paint-manufacturer"
+        },
+        {
+          "label": "Own finite industrial protective finished-coating range",
+          "url": "https://www.nationwidecoatings.com/p/industrial-coatings-epoxies"
+        },
+        {
+          "label": "Own visible public business mail/phone and structured company identity/address",
+          "url": "https://www.nationwidecoatings.com/contact-nationwide"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "nationwide-protective-coatings-sarasota",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Nationwide Protective Coating Mfrs., Inc. Team,\n\nYour ENVIROPOXY 5900 is a two-component waterborne epoxy floor system for industrial buildings.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your ENVIROPOXY 5900 is a two-component waterborne epoxy floor system for industrial buildings.",
+      "evidenceUrl": "https://www.nationwidecoatings.com/p/industrial-coatings-epoxies",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 77
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

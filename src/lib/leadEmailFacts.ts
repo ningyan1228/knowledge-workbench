@@ -809,4 +809,5 @@ export const leadEmailFacts: Record<string, string> = {
   'tri-art-manufacturing-kingston': "Your Impressions range includes water-based acrylic inks for block printing and screen printing.",
   'quimicas-scorpio-ecatepec': "Your water-based adhesives include PVA products for paper, corrugated board and spiral cardboard tubes.",
   'quimica-passol-pudahuel': "Your Madessol range includes water-based penetrating wood protectors for decks, facades and garden furniture.",
+  'nationwide-protective-coatings-sarasota': "Your ENVIROPOXY 5900 is a two-component waterborne epoxy floor system for industrial buildings.",
 }
