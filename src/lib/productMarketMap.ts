@@ -67656,4 +67656,102 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 77
     }
   }
+]).concat([
+  {
+    "id": "adw-uniepal-wyry",
+    "company": "PPH ADW Sp. z o.o.",
+    "productId": "nl-h-860",
+    "country": "Poland",
+    "countryZh": "波兰",
+    "city": "Wyry, Silesia (approximate locality marker)",
+    "latitude": 50.132,
+    "longitude": 18.899,
+    "fit": "可开发候选",
+    "signal": "波兰 ADW 官网将 UNIEPAL-DREW 列为自有木器涂料业务，旗下产品站显示 AQUA 1-K 为用于室内木地板和楼梯的单组分水性木器清漆。",
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "波兰 ADW 官网将 UNIEPAL-DREW 列为自有木器涂料业务，旗下产品站显示 AQUA 1-K 为用于室内木地板和楼梯的单组分水性木器清漆。 可依据 NL-H-860 Rev.01 中的水性清漆和木器涂料用途，讨论木材涂装配方的润湿与渗透初评，具体配方需要客户验证。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "核对 ADW 企业官网及同名经营主体的 UNIEPAL-DREW 品牌原始目录。所读范围是成品木器漆、建筑防水和底涂、农业及采矿成品。未识别对外出售水性氯化聚丙烯分散体或同类水性聚烯烃附着原料。按同地址与同 KRS 的 ADW、UNIEPAL-DREW 及 IZOPLAST 品牌归并。所列经销商属于渠道，单独展示不作集团股权或客户身份依据。"
+    },
+    "contact": {
+      "label": "品牌官网公开业务邮箱与公司总机",
+      "email": "uniepal@adw.com.pl",
+      "phone": "+48 32 218 71 85",
+      "contactUrl": "https://uniepal.com/"
+    },
+    "source": {
+      "label": "ADW UNIEPAL-DREW AQUA 1-K current range",
+      "url": "https://uniepal.com/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "波兰 ADW 官网将 UNIEPAL-DREW 列为自有木器涂料业务，旗下产品站显示 AQUA 1-K 为用于室内木地板和楼梯的单组分水性木器清漆。",
+      "sourceName": "ADW official corporate and Uniepal-Drew selected product catalogue",
+      "sourceUrl": "https://uniepal.com/",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://adw.com.pl/",
+      "contactPage": "https://uniepal.com/",
+      "generalEmail": "uniepal@adw.com.pl",
+      "generalPhone": "+48 32 218 71 85",
+      "generalEmailEvidence": {
+        "company": "PPH ADW Sp. z o.o.",
+        "value": "uniepal@adw.com.pl",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业自营品牌站业务联系区",
+            "url": "https://uniepal.com/",
+            "summary": "该页将同域品牌通用邮箱和公司名、地址、注册号一起列出。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "generalPhoneEvidence": {
+        "company": "PPH ADW Sp. z o.o.",
+        "value": "+48 32 218 71 85",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "公司官网及同主体品牌页",
+            "url": "https://adw.com.pl/",
+            "summary": "Wyry 公司总机在两处官方业务联系区一致。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "ul. Zbożowa 2, 43-175 Wyry, Poland",
+      "sources": [
+        {
+          "label": "ADW 企业制造及经营范围",
+          "url": "https://adw.com.pl/"
+        },
+        {
+          "label": "AQUA 1-K 水性室内木地板和楼梯应用与品牌公开联系",
+          "url": "https://uniepal.com/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "adw-uniepal-wyry",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi PPH ADW Sp. z o.o. Team,\n\nYour UNIEPAL-DREW AQUA 1-K is a single-component water-based varnish for indoor wooden floors and stairs.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your UNIEPAL-DREW AQUA 1-K is a single-component water-based varnish for indoor wooden floors and stairs.",
+      "evidenceUrl": "https://uniepal.com/",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 84
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
