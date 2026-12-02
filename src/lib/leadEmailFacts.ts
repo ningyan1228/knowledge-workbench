@@ -810,4 +810,5 @@ export const leadEmailFacts: Record<string, string> = {
   'quimicas-scorpio-ecatepec': "Your water-based adhesives include PVA products for paper, corrugated board and spiral cardboard tubes.",
   'quimica-passol-pudahuel': "Your Madessol range includes water-based penetrating wood protectors for decks, facades and garden furniture.",
   'nationwide-protective-coatings-sarasota': "Your ENVIROPOXY 5900 is a two-component waterborne epoxy floor system for industrial buildings.",
+  'gelson-lainate': "Your 30790 single-component primer is designed for PP, PE and TPO automotive plastic parts.",
 }

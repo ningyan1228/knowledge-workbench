@@ -66509,4 +66509,118 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 77
     }
   }
+]).concat([
+  {
+    "id": "gelson-lainate",
+    "company": "Gelson",
+    "productId": "cpp-cpo",
+    "country": "Italy",
+    "countryZh": "意大利",
+    "city": "Lainate,Milan (own current company contact address; approximate city marker)",
+    "latitude": 45.5718,
+    "longitude": 9.0267,
+    "fit": "可开发候选",
+    "signal": "研发制造汽车修补材料；30790 为汽车 PP／PE／TPO 塑料件用单组分底漆，也用于双组分胶修补前的附着处理。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "独立复核6份完整官网HTML：主页、MadeinGelson、目录首页/全部可见类别、Primer类别、30790具体产品、Contact。公司自述化学工业、当前研发实验室与生产流程，并以自有品牌列30790汽车PP/PE/TPO件成品底漆；不是仅从经销商名录或旧PDF判断制造。目录可见环氧/聚酯/填料/脱模/面涂树脂类别与汽车修补配套；它们不自动等于同类CPP/CPO原料。所选PP primer以成品涂装及修补前处理销售，不能把一款成品附着底涂当同类原料供应商，也不反推其已用CPO/MAH。所查主营、类别及具体产品中未见CPP/CPO原料或水性聚烯烃分散体外售；结论限实际6页及已读类别，不声称检查35页全目录、所有隐藏SKU/SDS或最终股权。TopcoatAdditivo子页、其他树脂SKU及伙伴公司网站未读取，不假装已读；未发现所选CPO输入业务的直接销售证据，未将不同化学族环氧/聚酯树脂混作CPO。公开FLEX/KOVAX/WALMEC等合作/经销伙伴、Coleiro品牌导航、客户见证不证明股权，不分拆/合并成公司新计数；Gelson/同VAT11005050155品牌主体合一。以原用户6页七牌号CPP/CPO选型指南的PP附着方向和库内已有NipponPaper汽车PP/TPO底漆类别引用匹配，不冒充完整逐牌号TDS，不宣称Gelson配方相容、当前采购、MAH/CPP现用、环保认证或性能保证。"
+    },
+    "contact": {
+      "label": "官网通用业务邮箱、电话及含供应商/采购部门选项的联系页；未核具名采购",
+      "email": "info@gelson.it",
+      "phone": "+39 02 9370640",
+      "contactUrl": "https://www.gelson.it/contattaci/"
+    },
+    "source": {
+      "label": "Own current30790single-component PP/PE/TPO automotive plastic primer and own R&D/manufacturing role",
+      "url": "https://www.gelson.it/prodotto/primer-per-polipropilene/"
+    },
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "研发制造汽车修补材料；30790 为汽车 PP／PE／TPO 塑料件用单组分底漆，也用于双组分胶修补前的附着处理。 可按用户MAH改性CPP/CPO指南的PP附着方向讨论成品塑料底漆配方初评；具体牌号、基材预处理、溶剂/树脂相容和采购时机未确认，不把七牌号一概推广到PE或TPO。",
+    "targetCompanyTypeId": "cpp-plastic-primer-formulator",
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "cpp-pp-tpo-primer",
+      "statement": "研发制造汽车修补材料；30790 为汽车 PP／PE／TPO 塑料件用单组分底漆，也用于双组分胶修补前的附着处理。",
+      "sourceName": "Own current30790automotive plastic primer; own chemical R&D and production process; existing independent NipponPaper PP/TPO automotive-primer category, not NL-grade validation",
+      "sourceUrl": "https://www.gelson.it/prodotto/primer-per-polipropilene/",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://www.gelson.it/",
+      "contactPage": "https://www.gelson.it/contattaci/",
+      "generalEmail": "info@gelson.it",
+      "generalEmailEvidence": {
+        "company": "Gelson",
+        "value": "info@gelson.it",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact explicit email and exact mailto",
+            "url": "https://www.gelson.it/contattaci/",
+            "summary": "Contact publishes Email:info@gelson.it and actual mailto link alongside Gelson Lainate address/phone. Same business VAT11005050155 in footer. It is a general company route, not a named purchasing person or a verified department mailbox; no deliverability inferred."
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "generalPhone": "+39 02 9370640",
+      "generalPhoneEvidence": {
+        "company": "Gelson",
+        "value": "+39 02 9370640",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Contact company telephone",
+            "url": "https://www.gelson.it/contattaci/",
+            "summary": "Exact+39 029370640 normalized spacing only, retaining the Italian geographic leading0. Fax is distinct and not selected. No call or WhatsApp inference."
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Via Varese11-13,20045 Lainate (Milan),Italy. Current own Contact business address and VAT11005050155/ReaMI1428150. City marker approximate; not independently confirmed factory GPS. Current20045postal code retained; old2011SearchPDF20020not used as current address.",
+      "sources": [
+        {
+          "label": "Own chemical industry operating role and own brand",
+          "url": "https://www.gelson.it/"
+        },
+        {
+          "label": "Own R&D laboratory/current production process and historical manufacturing development",
+          "url": "https://www.gelson.it/made-in-gelson/"
+        },
+        {
+          "label": "Own visible finished-product/resin-category overview; first catalogue page only",
+          "url": "https://www.gelson.it/catalogo/"
+        },
+        {
+          "label": "Own current five-product primer category incl.PP primer",
+          "url": "https://www.gelson.it/categoria-prodotto/fondi-e-primer/primer/"
+        },
+        {
+          "label": "Own30790current automotive PP/PE/TPO primer product description",
+          "url": "https://www.gelson.it/prodotto/primer-per-polipropilene/"
+        },
+        {
+          "label": "Own general business mail/phone and supplier/purchasing Contact options",
+          "url": "https://www.gelson.it/contattaci/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "gelson-lainate",
+      "productId": "cpp-cpo",
+      "subject": "MAH-modified CPP/CPO — a brief introduction",
+      "body": "Hi Gelson Team,\n\nYour 30790 single-component primer is designed for PP, PE and TPO automotive plastic parts.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply MAH-modified CPP/CPO for PP adhesion-formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your 30790 single-component primer is designed for PP, PE and TPO automotive plastic parts.",
+      "evidenceUrl": "https://www.gelson.it/prodotto/primer-per-polipropilene/",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 72
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
