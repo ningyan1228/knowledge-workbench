@@ -68150,4 +68150,175 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 80
     }
   }
+]).concat([
+  {
+    "id": "officine-hellen-vicenza",
+    "company": "Officine Hellen S.r.l.",
+    "productId": "elo",
+    "country": "Italy",
+    "countryZh": "意大利",
+    "city": "Vicenza, Veneto (approximate city marker)",
+    "latitude": 45.5455,
+    "longitude": 11.5354,
+    "fit": "可开发候选",
+    "signal": "意大利 Officine Hellen 自行开发和制造从半硬到超弹性的增塑 PVC 配混料。官网披露三套针对不同增塑材料的生产设备，并列明用自配配混料进行软管挤出。",
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "意大利 Officine Hellen 自行开发和制造从半硬到超弹性的增塑 PVC 配混料。官网披露三套针对不同增塑材料的生产设备，并列明用自配配混料进行软管挤出。 ELO 技术资料含增塑和稳定用途，独立研究支持在软质 PVC 配混中作为二级增塑剂初评。具体配方适配性及采购情况待确认。",
+    "targetCompanyTypeId": "pvc-compound-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "核对自制 PVC 配混、管材挤出及公司产品导航。已公开成品及业务含再生塑材、PVC 配混料、挤出软管和型材以及塑料加工；在所核范围未发现对外销售 ELO、ESBO 或同类环氧化植物油增塑原料。仅讨论配方初评，未将现有管材用途转述为我方原料的认证或适用保证。"
+    },
+    "contact": {
+      "label": "官网咨询入口和公司总机",
+      "phone": "+39 0444 964600",
+      "contactUrl": "https://www.officinehellen.it/contatti/"
+    },
+    "source": {
+      "label": "Official PVC compounding manufacturing evidence",
+      "url": "https://www.officinehellen.it/produzione-di-compound-di-pvc/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "elo-pvc-plasticizer",
+      "statement": "意大利 Officine Hellen 自行开发和制造从半硬到超弹性的增塑 PVC 配混料。官网披露三套针对不同增塑材料的生产设备，并列明用自配配混料进行软管挤出。",
+      "sourceName": "Officine Hellen S.r.l. official compound production",
+      "sourceUrl": "https://www.officinehellen.it/produzione-di-compound-di-pvc/",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://www.officinehellen.it/",
+      "contactPage": "https://www.officinehellen.it/contatti/",
+      "generalPhone": "+39 0444 964600",
+      "generalPhoneEvidence": {
+        "company": "Officine Hellen S.r.l.",
+        "value": "+39 0444 964600",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网公司业务联系区",
+            "url": "https://www.officinehellen.it/contatti/",
+            "summary": "官方联系页同列公司主体和总机。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Via dell’Economia 22, 36100 Vicenza, Italy",
+      "sources": [
+        {
+          "label": "官方增塑 PVC 配混制造",
+          "url": "https://www.officinehellen.it/produzione-di-compound-di-pvc/"
+        },
+        {
+          "label": "官方下游应用资料",
+          "url": "https://www.officinehellen.it/estrusione-di-tubi-e-profili-per-lindustria-medicale-e-farmaceutica/"
+        },
+        {
+          "label": "官网公司主体、地址与业务入口",
+          "url": "https://www.officinehellen.it/contatti/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "officine-hellen-vicenza",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Officine Hellen S.r.l. Team,\n\nYou develop plasticized PVC compounds and use your own formulations to manufacture extruded tubing.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, a bio-based additive for secondary-plasticizer trials in PVC formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "You develop plasticized PVC compounds and use your own formulations to manufacture extruded tubing.",
+      "evidenceUrl": "https://www.officinehellen.it/produzione-di-compound-di-pvc/",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 78
+    }
+  },
+  {
+    "id": "eurocompound-fontevivo",
+    "company": "Eurocompound S.r.l.",
+    "productId": "elo",
+    "country": "Italy",
+    "countryZh": "意大利",
+    "city": "Fontevivo, Emilia-Romagna (approximate locality marker)",
+    "latitude": 44.859,
+    "longitude": 10.174,
+    "fit": "可开发候选",
+    "signal": "意大利 Eurocompound 自行配方并生产增塑 PVC 配混料，官网将 PVC 配混料列为电力电缆用材料。",
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "意大利 Eurocompound 自行配方并生产增塑 PVC 配混料，官网将 PVC 配混料列为电力电缆用材料。 ELO 技术资料含增塑和稳定用途，独立研究支持在软质 PVC 配混中作为二级增塑剂初评。具体配方适配性及采购情况待确认。",
+    "targetCompanyTypeId": "pvc-compound-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "核对公司概要、电线电缆应用、联系页及同站完整产品导航。保留其自制 PVC 配混料、聚合物配混料和对外销售的母粒业务；所核公开范围未发现对外提供 ELO、ESBO 或同类环氧化植物油增塑原料。历史介绍使用 Eurocompound Spa，当前官方联系页以 Eurocompound SRL 和同一生产地址及税号列示，归同一公司主体。"
+    },
+    "contact": {
+      "label": "官网咨询入口和公司总机",
+      "phone": "+39 0521 611125",
+      "contactUrl": "https://eurocompound.it/Apps/WebObjects/EurocompoundSite.woa/1/wa/viewContacts?id=182"
+    },
+    "source": {
+      "label": "Official PVC compounding manufacturing evidence",
+      "url": "https://eurocompound.it/ita/azienda/chi-siamo"
+    },
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "elo-pvc-plasticizer",
+      "statement": "意大利 Eurocompound 自行配方并生产增塑 PVC 配混料，官网将 PVC 配混料列为电力电缆用材料。",
+      "sourceName": "Eurocompound S.r.l. official compound production",
+      "sourceUrl": "https://eurocompound.it/ita/azienda/chi-siamo",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://eurocompound.it/",
+      "contactPage": "https://eurocompound.it/Apps/WebObjects/EurocompoundSite.woa/1/wa/viewContacts?id=182",
+      "generalPhone": "+39 0521 611125",
+      "generalPhoneEvidence": {
+        "company": "Eurocompound S.r.l.",
+        "value": "+39 0521 611125",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网公司业务联系区",
+            "url": "https://eurocompound.it/Apps/WebObjects/EurocompoundSite.woa/1/wa/viewContacts?id=182",
+            "summary": "官方联系页同列公司主体和总机。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Via Berettinazza 27/29, 43010 Fontevivo (Parma), Italy",
+      "sources": [
+        {
+          "label": "官方增塑 PVC 配混制造",
+          "url": "https://eurocompound.it/ita/azienda/chi-siamo"
+        },
+        {
+          "label": "官方下游应用资料",
+          "url": "https://eurocompound.it/ita/applicazioni/cavi-e-fili-elettrici"
+        },
+        {
+          "label": "官网公司主体、地址与业务入口",
+          "url": "https://eurocompound.it/Apps/WebObjects/EurocompoundSite.woa/1/wa/viewContacts?id=182"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "eurocompound-fontevivo",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Eurocompound S.r.l. Team,\n\nYou formulate plasticized PVC compounds and list PVC compounds for power cable production.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, a bio-based additive for secondary-plasticizer trials in PVC formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "You formulate plasticized PVC compounds and list PVC compounds for power cable production.",
+      "evidenceUrl": "https://eurocompound.it/ita/azienda/chi-siamo",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 76
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

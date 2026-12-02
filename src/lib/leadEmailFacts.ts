@@ -826,4 +826,6 @@ export const leadEmailFacts: Record<string, string> = {
   'laguerre-encres-saint-etienne-du-rouvray': "Your BALTIC range is a water-based flexographic ink range for synthetic films, including industrial films.",
   'agaplast-olsztynek': "You develop and manufacture plasticized PVC compounds for technical hoses, garden hoses, seals and cable sheathing.",
   'isamu-paint-osaka': "Your Pure WS Bumper Primer is a one-component water-based primer for automotive polypropylene bumpers.",
+  'officine-hellen-vicenza': "You develop plasticized PVC compounds and use your own formulations to manufacture extruded tubing.",
+  'eurocompound-fontevivo': "You formulate plasticized PVC compounds and list PVC compounds for power cable production.",
 }
