@@ -66623,4 +66623,98 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 72
     }
   }
+]).concat([
+  {
+    "id": "bassegraf-argentina",
+    "company": "BASSEGRAF ARGENTINA S.A.",
+    "productId": "nl-h-860",
+    "country": "Argentina",
+    "countryZh": "阿根廷",
+    "city": "Argentina (approximate country marker; office and factory city unverified)",
+    "latitude": -38.4161,
+    "longitude": -63.6167,
+    "fit": "可开发候选",
+    "signal": "自主制造图文油墨；BA FILM为非吸收性基材用水性柔印墨，BA KRAFT用于牛皮纸和纸板。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "独立读取当前Empresa/Home制造与研发原文，以及目录前端实际发布的21项商业产品线数据。BA FILM/BA KRAFT等10条为水性柔印墨；INXFLEX为明确标注的Sakata INX代理UV/LED产品，不借代理业务冒充自主制造。当前Empresa明确自主开发制造图文油墨，与自有BA系列建立需求侧链。逐项核对全部21条名称、描述、技术、产品类别、品牌和范围注记：覆盖成品油墨/UV清漆、图文清洁品、通用QUIMICOS、刮刀、装版胶带及覆膜材料；已读有限范围未见所选水性CPP/CPO/聚烯烃分散体原料供应。通用insumos/quimicos不自动等同CPP/CPO同行，也不宣称读尽隐藏SKU/SDS/配方/最终股权。目录HTML仅加载壳；产品证据来自官网HTML直接引用的公开脚本中的字面量目录对象，已静态解析并保留原字节/hash，未执行网站代码；不冒称目录页面已渲染。官网第三方品牌合作/代理不证明股权同组；Química Basse近名主体一并历史查重均无正式匹配，未据近名拆出第二公司。自身官网署名BASSEGRAF ARGENTINA S.A.；旧搜索地址/邮箱未作为当前原文核验，地图仅阿根廷国家示意点，不称Lanús现址或工厂GPS。6次额度含1个未跟随301、3份200HTML、2个200公开脚本，所有请求均计入同一账户；不重抓、不跨产品重置。仅按原NL-H-860Rev01水性油墨功能助剂润湿/渗透初评，不推定已使用CPP、采购、相容、附着改善或认证。"
+    },
+    "contact": {
+      "label": "官网公开WhatsApp商业入口；未核验到当前业务邮箱",
+      "phone": "+5491150943390",
+      "contactUrl": "https://wa.me/5491150943390"
+    },
+    "source": {
+      "label": "Own published 21-line catalog data, statically parsed without executing code: BA FILM water-based flexographic inks",
+      "url": "https://bassegrafargentina.com.ar/_next/static/chunks/3a_id2bm_nqhb.js"
+    },
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自主制造图文油墨；BA FILM为非吸收性基材用水性柔印墨，BA KRAFT用于牛皮纸和纸板。 可按用户NL-H-860Rev01水性油墨功能助剂用途初评润湿与渗透；实际适用性待配方验证，需求与采购未确认。",
+    "targetCompanyTypeId": "nlh860-waterborne-inks-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-waterborne-inks",
+      "statement": "自主制造图文油墨；BA FILM为非吸收性基材用水性柔印墨，BA KRAFT用于牛皮纸和纸板。",
+      "sourceName": "Own published 21-line catalog data, statically parsed without executing code: BA FILM water-based flexographic inks",
+      "sourceUrl": "https://bassegrafargentina.com.ar/_next/static/chunks/3a_id2bm_nqhb.js",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://bassegrafargentina.com.ar/",
+      "contactPage": "https://bassegrafargentina.com.ar/empresa",
+      "generalPhone": "+5491150943390",
+      "generalPhoneEvidence": {
+        "company": "BASSEGRAF ARGENTINA S.A.",
+        "value": "+5491150943390",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Empresa actual public commercial WhatsApp hyperlink",
+            "url": "https://bassegrafargentina.com.ar/empresa",
+            "summary": "Own current Empresa page publishes an exact wa.me/5491150943390 link for distributor enquiries. Number obtained from that explicit company-published WhatsApp route, not guessed or inferred from an ordinary telephone. General commercial route only, no named procurement identity or acceptance of supplier offers inferred. No link opened or message sent."
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "whatsapp": "https://wa.me/5491150943390",
+      "departmentEmails": [],
+      "contacts": [],
+      "sources": [
+        {
+          "label": "Own current company manufacture and product development; public business WhatsApp CTA",
+          "url": "https://bassegrafargentina.com.ar/empresa"
+        },
+        {
+          "label": "Own current manufacturing and separate third-party representations",
+          "url": "https://bassegrafargentina.com.ar/"
+        },
+        {
+          "label": "Own catalog entry, 21 commercial lines; HTML is loading shell, not product-body proof",
+          "url": "https://bassegrafargentina.com.ar/catalogo"
+        },
+        {
+          "label": "Company-published catalog data: all21 literal line objects, parsed as data without script execution",
+          "url": "https://bassegrafargentina.com.ar/_next/static/chunks/3a_id2bm_nqhb.js"
+        },
+        {
+          "label": "Own explicit WhatsApp commercial link, query prefilled text removed for neutral channel navigation",
+          "url": "https://wa.me/5491150943390"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "bassegraf-argentina",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi BASSEGRAF ARGENTINA S.A. Team,\n\nYour BA FILM line includes water-based flexographic inks for non-absorbent substrates.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your BA FILM line includes water-based flexographic inks for non-absorbent substrates.",
+      "evidenceUrl": "https://bassegrafargentina.com.ar/_next/static/chunks/3a_id2bm_nqhb.js",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 78
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
