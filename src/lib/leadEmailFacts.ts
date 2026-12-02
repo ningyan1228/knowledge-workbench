@@ -812,4 +812,5 @@ export const leadEmailFacts: Record<string, string> = {
   'nationwide-protective-coatings-sarasota': "Your ENVIROPOXY 5900 is a two-component waterborne epoxy floor system for industrial buildings.",
   'gelson-lainate': "Your 30790 single-component primer is designed for PP, PE and TPO automotive plastic parts.",
   'bassegraf-argentina': "Your BA FILM line includes water-based flexographic inks for non-absorbent substrates.",
+  'pinturas-america-ecuador': "Your BAROXINC and OXIFER primers use alkyd binders for metal structures, machinery and pipework.",
 }

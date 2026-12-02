@@ -66717,4 +66717,111 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 78
     }
   }
+]).concat([
+  {
+    "id": "pinturas-america-ecuador",
+    "company": "Pinturas América S.A.",
+    "productId": "elo",
+    "country": "Ecuador",
+    "countryZh": "厄瓜多尔",
+    "city": "Ecuador (approximate country marker; office and factory city not independently confirmed)",
+    "latitude": -1.8312,
+    "longitude": -78.1834,
+    "fit": "可开发候选",
+    "signal": "开发工业防护涂料配方；BAROXINC、OXIFER为醇酸载体金属防锈底漆，用于金属结构、机械和管道。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "独立读取官网完整产品新闻32行、首页57行及特殊产品分类156行。首页明确Desarrollamos productos，新闻明确自身BAROXINC、OXIFER醇酸载体防锈底漆、应用于金属结构/机械/管道，以及持续开发专门配方；按自身涂料配方开发企业建立需求侧链，不冒称已独立读取工厂环境报告或核实现场生产线。所读官网八类主营均为成品涂料/配套品，特殊分类明确完整10项：无机锌用稀释剂、防蛀剂、脱脂剂、除锈剂、酸洗剂、消光/脱漆及环氧/硝基/聚氨酯稀释剂；所读有限范围未见ELO、ESBO、环氧化植物油、生物增塑剂或同类添加剂原料对外供应。普通稀释剂/清洗剂不自动等同ELO同行；不声称读尽全站12页商品、隐藏配方/SDS或最终股权。ELO仅按用户TDS涂料/树脂改性用途作环氧功能与配方依赖柔韧初评，不把客户防锈性能、INEN自述或醇酸配方直接适配说成我方性能/认证/采购证据。公司名采用官网新闻自述Pinturas América S.A.；PINTAMER为政府/登记搜索关联线索，原环境PDF403未读，不将其当已独立核对法律主体/工厂资料。与洪都拉斯pinturasamericanas.hn/GrupoDeware仅近名，既有7来源事故STOP原样保留，不混用配方、联系人或预算；当前品牌/域名/厄瓜多尔市场原文单列一个账户，不据近名假设集团。公开地址仅官网联系地址，地图为厄瓜多尔国家示意，不称Quito工厂GPS。5次来源单位含2失败（介绍页直连失败、政府PDF403非PDF334字节）和3份完整native原文245行；失败网址冻结，剩1不用，不冒称5份成功HTML或实际PDF已读。"
+    },
+    "contact": {
+      "label": "官网公开销售邮箱及首页联系信息；非具名采购邮箱",
+      "email": "ventas@pinturasamerica.com",
+      "phone": "(02) 4758-123",
+      "contactUrl": "https://pinturasamerica.com/"
+    },
+    "source": {
+      "label": "Own BAROXINC/OXIFER alkyd-primer formulations and industrial metal uses; Home own product development",
+      "url": "https://pinturasamerica.com/noticias/baroxinc-y-oxifer-de-pinturas-america-reciben-certificacion-inen-por-su-eficacia-anticorrosiva"
+    },
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "开发工业防护涂料配方；BAROXINC、OXIFER为醇酸载体金属防锈底漆，用于金属结构、机械和管道。 可依用户ELO涂料/树脂改性TDS用途进行配方依赖的材料初评；未确认实际ELO使用、相容或采购。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "开发工业防护涂料配方；BAROXINC、OXIFER为醇酸载体金属防锈底漆，用于金属结构、机械和管道。",
+      "sourceName": "Own complete product-news page: BAROXINC/OXIFER alkyd anticorrosive primer formulations and industrial uses; own Home explicitly product development",
+      "sourceUrl": "https://pinturasamerica.com/noticias/baroxinc-y-oxifer-de-pinturas-america-reciben-certificacion-inen-por-su-eficacia-anticorrosiva",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://pinturasamerica.com/",
+      "contactPage": "https://pinturasamerica.com/",
+      "generalEmail": "ventas@pinturasamerica.com",
+      "generalEmailEvidence": {
+        "company": "Pinturas América S.A.",
+        "value": "ventas@pinturasamerica.com",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own complete product-news page, public CONTACTO footer line29",
+            "url": "https://pinturasamerica.com/noticias/baroxinc-y-oxifer-de-pinturas-america-reciben-certificacion-inen-por-su-eficacia-anticorrosiva",
+            "summary": "Company-published page explicitly identifies Pinturas América S.A. and prints ventas@pinturasamerica.com in CONTACTO footer. Native provider returned all32 original lines; literal public sales mailbox, not named procurement or deliverability proof. No mailto link fabricated."
+          },
+          {
+            "label": "Own Home current public CONTACTO footer line54",
+            "url": "https://pinturasamerica.com/",
+            "summary": "Native provider returns complete57-line own homepage including the same exact sales mailbox and business phone. Provider crawl-age metadata retained; not represented as a direct-origin HTTP200 response."
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "generalPhone": "(02) 4758-123",
+      "generalPhoneEvidence": {
+        "company": "Pinturas América S.A.",
+        "value": "(02) 4758-123",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own Home CONTACTO block original line53",
+            "url": "https://pinturasamerica.com/",
+            "summary": "Published business telephone (02) 4758-123 retained exactly as printed. No country code, named person or WhatsApp account inferred."
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Turubamba E3E S61-19 y pasaje S61C. Own published business contact address only; site purpose, office/factory city and exact coordinates not independently confirmed from successful originals.",
+      "sources": [
+        {
+          "label": "Own actual alkyd anticorrosive primer formulations, uses and public sales mailbox",
+          "url": "https://pinturasamerica.com/noticias/baroxinc-y-oxifer-de-pinturas-america-reciben-certificacion-inen-por-su-eficacia-anticorrosiva"
+        },
+        {
+          "label": "Own product development, eight finished-coating lines and published business contact block",
+          "url": "https://pinturasamerica.com/"
+        },
+        {
+          "label": "Own complete ten-item Specials category; finite finished-coating and commodity cleaner/thinner input-supplier exclusion",
+          "url": "https://pinturasamerica.com/nuestros-productos?lineas=especiales&page=1"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "pinturas-america-ecuador",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Pinturas América S.A. Team,\n\nYour BAROXINC and OXIFER primers use alkyd binders for metal structures, machinery and pipework.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your BAROXINC and OXIFER primers use alkyd binders for metal structures, machinery and pipework.",
+      "evidenceUrl": "https://pinturasamerica.com/noticias/baroxinc-y-oxifer-de-pinturas-america-reciben-certificacion-inen-por-su-eficacia-anticorrosiva",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 76
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
