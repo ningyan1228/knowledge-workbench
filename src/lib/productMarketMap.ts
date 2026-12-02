@@ -67754,4 +67754,106 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 84
     }
   }
+]).concat([
+  {
+    "id": "shiv-shakti-plastics-hyderabad",
+    "company": "Shiv Shakti Plastics (Shiv Shakti Polymers)",
+    "productId": "elo",
+    "country": "India",
+    "countryZh": "印度",
+    "city": "Hyderabad, Telangana (approximate city marker)",
+    "latitude": 17.385,
+    "longitude": 78.487,
+    "fit": "可开发候选",
+    "signal": "印度 Shiv Shakti 在海得拉巴自行配混软质 PVC。官网列 GP-70 园艺软管配混料，制造页明确写明按配方称量并混合增塑剂、填料和稳定剂，再挤出造粒。",
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "印度 Shiv Shakti 在海得拉巴自行配混软质 PVC。官网列 GP-70 园艺软管配混料，制造页明确写明按配方称量并混合增塑剂、填料和稳定剂，再挤出造粒。 ELO TDS 列增塑和稳定用途，已有独立论文支持在 PVC 中作为二级增塑剂评估。当前属于潜在配方评估，具体配方相容性和采购状态需客户确认。",
+    "targetCompanyTypeId": "pvc-compound-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "核对官网首页、公开产品栏目、制造流程和联系页。企业销售成品 PVC 配混料、回收配混粒料和列明碳酸钙用途的填料级产品，制造页将增塑剂和稳定剂列为配混投入。所核范围未见对外出售 ELO、ESBO 或同类环氧化植物油增塑原料。Shiv Shakti Plastics 为官网列名经营主体，Shiv Shakti Polymers 为同一站点商号。"
+    },
+    "contact": {
+      "label": "官网公开公司邮箱、总机和咨询页",
+      "email": "shivshaktipolymers72@gmail.com",
+      "phone": "+91 81307 15372",
+      "contactUrl": "https://shivshaktipolymers.in/contact"
+    },
+    "source": {
+      "label": "Shiv Shakti GP-70 product catalogue and recipe compounding",
+      "url": "https://shivshaktipolymers.in/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "elo-pvc-plasticizer",
+      "statement": "印度 Shiv Shakti 在海得拉巴自行配混软质 PVC。官网列 GP-70 园艺软管配混料，制造页明确写明按配方称量并混合增塑剂、填料和稳定剂，再挤出造粒。",
+      "sourceName": "Shiv Shakti official GP-70 listing and plasticizer compounding process",
+      "sourceUrl": "https://shivshaktipolymers.in/",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://shivshaktipolymers.in/",
+      "contactPage": "https://shivshaktipolymers.in/contact",
+      "generalEmail": "shivshaktipolymers72@gmail.com",
+      "generalPhone": "+91 81307 15372",
+      "generalEmailEvidence": {
+        "company": "Shiv Shakti Plastics (Shiv Shakti Polymers)",
+        "value": "shivshaktipolymers72@gmail.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网公司联系页",
+            "url": "https://shivshaktipolymers.in/contact",
+            "summary": "公司官网联系页 Email 栏公开列通用业务邮箱，并在页脚给出经营主体。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "generalPhoneEvidence": {
+        "company": "Shiv Shakti Plastics (Shiv Shakti Polymers)",
+        "value": "+91 81307 15372",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网销售和支持总机",
+            "url": "https://shivshaktipolymers.in/contact",
+            "summary": "Sales & Support 栏公开列此号码。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Plot No. 5-84/20, Phase V, IDA Jeedimetla, Apurupa Colony, Hyderabad, Telangana 500055, India",
+      "sources": [
+        {
+          "label": "GP-70 软质 PVC 配混料",
+          "url": "https://shivshaktipolymers.in/"
+        },
+        {
+          "label": "自有配混、增塑剂加入及挤出造粒",
+          "url": "https://shivshaktipolymers.in/manufacturing"
+        },
+        {
+          "label": "法律主体与公开联系",
+          "url": "https://shivshaktipolymers.in/contact"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "shiv-shakti-plastics-hyderabad",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Shiv Shakti Plastics (Shiv Shakti Polymers) Team,\n\nYou manufacture GP-70 PVC garden hose compounds and weigh plasticizers and stabilizers in your compounding process.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, a bio-based additive for secondary-plasticizer trials in PVC formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "You manufacture GP-70 PVC garden hose compounds and weigh plasticizers and stabilizers in your compounding process.",
+      "evidenceUrl": "https://shivshaktipolymers.in/",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 83
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

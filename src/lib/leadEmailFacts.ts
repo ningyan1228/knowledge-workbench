@@ -822,4 +822,5 @@ export const leadEmailFacts: Record<string, string> = {
   'fortis-adhesives-dandenong-south': "Your Fortis Coat 824 SL is a self-levelling epoxy system for industrial and commercial concrete floors.",
   'antonine-printing-inks-motherwell': "Your Pacific water-based flexographic inks are formulated for use on polypropylene films.",
   'adw-uniepal-wyry': "Your UNIEPAL-DREW AQUA 1-K is a single-component water-based varnish for indoor wooden floors and stairs.",
+  'shiv-shakti-plastics-hyderabad': "You manufacture GP-70 PVC garden hose compounds and weigh plasticizers and stabilizers in your compounding process.",
 }
