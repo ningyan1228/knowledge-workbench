@@ -67464,4 +67464,90 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 87
     }
   }
+]).concat([
+  {
+    "id": "fortis-adhesives-dandenong-south",
+    "company": "Fortis Adhesives & Coatings",
+    "productId": "elo",
+    "country": "Australia",
+    "countryZh": "澳大利亚",
+    "city": "Melbourne, Victoria (approximate city marker)",
+    "latitude": -37.8136,
+    "longitude": 144.9631,
+    "fit": "可开发候选",
+    "signal": "Fortis 在墨尔本 Dandenong South 自行配方并生产环氧地坪涂料。官网产品系列将 Fortis Coat 824 SL 列为适用于工业及商业混凝土地坪的自流平环氧体系。",
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "Fortis 在墨尔本 Dandenong South 自行配方并生产环氧地坪涂料。官网产品系列将 Fortis Coat 824 SL 列为适用于工业及商业混凝土地坪的自流平环氧体系。 可按 ELO 原始 TDS 的涂料和树脂改性用途，初步讨论以环氧功能型添加剂评估该类配方的柔韧性。实际相容性和性能须由客户验证。",
+    "targetCompanyTypeId": "elo-coating-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "已核对 Fortis 官网公司、成品目录与联系方式。官网的工业胶黏剂、环氧地坪、混凝土防护、金属保护和除锈产品属于下游成品。所核公开页面未发现对外供应 ELO、ESBO 或同类环氧化植物油原料。官网披露的 Cavco Products、Leatherique、ArmaLac 和 Rusted Solutions 按 Fortis 归并检查。"
+    },
+    "contact": {
+      "label": "官网公开总机与咨询表单",
+      "phone": "+61 3 9706 5448",
+      "contactUrl": "https://fortisadhesives.com.au/contact/"
+    },
+    "source": {
+      "label": "Fortis Epoxy Floor Coatings — Fortis Coat 824 SL",
+      "url": "https://fortisadhesives.com.au/coatings/epoxy-floor-coatings/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coatings",
+      "statement": "Fortis 在墨尔本 Dandenong South 自行配方并生产环氧地坪涂料。官网产品系列将 Fortis Coat 824 SL 列为适用于工业及商业混凝土地坪的自流平环氧体系。",
+      "sourceName": "Fortis Epoxy Floor Coatings and Australian manufacturing profile",
+      "sourceUrl": "https://fortisadhesives.com.au/coatings/epoxy-floor-coatings/",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://fortisadhesives.com.au/",
+      "contactPage": "https://fortisadhesives.com.au/contact/",
+      "generalPhone": "+61 3 9706 5448",
+      "generalPhoneEvidence": {
+        "company": "Fortis Adhesives & Coatings",
+        "value": "+61 3 9706 5448",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Fortis 官网公开联系方式",
+            "url": "https://fortisadhesives.com.au/contact/",
+            "summary": "联系页列公司名、总机和咨询表单，电话按澳大利亚国际格式记录。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "14 Commercial Dr, Dandenong South, VIC 3175, Australia",
+      "sources": [
+        {
+          "label": "公司自制与旗下品牌",
+          "url": "https://fortisadhesives.com.au/about-us/"
+        },
+        {
+          "label": "Fortis Coat 824 SL 工业及商业环氧地坪应用",
+          "url": "https://fortisadhesives.com.au/coatings/epoxy-floor-coatings/"
+        },
+        {
+          "label": "官网公开联系入口",
+          "url": "https://fortisadhesives.com.au/contact/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "fortis-adhesives-dandenong-south",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Fortis Adhesives & Coatings Team,\n\nYour Fortis Coat 824 SL is a self-levelling epoxy system for industrial and commercial concrete floors.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Fortis Coat 824 SL is a self-levelling epoxy system for industrial and commercial concrete floors.",
+      "evidenceUrl": "https://fortisadhesives.com.au/coatings/epoxy-floor-coatings/",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 79
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

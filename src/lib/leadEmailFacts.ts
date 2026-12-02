@@ -819,4 +819,5 @@ export const leadEmailFacts: Record<string, string> = {
   'sung-dong-chemical-gimhae': "Your SP-350S is a water-based adhesive for dry lamination of OPP film to paper.",
   'eradur-helsingborg': "Your epoxy flooring range includes Eradur Primer G, a primer formulated for concrete surfaces.",
   'aypol-polchem-tuzla': "Your CP.300.XX series is a water-based indoor parquet varnish for wooden floors, stairs and paneling.",
+  'fortis-adhesives-dandenong-south': "Your Fortis Coat 824 SL is a self-levelling epoxy system for industrial and commercial concrete floors.",
 }
