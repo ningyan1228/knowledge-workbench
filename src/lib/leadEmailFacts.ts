@@ -818,4 +818,5 @@ export const leadEmailFacts: Record<string, string> = {
   'aerochem-chile-santiago': "Your two-component AEROPOXY anticorrosive epoxy primer is formulated for steel structures and industrial equipment.",
   'sung-dong-chemical-gimhae': "Your SP-350S is a water-based adhesive for dry lamination of OPP film to paper.",
   'eradur-helsingborg': "Your epoxy flooring range includes Eradur Primer G, a primer formulated for concrete surfaces.",
+  'aypol-polchem-tuzla': "Your CP.300.XX series is a water-based indoor parquet varnish for wooden floors, stairs and paneling.",
 }

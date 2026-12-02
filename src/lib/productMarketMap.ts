@@ -67350,4 +67350,118 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 75
     }
   }
+]).concat([
+  {
+    "id": "aypol-polchem-tuzla",
+    "company": "Aypol Solvent ve Kimya San. Tic. A.Ş. (Polchem)",
+    "productId": "nl-h-860",
+    "country": "Turkey",
+    "countryZh": "土耳其",
+    "city": "Tuzla, Istanbul (approximate city marker)",
+    "latitude": 40.817,
+    "longitude": 29.301,
+    "fit": "可开发候选",
+    "signal": "土耳其 Tuzla 的自有工厂生产涂料、清漆及溶剂。CP.300.XX 为单组分水性室内木地板清漆，官网列木地板、楼梯和木饰面为用途。",
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "土耳其 Tuzla 的自有工厂生产涂料、清漆及溶剂。CP.300.XX 为单组分水性室内木地板清漆，官网列木地板、楼梯和木饰面为用途。 可按原始 NL-H-860 TDS 对木器涂层的润湿与渗透功能做配方初评。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "公司公开文件确认在 Tuzla 自制涂料、清漆和溶剂。已核产品体系、集团与品牌目录，Polchem 与 Gökay 按同组计一次。所列溶剂、稀释剂、延缓剂和调配成品与所查水性氯化聚丙烯分散体原料不同，已阅范围未见对外供应同类氯化聚烯烃分散体。客户配方组成及实际相容性待评估。"
+    },
+    "contact": {
+      "label": "官网公布集团业务邮箱和总机",
+      "email": "info@polchem.com.tr",
+      "phone": "+90 216 593 31 03",
+      "contactUrl": "https://www.aypol.com.tr/iletisim/"
+    },
+    "source": {
+      "label": "Aypol CP.300.XX water-based indoor parquet varnish",
+      "url": "https://www.aypol.com.tr/cp-300-xx/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "土耳其 Tuzla 的自有工厂生产涂料、清漆及溶剂。CP.300.XX 为单组分水性室内木地板清漆，官网列木地板、楼梯和木饰面为用途。",
+      "sourceName": "Aypol CP.300.XX own product and public plant record",
+      "sourceUrl": "https://www.aypol.com.tr/cp-300-xx/",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://www.aypol.com.tr/",
+      "contactPage": "https://www.aypol.com.tr/iletisim/",
+      "generalEmail": "info@polchem.com.tr",
+      "generalPhone": "+90 216 593 31 03",
+      "generalEmailEvidence": {
+        "company": "Aypol Solvent ve Kimya San. Tic. A.Ş. (Polchem)",
+        "value": "info@polchem.com.tr",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "公司官网联系页",
+            "url": "https://www.aypol.com.tr/iletisim/",
+            "summary": "Aypol 同页公开集团 Polchem 邮箱链接，Tuzla 办公地址与工厂资料一致。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "generalPhoneEvidence": {
+        "company": "Aypol Solvent ve Kimya San. Tic. A.Ş. (Polchem)",
+        "value": "+90 216 593 31 03",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "公司官网联系页",
+            "url": "https://www.aypol.com.tr/iletisim/",
+            "summary": "官网 Aypol 地址下的公开通用电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "İstanbul Tuzla Kimya San. Org. San. Bölgesi, Melek Aras Bulvarı D.8 No.15, Tuzla 34959, İstanbul, Türkiye",
+      "sources": [
+        {
+          "label": "CP.300.XX 水性室内木地板清漆",
+          "url": "https://www.aypol.com.tr/cp-300-xx/"
+        },
+        {
+          "label": "工厂及生产范围公开文件",
+          "url": "https://www.aypol.com.tr/kamu-bilgilendirme/"
+        },
+        {
+          "label": "配方体系与产品目录",
+          "url": "https://www.aypol.com.tr/urun-turune-gore/"
+        },
+        {
+          "label": "官网业务邮箱和总机",
+          "url": "https://www.aypol.com.tr/iletisim/"
+        },
+        {
+          "label": "Aypol、Gökay 和 Polchem 归属",
+          "url": "https://www.aypol.com.tr/tarihce/"
+        },
+        {
+          "label": "官网经营品牌及成品范围",
+          "url": "https://www.aypol.com.tr/markalar/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "aypol-polchem-tuzla",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Aypol Solvent ve Kimya San. Tic. A.Ş. (Polchem) Team,\n\nYour CP.300.XX series is a water-based indoor parquet varnish for wooden floors, stairs and paneling.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your CP.300.XX series is a water-based indoor parquet varnish for wooden floors, stairs and paneling.",
+      "evidenceUrl": "https://www.aypol.com.tr/cp-300-xx/",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 87
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
