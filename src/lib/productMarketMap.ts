@@ -66824,4 +66824,118 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 76
     }
   }
+]).concat([
+  {
+    "id": "vican-manufacturing-johannesburg",
+    "company": "Vican Manufacturing",
+    "productId": "cpp-cpo",
+    "country": "South Africa",
+    "countryZh": "南非",
+    "city": "Johannesburg (approximate city marker)",
+    "latitude": -26.2041,
+    "longitude": 28.0473,
+    "fit": "可开发候选",
+    "signal": "自主制造汽车涂料并开发配方。其汽车塑料底漆明确适用于PP，可配合自有1K或2K面漆。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "官网首页明示自主制造汽车、商用和工业涂料并持续优化配方，About确认开发涂料。汽车Plastic Primer明确列PP并可配合自有1K/2K面漆。复核官网可见Portfolio及两个配套品详情。Fibre Glass Resin面向汽车修补与加固，Rapid Additive用于调节涂装效果，页面未披露成分。所核范围未发现MAH改性CPP/CPO或同类氯化聚烯烃原料对外供应。排除结论限已读公开目录与产品。名称按官网Vican Manufacturing，零售商和供应商背书仅作为渠道关系。仅按选型指南PP附着及已有汽车塑料底漆扩展评估，不确认客户现用CPO、配方、需求或采购。"
+    },
+    "contact": {
+      "label": "官网公开订单邮箱和公司电话",
+      "email": "orders@vican.co.za",
+      "phone": "011 493 2578",
+      "contactUrl": "https://www.vican.co.za/product/automotive-primer-plastic"
+    },
+    "source": {
+      "label": "Vican automotive Plastic Primer product page",
+      "url": "https://www.vican.co.za/product/automotive-primer-plastic"
+    },
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自主制造汽车涂料并开发配方。其汽车塑料底漆明确适用于PP，可配合自有1K或2K面漆。 可以讨论MAH改性CPP/CPO用于PP底漆附着的配方初评，实际相容性待验证。",
+    "targetCompanyTypeId": "cpp-plastic-primer-formulator",
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "cpp-pp-tpo-primer",
+      "statement": "自主制造汽车涂料并开发配方。其汽车塑料底漆明确适用于PP，可配合自有1K或2K面漆。",
+      "sourceName": "Own Vican Plastic Primer and Home manufacture/formulation",
+      "sourceUrl": "https://www.vican.co.za/product/automotive-primer-plastic",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://www.vican.co.za/",
+      "contactPage": "https://www.vican.co.za/product/automotive-primer-plastic",
+      "generalEmail": "orders@vican.co.za",
+      "generalPhone": "011 493 2578",
+      "generalEmailEvidence": {
+        "company": "Vican Manufacturing",
+        "value": "orders@vican.co.za",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Vican Plastic Primer public mailto footer",
+            "url": "https://www.vican.co.za/product/automotive-primer-plastic",
+            "summary": "Official product and homepage footer publish the identical orders@vican.co.za mailbox. Company orders route."
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "generalPhoneEvidence": {
+        "company": "Vican Manufacturing",
+        "value": "011 493 2578",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Vican company footer telephone",
+            "url": "https://www.vican.co.za/",
+            "summary": "Company phone exactly as published, 011 493 2578."
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "11 Mentz St, Booysens, Johannesburg, 2091, South Africa. Published company contact address.",
+      "sources": [
+        {
+          "label": "Automotive Plastic Primer and its PP substrate",
+          "url": "https://www.vican.co.za/product/automotive-primer-plastic"
+        },
+        {
+          "label": "Company profile and paint development",
+          "url": "https://www.vican.co.za/about"
+        },
+        {
+          "label": "Own automotive paint manufacture and formulation",
+          "url": "https://www.vican.co.za/"
+        },
+        {
+          "label": "Visible automotive, universal and industrial product portfolio",
+          "url": "https://www.vican.co.za/portfolio"
+        },
+        {
+          "label": "Fibre Glass Resin for automotive repair or reinforcement",
+          "url": "https://www.vican.co.za/product/automotive-ancillaries---fibreglass-resin"
+        },
+        {
+          "label": "Rapid Additive for automotive paint finishing",
+          "url": "https://www.vican.co.za/product/automotive-ancillaries-rapid-additive"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "vican-manufacturing-johannesburg",
+      "productId": "cpp-cpo",
+      "subject": "MAH-modified CPP/CPO — a brief introduction",
+      "body": "Hi Vican Manufacturing Team,\n\nYour automotive Plastic Primer is formulated for polypropylene and other plastics and can be recoated with your 1K and 2K topcoats.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply MAH-modified CPP/CPO for PP adhesion-formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your automotive Plastic Primer is formulated for polypropylene and other plastics and can be recoated with your 1K and 2K topcoats.",
+      "evidenceUrl": "https://www.vican.co.za/product/automotive-primer-plastic",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 80
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

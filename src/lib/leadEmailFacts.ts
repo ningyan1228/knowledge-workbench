@@ -813,4 +813,5 @@ export const leadEmailFacts: Record<string, string> = {
   'gelson-lainate': "Your 30790 single-component primer is designed for PP, PE and TPO automotive plastic parts.",
   'bassegraf-argentina': "Your BA FILM line includes water-based flexographic inks for non-absorbent substrates.",
   'pinturas-america-ecuador': "Your BAROXINC and OXIFER primers use alkyd binders for metal structures, machinery and pipework.",
+  'vican-manufacturing-johannesburg': "Your automotive Plastic Primer is formulated for polypropylene and other plastics and can be recoated with your 1K and 2K topcoats.",
 }
