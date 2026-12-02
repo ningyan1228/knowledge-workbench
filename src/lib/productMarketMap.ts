@@ -66938,4 +66938,102 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 80
     }
   }
+]).concat([
+  {
+    "id": "hanns-eggen-brueggen",
+    "company": "Hanns Eggen GmbH & Co. KG",
+    "productId": "nl-h-860",
+    "country": "Germany",
+    "countryZh": "德国",
+    "city": "Brüggen (approximate city marker)",
+    "latitude": 51.2406,
+    "longitude": 6.1833,
+    "fit": "可开发候选",
+    "signal": "在德国 Brüggen 自主生产并提供定制配方。英文目录明确将 Eggen-Lack GL-01-40 列为适用于纸和纸板的水性光泽罩光油。",
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在德国 Brüggen 自主生产并提供定制配方。英文目录明确将 Eggen-Lack GL-01-40 列为适用于纸和纸板的水性光泽罩光油。 可评估 NL-H-860 作为水性罩光油配方助剂的润湿与渗透作用，适用性由客户试验确认。",
+    "targetCompanyTypeId": "nlh860-waterborne-varnishes-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "官网证实自制印刷罩光油，并提供定制配方。所核目录、产品及委托制造页面未发现销售水性氯化聚丙烯分散体或同类氯化聚烯烃原料。硅乳液另列，委托制造能力未指明同类原料。产品用于纸及纸板印刷罩光，配方相容、原料组成及采购状态待客户评估。"
+    },
+    "contact": {
+      "label": "官网产品咨询页和公司总机",
+      "phone": "+49(0)2157-13878-0",
+      "contactUrl": "https://www.eggen.de/kontakt.html"
+    },
+    "source": {
+      "label": "Eggen water-based varnishes, page 1",
+      "url": "https://www.eggen.de/files/eggen-files/pdfs/Eggen_Dispersionslacke_%C3%9Cbersicht_03.2025_eng.pdf"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-waterborne-varnishes",
+      "statement": "在德国 Brüggen 自主生产并提供定制配方。英文目录明确将 Eggen-Lack GL-01-40 列为适用于纸和纸板的水性光泽罩光油。",
+      "sourceName": "Eggen water-based varnishes, page 1; company and varnish pages",
+      "sourceUrl": "https://www.eggen.de/files/eggen-files/pdfs/Eggen_Dispersionslacke_%C3%9Cbersicht_03.2025_eng.pdf",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://www.eggen.de/",
+      "contactPage": "https://www.eggen.de/kontakt.html",
+      "generalPhone": "+49(0)2157-13878-0",
+      "generalPhoneEvidence": {
+        "company": "Hanns Eggen GmbH & Co. KG",
+        "value": "+49(0)2157-13878-0",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网联系方式",
+            "url": "https://www.eggen.de/kontakt.html",
+            "summary": "公司名称与 Brüggen 地址下公布的通用总机。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Mühlenweg 2, 41379 Brüggen, Germany",
+      "sources": [
+        {
+          "label": "官网公司与自有生产",
+          "url": "https://www.eggen.de/unternehmen.html"
+        },
+        {
+          "label": "官网印刷罩光油及定制配方",
+          "url": "https://www.eggen.de/lack.html"
+        },
+        {
+          "label": "官网联系入口",
+          "url": "https://www.eggen.de/kontakt.html"
+        },
+        {
+          "label": "德文罩光油一览 PDF",
+          "url": "https://www.eggen.de/files/eggen-files/pdfs/Eggen_Dispersionslacke_%C3%9Cbersicht_03.2025.pdf"
+        },
+        {
+          "label": "官网自有生产及委托制造",
+          "url": "https://www.eggen.de/lohnfertigung.html"
+        },
+        {
+          "label": "英文水性罩光油目录 PDF，第 1 页",
+          "url": "https://www.eggen.de/files/eggen-files/pdfs/Eggen_Dispersionslacke_%C3%9Cbersicht_03.2025_eng.pdf"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "hanns-eggen-brueggen",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Hanns Eggen GmbH & Co. KG Team,\n\nYour Eggen-Lack GL-01-40 water-based gloss varnish is listed for paper and cardboard.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Eggen-Lack GL-01-40 water-based gloss varnish is listed for paper and cardboard.",
+      "evidenceUrl": "https://www.eggen.de/files/eggen-files/pdfs/Eggen_Dispersionslacke_%C3%9Cbersicht_03.2025_eng.pdf",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 82
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
