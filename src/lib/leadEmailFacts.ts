@@ -828,4 +828,5 @@ export const leadEmailFacts: Record<string, string> = {
   'isamu-paint-osaka': "Your Pure WS Bumper Primer is a one-component water-based primer for automotive polypropylene bumpers.",
   'officine-hellen-vicenza': "You develop plasticized PVC compounds and use your own formulations to manufacture extruded tubing.",
   'eurocompound-fontevivo': "You formulate plasticized PVC compounds and list PVC compounds for power cable production.",
+  'texxor-argentina-buenos-aires': "Your solvent-based adhesion primer is designed for difficult substrates including polypropylene and thermoplastic polyolefin.",
 }

@@ -68321,4 +68321,90 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 76
     }
   }
+]).concat([
+  {
+    "id": "texxor-argentina-buenos-aires",
+    "company": "Texxor Argentina",
+    "productId": "cpp-cpo",
+    "country": "Argentina",
+    "countryZh": "阿根廷",
+    "city": "Buenos Aires (approximate city marker)",
+    "latitude": -34.6037,
+    "longitude": -58.3816,
+    "fit": "可开发候选",
+    "signal": "阿根廷 Texxor 官网列出自有工业涂料开发和厂家直销。其工业产品和直营店均列有用于 PP／TPO 等难粘基材的溶剂型附着底漆，薄喷后用于后续涂装。",
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "阿根廷 Texxor 官网列出自有工业涂料开发和厂家直销。其工业产品和直营店均列有用于 PP／TPO 等难粘基材的溶剂型附着底漆，薄喷后用于后续涂装。 MAH 改性 CPP/CPO 选型指南支持溶剂型 PP 附着方向。现有配方、具体牌号相容性和采购待客户验证。",
+    "targetCompanyTypeId": "cpp-plastic-primer-formulator",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "核对 Texxor 自有工业开发、厂家直销的官方主页、工业成品目录和官网直链店铺。产品为喷涂在 PP／TPO 基材上、供后续面涂附着的成品底涂。保留环氧树脂/地坪、清洁维护剂、聚脲及成品涂料的公开业务；所核范围未见对外销售同类 MAH 改性 CPP/CPO 附着树脂原料。按官网 Texxor Argentina 与其直营店为同一主体记录。公开以商号呈现，地址只作联系位置。"
+    },
+    "contact": {
+      "label": "官网业务入口和阿根廷本地业务总机",
+      "phone": "0800-333-0370",
+      "contactUrl": "https://www.texxor.com.ar/mantenimiento-industrial-texxor/"
+    },
+    "source": {
+      "label": "Texxor official industrial product page, solvent-based PP/TPO adhesion primer",
+      "url": "https://www.texxor.com.ar/mantenimiento-industrial-texxor/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "cpp-pp-tpo-primer",
+      "statement": "阿根廷 Texxor 官网列出自有工业涂料开发和厂家直销。其工业产品和直营店均列有用于 PP／TPO 等难粘基材的溶剂型附着底漆，薄喷后用于后续涂装。",
+      "sourceName": "Texxor own industrial catalogue and own linked factory storefront",
+      "sourceUrl": "https://www.texxor.com.ar/mantenimiento-industrial-texxor/",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://www.texxor.com.ar/",
+      "contactPage": "https://www.texxor.com.ar/mantenimiento-industrial-texxor/",
+      "generalPhone": "0800-333-0370",
+      "generalPhoneEvidence": {
+        "company": "Texxor Argentina",
+        "value": "0800-333-0370",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网工业业务联系栏",
+            "url": "https://www.texxor.com.ar/mantenimiento-industrial-texxor/",
+            "summary": "工业产品页和公司主页均在 Texxor Argentina 业务区列本地总机。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Av. Directorio 1425, Buenos Aires, Argentina",
+      "sources": [
+        {
+          "label": "自有工业开发及直营店归属",
+          "url": "https://www.texxor.com.ar/"
+        },
+        {
+          "label": "溶剂型 PP／TPO 成品底涂与官方业务入口",
+          "url": "https://www.texxor.com.ar/mantenimiento-industrial-texxor/"
+        },
+        {
+          "label": "自营销售页同一成品规格",
+          "url": "https://tiendatexxor.com.ar/producto/promotor-adhesion/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "texxor-argentina-buenos-aires",
+      "productId": "cpp-cpo",
+      "subject": "MAH-modified CPP/CPO — a brief introduction",
+      "body": "Hi Texxor Argentina Team,\n\nYour solvent-based adhesion primer is designed for difficult substrates including polypropylene and thermoplastic polyolefin.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply MAH-modified CPP/CPO for PP adhesion-formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your solvent-based adhesion primer is designed for difficult substrates including polypropylene and thermoplastic polyolefin.",
+      "evidenceUrl": "https://www.texxor.com.ar/mantenimiento-industrial-texxor/",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 73
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
