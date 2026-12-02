@@ -807,4 +807,5 @@ export const leadEmailFacts: Record<string, string> = {
   'chroma-australia-sydney': "Your Jo Sonja range includes water-based polyurethane varnishes for indoor and outdoor decorative painting projects.",
   'gluteka-monterrey': "You manufacture water-based adhesives for corrugated cartons, paper converting and packaging applications.",
   'tri-art-manufacturing-kingston': "Your Impressions range includes water-based acrylic inks for block printing and screen printing.",
+  'quimicas-scorpio-ecatepec': "Your water-based adhesives include PVA products for paper, corrugated board and spiral cardboard tubes.",
 }

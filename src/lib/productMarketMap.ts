@@ -66202,4 +66202,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 79
     }
   }
+]).concat([
+  {
+    "id": "quimicas-scorpio-ecatepec",
+    "company": "Químicas Scorpio",
+    "productId": "nl-8260",
+    "country": "Mexico",
+    "countryZh": "墨西哥",
+    "city": "Ecatepec de Morelos,Estado de México (published company contact locality; approximate city marker)",
+    "latitude": 19.6018,
+    "longitude": -99.0507,
+    "fit": "可开发候选",
+    "signal": "官网水性胶产品包括用于纸张、纸箱、瓦楞纸板及螺旋纸管的PVA胶，以及用于纸板、纸张和标签的糊精胶；定制胶页明确由自身化学团队从零配方、制造，主页同时呈现五类成品胶及定制配方业务。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-02",
+      "conclusion": "独立复核4份完整官网HTML：Empresa、具体水性胶页、定制胶页、主页。所选产品为终端工业/学校胶及定制配方；水性页的PVA/共聚PVA/糊精为成品用途分类，Michelman/PVA仅呈现纸/板疏水涂层，不能据此认定原料分散体外售、代理权益或CPP/CPO采购。所读产品导航及主营中未见同类CPP/CPO或水性CPO原料对外供应，排除结论限已读完整公开范围，不宣称审尽隐藏SKU/SDS或最终股权。仅按用户原NL-8260英文TDS纸张/胶黏剂用途初评，不把水性页木材/不明塑料用途扩为我方木材、PP或TPO客户匹配，不声称现用我方材料、相容或采购需求。官网footer公开四个solecap.com.mx邮箱及地址/电话，择一作为公司公布业务路由；不从邮箱拼出姓名、职责、在职或采购身份，无个性化称呼。Solecap邮箱域名与Scorpio保守共用同一终身额度，不据此虚构股权关系、另造公司或重置来源。主页旧疫情新闻与ISO/社会责任自述不视为当前采购项目或我方认证，不借用客户低毒/性能/价格承诺。"
+    },
+    "contact": {
+      "label": "官网公开业务邮箱及电话；未核实具名采购职责",
+      "email": "daniela.perez@solecap.com.mx",
+      "phone": "+52 55 8911 8798",
+      "contactUrl": "https://www.quimicascorpio.com.mx/"
+    },
+    "source": {
+      "label": "Own waterborne PVA paper/carton adhesive applications and custom-formulation manufacture",
+      "url": "https://www.quimicascorpio.com.mx/productos/adhesivo-base-agua/"
+    },
+    "checkedAt": "2026-12-02",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "官网水性胶产品包括用于纸张、纸箱、瓦楞纸板及螺旋纸管的PVA胶，以及用于纸板、纸张和标签的糊精胶；定制胶页明确由自身化学团队从零配方、制造，主页同时呈现五类成品胶及定制配方业务。 可据原NL-8260 TDS的纸张与胶黏剂用途，讨论水性附着促进材料的配方初评；实际采购、相容性、配方需求与评估时机均未确认。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "官网水性胶产品包括用于纸张、纸箱、瓦楞纸板及螺旋纸管的PVA胶，以及用于纸板、纸张和标签的糊精胶；定制胶页明确由自身化学团队从零配方、制造，主页同时呈现五类成品胶及定制配方业务。",
+      "sourceName": "Own waterborne paper/carton PVA and dextrin finished adhesives; independent own custom chemical formulation/manufacture and finite finished-adhesive portfolio",
+      "sourceUrl": "https://www.quimicascorpio.com.mx/productos/adhesivo-base-agua/",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://www.quimicascorpio.com.mx/",
+      "contactPage": "https://www.quimicascorpio.com.mx/",
+      "generalEmail": "daniela.perez@solecap.com.mx",
+      "generalEmailEvidence": {
+        "company": "Químicas Scorpio",
+        "value": "daniela.perez@solecap.com.mx",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own home footer exact business mailto and company address",
+            "url": "https://www.quimicascorpio.com.mx/",
+            "summary": "Company Contact footer explicitly publishes this exact solecap.com.mx mailbox as one of four business emails. The different mailbox domain is supported by own-site publication, not DNS guesswork. General corporate contact route only: no inferred name, job, purchasing authority, current person identity or deliverability; named contact array remains empty."
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "generalPhone": "+52 55 8911 8798",
+      "generalPhoneEvidence": {
+        "company": "Químicas Scorpio",
+        "value": "+52 55 8911 8798",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Own home Contact footer company telephone",
+            "url": "https://www.quimicascorpio.com.mx/",
+            "summary": "Exact published 55 8911 8798 at Xochitl5,Col.StaClara,Ecatepec de Morelos,Edo México; normalized country code+52. No call or WhatsApp inference."
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Xochitl 5, Col Sta Clara, Ecatepec de Morelos, Estado de México, Mexico. Actual own published business address; approximate Ecatepec city marker, not verified factory GPS. Legal company suffix and ultimate ownership not independently established.",
+      "sources": [
+        {
+          "label": "Own company and custom formulation capability",
+          "url": "https://www.quimicascorpio.com.mx/empresa/"
+        },
+        {
+          "label": "Own waterborne PVA and dextrin paper/carton finished adhesives",
+          "url": "https://www.quimicascorpio.com.mx/productos/adhesivo-base-agua/"
+        },
+        {
+          "label": "Own chemical team/custom formulation and manufacture",
+          "url": "https://www.quimicascorpio.com.mx/productos/adhesivos-a-medida/"
+        },
+        {
+          "label": "Own five finished-adhesive families and exact public company business routes",
+          "url": "https://www.quimicascorpio.com.mx/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "quimicas-scorpio-ecatepec",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Químicas Scorpio Team,\n\nYour water-based adhesives include PVA products for paper, corrugated board and spiral cardboard tubes.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesive formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your water-based adhesives include PVA products for paper, corrugated board and spiral cardboard tubes.",
+      "evidenceUrl": "https://www.quimicascorpio.com.mx/productos/adhesivo-base-agua/",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 77
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
