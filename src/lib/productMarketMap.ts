@@ -71695,4 +71695,118 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 80
     }
   }
+]).concat([
+  {
+    "id": "lctp-muhlbach-sur-bruche",
+    "company": "LCTP SAS",
+    "productId": "nl-h-860",
+    "country": "France",
+    "countryZh": "法国",
+    "city": "Muhlbach-sur-Bruche, Grand Est (approximate town marker)",
+    "latitude": 48.517,
+    "longitude": 7.297,
+    "fit": "可开发候选",
+    "signal": "法国 LCTP 自主配方和生产涂料。其 VERNIS PU 是水性聚氨酯清漆，用于室内外木器。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "公司自主配方和生产涂料，现售水性聚氨酯木器清漆有同型号原厂技术表，适合讨论 NL-H-860 作为水性木器涂料功能助剂的润湿、渗透和配方稳定性初评。采购需求及配方相容性待确认。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "LCTP SAS 官网核实自有配方和涂料生产，站内公开业务包括涂料成品、调色体系和定制生产，已读范围未见外售水性氯化聚丙烯或同类氯化聚烯烃分散体。两官网及 LCTP Direct 按同一制造主体去重。"
+    },
+    "contact": {
+      "label": "企业官网联系页、公开业务邮箱及电话",
+      "email": "marketing@lctp.fr",
+      "phone": "+33 3 88 47 39 49",
+      "contactUrl": "https://www.lctp-direct.fr/contact/"
+    },
+    "source": {
+      "label": "LCTP 原厂 VERNIS PU 技术表",
+      "url": "https://www.lctp-direct.fr/wp-content/uploads/2024/09/fiche-technique-site-LCTP_fiche-technique-VERNIS-PU.pdf"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "法国 LCTP 自主配方和生产涂料。其 VERNIS PU 是水性聚氨酯清漆，用于室内外木器。",
+      "sourceName": "LCTP 原厂 VERNIS PU 技术表",
+      "sourceUrl": "https://www.lctp-direct.fr/wp-content/uploads/2024/09/fiche-technique-site-LCTP_fiche-technique-VERNIS-PU.pdf",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://www.lctp.fr/",
+      "contactPage": "https://www.lctp-direct.fr/contact/",
+      "generalEmail": "marketing@lctp.fr",
+      "generalPhone": "+33 3 88 47 39 49",
+      "generalEmailEvidence": {
+        "company": "LCTP SAS",
+        "value": "marketing@lctp.fr",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "LCTP 官网联系页",
+            "url": "https://www.lctp-direct.fr/contact/",
+            "summary": "官网联系页和该产品技术表公开同一公司业务邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalPhoneEvidence": {
+        "company": "LCTP SAS",
+        "value": "+33 3 88 47 39 49",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "LCTP 官网联系页",
+            "url": "https://www.lctp-direct.fr/contact/",
+            "summary": "官网联系页、公司官网与产品技术表公开同一总机。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "3 rue Bellevue, 67130 Muhlbach-sur-Bruche, France",
+      "sources": [
+        {
+          "label": "LCTP 原厂 VERNIS PU 技术表",
+          "url": "https://www.lctp-direct.fr/wp-content/uploads/2024/09/fiche-technique-site-LCTP_fiche-technique-VERNIS-PU.pdf"
+        },
+        {
+          "label": "LCTP 工厂及配方业务",
+          "url": "https://www.lctp.fr/"
+        },
+        {
+          "label": "LCTP Direct 自营产品与配方",
+          "url": "https://www.lctp-direct.fr/"
+        },
+        {
+          "label": "同型号水性木器清漆及技术下载",
+          "url": "https://www.lctp-direct.fr/produit/vernis-polyurethane-aqua-special-parquets-et-escaliers/"
+        },
+        {
+          "label": "官网公开业务联系入口",
+          "url": "https://www.lctp-direct.fr/contact/"
+        },
+        {
+          "label": "LCTP Direct 官网法律声明",
+          "url": "https://www.lctp-direct.fr/mentions-legales/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "lctp-muhlbach-sur-bruche",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi LCTP SAS Team,\n\nYour VERNIS PU technical sheet describes a water-based polyurethane varnish for indoor and outdoor woodwork.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based chlorinated polypropylene dispersion for wetting and penetration trials in water-based wood coatings.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your VERNIS PU technical sheet describes a water-based polyurethane varnish for indoor and outdoor woodwork.",
+      "evidenceUrl": "https://www.lctp-direct.fr/wp-content/uploads/2024/09/fiche-technique-site-LCTP_fiche-technique-VERNIS-PU.pdf",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 83
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
