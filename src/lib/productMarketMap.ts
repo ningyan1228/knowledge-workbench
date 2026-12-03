@@ -69599,4 +69599,106 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 80
     }
   }
+]).concat([
+  {
+    "id": "abccolor-tintas-cruzeiro",
+    "company": "ABCcolor Tintas",
+    "productId": "nl-8260",
+    "country": "Brazil",
+    "countryZh": "巴西",
+    "city": "Cruzeiro, São Paulo（巴西国家级示意点）",
+    "latitude": -14.235,
+    "longitude": -51.9253,
+    "fit": "可开发候选",
+    "signal": "ABCcolor Tintas 在巴西生产印刷油墨，原厂目录明确把 BOPP 薄膜列为 Linha BAG 水性油墨系列的用途。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "ABCcolor Tintas 在巴西生产印刷油墨，原厂目录明确把 BOPP 薄膜列为 Linha BAG 水性油墨系列的用途。 NL-8260 TDS 支持聚丙烯薄膜与油墨用途，可供水性 BOPP 油墨配方做附着初评。现有原料、相容性、性能及采购需求待确认。",
+    "targetCompanyTypeId": "nl8260-pp-opp-inks-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "复核制造说明、Linha BAG 产品及公开印刷产品分类。目录涵盖成品油墨、清漆、配套印刷助剂与技术支持，未见水性氯化聚烯烃附着促进原料或同类投入品外售。结论限已核公开范围。"
+    },
+    "contact": {
+      "label": "官网公开公司邮箱与总机",
+      "email": "atendimento@abccolortintas.com.br",
+      "phone": "+55 12 3145 3954",
+      "contactUrl": "https://www.abccolortintas.com.br/about-us"
+    },
+    "source": {
+      "label": "ABCcolor 官网 Linha BAG 水性油墨",
+      "url": "https://www.abccolortintas.com.br/service1"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-pp-opp-inks",
+      "statement": "ABCcolor Tintas 在巴西生产印刷油墨，原厂目录明确把 BOPP 薄膜列为 Linha BAG 水性油墨系列的用途。",
+      "sourceName": "ABCcolor official Linha BAG water-based BOPP ink and company manufacturing",
+      "sourceUrl": "https://www.abccolortintas.com.br/service1",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://www.abccolortintas.com.br/",
+      "contactPage": "https://www.abccolortintas.com.br/about-us",
+      "generalEmail": "atendimento@abccolortintas.com.br",
+      "generalEmailEvidence": {
+        "company": "ABCcolor Tintas",
+        "value": "atendimento@abccolortintas.com.br",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "ABCcolor 官网企业联系入口",
+            "url": "https://www.abccolortintas.com.br/about-us",
+            "summary": "原厂公司介绍页和产品页均公开该通用业务邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalPhone": "+55 12 3145 3954",
+      "generalPhoneEvidence": {
+        "company": "ABCcolor Tintas",
+        "value": "+55 12 3145 3954",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "ABCcolor 官网企业联系入口",
+            "url": "https://www.abccolortintas.com.br/about-us",
+            "summary": "公司介绍页在公司地址栏列出的固定业务电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Rua Capitão Firmo, n.º 171, Cruzeiro, São Paulo, CEP 12730-610, Brazil. 官网联系地址，地图点采用国家级示意。",
+      "sources": [
+        {
+          "label": "Linha BAG 水性油墨的 BOPP 薄膜用途",
+          "url": "https://www.abccolortintas.com.br/service1"
+        },
+        {
+          "label": "原厂制造商声明和公开业务联系",
+          "url": "https://www.abccolortintas.com.br/about-us"
+        },
+        {
+          "label": "公司印刷产品类别和同行排除",
+          "url": "https://www.abccolortintas.com.br/Produtos"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "abccolor-tintas-cruzeiro",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi ABCcolor Tintas Team,\n\nYour water-based Linha BAG ink range lists BOPP film among its printing substrates.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne chlorinated polyolefin adhesion promoter for evaluating adhesion to polypropylene films in ink formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your water-based Linha BAG ink range lists BOPP film among its printing substrates.",
+      "evidenceUrl": "https://www.abccolortintas.com.br/service1",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 82
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

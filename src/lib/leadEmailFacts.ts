@@ -841,4 +841,5 @@ export const leadEmailFacts: Record<string, string> = {
   'icat-adesivi-fossato-di-vico': "Your water-based ICAVIL adhesives are listed among your technologies for labeling plastic containers, including PP and PVC.",
   'print-coatings-polska-lublin': "Your water-based styrene-acrylic varnishes are used to finish paper, cartonboard, and corrugated board.",
   'fgp-polska-falkowo': "Your packaging ink range includes water-based flexographic inks for film substrates.",
+  'abccolor-tintas-cruzeiro': "Your water-based Linha BAG ink range lists BOPP film among its printing substrates.",
 }
