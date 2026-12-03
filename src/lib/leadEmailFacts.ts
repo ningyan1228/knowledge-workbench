@@ -844,4 +844,6 @@ export const leadEmailFacts: Record<string, string> = {
   'abccolor-tintas-cruzeiro': "Your water-based Linha BAG ink range lists BOPP film among its printing substrates.",
   'especialistas-color-recubrimientos-cali': "Your water-based acrylic varnish range includes a standard-gloss varnish and a water-based primer.",
   'quimica-ecologica-colombiana-candelaria': "Your water-based flexographic inks for notebook ruling are designed for printing on bond paper.",
+  'vacri-argentina-hurlingham': "Your industrial coatings range includes VACRI 4210 ZX, a zinc-rich epoxy anticorrosive primer.",
+  'resol-santo-tome': "Your three-component Epoxi Zinc Rich coating is intended for protecting structural iron.",
 }

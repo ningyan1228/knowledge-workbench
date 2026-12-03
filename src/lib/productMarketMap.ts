@@ -69904,4 +69904,207 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 83
     }
   }
+]).concat([
+  {
+    "id": "vacri-argentina-hurlingham",
+    "company": "VACRI Argentina S.A.",
+    "productId": "elo",
+    "country": "Argentina",
+    "countryZh": "阿根廷",
+    "city": "Hurlingham, Buenos Aires（城市级示意点）",
+    "latitude": -34.59,
+    "longitude": -58.64,
+    "fit": "可开发候选",
+    "signal": "VACRI 在阿根廷设有工业涂料制造部门和厂内实验室。官网工业涂料目录列出 4210 ZX 富锌环氧防腐底漆。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "VACRI 在阿根廷设有工业涂料制造部门和厂内实验室。官网工业涂料目录列出 4210 ZX 富锌环氧防腐底漆。 可按 ELO 技术资料初评其在已核实的环氧涂料配方中的柔韧／树脂改性用途，配方相容性、实际表现与采购计划待确认。既有防腐市场扩展来自特定实验配方。",
+    "targetCompanyTypeId": "elo-anticorrosion-coating-formulator",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "官网区分自产工业涂料部门和施工服务部门。公开成品目录包含环氧、聚氨酯和其他涂料体系，所核范围未见对外供应 ELO、ESBO、环氧化植物油或同类生物基添加剂。"
+    },
+    "contact": {
+      "label": "官网公开业务联系入口",
+      "email": "info@vacri.com.ar",
+      "phone": "(011) 4665-4888",
+      "contactUrl": "https://vacri.com.ar/contacto/"
+    },
+    "source": {
+      "label": "官网工业涂料目录",
+      "url": "https://vacri.com.ar/pinturas-industriales/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "elo-anticorrosion-coating-research",
+      "statement": "VACRI 在阿根廷设有工业涂料制造部门和厂内实验室。官网工业涂料目录列出 4210 ZX 富锌环氧防腐底漆。",
+      "sourceName": "官网工业涂料目录",
+      "sourceUrl": "https://vacri.com.ar/pinturas-industriales/",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://vacri.com.ar/",
+      "contactPage": "https://vacri.com.ar/contacto/",
+      "generalEmail": "info@vacri.com.ar",
+      "generalEmailEvidence": {
+        "company": "VACRI Argentina S.A.",
+        "value": "info@vacri.com.ar",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网联系页",
+            "url": "https://vacri.com.ar/contacto/",
+            "summary": "联系页列出的公司公开业务邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalPhone": "(011) 4665-4888",
+      "generalPhoneEvidence": {
+        "company": "VACRI Argentina S.A.",
+        "value": "(011) 4665-4888",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网联系页",
+            "url": "https://vacri.com.ar/contacto/",
+            "summary": "联系页列出的公司公开业务电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Los Patos 1131, Hurlingham, Buenos Aires, Argentina",
+      "sources": [
+        {
+          "label": "企业涂料制造说明",
+          "url": "https://vacri.com.ar/nuestra-empresa/"
+        },
+        {
+          "label": "官网工业涂料目录",
+          "url": "https://vacri.com.ar/pinturas-industriales/"
+        },
+        {
+          "label": "公司公开业务联系及地址",
+          "url": "https://vacri.com.ar/contacto/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "vacri-argentina-hurlingham",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi VACRI Argentina S.A. Team,\n\nYour industrial coatings range includes VACRI 4210 ZX, a zinc-rich epoxy anticorrosive primer.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply epoxidized linseed oil (ELO), a bio-based additive for flexibility and resin-modification trials in industrial epoxy coating formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your industrial coatings range includes VACRI 4210 ZX, a zinc-rich epoxy anticorrosive primer.",
+      "evidenceUrl": "https://vacri.com.ar/pinturas-industriales/",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 84
+    }
+  },
+  {
+    "id": "resol-santo-tome",
+    "company": "RESOL S.A.",
+    "productId": "elo",
+    "country": "Argentina",
+    "countryZh": "阿根廷",
+    "city": "Santo Tomé, Santa Fe（城市级示意点）",
+    "latitude": -31.66,
+    "longitude": -60.77,
+    "fit": "可开发候选",
+    "signal": "RESOL 在阿根廷制造涂料。官网 Epoxi Zinc Rich 为三组分锌系环氧涂层，列明用于结构铁件防护。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "RESOL 在阿根廷制造涂料。官网 Epoxi Zinc Rich 为三组分锌系环氧涂层，列明用于结构铁件防护。 可按 ELO 技术资料初评其在已核实的环氧涂料配方中的柔韧／树脂改性用途，配方相容性、实际表现与采购计划待确认。既有防腐市场扩展来自特定实验配方。",
+    "targetCompanyTypeId": "elo-anticorrosion-coating-formulator",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "官网公司及产品导航显示自产保护性涂料及涂料配套溶剂、成品胶黏剂，所核范围未见对外供应 ELO、ESBO、环氧化植物油或同类生物基添加剂。"
+    },
+    "contact": {
+      "label": "官网公开业务联系入口",
+      "email": "ventas@resol.com.ar",
+      "phone": "+54-342 4150-200",
+      "contactUrl": "https://www.resol.com.ar/"
+    },
+    "source": {
+      "label": "官网 Epoxi Zinc Rich 产品页",
+      "url": "https://resol.com.ar/productos/industria/fondos/epoxi"
+    },
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "elo-anticorrosion-coating-research",
+      "statement": "RESOL 在阿根廷制造涂料。官网 Epoxi Zinc Rich 为三组分锌系环氧涂层，列明用于结构铁件防护。",
+      "sourceName": "官网 Epoxi Zinc Rich 产品页",
+      "sourceUrl": "https://resol.com.ar/productos/industria/fondos/epoxi",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://www.resol.com.ar/",
+      "contactPage": "https://www.resol.com.ar/",
+      "generalEmail": "ventas@resol.com.ar",
+      "generalEmailEvidence": {
+        "company": "RESOL S.A.",
+        "value": "ventas@resol.com.ar",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网联系页",
+            "url": "https://www.resol.com.ar/",
+            "summary": "联系页列出的公司公开业务邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalPhone": "+54-342 4150-200",
+      "generalPhoneEvidence": {
+        "company": "RESOL S.A.",
+        "value": "+54-342 4150-200",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网联系页",
+            "url": "https://www.resol.com.ar/",
+            "summary": "联系页列出的公司公开业务电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Ruta Nacional Nro 19, KM 3.8, Santo Tomé, Santa Fe, Argentina",
+      "sources": [
+        {
+          "label": "企业涂料制造说明",
+          "url": "https://resol.com.ar/empresa"
+        },
+        {
+          "label": "官网 Epoxi Zinc Rich 产品页",
+          "url": "https://resol.com.ar/productos/industria/fondos/epoxi"
+        },
+        {
+          "label": "公司公开业务联系及地址",
+          "url": "https://www.resol.com.ar/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "resol-santo-tome",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi RESOL S.A. Team,\n\nYour three-component Epoxi Zinc Rich coating is intended for protecting structural iron.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply epoxidized linseed oil (ELO), a bio-based additive for flexibility and resin-modification trials in protective epoxy coating formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your three-component Epoxi Zinc Rich coating is intended for protecting structural iron.",
+      "evidenceUrl": "https://resol.com.ar/productos/industria/fondos/epoxi",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 82
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
