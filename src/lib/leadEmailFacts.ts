@@ -865,4 +865,5 @@ export const leadEmailFacts: Record<string, string> = {
   'lctp-muhlbach-sur-bruche': "Your VERNIS PU technical sheet describes a water-based polyurethane varnish for indoor and outdoor woodwork.",
   'rottolin-werk-bayreuth': "Your flexible PVC compound range includes custom formulations for seals and technical profiles.",
   'kerley-ink-broadview': "Your Flexeon F 800 water-based flexographic ink lists surface-treated BOPP film as an intended substrate.",
+  'alcoplast-bogota': "Your Bogotá team manufactures industrial plastisols, and your website describes their use in molding parts and coating metal components.",
 }

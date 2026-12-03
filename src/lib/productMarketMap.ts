@@ -72037,4 +72037,106 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 90
     }
   }
+]).concat([
+  {
+    "id": "alcoplast-bogota",
+    "company": "Alcoplast S.A.S.",
+    "productId": "elo",
+    "country": "Colombia",
+    "countryZh": "哥伦比亚",
+    "city": "Bogotá（城市中心示意）",
+    "latitude": 4.711,
+    "longitude": -74.072,
+    "fit": "可开发候选",
+    "signal": "Alcoplast 在波哥大设计并生产工业塑溶胶。官网列出柔性 PVC 塑溶胶的模制及金属件涂覆用途。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自制工业塑溶胶，可初评 ELO 在柔性 PVC 中的辅助增塑用途。具体适配与采购需求待确认。",
+    "targetCompanyTypeId": "pvc-compound-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "已查官网成品、溶剂和助剂分类，公开目录列有消毒剂、醇类和清洗溶剂，未发现同类环氧植物油产品。"
+    },
+    "contact": {
+      "contactUrl": "https://www.alcoplastcolombia.com/nosotros/",
+      "label": "官网销售邮箱和业务电话",
+      "email": "ventas@alcoplastcolombia.com",
+      "phone": "+57 601 752 4661"
+    },
+    "source": {
+      "label": "官网 PVC 塑溶胶及应用说明",
+      "url": "https://www.alcoplastcolombia.com/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "sourceUrl": "https://www.alcoplastcolombia.com/",
+      "applicationId": "elo-pvc-plasticizer",
+      "verifiedAt": "2026-12-03",
+      "statement": "Alcoplast 在波哥大设计并生产工业塑溶胶。官网列出柔性 PVC 塑溶胶的模制及金属件涂覆用途。",
+      "sourceName": "公司官网"
+    },
+    "profile": {
+      "generalEmail": "ventas@alcoplastcolombia.com",
+      "departmentEmails": [],
+      "contactPage": "https://www.alcoplastcolombia.com/nosotros/",
+      "generalPhone": "+57 601 752 4661",
+      "website": "https://www.alcoplastcolombia.com/",
+      "contacts": [],
+      "sources": [
+        {
+          "label": "塑溶胶应用",
+          "url": "https://www.alcoplastcolombia.com/"
+        },
+        {
+          "label": "自制工艺及公开联系渠道",
+          "url": "https://www.alcoplastcolombia.com/nosotros/"
+        },
+        {
+          "label": "溶剂目录",
+          "url": "https://www.alcoplastcolombia.com/disolventes/"
+        }
+      ],
+      "generalPhoneEvidence": {
+        "company": "Alcoplast S.A.S.",
+        "value": "+57 601 752 4661",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "公司官网公开业务联系方式",
+            "url": "https://www.alcoplastcolombia.com/nosotros/",
+            "summary": "公司官网列明波哥大销售邮箱及业务电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalEmailEvidence": {
+        "company": "Alcoplast S.A.S.",
+        "value": "ventas@alcoplastcolombia.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "公司官网公开业务联系方式",
+            "url": "https://www.alcoplastcolombia.com/nosotros/",
+            "summary": "公司官网列明波哥大销售邮箱及业务电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "address": "Av Cra 39 # 19-43, Bogotá D.C., Colombia"
+    },
+    "outreachDraft": {
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "format": "brief-introduction-20261127",
+      "companyId": "alcoplast-bogota",
+      "verifiedAt": "2026-12-03",
+      "productId": "elo",
+      "evidenceUrl": "https://www.alcoplastcolombia.com/",
+      "companyFact": "Your Bogotá team manufactures industrial plastisols, and your website describes their use in molding parts and coating metal components.",
+      "body": "Hi Alcoplast S.A.S. Team,\n\nYour Bogotá team manufactures industrial plastisols, and your website describes their use in molding parts and coating metal components.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply epoxidized linseed oil (ELO) for evaluation as a secondary plasticizer in flexible PVC formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "bodyWordCount": 86
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
