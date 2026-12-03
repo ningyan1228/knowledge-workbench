@@ -864,4 +864,5 @@ export const leadEmailFacts: Record<string, string> = {
   'australian-mineral-fertilisers-tenterden': "Your KH-N technical sheet describes a polymer-coated urea grade that you coat locally.",
   'lctp-muhlbach-sur-bruche': "Your VERNIS PU technical sheet describes a water-based polyurethane varnish for indoor and outdoor woodwork.",
   'rottolin-werk-bayreuth': "Your flexible PVC compound range includes custom formulations for seals and technical profiles.",
+  'kerley-ink-broadview': "Your Flexeon F 800 water-based flexographic ink lists surface-treated BOPP film as an intended substrate.",
 }

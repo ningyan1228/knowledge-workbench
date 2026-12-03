@@ -71923,4 +71923,118 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 81
     }
   }
+]).concat([
+  {
+    "id": "kerley-ink-broadview",
+    "company": "R. A. Kerley Ink Engineers, Inc. (Kerley Ink)",
+    "productId": "nl-8260",
+    "country": "United States",
+    "countryZh": "美国",
+    "city": "Broadview, Illinois (approximate municipality marker)",
+    "latitude": 41.858,
+    "longitude": -87.856,
+    "fit": "可开发候选",
+    "signal": "美国 Kerley Ink 自主研发和生产印刷油墨。其 Flexeon F 800 水性柔印油墨用于经表面处理的 BOPP 薄膜。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "企业自制 Flexeon F 800 水性柔印油墨，明确用于表面处理后的 BOPP。可初评 NL-8260 在所选 PP 薄膜油墨配方中的附着、相容和稳定性。现有配方是否含该类原料及采购需求待确认。",
+    "targetCompanyTypeId": "nl8260-pp-opp-inks-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "原厂公开资料确认自主研发和制造成品油墨，同时销售颜料分散体、油墨连接料、添加剂、蜡复配料、光引发剂包、油品及溶剂。实际核对的原料、添加剂与连接料目录未列水性氯化聚烯烃分散体或同用途 PP 附着促进原料。判断限已公开目录可识别范围。按公司法名、品牌、域名和工厂地址跨产品去重。"
+    },
+    "contact": {
+      "label": "企业官网联系页、公开业务邮箱及总机",
+      "email": "info@kerleyink.com",
+      "phone": "+1 708-344-1295",
+      "contactUrl": "https://www.kerleyink.com/contact"
+    },
+    "source": {
+      "label": "Kerley Ink 原厂 Flexeon F 800 品级资料",
+      "url": "https://www.kerleyink.com/products/press-ready-inks/flexography/flexeon-f-800"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-pp-opp-inks",
+      "statement": "美国 Kerley Ink 自主研发和生产印刷油墨。其 Flexeon F 800 水性柔印油墨用于经表面处理的 BOPP 薄膜。",
+      "sourceName": "Kerley Ink 原厂 Flexeon F 800 品级资料",
+      "sourceUrl": "https://www.kerleyink.com/products/press-ready-inks/flexography/flexeon-f-800",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://www.kerleyink.com/",
+      "contactPage": "https://www.kerleyink.com/contact",
+      "generalEmail": "info@kerleyink.com",
+      "generalPhone": "+1 708-344-1295",
+      "generalEmailEvidence": {
+        "company": "R. A. Kerley Ink Engineers, Inc. (Kerley Ink)",
+        "value": "info@kerleyink.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Kerley Ink 官网联系页",
+            "url": "https://www.kerleyink.com/contact",
+            "summary": "官网联系页与原厂产品页公开同一公司域名业务邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalPhoneEvidence": {
+        "company": "R. A. Kerley Ink Engineers, Inc. (Kerley Ink)",
+        "value": "+1 708-344-1295",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Kerley Ink 官网联系页",
+            "url": "https://www.kerleyink.com/contact",
+            "summary": "官网联系页公开该公司业务电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "2700 South 12th Avenue, Broadview, IL 60155, United States",
+      "sources": [
+        {
+          "label": "Kerley Ink 原厂 Flexeon F 800 品级资料",
+          "url": "https://www.kerleyink.com/products/press-ready-inks/flexography/flexeon-f-800"
+        },
+        {
+          "label": "Broadview 自有油墨生产及公司介绍",
+          "url": "https://www.kerleyink.com/about-us"
+        },
+        {
+          "label": "官网公开联系和法律公司名称",
+          "url": "https://www.kerleyink.com/contact"
+        },
+        {
+          "label": "所核原料与添加剂公开分类",
+          "url": "https://www.kerleyink.com/products/raw-materials-and-additives"
+        },
+        {
+          "label": "所核添加剂与复配料公开目录",
+          "url": "https://www.kerleyink.com/printing-ink-additives-compounds"
+        },
+        {
+          "label": "所核油墨连接料公开目录",
+          "url": "https://www.kerleyink.com/printing-ink-vehicles"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "kerley-ink-broadview",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi R. A. Kerley Ink Engineers, Inc. (Kerley Ink) Team,\n\nYour Flexeon F 800 water-based flexographic ink lists surface-treated BOPP film as an intended substrate.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne chlorinated polyolefin adhesion promoter for adhesion trials in water-based inks on PP films.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Flexeon F 800 water-based flexographic ink lists surface-treated BOPP film as an intended substrate.",
+      "evidenceUrl": "https://www.kerleyink.com/products/press-ready-inks/flexography/flexeon-f-800",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 90
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
