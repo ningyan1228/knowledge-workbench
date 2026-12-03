@@ -69294,4 +69294,106 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 85
     }
   }
+]).concat([
+  {
+    "id": "icat-adesivi-fossato-di-vico",
+    "company": "ICAT S.r.l.",
+    "productId": "nl-h-860",
+    "country": "Italy",
+    "countryZh": "意大利",
+    "city": "Fossato di Vico, Umbria（意大利国家级示意点）",
+    "latitude": 42.5,
+    "longitude": 12.5,
+    "fit": "可开发候选",
+    "signal": "意大利 ICAT 制造贴标胶黏剂。公司将 ICAVIL 水性合成胶列为贴标配套技术，贴标应用明确列出 PET、PVC、PE 和 PP 等塑料容器。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "意大利 ICAT 制造贴标胶黏剂。公司将 ICAVIL 水性合成胶列为贴标配套技术，贴标应用明确列出 PET、PVC、PE 和 PP 等塑料容器。 NL-H-860 Rev.01 支持塑料粘接；可评估其在水性贴标胶配方中的附着相关性。具体牌号对基材的适用性、相容性和采购需求待确认。",
+    "targetCompanyTypeId": "nlh860-plastic-bonding-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "复核贴标胶制造说明、ICAVIL 水性成品胶与公开目录。目录列出热熔、水性合成、植物基、蛋白、聚氨酯等配制胶及配套制品；未见水性氯化聚丙烯分散体或同类原料对外销售。结论限公开目录。"
+    },
+    "contact": {
+      "label": "官网公开公司邮箱与总机",
+      "email": "info@icat.it",
+      "phone": "+39 075 914971",
+      "contactUrl": "https://www.icat.it/it/tecnologie/icavil"
+    },
+    "source": {
+      "label": "ICAT 官网塑料容器贴标技术与生产",
+      "url": "https://www.icat.it/it/applicazioni/etichettaggio-di-contenitori-di-vetro-pet-pvc-pe-pp-e-banda-stagnata"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-plastic-bonding",
+      "statement": "意大利 ICAT 制造贴标胶黏剂。公司将 ICAVIL 水性合成胶列为贴标配套技术，贴标应用明确列出 PET、PVC、PE 和 PP 等塑料容器。",
+      "sourceName": "ICAT ICAVIL product and official plastic container labelling application",
+      "sourceUrl": "https://www.icat.it/it/applicazioni/etichettaggio-di-contenitori-di-vetro-pet-pvc-pe-pp-e-banda-stagnata",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://www.icat.it/",
+      "contactPage": "https://www.icat.it/it/tecnologie/icavil",
+      "generalEmail": "info@icat.it",
+      "generalEmailEvidence": {
+        "company": "ICAT S.r.l.",
+        "value": "info@icat.it",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "ICAT 官网 ICAVIL 页企业联系入口",
+            "url": "https://www.icat.it/it/tecnologie/icavil",
+            "summary": "官网 ICAVIL 技术页页首明确公布的通用业务邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalPhone": "+39 075 914971",
+      "generalPhoneEvidence": {
+        "company": "ICAT S.r.l.",
+        "value": "+39 075 914971",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "ICAT 官网 ICAVIL 页企业联系入口",
+            "url": "https://www.icat.it/it/tecnologie/icavil",
+            "summary": "官网技术页页首及公司地址区公布的总机。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Via dell’Arbetraccio, 6, Fossato di Vico, Umbria, Italy. 官网联系地址，地图点为意大利国家级示意。",
+      "sources": [
+        {
+          "label": "ICAVIL 水性合成胶及公司公开联系入口",
+          "url": "https://www.icat.it/it/tecnologie/icavil"
+        },
+        {
+          "label": "PET、PVC、PE 和 PP 容器贴标胶制造及配套技术",
+          "url": "https://www.icat.it/it/applicazioni/etichettaggio-di-contenitori-di-vetro-pet-pvc-pe-pp-e-banda-stagnata"
+        },
+        {
+          "label": "官网胶黏剂系列目录及同行排除",
+          "url": "https://www.icat.it/it/tecnologie"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "icat-adesivi-fossato-di-vico",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi ICAT S.r.l. Team,\n\nYour water-based ICAVIL adhesives are listed among your technologies for labeling plastic containers, including PP and PVC.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based chlorinated polypropylene dispersion for evaluating adhesion in plastic-bonding formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your water-based ICAVIL adhesives are listed among your technologies for labeling plastic containers, including PP and PVC.",
+      "evidenceUrl": "https://www.icat.it/it/applicazioni/etichettaggio-di-contenitori-di-vetro-pet-pvc-pe-pp-e-banda-stagnata",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 82
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

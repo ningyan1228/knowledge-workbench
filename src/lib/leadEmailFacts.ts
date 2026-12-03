@@ -838,4 +838,5 @@ export const leadEmailFacts: Record<string, string> = {
   'dimacci-monterrey': "You make your own water-based flexographic inks, and your product range includes varnishes for formulating those inks.",
   'industry-coats-cz-ostrava': "You manufacture ANOZINK ER 20-ZN, a two-component zinc epoxy primer for metal structures such as bridges and guardrails.",
   'pyramid-paint-pune': "Your PP Primer is designed for polypropylene, PP/EPDM and TPO components before topcoating.",
+  'icat-adesivi-fossato-di-vico': "Your water-based ICAVIL adhesives are listed among your technologies for labeling plastic containers, including PP and PVC.",
 }
