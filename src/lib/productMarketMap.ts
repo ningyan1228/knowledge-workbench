@@ -71016,4 +71016,114 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 95
     }
   }
+]).concat([
+  {
+    "id": "pinturas-decolor-la-roda",
+    "company": "Pinturas Decolor, S.L.",
+    "productId": "nl-8260",
+    "country": "Spain",
+    "countryZh": "西班牙",
+    "city": "La Roda, Albacete (approximate municipal marker)",
+    "latitude": 39.207,
+    "longitude": -2.159,
+    "fit": "可开发候选",
+    "signal": "在西班牙 La Roda 自制涂料。其 Imprimación Alta Adherencia – Multisuperficies 是用于 PVC 等基材的水性丙烯酸底漆。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在西班牙 La Roda 自制涂料。其 Imprimación Alta Adherencia – Multisuperficies 是用于 PVC 等基材的水性丙烯酸底漆。 可评估 NL-8260 与 PVC 水性涂层相关的附着配方。具体混拼、处理工艺及采购需确认。",
+    "targetCompanyTypeId": "nl8260-pvc-epdm-coatings-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "公司官网、生产介绍及原厂 TDS 显示自制下游成品涂料及配套品，目标底漆以丙烯酸树脂为成膜物。所查范围未发现向外销售水性氯化聚烯烃分散体或同类配方用附着力促进原料。依据官网法律声明的法人、税号、域名与品牌去重。"
+    },
+    "contact": {
+      "label": "原厂 TDS 公开技术邮箱及业务电话",
+      "email": "dptotecnico@decolor.com",
+      "phone": "+34 967 44 17 14",
+      "contactUrl": "https://decolor.com/es/contacto/"
+    },
+    "source": {
+      "label": "Pinturas Decolor 原厂水性多基材底漆 TDS",
+      "url": "https://www.decolor.com/wp-content/uploads/wpallimport/ftecnicas/todas/Imprimacion_Alta_Adherencia.pdf"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-pvc-epdm-coatings",
+      "statement": "在西班牙 La Roda 自制涂料。其 Imprimación Alta Adherencia – Multisuperficies 是用于 PVC 等基材的水性丙烯酸底漆。",
+      "sourceName": "Pinturas Decolor 原厂水性多基材底漆 TDS",
+      "sourceUrl": "https://www.decolor.com/wp-content/uploads/wpallimport/ftecnicas/todas/Imprimacion_Alta_Adherencia.pdf",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://decolor.com/es/",
+      "contactPage": "https://decolor.com/es/contacto/",
+      "generalPhone": "+34 967 44 17 14",
+      "generalPhoneEvidence": {
+        "company": "Pinturas Decolor, S.L.",
+        "value": "+34 967 44 17 14",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "原厂 TDS 页眉公开业务联系",
+            "url": "https://www.decolor.com/wp-content/uploads/wpallimport/ftecnicas/todas/Imprimacion_Alta_Adherencia.pdf",
+            "summary": "原厂 TDS 公司页眉电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "contacts": [],
+      "departmentEmails": [
+        {
+          "department": "Technical",
+          "email": "dptotecnico@decolor.com",
+          "source": {
+            "label": "Pinturas Decolor 原厂水性多基材底漆 TDS",
+            "url": "https://www.decolor.com/wp-content/uploads/wpallimport/ftecnicas/todas/Imprimacion_Alta_Adherencia.pdf"
+          },
+          "emailEvidence": {
+            "company": "Pinturas Decolor, S.L.",
+            "value": "dptotecnico@decolor.com",
+            "kind": "department",
+            "publicBusiness": true,
+            "sources": [
+              {
+                "label": "原厂 TDS 页眉公开业务联系",
+                "url": "https://www.decolor.com/wp-content/uploads/wpallimport/ftecnicas/todas/Imprimacion_Alta_Adherencia.pdf",
+                "summary": "原厂 TDS 明列该技术部门公开业务邮箱，不绑定个人。"
+              }
+            ],
+            "verifiedAt": "2026-12-03"
+          }
+        }
+      ],
+      "address": "Polígono Industrial El Salvador, Avenida 3ª, Parcelas 4 y 5, 02630 La Roda, Albacete, Spain",
+      "sources": [
+        {
+          "label": "Pinturas Decolor 原厂水性多基材底漆 TDS",
+          "url": "https://www.decolor.com/wp-content/uploads/wpallimport/ftecnicas/todas/Imprimacion_Alta_Adherencia.pdf"
+        },
+        {
+          "label": "企业官网自有生产",
+          "url": "https://decolor.com/es/empresa/"
+        },
+        {
+          "label": "企业官网法律声明及公司登记",
+          "url": "https://decolor.com/es/aviso-legal/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "pinturas-decolor-la-roda",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Pinturas Decolor, S.L. Team,\n\nYour waterborne acrylic multisurface primer lists PVC among its intended substrates.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne chlorinated polyolefin adhesion promoter for evaluating coating adhesion to PVC.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your waterborne acrylic multisurface primer lists PVC among its intended substrates.",
+      "evidenceUrl": "https://www.decolor.com/wp-content/uploads/wpallimport/ftecnicas/todas/Imprimacion_Alta_Adherencia.pdf",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 78
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
