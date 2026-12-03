@@ -71396,4 +71396,98 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 85
     }
   }
+]).concat([
+  {
+    "id": "polirecubrimientos-albi-global-paint-mexico-city",
+    "company": "Polirecubrimientos ALBI S.A. de C.V. (Global Paint)",
+    "productId": "elo",
+    "country": "Mexico",
+    "countryZh": "墨西哥",
+    "city": "Gustavo A. Madero, Mexico City (approximate municipal marker)",
+    "latitude": 19.484,
+    "longitude": -99.114,
+    "fit": "可开发候选",
+    "signal": "墨西哥 Polirecubrimientos ALBI 自行开发制造工业涂料。GLOBAPOXY HS 是用于钢结构防护的双组分磷酸锌环氧底漆。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "墨西哥 Polirecubrimientos ALBI 自行开发制造工业涂料。GLOBAPOXY HS 是用于钢结构防护的双组分磷酸锌环氧底漆。 可依既有防腐涂层研究方向初评 ELO 的树脂改性和柔韧性。实际配方适配与采购需求待确认。",
+    "targetCompanyTypeId": "elo-anticorrosion-coating-formulator",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "官网确认自主生产工业涂料，GLOBAPOXY HS 产品页及同名原厂技术表将应用、配方体系、法律名称和墨西哥地址相连。目录中的固化剂、促进剂及稀释剂属于相关配套产品，已读范围未见销售环氧化亚麻油、环氧化大豆油或同类环氧化植物油原料。按 Polirecubrimientos ALBI、Global Paint、品级、域名和地址去重。"
+    },
+    "contact": {
+      "label": "官网公开销售邮箱及联系页",
+      "email": "ventas1@globalpaint.com.mx",
+      "contactUrl": "https://www.globalpaint.com.mx/global-paint-cotiza-ahora-contactanos"
+    },
+    "source": {
+      "label": "Polirecubrimientos ALBI 原厂 GLOBAPOXY HS 技术表",
+      "url": "https://assets.zyrosite.com/YNqJbRLNG2fQOobv/ft_gpoxy-hs_070526-w8bsAKMIGgJbQjVC.pdf"
+    },
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "elo-anticorrosion-coating-research",
+      "statement": "墨西哥 Polirecubrimientos ALBI 自行开发制造工业涂料。GLOBAPOXY HS 是用于钢结构防护的双组分磷酸锌环氧底漆。",
+      "sourceName": "Polirecubrimientos ALBI 原厂 GLOBAPOXY HS 技术表",
+      "sourceUrl": "https://assets.zyrosite.com/YNqJbRLNG2fQOobv/ft_gpoxy-hs_070526-w8bsAKMIGgJbQjVC.pdf",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://www.globalpaint.com.mx/",
+      "contactPage": "https://www.globalpaint.com.mx/global-paint-cotiza-ahora-contactanos",
+      "generalEmail": "ventas1@globalpaint.com.mx",
+      "generalEmailEvidence": {
+        "company": "Polirecubrimientos ALBI S.A. de C.V. (Global Paint)",
+        "value": "ventas1@globalpaint.com.mx",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Global Paint 官网公开销售联系页",
+            "url": "https://www.globalpaint.com.mx/global-paint-cotiza-ahora-contactanos",
+            "summary": "产品页与企业联系页公开显示同一业务邮箱，域名一致。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Margarita Maza de Juárez 168, Nueva Industrial Vallejo, Gustavo A. Madero, Ciudad de México, Mexico",
+      "sources": [
+        {
+          "label": "Polirecubrimientos ALBI 原厂 GLOBAPOXY HS 技术表",
+          "url": "https://assets.zyrosite.com/YNqJbRLNG2fQOobv/ft_gpoxy-hs_070526-w8bsAKMIGgJbQjVC.pdf"
+        },
+        {
+          "label": "Global Paint 原厂同名产品页",
+          "url": "https://www.globalpaint.com.mx/globapoxy-hs-primario-epoxico-de-altos-solidos"
+        },
+        {
+          "label": "官网自主配方和制造介绍",
+          "url": "https://www.globalpaint.com.mx/recubrimientos-industriales-global-paint"
+        },
+        {
+          "label": "销售联系及经营所在区域",
+          "url": "https://www.globalpaint.com.mx/global-paint-cotiza-ahora-contactanos"
+        },
+        {
+          "label": "工业涂料与配套产品目录",
+          "url": "https://www.globalpaint.com.mx/recubrimientos-industriales-catalogo-globalpaint"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "polirecubrimientos-albi-global-paint-mexico-city",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Polirecubrimientos ALBI S.A. de C.V. (Global Paint) Team,\n\nYour GLOBAPOXY HS is a two-component zinc phosphate epoxy primer for protecting steel structures against corrosion.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply epoxidized linseed oil (ELO), an epoxy-functional additive for evaluating flexibility and resin modification in epoxy coatings.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your GLOBAPOXY HS is a two-component zinc phosphate epoxy primer for protecting steel structures against corrosion.",
+      "evidenceUrl": "https://assets.zyrosite.com/YNqJbRLNG2fQOobv/ft_gpoxy-hs_070526-w8bsAKMIGgJbQjVC.pdf",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 90
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
