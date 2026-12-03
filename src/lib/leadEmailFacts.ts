@@ -834,4 +834,6 @@ export const leadEmailFacts: Record<string, string> = {
   'ajp-int-vieux-conde': "You coat polypropylene films in-house and apply adhesion primers to plastic films to support printing.",
   'pelletco-floridablanca': "Your technical sheet identifies a flexible PVC pellet compound made for footwear applications.",
   'peletizar-bogota': "You manufacture flexible PVC compounds for extrusion, including compounds for electrical cables and hoses.",
+  'tilmex-tlalnepantla': "Your water-based overprint varnishes are designed for paper, board and low-porosity substrates.",
+  'dimacci-monterrey': "You make your own water-based flexographic inks, and your product range includes varnishes for formulating those inks.",
 }

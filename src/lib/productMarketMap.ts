@@ -68899,4 +68899,191 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 76
     }
   }
+]).concat([
+  {
+    "id": "tilmex-tlalnepantla",
+    "company": "Técnica Industrial Lerr-Méx (Tilmex)",
+    "productId": "nl-h-860",
+    "country": "Mexico",
+    "countryZh": "墨西哥",
+    "city": "Tlalnepantla de Baz（城市示意）",
+    "latitude": 19.539,
+    "longitude": -99.1933,
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "NL-H-860 可用于水性罩光油的润湿和渗透初评。客户现用树脂、相容性和采购计划待确认。",
+    "fit": "可开发候选",
+    "signal": "官网列出适用于纸、纸板和低孔隙基材的水性罩光油，可在联机和离线工序使用。",
+    "checkedAt": "2026-12-03",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "已核查成品水性、UV、油性罩光油、热熔胶及印刷配套用品。未见同类水性 CPP 分散体原料供应。以实际核查范围为限。"
+    },
+    "targetCompanyTypeId": "nlh860-waterborne-varnishes-manufacturer",
+    "contact": {
+      "label": "官网公开业务邮箱、电话与联系表单",
+      "phone": "+52 55 5393 3167",
+      "contactUrl": "https://tilmex.net/contacto/",
+      "email": "contacto@tilmex.net"
+    },
+    "source": {
+      "label": "Tilmex 官网水性罩光油",
+      "url": "https://tilmex.net/barniz-base-agua/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-waterborne-varnishes",
+      "statement": "官网列出适用于纸、纸板和低孔隙基材的水性罩光油，可在联机和离线工序使用。",
+      "sourceName": "Tilmex 官网水性罩光油",
+      "sourceUrl": "https://tilmex.net/barniz-base-agua/",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://tilmex.net/",
+      "contactPage": "https://tilmex.net/contacto/",
+      "generalPhone": "+52 55 5393 3167",
+      "generalPhoneEvidence": {
+        "company": "Técnica Industrial Lerr-Méx (Tilmex)",
+        "value": "+52 55 5393 3167",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网业务联系方式",
+            "url": "https://tilmex.net/contacto/",
+            "summary": "官网联系页在公司法定名称和 Tlalnepantla 地址旁公开业务电话及通用邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Cerrada de Morelos #12, Col. Xocoyahualco, C.P. 54080, Tlalnepantla, Estado de México, Mexico",
+      "sources": [
+        {
+          "label": "官网产品与应用原文",
+          "url": "https://tilmex.net/barniz-base-agua/"
+        },
+        {
+          "label": "自制工艺",
+          "url": "https://tilmex.net/"
+        },
+        {
+          "label": "官网业务联系方式",
+          "url": "https://tilmex.net/contacto/"
+        }
+      ],
+      "generalEmail": "contacto@tilmex.net",
+      "generalEmailEvidence": {
+        "company": "Técnica Industrial Lerr-Méx (Tilmex)",
+        "value": "contacto@tilmex.net",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网业务联系方式",
+            "url": "https://tilmex.net/contacto/",
+            "summary": "官网联系页在公司法定名称和 Tlalnepantla 地址旁公开业务电话及通用邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      }
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "tilmex-tlalnepantla",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Técnica Industrial Lerr-Méx (Tilmex) Team,\n\nYour water-based overprint varnishes are designed for paper, board and low-porosity substrates.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your water-based overprint varnishes are designed for paper, board and low-porosity substrates.",
+      "evidenceUrl": "https://tilmex.net/barniz-base-agua/",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 80
+    }
+  },
+  {
+    "id": "dimacci-monterrey",
+    "company": "DIMACCI",
+    "productId": "nl-h-860",
+    "country": "Mexico",
+    "countryZh": "墨西哥",
+    "city": "Monterrey（城市示意）",
+    "latitude": 25.666667,
+    "longitude": -100.316667,
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "NL-H-860 可用于水性柔印油墨的润湿和渗透初评。客户现用树脂、相容性和采购计划待确认。",
+    "fit": "可开发候选",
+    "signal": "官网自述研磨有机颜料，自制水性柔印油墨。产品页列出用于配制水性柔印墨的自制清漆。",
+    "checkedAt": "2026-12-03",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "公司同时对外供应有机颜料及颜料浓缩分散体，且自制水性柔印墨。已核查的颜料产品属于着色体系，未见披露同类水性 CPP 分散体原料。"
+    },
+    "targetCompanyTypeId": "nlh860-waterborne-inks-manufacturer",
+    "contact": {
+      "label": "官网公开业务电话",
+      "phone": "+52 81 2135 9899",
+      "contactUrl": "https://www.dimacci.com.mx/nosotros/"
+    },
+    "source": {
+      "label": "DIMACCI 官网制造与配方",
+      "url": "https://www.dimacci.com.mx/nosotros/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-waterborne-inks",
+      "statement": "官网自述研磨有机颜料，自制水性柔印油墨。产品页列出用于配制水性柔印墨的自制清漆。",
+      "sourceName": "DIMACCI 官网制造与配方",
+      "sourceUrl": "https://www.dimacci.com.mx/nosotros/",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://www.dimacci.com.mx/",
+      "contactPage": "https://www.dimacci.com.mx/nosotros/",
+      "generalPhone": "+52 81 2135 9899",
+      "generalPhoneEvidence": {
+        "company": "DIMACCI",
+        "value": "+52 81 2135 9899",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网业务联系方式",
+            "url": "https://www.dimacci.com.mx/nosotros/",
+            "summary": "官网公司介绍页在 Monterrey 业务地址旁公开该企业电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Calle Roque González Garza 1108, Col. Niño Artillero, C.P. 64280, Monterrey, Nuevo León, Mexico",
+      "sources": [
+        {
+          "label": "官网产品与应用原文",
+          "url": "https://www.dimacci.com.mx/nosotros/"
+        },
+        {
+          "label": "自制工艺",
+          "url": "https://www.dimacci.com.mx/nosotros/"
+        },
+        {
+          "label": "官网业务联系方式",
+          "url": "https://www.dimacci.com.mx/nosotros/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "dimacci-monterrey",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi DIMACCI Team,\n\nYou make your own water-based flexographic inks, and your product range includes varnishes for formulating those inks.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "You make your own water-based flexographic inks, and your product range includes varnishes for formulating those inks.",
+      "evidenceUrl": "https://www.dimacci.com.mx/nosotros/",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 82
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
