@@ -866,4 +866,5 @@ export const leadEmailFacts: Record<string, string> = {
   'rottolin-werk-bayreuth': "Your flexible PVC compound range includes custom formulations for seals and technical profiles.",
   'kerley-ink-broadview': "Your Flexeon F 800 water-based flexographic ink lists surface-treated BOPP film as an intended substrate.",
   'alcoplast-bogota': "Your Bogotá team manufactures industrial plastisols, and your website describes their use in molding parts and coating metal components.",
+  'teraplast-saratel': "Your company produces plasticized PVC granules for cable sheathing, footwear soles and hoses.",
 }

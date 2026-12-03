@@ -72139,4 +72139,108 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 86
     }
   }
-]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
+]).concat([{
+  "id": "teraplast-saratel",
+  "company": "TeraPlast S.A.",
+  "productId": "elo",
+  "country": "Romania",
+  "countryZh": "罗马尼亚",
+  "city": "Sărățel, Bistrița-Năsăud（区域示意）",
+  "latitude": 47.1,
+  "longitude": 24.4,
+  "fit": "可开发候选",
+  "signal": "TeraPlast 自产增塑 PVC 粒料，官网明确列出电缆护套、鞋底和软管用途。",
+  "checkedAt": "2026-12-03",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "demandSideReason": "其柔性 PVC 配混料可评估 ELO 辅助增塑用途，当前配方和采购意向待确认。",
+  "targetCompanyTypeId": "pvc-compound-manufacturer",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-03",
+    "conclusion": "已查集团官网介绍、粒料分类及十二页目录。目录列出配方使用的低挥发增塑剂，未列单独销售的环氧植物油。"
+  },
+  "contact": {
+    "label": "公开业务邮箱和电话",
+    "contactUrl": "https://www.teraplast.ro/contact/",
+    "phone": "+40 741 019 019",
+    "email": "office@teraplast.ro"
+  },
+  "source": {
+    "url": "https://www.teraplast.ro/produs/granule-pvc-plastifiate/",
+    "label": "厂家增塑 PVC 产品说明"
+  },
+  "companyEvidence": {
+    "sourceName": "厂家增塑 PVC 产品说明",
+    "applicationLayer": "market-extended",
+    "applicationId": "elo-pvc-plasticizer",
+    "verifiedAt": "2026-12-03",
+    "statement": "TeraPlast 自产增塑 PVC 粒料，官网明确列出电缆护套、鞋底和软管用途。",
+    "sourceUrl": "https://www.teraplast.ro/produs/granule-pvc-plastifiate/"
+  },
+  "profile": {
+    "generalEmailEvidence": {
+      "company": "TeraPlast S.A.",
+      "value": "office@teraplast.ro",
+      "publicBusiness": true,
+      "verifiedAt": "2026-12-03",
+      "kind": "general",
+      "sources": [
+        {
+          "summary": "官网列明公司邮箱和电话。",
+          "label": "公司官网业务联系页",
+          "url": "https://www.teraplast.ro/contact/"
+        }
+      ]
+    },
+    "generalPhoneEvidence": {
+      "company": "TeraPlast S.A.",
+      "value": "+40 741 019 019",
+      "publicBusiness": true,
+      "verifiedAt": "2026-12-03",
+      "kind": "general",
+      "sources": [
+        {
+          "summary": "官网列明公司邮箱和电话。",
+          "label": "公司官网业务联系页",
+          "url": "https://www.teraplast.ro/contact/"
+        }
+      ]
+    },
+    "generalEmail": "office@teraplast.ro",
+    "contactPage": "https://www.teraplast.ro/contact/",
+    "address": "Parcul Industrial Sărățel, Calea TeraPlast nr. 1, sat Sărățel, comuna Șieu-Măgheruș, Bistrița-Năsăud, Romania",
+    "contacts": [],
+    "generalPhone": "+40 741 019 019",
+    "sources": [
+      {
+        "url": "https://www.teraplast.ro/produs/granule-pvc-plastifiate/",
+        "label": "厂家增塑 PVC 产品说明"
+      },
+      {
+        "url": "https://www.teraplast.ro/contact/",
+        "label": "业务联系页"
+      },
+      {
+        "url": "https://www.teraplast.ro/despre-noi/",
+        "label": "集团介绍"
+      },
+      {
+        "url": "https://www.teraplast.ro/wp-content/uploads/2025/12/Catalog-Granule-PVC-2026-web.pdf",
+        "label": "配混料产品目录"
+      }
+    ],
+    "website": "https://www.teraplast.ro/",
+    "departmentEmails": []
+  },
+  "outreachDraft": {
+    "body": "Hi TeraPlast S.A. Team,\n\nYour company produces plasticized PVC granules for cable sheathing, footwear soles and hoses.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply epoxidized linseed oil (ELO) for evaluation as a secondary plasticizer in flexible PVC compounds.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "format": "brief-introduction-20261127",
+    "companyFact": "Your company produces plasticized PVC granules for cable sheathing, footwear soles and hoses.",
+    "productId": "elo",
+    "bodyWordCount": 80,
+    "evidenceUrl": "https://www.teraplast.ro/produs/granule-pvc-plastifiate/",
+    "companyId": "teraplast-saratel",
+    "verifiedAt": "2026-12-03"
+  }
+}]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
