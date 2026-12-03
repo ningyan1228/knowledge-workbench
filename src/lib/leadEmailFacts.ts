@@ -857,4 +857,5 @@ export const leadEmailFacts: Record<string, string> = {
   'pinturas-felsa-arte-paint-carabayllo': "Your Arte Paint zinc chromate epoxy primer is formulated to protect metal equipment and structures in industrial and marine environments.",
   'pinturas-decolor-la-roda': "Your waterborne acrylic multisurface primer lists PVC among its intended substrates.",
   'pinturas-amanecer-colina': "Your Anticorrosivo Epóxico 46 is a two-component coating for steel structures exposed to corrosive environments.",
+  'paint-productions-inno-coatings-almere': "Your Houtbeits 2in1 range includes single-component water-based wood stains for indoor and outdoor use.",
 }

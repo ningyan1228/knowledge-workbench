@@ -71216,4 +71216,94 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 84
     }
   }
+]).concat([
+  {
+    "id": "paint-productions-inno-coatings-almere",
+    "company": "Paint Productions (Inno Coatings)",
+    "productId": "nl-h-860",
+    "country": "Netherlands",
+    "countryZh": "荷兰",
+    "city": "Almere (approximate municipality centre)",
+    "latitude": 52.35,
+    "longitude": 5.22,
+    "fit": "可开发候选",
+    "signal": "荷兰 Paint Productions 以 Inno Coatings 经营并自制涂料，其 Houtbeits 2in1 为适用于室内外木材的单组分水性木器涂层。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自制室内外水性木器涂层，符合 NL-H-860 Rev.01 的水性木器涂料应用，可按实际配方评估润湿和渗透。具体适配与采购需求待确认。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "官网确认自主开发制造成品涂料，产品目录明确水性木器品级。所核官网、目录及运营条款未发现销售同类水性氯化聚丙烯或氯化聚烯烃分散体原料。按 Paint Productions、Inno Coatings、商会登记号 30189843 与网站作集团去重。"
+    },
+    "contact": {
+      "label": "企业官网公开业务邮箱及联系页",
+      "email": "info@inno-coatings.nl",
+      "contactUrl": "https://www.inno-coatings.nl/service/"
+    },
+    "source": {
+      "label": "Inno Coatings 原厂木器涂层目录，第14页",
+      "url": "https://data.inno-coatings.nl/brochures/brochure-inno-coatings-producten.pdf"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "荷兰 Paint Productions 以 Inno Coatings 经营并自制涂料，其 Houtbeits 2in1 为适用于室内外木材的单组分水性木器涂层。",
+      "sourceName": "Inno Coatings 原厂木器涂层目录，第14页",
+      "sourceUrl": "https://data.inno-coatings.nl/brochures/brochure-inno-coatings-producten.pdf",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://www.inno-coatings.nl/",
+      "contactPage": "https://www.inno-coatings.nl/service/",
+      "generalEmail": "info@inno-coatings.nl",
+      "generalEmailEvidence": {
+        "company": "Paint Productions (Inno Coatings)",
+        "value": "info@inno-coatings.nl",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网经营条款与公开业务邮箱",
+            "url": "https://www.inno-coatings.nl/service/general-terms-conditions/",
+            "summary": "企业经营条款与官网介绍均显示同一公开公司邮箱，域名与品牌一致。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Randstad 22 46, 1316 BZ Almere, Netherlands (registered correspondence; no visits or deliveries)",
+      "sources": [
+        {
+          "label": "Inno Coatings 原厂木器涂层目录，第14页",
+          "url": "https://data.inno-coatings.nl/brochures/brochure-inno-coatings-producten.pdf"
+        },
+        {
+          "label": "官网自主开发与制造介绍",
+          "url": "https://www.inno-coatings.nl/over-ons/"
+        },
+        {
+          "label": "Houtbeits 2in1 当前产品说明",
+          "url": "https://www.inno-coatings.nl/kleuren/houtbeits-kleuren-2026/"
+        },
+        {
+          "label": "经营主体、注册及联系信息",
+          "url": "https://www.inno-coatings.nl/service/general-terms-conditions/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "paint-productions-inno-coatings-almere",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Paint Productions (Inno Coatings) Team,\n\nYour Houtbeits 2in1 range includes single-component water-based wood stains for indoor and outdoor use.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply a water-based chlorinated polypropylene dispersion for wetting and penetration trials in water-based wood coatings.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Houtbeits 2in1 range includes single-component water-based wood stains for indoor and outdoor use.",
+      "evidenceUrl": "https://data.inno-coatings.nl/brochures/brochure-inno-coatings-producten.pdf",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 83
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
