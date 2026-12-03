@@ -70107,4 +70107,106 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 82
     }
   }
+]).concat([
+  {
+    "id": "grupo-la-garza-el-salto",
+    "company": "Grupo La Garza",
+    "productId": "cpp-cpo",
+    "country": "Mexico",
+    "countryZh": "墨西哥",
+    "city": "El Salto, Jalisco（城市级示意点）",
+    "latitude": 20.52,
+    "longitude": -103.18,
+    "fit": "可开发候选",
+    "signal": "Grupo La Garza 在墨西哥开发和制造柔印油墨。官网窄幅柔印产品目录明确列出面印用溶剂型聚丙烯油墨。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "Grupo La Garza 在墨西哥开发和制造柔印油墨。官网窄幅柔印产品目录明确列出面印用溶剂型聚丙烯油墨。 可依据 MAH 改性 CPP/CPO 选型指南的 PP 附着方向及既有溶剂型油墨应用扩展，开展附着初评。具体牌号、溶剂相容性及采购均待确认。",
+    "targetCompanyTypeId": "cpp-solvent-ink-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "已核对企业制造、柔印成品目录、印刷油墨和工业涂层业务。所读范围未见 CPP/CPO 或同类氯化聚烯烃原料供应。Acondicionadores 只有通用栏目及占位文字，成分未公开；油墨展示入口仅返回导航，结论限实际可核公开业务。"
+    },
+    "contact": {
+      "label": "官网公开业务联系入口",
+      "email": "ventas@grupolagarza.com",
+      "phone": "(0133)1224.7058",
+      "contactUrl": "https://grupolagarza.com/contacto.html"
+    },
+    "source": {
+      "label": "官网柔印油墨产品目录",
+      "url": "https://grupolagarza.com/portafolio-tintas.html"
+    },
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "cpp-pp-printing-ink",
+      "statement": "Grupo La Garza 在墨西哥开发和制造柔印油墨。官网窄幅柔印产品目录明确列出面印用溶剂型聚丙烯油墨。",
+      "sourceName": "官网柔印油墨产品目录",
+      "sourceUrl": "https://grupolagarza.com/portafolio-tintas.html",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://grupolagarza.com/",
+      "contactPage": "https://grupolagarza.com/contacto.html",
+      "generalEmail": "ventas@grupolagarza.com",
+      "generalEmailEvidence": {
+        "company": "Grupo La Garza",
+        "value": "ventas@grupolagarza.com",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网联系页",
+            "url": "https://grupolagarza.com/contacto.html",
+            "summary": "联系页列出的公司公开业务邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalPhone": "(0133)1224.7058",
+      "generalPhoneEvidence": {
+        "company": "Grupo La Garza",
+        "value": "(0133)1224.7058",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网联系页",
+            "url": "https://grupolagarza.com/contacto.html",
+            "summary": "联系页列出的公司公开业务电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Valle Nacional del Valle #17, Col. San Jose del 15, C.P. 45696, El Salto, Jalisco, México",
+      "sources": [
+        {
+          "label": "企业涂料制造说明",
+          "url": "https://grupolagarza.com/nosotros.html"
+        },
+        {
+          "label": "官网柔印油墨产品目录",
+          "url": "https://grupolagarza.com/portafolio-tintas.html"
+        },
+        {
+          "label": "公司公开业务联系及地址",
+          "url": "https://grupolagarza.com/contacto.html"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "grupo-la-garza-el-salto",
+      "productId": "cpp-cpo",
+      "subject": "MAH-modified CPP/CPO — a brief introduction",
+      "body": "Hi Grupo La Garza Team,\n\nYour narrow-web flexographic range includes solvent-based surface-printing inks formulated for adhesion to polypropylene.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply MAH-modified CPP/CPO grades for testing adhesion in polypropylene printing inks.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your narrow-web flexographic range includes solvent-based surface-printing inks formulated for adhesion to polypropylene.",
+      "evidenceUrl": "https://grupolagarza.com/portafolio-tintas.html",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 77
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
