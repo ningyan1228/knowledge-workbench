@@ -70209,4 +70209,106 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 77
     }
   }
+]).concat([
+  {
+    "id": "chemstal-debica",
+    "company": "Fabryka Farb, Lakierów i Klejów CHEMSTAL Sp. z o.o.",
+    "productId": "nl-h-860",
+    "country": "Poland",
+    "countryZh": "波兰",
+    "city": "Dębica（城市级示意点）",
+    "latitude": 50.05,
+    "longitude": 21.41,
+    "fit": "可开发候选",
+    "signal": "CHEMSTAL 在波兰 Dębica 配方和制造工业涂料。EKO-AKRYLAK 1 安全数据表明确其自产水性丙烯酸木器清漆，用于室内家具及其他木制品。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "CHEMSTAL 在波兰 Dębica 配方和制造工业涂料。EKO-AKRYLAK 1 安全数据表明确其自产水性丙烯酸木器清漆，用于室内家具及其他木制品。 原版 NL-H-860 Rev.01 支持在已核实的水性木器涂层配方中初评润湿及渗透；具体体系相容性、表现和采购待确认。",
+    "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "原厂公司页、业务目录和已读安全数据表对应成品涂料、清漆、胶黏剂和配套溶剂。所核业务未发现同类水性氯化聚丙烯分散体原料外售。安全数据表本次提取 352/496 行，完整覆盖判定所用的主体、用途和化学描述段落；未声称读取全文，另一次目录读取失败。"
+    },
+    "contact": {
+      "label": "官网公开业务联系入口",
+      "email": "chemstal@chemstal.pl",
+      "phone": "+48 (14) 676 00 05",
+      "contactUrl": "https://chemstal.pl/kontakt/"
+    },
+    "source": {
+      "label": "官网 EKO-AKRYLAK 1 安全数据表第 1 节",
+      "url": "https://chemstal.pl/wp-content/uploads/2023/03/EKO-akrylak-1-KChMN-2021.pdf"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-wood-coatings",
+      "statement": "CHEMSTAL 在波兰 Dębica 配方和制造工业涂料。EKO-AKRYLAK 1 安全数据表明确其自产水性丙烯酸木器清漆，用于室内家具及其他木制品。",
+      "sourceName": "官网 EKO-AKRYLAK 1 安全数据表第 1 节",
+      "sourceUrl": "https://chemstal.pl/wp-content/uploads/2023/03/EKO-akrylak-1-KChMN-2021.pdf",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://chemstal.pl/",
+      "contactPage": "https://chemstal.pl/kontakt/",
+      "generalEmail": "chemstal@chemstal.pl",
+      "generalEmailEvidence": {
+        "company": "Fabryka Farb, Lakierów i Klejów CHEMSTAL Sp. z o.o.",
+        "value": "chemstal@chemstal.pl",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网联系页",
+            "url": "https://chemstal.pl/kontakt/",
+            "summary": "联系页列出的公司公开业务邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalPhone": "+48 (14) 676 00 05",
+      "generalPhoneEvidence": {
+        "company": "Fabryka Farb, Lakierów i Klejów CHEMSTAL Sp. z o.o.",
+        "value": "+48 (14) 676 00 05",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网联系页",
+            "url": "https://chemstal.pl/kontakt/",
+            "summary": "联系页列出的公司公开业务电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "ul. Wiśniowa 15, 39-200 Dębica, Poland",
+      "sources": [
+        {
+          "label": "企业涂料制造说明",
+          "url": "https://chemstal.pl/"
+        },
+        {
+          "label": "官网 EKO-AKRYLAK 1 安全数据表第 1 节",
+          "url": "https://chemstal.pl/wp-content/uploads/2023/03/EKO-akrylak-1-KChMN-2021.pdf"
+        },
+        {
+          "label": "公司公开业务联系及地址",
+          "url": "https://chemstal.pl/kontakt/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "chemstal-debica",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Fabryka Farb, Lakierów i Klejów CHEMSTAL Sp. z o.o. Team,\n\nYour EKO-AKRYLAK 1 is a water-based acrylic varnish for indoor furniture and other wood surfaces.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based chlorinated polypropylene dispersion for wetting and penetration trials in water-based wood coating formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your EKO-AKRYLAK 1 is a water-based acrylic varnish for indoor furniture and other wood surfaces.",
+      "evidenceUrl": "https://chemstal.pl/wp-content/uploads/2023/03/EKO-akrylak-1-KChMN-2021.pdf",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 91
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

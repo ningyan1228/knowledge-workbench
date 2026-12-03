@@ -847,4 +847,5 @@ export const leadEmailFacts: Record<string, string> = {
   'vacri-argentina-hurlingham': "Your industrial coatings range includes VACRI 4210 ZX, a zinc-rich epoxy anticorrosive primer.",
   'resol-santo-tome': "Your three-component Epoxi Zinc Rich coating is intended for protecting structural iron.",
   'grupo-la-garza-el-salto': "Your narrow-web flexographic range includes solvent-based surface-printing inks formulated for adhesion to polypropylene.",
+  'chemstal-debica': "Your EKO-AKRYLAK 1 is a water-based acrylic varnish for indoor furniture and other wood surfaces.",
 }
