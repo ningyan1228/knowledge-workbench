@@ -848,4 +848,5 @@ export const leadEmailFacts: Record<string, string> = {
   'resol-santo-tome': "Your three-component Epoxi Zinc Rich coating is intended for protecting structural iron.",
   'grupo-la-garza-el-salto': "Your narrow-web flexographic range includes solvent-based surface-printing inks formulated for adhesion to polypropylene.",
   'chemstal-debica': "Your EKO-AKRYLAK 1 is a water-based acrylic varnish for indoor furniture and other wood surfaces.",
+  'leuenberger-crema': "Your Resicol F range includes water-based adhesives for laminating paper and paperboard to treated BOPP film.",
 }

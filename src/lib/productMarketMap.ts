@@ -70311,4 +70311,106 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 91
     }
   }
+]).concat([
+  {
+    "id": "leuenberger-crema",
+    "company": "Leuenberger & C. S.p.A.",
+    "productId": "nl-8260",
+    "country": "Italy",
+    "countryZh": "意大利",
+    "city": "Crema, Cremona（城市级示意点）",
+    "latitude": 45.36,
+    "longitude": 9.68,
+    "fit": "可开发候选",
+    "signal": "Leuenberger & C. 在意大利开发并制造工业胶黏剂。其 Resicol F 水性复合胶用于纸张、纸板与经处理的 BOPP 薄膜复合。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "Leuenberger & C. 在意大利开发并制造工业胶黏剂。其 Resicol F 水性复合胶用于纸张、纸板与经处理的 BOPP 薄膜复合。 原始 NL-8260 技术资料支持在聚烯烃相关水性胶黏剂配方中做附着初评；具体接头、配方相容性、表现及采购未确认。",
+    "targetCompanyTypeId": "nl8260-adhesives-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "官网两份完整原文列有自制水性胶、热熔胶及配套交联剂。Resicol R 公开描述为水性反应型交联剂，聚烯烃类 Thermomelt Ecotop 描述为成品技术胶；所读范围未见水性氯化聚烯烃分散体或同类原料外售证据。未推断交联剂成分或审核未披露业务。"
+    },
+    "contact": {
+      "label": "官网公开业务联系入口",
+      "email": "info@leuenberger.it",
+      "phone": "+39 0373 631100",
+      "contactUrl": "https://leuenbergerspa.com/"
+    },
+    "source": {
+      "label": "官网纸加工与 Resicol F 产品页",
+      "url": "https://leuenbergerspa.com/paper-converting/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-adhesives",
+      "statement": "Leuenberger & C. 在意大利开发并制造工业胶黏剂。其 Resicol F 水性复合胶用于纸张、纸板与经处理的 BOPP 薄膜复合。",
+      "sourceName": "官网纸加工与 Resicol F 产品页",
+      "sourceUrl": "https://leuenbergerspa.com/paper-converting/",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://leuenbergerspa.com/",
+      "contactPage": "https://leuenbergerspa.com/",
+      "generalEmail": "info@leuenberger.it",
+      "generalEmailEvidence": {
+        "company": "Leuenberger & C. S.p.A.",
+        "value": "info@leuenberger.it",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网联系页",
+            "url": "https://leuenbergerspa.com/",
+            "summary": "联系页列出的公司公开业务邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalPhone": "+39 0373 631100",
+      "generalPhoneEvidence": {
+        "company": "Leuenberger & C. S.p.A.",
+        "value": "+39 0373 631100",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网联系页",
+            "url": "https://leuenbergerspa.com/",
+            "summary": "联系页列出的公司公开业务电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Via de Chirico 2, 26013 Crema (CR), Italy",
+      "sources": [
+        {
+          "label": "企业涂料制造说明",
+          "url": "https://leuenbergerspa.com/"
+        },
+        {
+          "label": "官网纸加工与 Resicol F 产品页",
+          "url": "https://leuenbergerspa.com/paper-converting/"
+        },
+        {
+          "label": "公司公开业务联系及地址",
+          "url": "https://leuenbergerspa.com/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "leuenberger-crema",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Leuenberger & C. S.p.A. Team,\n\nYour Resicol F range includes water-based adhesives for laminating paper and paperboard to treated BOPP film.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne chlorinated polyolefin adhesion promoter for initial adhesion trials in water-based laminating adhesive formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Resicol F range includes water-based adhesives for laminating paper and paperboard to treated BOPP film.",
+      "evidenceUrl": "https://leuenbergerspa.com/paper-converting/",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 87
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
