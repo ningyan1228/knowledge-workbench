@@ -850,4 +850,6 @@ export const leadEmailFacts: Record<string, string> = {
   'chemstal-debica': "Your EKO-AKRYLAK 1 is a water-based acrylic varnish for indoor furniture and other wood surfaces.",
   'leuenberger-crema': "Your Resicol F range includes water-based adhesives for laminating paper and paperboard to treated BOPP film.",
   'tecnovinil-roasio': "Your Roasio operation produces flexible PVC compounds for electrical-cable, tubing and industrial-profile extrusion.",
+  'polytex-environmental-inks-helmond': "Your product range includes waterborne gravure and flexographic inks for printing gift wrap paper.",
+  'atece-graphic-products-uitgeest': "Your Uitgeest plant makes Galaxy water-based coatings, including varnishes for paper and cardboard.",
 }

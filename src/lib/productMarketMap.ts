@@ -70515,4 +70515,207 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 80
     }
   }
+]).concat([
+  {
+    "id": "polytex-environmental-inks-helmond",
+    "company": "Polytex Environmental Inks B.V.",
+    "productId": "nl-h-860",
+    "country": "Netherlands",
+    "countryZh": "荷兰",
+    "city": "Helmond (approximate city marker)",
+    "latitude": 51.48167,
+    "longitude": 5.66111,
+    "fit": "可开发候选",
+    "signal": "荷兰 Helmond 工厂所属 Polytex 自行开发制造水性油墨，产品页明确礼品纸用水性柔印及凹印油墨。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "荷兰 Helmond 工厂所属 Polytex 自行开发制造水性油墨，产品页明确礼品纸用水性柔印及凹印油墨。 NL-H-860 Rev.01 明列水性配方功能助剂用途，可按该下游配方方向初评润湿或渗透。实际采购、兼容性、配方效果和合规尚未确认。",
+    "targetCompanyTypeId": "nlh860-waterborne-inks-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "三份完整官网 HTML 分别核对 Helmond 法人地址及公开公司业务渠道、集团水性柔印及凹印产品和荷兰自营工厂。美国站与荷兰实体共同列出关联 DBT Coatings；保守共用集团查重与预算。所见目录为供印刷机或转换加工用下游成品油墨、面漆和喷墨受墨底涂，未见 NL-H-860 同类氯化聚丙烯或水性氯化聚烯烃原料对外供应。"
+    },
+    "contact": {
+      "label": "官网公开业务联系入口",
+      "email": "sales@polytex.nl",
+      "phone": "+31 492 58 28 58",
+      "contactUrl": "https://polytex.nl/#contact"
+    },
+    "source": {
+      "label": "Polytex 官网｜水性礼品纸柔印和凹印油墨",
+      "url": "https://www.polytexus.com/aqueous-solutions/inks-coatings/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-waterborne-inks",
+      "statement": "荷兰 Helmond 工厂所属 Polytex 自行开发制造水性油墨，产品页明确礼品纸用水性柔印及凹印油墨。",
+      "sourceName": "Polytex 官网｜水性礼品纸柔印和凹印油墨",
+      "sourceUrl": "https://www.polytexus.com/aqueous-solutions/inks-coatings/",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://polytex.nl/",
+      "contactPage": "https://polytex.nl/#contact",
+      "generalEmail": "sales@polytex.nl",
+      "generalEmailEvidence": {
+        "company": "Polytex Environmental Inks B.V.",
+        "value": "sales@polytex.nl",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网公开业务联系",
+            "url": "https://polytex.nl/",
+            "summary": "官网列出的公开公司邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalPhone": "+31 492 58 28 58",
+      "generalPhoneEvidence": {
+        "company": "Polytex Environmental Inks B.V.",
+        "value": "+31 492 58 28 58",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网公开业务联系",
+            "url": "https://polytex.nl/",
+            "summary": "官网列出的公开公司业务电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Engelseweg 175, 5705 AD Helmond, Netherlands",
+      "sources": [
+        {
+          "label": "自营制造说明",
+          "url": "https://www.polytexus.com/about-us/"
+        },
+        {
+          "label": "Polytex 官网｜水性礼品纸柔印和凹印油墨",
+          "url": "https://www.polytexus.com/aqueous-solutions/inks-coatings/"
+        },
+        {
+          "label": "公开公司联系及地址",
+          "url": "https://polytex.nl/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "polytex-environmental-inks-helmond",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Polytex Environmental Inks B.V. Team,\n\nYour product range includes waterborne gravure and flexographic inks for printing gift wrap paper.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based chlorinated polypropylene dispersion for pigment wetting and penetration trials in waterborne ink formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your product range includes waterborne gravure and flexographic inks for printing gift wrap paper.",
+      "evidenceUrl": "https://www.polytexus.com/aqueous-solutions/inks-coatings/",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 85
+    }
+  },
+  {
+    "id": "atece-graphic-products-uitgeest",
+    "company": "AtéCé Graphic Products",
+    "productId": "nl-h-860",
+    "country": "Netherlands",
+    "countryZh": "荷兰",
+    "city": "Uitgeest (approximate city marker)",
+    "latitude": 52.52917,
+    "longitude": 4.70972,
+    "fit": "可开发候选",
+    "signal": "AtéCé 在 Uitgeest 自营液体制造工厂生产 Galaxy 水性罩光油，技术目录列有纸张和纸板用水性牌号。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "AtéCé 在 Uitgeest 自营液体制造工厂生产 Galaxy 水性罩光油，技术目录列有纸张和纸板用水性牌号。 NL-H-860 Rev.01 明列水性配方功能助剂用途，可按该下游配方方向初评润湿或渗透。实际采购、兼容性、配方效果和合规尚未确认。",
+    "targetCompanyTypeId": "nlh860-waterborne-varnishes-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "原厂区分自制水性及 UV 罩光油与部分委外油墨品牌。Galaxy 目录列为直接印刷与后加工使用的成品罩光油和底涂，未见 NL-H-860 同类氯化聚丙烯或水性氯化聚烯烃原料对外供应。Schelhaas、Galaxy 和各 Uitgeest／Alkmaar 关联经营所共用同一客户和来源额度。完整 PDF 字体解析有提示；仅采用读得清楚的纸／纸板、生产用途及水性牌号信息。"
+    },
+    "contact": {
+      "label": "官网公开业务联系入口",
+      "email": "info@atece.com",
+      "phone": "+31 251 31 91 09",
+      "contactUrl": "https://www.atece.com/index.php/atece/atece-graphic-products"
+    },
+    "source": {
+      "label": "AtéCé 官方 Galaxy 技术目录｜纸张及纸板用水性罩光",
+      "url": "https://www.atece.com/pdfdocs/brochures/Galaxy-Waterbased-and-UV-Coatings-v24-01.pdf"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-waterborne-varnishes",
+      "statement": "AtéCé 在 Uitgeest 自营液体制造工厂生产 Galaxy 水性罩光油，技术目录列有纸张和纸板用水性牌号。",
+      "sourceName": "AtéCé 官方 Galaxy 技术目录｜纸张及纸板用水性罩光",
+      "sourceUrl": "https://www.atece.com/pdfdocs/brochures/Galaxy-Waterbased-and-UV-Coatings-v24-01.pdf",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://www.atece.com/",
+      "contactPage": "https://www.atece.com/index.php/atece/atece-graphic-products",
+      "generalEmail": "info@atece.com",
+      "generalEmailEvidence": {
+        "company": "AtéCé Graphic Products",
+        "value": "info@atece.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网公开业务联系",
+            "url": "https://www.atece.com/index.php/atece/atece-graphic-products",
+            "summary": "官网列出的公开公司邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalPhone": "+31 251 31 91 09",
+      "generalPhoneEvidence": {
+        "company": "AtéCé Graphic Products",
+        "value": "+31 251 31 91 09",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网公开业务联系",
+            "url": "https://www.atece.com/index.php/atece/atece-graphic-products",
+            "summary": "官网列出的公开公司业务电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Molenwerf 14, 1911 DB Uitgeest, Netherlands",
+      "sources": [
+        {
+          "label": "自营制造说明",
+          "url": "https://www.atece.com/index.php/atece/atece-graphic-products"
+        },
+        {
+          "label": "AtéCé 官方 Galaxy 技术目录｜纸张及纸板用水性罩光",
+          "url": "https://www.atece.com/pdfdocs/brochures/Galaxy-Waterbased-and-UV-Coatings-v24-01.pdf"
+        },
+        {
+          "label": "公开公司联系及地址",
+          "url": "https://www.atece.com/index.php/atece/atece-graphic-products"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "atece-graphic-products-uitgeest",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi AtéCé Graphic Products Team,\n\nYour Uitgeest plant makes Galaxy water-based coatings, including varnishes for paper and cardboard.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based chlorinated polypropylene dispersion for wetting and penetration trials in waterborne varnish formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Uitgeest plant makes Galaxy water-based coatings, including varnishes for paper and cardboard.",
+      "evidenceUrl": "https://www.atece.com/pdfdocs/brochures/Galaxy-Waterbased-and-UV-Coatings-v24-01.pdf",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 82
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
