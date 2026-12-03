@@ -70413,4 +70413,106 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 87
     }
   }
+]).concat([
+  {
+    "id": "tecnovinil-roasio",
+    "company": "Tecnovinil S.R.L.",
+    "productId": "elo",
+    "country": "Italy",
+    "countryZh": "意大利",
+    "city": "Roasio, Vercelli (municipality marker)",
+    "latitude": 45.60457,
+    "longitude": 8.28482,
+    "fit": "可开发候选",
+    "signal": "在意大利 Roasio 自制软质 PVC 配混料，用于电缆、管材和工业型材挤出。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "在意大利 Roasio 自制软质 PVC 配混料，用于电缆、管材和工业型材挤出。 既有独立研究 DOI 10.1002/vjch.202000023 支持将 ELO 作为 PVC 辅助增塑剂评估。以该公司已核实的软质 PVC 配混料为初评方向，实际配方、采购、相容性及线缆认证待确认。",
+    "targetCompanyTypeId": "pvc-compound-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "两份完整官网原文分别核实软质 PVC 配混料生产线、Tevion 成品系列、企业税号及公开联系方式。所见业务是软质 PVC 下游配混及定制，未见 ELO、ESBO、环氧化植物油或同类生物增塑剂供货。Tecnovinil 与 Tevion 同一主体；按正式数据、私有来源及别名去重。地图使用 Roasio 市镇近似点。仅供 ELO 辅助增塑初评，采购、用量、相容性及性能均待验证。"
+    },
+    "contact": {
+      "label": "官网公开业务联系入口",
+      "email": "info@tecnovinil.it",
+      "phone": "+39 0163 860396",
+      "contactUrl": "https://www.tecnovinil.it/"
+    },
+    "source": {
+      "label": "Tecnovinil 官网｜软质 PVC 配混料自制与用途",
+      "url": "https://www.tecnovinil.it/it/lavorazione-produzione-vendita-termoplastici-pvc-profili-cavo-polimero-poliuretano"
+    },
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "elo-pvc-plasticizer",
+      "statement": "在意大利 Roasio 自制软质 PVC 配混料，用于电缆、管材和工业型材挤出。",
+      "sourceName": "Tecnovinil 官网｜软质 PVC 配混料自制与用途",
+      "sourceUrl": "https://www.tecnovinil.it/it/lavorazione-produzione-vendita-termoplastici-pvc-profili-cavo-polimero-poliuretano",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://www.tecnovinil.it/",
+      "contactPage": "https://www.tecnovinil.it/",
+      "generalEmail": "info@tecnovinil.it",
+      "generalEmailEvidence": {
+        "company": "Tecnovinil S.R.L.",
+        "value": "info@tecnovinil.it",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网联系页",
+            "url": "https://www.tecnovinil.it/",
+            "summary": "联系页列出的公司公开业务邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalPhone": "+39 0163 860396",
+      "generalPhoneEvidence": {
+        "company": "Tecnovinil S.R.L.",
+        "value": "+39 0163 860396",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网联系页",
+            "url": "https://www.tecnovinil.it/",
+            "summary": "联系页列出的公司公开业务电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Via Statale 27, 13060 Roasio (VC), Italy",
+      "sources": [
+        {
+          "label": "企业 PVC 配混料制造说明",
+          "url": "https://www.tecnovinil.it/"
+        },
+        {
+          "label": "Tecnovinil 官网｜软质 PVC 配混料自制与用途",
+          "url": "https://www.tecnovinil.it/it/lavorazione-produzione-vendita-termoplastici-pvc-profili-cavo-polimero-poliuretano"
+        },
+        {
+          "label": "公司公开业务联系及地址",
+          "url": "https://www.tecnovinil.it/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "tecnovinil-roasio",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Tecnovinil S.R.L. Team,\n\nYour Roasio operation produces flexible PVC compounds for electrical-cable, tubing and industrial-profile extrusion.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply epoxidized linseed oil (ELO), a bio-based additive for secondary-plasticizer evaluation in flexible PVC formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Roasio operation produces flexible PVC compounds for electrical-cable, tubing and industrial-profile extrusion.",
+      "evidenceUrl": "https://www.tecnovinil.it/it/lavorazione-produzione-vendita-termoplastici-pvc-profili-cavo-polimero-poliuretano",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 80
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

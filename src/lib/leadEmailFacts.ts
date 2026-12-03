@@ -849,4 +849,5 @@ export const leadEmailFacts: Record<string, string> = {
   'grupo-la-garza-el-salto': "Your narrow-web flexographic range includes solvent-based surface-printing inks formulated for adhesion to polypropylene.",
   'chemstal-debica': "Your EKO-AKRYLAK 1 is a water-based acrylic varnish for indoor furniture and other wood surfaces.",
   'leuenberger-crema': "Your Resicol F range includes water-based adhesives for laminating paper and paperboard to treated BOPP film.",
+  'tecnovinil-roasio': "Your Roasio operation produces flexible PVC compounds for electrical-cable, tubing and industrial-profile extrusion.",
 }
