@@ -70816,4 +70816,106 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 93
     }
   }
+]).concat([
+  {
+    "id": "il-gabbiano-zibido-san-giacomo",
+    "company": "Il Gabbiano S.r.l.",
+    "productId": "cpp-cpo",
+    "country": "Italy",
+    "countryZh": "意大利",
+    "city": "Zibido San Giacomo, Milan (approximate city marker)",
+    "latitude": 45.361,
+    "longitude": 9.111,
+    "fit": "可开发候选",
+    "signal": "Il Gabbiano 官网说明油墨生产全程由公司内部完成。溶剂型柔印产品目录明确列出可印 PP 的 21F Multifilm、22F Rotal G 和 24P Polifan。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "Il Gabbiano 官网说明油墨生产全程由公司内部完成。溶剂型柔印产品目录明确列出可印 PP 的 21F Multifilm、22F Rotal G 和 24P Polifan。 可依据选型指南的 PP 附着方向及既有溶剂型油墨应用扩展开展材料初评。具体牌号、相容性及采购意向待确认。",
+    "targetCompanyTypeId": "cpp-solvent-ink-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "企业官网介绍、产品总览及溶剂型柔印产品目录显示其生产下游成品油墨、清漆和罩光材料。所查范围未见对外销售氯化或 MAH 改性 CPP/CPO 原料。按公司名称、域名、税号、地址和公开业务邮箱核对正式产品库及历史来源账本，未发现同一公司或已收录集团。"
+    },
+    "contact": {
+      "label": "官网公开公司业务联系",
+      "email": "info@ilgabbianosrl.it",
+      "phone": "+39 02 90002133",
+      "contactUrl": "https://www.ilgabbianosas.it/it/default/33346-0-0/profilo-aziendale.aspx"
+    },
+    "source": {
+      "label": "Il Gabbiano 官网溶剂型柔印油墨目录",
+      "url": "https://www.ilgabbianosas.it/it/catalog/33351-17987-0/flessografici-solventi.aspx"
+    },
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "cpp-pp-printing-ink",
+      "statement": "Il Gabbiano 官网说明油墨生产全程由公司内部完成。溶剂型柔印产品目录明确列出可印 PP 的 21F Multifilm、22F Rotal G 和 24P Polifan。",
+      "sourceName": "Il Gabbiano 官网溶剂型柔印油墨目录",
+      "sourceUrl": "https://www.ilgabbianosas.it/it/catalog/33351-17987-0/flessografici-solventi.aspx",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://www.ilgabbianosas.it/",
+      "contactPage": "https://www.ilgabbianosas.it/it/default/33346-0-0/profilo-aziendale.aspx",
+      "generalEmail": "info@ilgabbianosrl.it",
+      "generalEmailEvidence": {
+        "company": "Il Gabbiano S.r.l.",
+        "value": "info@ilgabbianosrl.it",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网公司介绍与页脚",
+            "url": "https://www.ilgabbianosas.it/it/default/33346-0-0/profilo-aziendale.aspx",
+            "summary": "官网表明该邮箱为公司公开通用业务邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalPhone": "+39 02 90002133",
+      "generalPhoneEvidence": {
+        "company": "Il Gabbiano S.r.l.",
+        "value": "+39 02 90002133",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网公司介绍与页脚",
+            "url": "https://www.ilgabbianosas.it/it/default/33346-0-0/profilo-aziendale.aspx",
+            "summary": "官网页脚所列公司公开总机。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Via Castoldi 13/15/17, 20080 Zibido San Giacomo (MI), Italy",
+      "sources": [
+        {
+          "label": "公司官网介绍和公开业务联系",
+          "url": "https://www.ilgabbianosas.it/it/default/33346-0-0/profilo-aziendale.aspx"
+        },
+        {
+          "label": "Il Gabbiano 官网溶剂型柔印油墨目录",
+          "url": "https://www.ilgabbianosas.it/it/catalog/33351-17987-0/flessografici-solventi.aspx"
+        },
+        {
+          "label": "公司官网产品总览",
+          "url": "https://www.ilgabbianosas.it/it/default/33370-0-0/i-nostri-prodotti.aspx"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "il-gabbiano-zibido-san-giacomo",
+      "productId": "cpp-cpo",
+      "subject": "MAH-modified CPP/CPO — a brief introduction",
+      "body": "Hi Il Gabbiano S.r.l. Team,\n\nYou manufacture solvent-based flexographic inks, including 21F Multifilm and 24P Polifan for printing on polypropylene.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply MAH-modified CPP/CPO grades for evaluating adhesion of solvent-based inks to polypropylene.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "You manufacture solvent-based flexographic inks, including 21F Multifilm and 24P Polifan for printing on polypropylene.",
+      "evidenceUrl": "https://www.ilgabbianosas.it/it/catalog/33351-17987-0/flessografici-solventi.aspx",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 80
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
