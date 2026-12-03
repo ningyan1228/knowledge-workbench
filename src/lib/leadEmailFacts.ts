@@ -856,4 +856,5 @@ export const leadEmailFacts: Record<string, string> = {
   'il-gabbiano-zibido-san-giacomo': "You manufacture solvent-based flexographic inks, including 21F Multifilm and 24P Polifan for printing on polypropylene.",
   'pinturas-felsa-arte-paint-carabayllo': "Your Arte Paint zinc chromate epoxy primer is formulated to protect metal equipment and structures in industrial and marine environments.",
   'pinturas-decolor-la-roda': "Your waterborne acrylic multisurface primer lists PVC among its intended substrates.",
+  'pinturas-amanecer-colina': "Your Anticorrosivo Epóxico 46 is a two-component coating for steel structures exposed to corrosive environments.",
 }

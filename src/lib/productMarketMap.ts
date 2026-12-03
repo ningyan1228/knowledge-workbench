@@ -71126,4 +71126,94 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 78
     }
   }
+]).concat([
+  {
+    "id": "pinturas-amanecer-colina",
+    "company": "Pinturas Amanecer",
+    "productId": "elo",
+    "country": "Chile",
+    "countryZh": "智利",
+    "city": "Colina, Santiago Metropolitan Region (approximate municipal marker)",
+    "latitude": -33.208,
+    "longitude": -70.67,
+    "fit": "可开发候选",
+    "signal": "智利 Pinturas Amanecer 自制涂料。其双组分 Anticorrosivo Epóxico 46 环氧防腐涂料用于暴露在腐蚀环境中的金属结构。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "智利 Pinturas Amanecer 自制涂料。其双组分 Anticorrosivo Epóxico 46 环氧防腐涂料用于暴露在腐蚀环境中的金属结构。 可按既有独立防腐涂料研究方向，初评 ELO 的树脂改性与柔韧性。具体配方相容性和采购需求待确认。",
+    "targetCompanyTypeId": "elo-anticorrosion-coating-formulator",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "公司官网自述涂料制造，并在现行产品目录公开 Epóxico 46，原厂技术表明确环氧防腐用途。已读范围为下游涂料及相关施工配套，未见销售 ELO、环氧化大豆油或同类环氧化植物油原料。按官网、地址及经营品牌去重。"
+    },
+    "contact": {
+      "label": "企业官网公开业务邮箱及联系页",
+      "email": "contacto@pinturasamanecer.cl",
+      "contactUrl": "https://pinturasamanecer.cl/contacto/"
+    },
+    "source": {
+      "label": "Pinturas Amanecer 原厂 Epóxico 46 产品技术表",
+      "url": "https://pinturasamanecer.cl/wp-content/uploads/2020/06/FT_Anticorrosivo_Epoxico.pdf"
+    },
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "elo-anticorrosion-coating-research",
+      "statement": "智利 Pinturas Amanecer 自制涂料。其双组分 Anticorrosivo Epóxico 46 环氧防腐涂料用于暴露在腐蚀环境中的金属结构。",
+      "sourceName": "Pinturas Amanecer 原厂 Epóxico 46 产品技术表",
+      "sourceUrl": "https://pinturasamanecer.cl/wp-content/uploads/2020/06/FT_Anticorrosivo_Epoxico.pdf",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://pinturasamanecer.cl/",
+      "contactPage": "https://pinturasamanecer.cl/contacto/",
+      "generalEmail": "contacto@pinturasamanecer.cl",
+      "generalEmailEvidence": {
+        "company": "Pinturas Amanecer",
+        "value": "contacto@pinturasamanecer.cl",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业现行首页联系栏",
+            "url": "https://pinturasamanecer.cl/",
+            "summary": "官网头部联系栏的公开公司邮箱，链接与显示地址一致。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Avenida Bernardo O’Higgins 157, Loteo Industrial Los Libertadores, Colina, Región Metropolitana, Chile",
+      "sources": [
+        {
+          "label": "Pinturas Amanecer 原厂 Epóxico 46 产品技术表",
+          "url": "https://pinturasamanecer.cl/wp-content/uploads/2020/06/FT_Anticorrosivo_Epoxico.pdf"
+        },
+        {
+          "label": "制造商官网介绍",
+          "url": "https://pinturasamanecer.cl/somos/"
+        },
+        {
+          "label": "现行防腐产品目录",
+          "url": "https://pinturasamanecer.cl/categoria-producto/anticorrosivos/"
+        },
+        {
+          "label": "官网业务联系和当前地址",
+          "url": "https://pinturasamanecer.cl/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "pinturas-amanecer-colina",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Pinturas Amanecer Team,\n\nYour Anticorrosivo Epóxico 46 is a two-component coating for steel structures exposed to corrosive environments.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply epoxidized linseed oil (ELO), an epoxy-functional additive for evaluating flexibility and resin modification in epoxy coatings.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Anticorrosivo Epóxico 46 is a two-component coating for steel structures exposed to corrosive environments.",
+      "evidenceUrl": "https://pinturasamanecer.cl/wp-content/uploads/2020/06/FT_Anticorrosivo_Epoxico.pdf",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 84
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
