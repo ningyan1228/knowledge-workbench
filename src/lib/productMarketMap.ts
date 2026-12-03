@@ -71490,4 +71490,99 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 90
     }
   }
+]).concat([
+  {
+    "id": "servicolores-jose-leon-suarez",
+    "company": "ServiColores",
+    "productId": "cpp-cpo",
+    "country": "Argentina",
+    "countryZh": "阿根廷",
+    "city": "José León Suárez, Buenos Aires (approximate locality marker)",
+    "latitude": -34.531,
+    "longitude": -58.584,
+    "fit": "可开发候选",
+    "signal": "阿根廷 ServiColores 自制柔印油墨。其 ServiPol 是用于经电晕处理 BOPP 薄膜的溶剂型聚酰胺柔印油墨。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "自制溶剂型柔印油墨的具体品级明确用于经电晕处理的 BOPP，可用 MAH 改性 CPP/CPO 初评 PP 附着和实际溶剂体系。配方相容性和采购需求待确认。",
+    "targetCompanyTypeId": "cpp-solvent-ink-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "企业官网、原厂技术表、产品目录和实验室页面支持自主生产柔印油墨。已读公开经营涵盖成品油墨、光油及印刷技术服务，未见销售 MAH 改性 CPP／CPO、氯化聚烯烃树脂或同用途 PP 附着力原料。按公开品牌、域名、电话和经营地址去重。"
+    },
+    "contact": {
+      "label": "企业官网联系页、公开电话及 WhatsApp",
+      "phone": "+54 9 11 3662 0814",
+      "contactUrl": "https://servicolores.com/contact/"
+    },
+    "source": {
+      "label": "ServiColores 原厂 ServiPol 技术表",
+      "url": "https://servicolores.com/wp-content/uploads/2024/05/FICHA-TECNICA-SERVIPOL-2024.pdf"
+    },
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "cpp-pp-printing-ink",
+      "statement": "阿根廷 ServiColores 自制柔印油墨。其 ServiPol 是用于经电晕处理 BOPP 薄膜的溶剂型聚酰胺柔印油墨。",
+      "sourceName": "ServiColores 原厂 ServiPol 技术表",
+      "sourceUrl": "https://servicolores.com/wp-content/uploads/2024/05/FICHA-TECNICA-SERVIPOL-2024.pdf",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://servicolores.com/",
+      "contactPage": "https://servicolores.com/contact/",
+      "whatsapp": "https://api.whatsapp.com/send?phone=5491136838361&text=Quiero%20hacer%20una%20consulta%20sobre...",
+      "generalPhone": "+54 9 11 3662 0814",
+      "generalPhoneEvidence": {
+        "company": "ServiColores",
+        "value": "+54 9 11 3662 0814",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "ServiColores 官网联系页",
+            "url": "https://servicolores.com/contact/",
+            "summary": "官网公开业务电话、地址和独立的 WhatsApp 按钮。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Av. Juan Manuel de Rosas 2969, José León Suárez, Buenos Aires, Argentina",
+      "sources": [
+        {
+          "label": "ServiColores 原厂 ServiPol 技术表",
+          "url": "https://servicolores.com/wp-content/uploads/2024/05/FICHA-TECNICA-SERVIPOL-2024.pdf"
+        },
+        {
+          "label": "ServiColores 产品目录",
+          "url": "https://servicolores.com/productos-2/"
+        },
+        {
+          "label": "厂家官网公司介绍",
+          "url": "https://servicolores.com/empresa/"
+        },
+        {
+          "label": "官网公开业务联系入口",
+          "url": "https://servicolores.com/contact/"
+        },
+        {
+          "label": "厂家柔印实验室与服务",
+          "url": "https://servicolores.com/laboratorio-servicios-2/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "servicolores-jose-leon-suarez",
+      "productId": "cpp-cpo",
+      "subject": "MAH-modified CPP/CPO — a brief introduction",
+      "body": "Hi ServiColores Team,\n\nYour ServiPol solvent-based flexographic ink lists corona-treated BOPP film as an intended substrate.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply MAH-modified CPP/CPO for PP adhesion-formulation trials in solvent-based inks.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your ServiPol solvent-based flexographic ink lists corona-treated BOPP film as an intended substrate.",
+      "evidenceUrl": "https://servicolores.com/wp-content/uploads/2024/05/FICHA-TECNICA-SERVIPOL-2024.pdf",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 74
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

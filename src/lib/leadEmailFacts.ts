@@ -860,4 +860,5 @@ export const leadEmailFacts: Record<string, string> = {
   'paint-productions-inno-coatings-almere': "Your Houtbeits 2in1 range includes single-component water-based wood stains for indoor and outdoor use.",
   'black-country-paints-wolverhampton': "Your two-pack zinc-rich epoxy primer is formulated to protect steel against corrosion.",
   'polirecubrimientos-albi-global-paint-mexico-city': "Your GLOBAPOXY HS is a two-component zinc phosphate epoxy primer for protecting steel structures against corrosion.",
+  'servicolores-jose-leon-suarez': "Your ServiPol solvent-based flexographic ink lists corona-treated BOPP film as an intended substrate.",
 }
