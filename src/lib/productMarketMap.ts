@@ -69396,4 +69396,207 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 82
     }
   }
+]).concat([
+  {
+    "id": "print-coatings-polska-lublin",
+    "company": "Print Coatings Polska Sp. z o.o.",
+    "productId": "nl-h-860",
+    "country": "Poland",
+    "countryZh": "波兰",
+    "city": "Lublin（城市级示意点）",
+    "latitude": 51.2465,
+    "longitude": 22.5684,
+    "fit": "可开发候选",
+    "signal": "Print Coatings Polska 自行进行清漆配方开发和量产，产品目录明确列出用于纸、纸板和瓦楞纸板后加工的水性苯乙烯－丙烯酸酯分散型清漆。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "Print Coatings Polska 自行进行清漆配方开发和量产，产品目录明确列出用于纸、纸板和瓦楞纸板后加工的水性苯乙烯－丙烯酸酯分散型清漆。 可评估 NL-H-860 在水性清漆中的润湿与渗透用途。配方相容性、基材及监管符合性需另行验证。",
+    "targetCompanyTypeId": "nlh860-waterborne-varnishes-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "复核制造业务与完整公开清漆目录。公开产品为水性分散型及 UV 成品清漆、功能型成品涂层和配套底涂，发现的树脂信息是清漆配方说明。所核范围未发现对外出售水性氯化聚丙烯分散体或同类原料；同址 WAB 是另列的经销商。"
+    },
+    "contact": {
+      "label": "官网公开业务联系入口",
+      "email": "labBR@printcoatings.pl",
+      "phone": "+48 514 760 146",
+      "contactUrl": "https://printcoatings.pl/kontakt/"
+    },
+    "source": {
+      "label": "原厂水性分散型清漆目录",
+      "url": "https://printcoatings.pl/nasze-produkty/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-waterborne-varnishes",
+      "statement": "Print Coatings Polska 自行进行清漆配方开发和量产，产品目录明确列出用于纸、纸板和瓦楞纸板后加工的水性苯乙烯－丙烯酸酯分散型清漆。",
+      "sourceName": "原厂水性分散型清漆目录",
+      "sourceUrl": "https://printcoatings.pl/nasze-produkty/",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://printcoatings.pl/",
+      "contactPage": "https://printcoatings.pl/kontakt/",
+      "generalEmail": "labBR@printcoatings.pl",
+      "generalEmailEvidence": {
+        "company": "Print Coatings Polska Sp. z o.o.",
+        "value": "labBR@printcoatings.pl",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网公司业务联系入口",
+            "url": "https://printcoatings.pl/kontakt/",
+            "summary": "官网在研发实验室栏目公开该部门邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "generalPhone": "+48 514 760 146",
+      "generalPhoneEvidence": {
+        "company": "Print Coatings Polska Sp. z o.o.",
+        "value": "+48 514 760 146",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网公司业务联系入口",
+            "url": "https://printcoatings.pl/kontakt/",
+            "summary": "官网在公司信息栏明确公布的业务总机。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "ul. Ceramiczna 7, 20-150 Lublin, Poland",
+      "sources": [
+        {
+          "label": "官网自主生产说明",
+          "url": "https://printcoatings.pl/"
+        },
+        {
+          "label": "原厂水性分散型清漆目录",
+          "url": "https://printcoatings.pl/nasze-produkty/"
+        },
+        {
+          "label": "官网法人地址与公开业务联系入口",
+          "url": "https://printcoatings.pl/kontakt/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "print-coatings-polska-lublin",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Print Coatings Polska Sp. z o.o. Team,\n\nYour water-based styrene-acrylic varnishes are used to finish paper, cartonboard, and corrugated board.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your water-based styrene-acrylic varnishes are used to finish paper, cartonboard, and corrugated board.",
+      "evidenceUrl": "https://printcoatings.pl/nasze-produkty/",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 83
+    }
+  },
+  {
+    "id": "fgp-polska-falkowo",
+    "company": "FGP Polska Sp. z o.o.",
+    "productId": "nl-h-860",
+    "country": "Poland",
+    "countryZh": "波兰",
+    "city": "Fałkowo, Wielkopolskie（波兰国家级示意点）",
+    "latitude": 52,
+    "longitude": 19,
+    "fit": "可开发候选",
+    "signal": "FGP Polska 自行生产包装用柔印油墨和保护罩光涂层。其官网将薄膜用水性柔印油墨列为一项成品系列。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "FGP Polska 自行生产包装用柔印油墨和保护罩光涂层。其官网将薄膜用水性柔印油墨列为一项成品系列。 可评估 NL-H-860 在水性包装油墨配方中的润湿与渗透方向。现行配方、特定薄膜、颜料适配性和采购需求需另行确认。",
+    "targetCompanyTypeId": "nlh860-waterborne-inks-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "复核制造和产品栏目。公开范围包含多种成品印刷油墨、特种涂层、罩光油和配套消光及耐温类添加剂，未列水性氯化聚丙烯或同类分散体原料。不能把泛薄膜适用与酒精型油墨类别拼成 PP 溶剂墨。"
+    },
+    "contact": {
+      "label": "官网公开业务联系入口",
+      "email": "fgp-polska@fgp-polska.pl",
+      "phone": "+48 61 8178 113",
+      "contactUrl": "https://fgp-polska.pl/kontakt.html"
+    },
+    "source": {
+      "label": "原厂薄膜用水性柔印油墨目录",
+      "url": "https://www.fgp-polska.pl/produkty.html"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-waterborne-inks",
+      "statement": "FGP Polska 自行生产包装用柔印油墨和保护罩光涂层。其官网将薄膜用水性柔印油墨列为一项成品系列。",
+      "sourceName": "原厂薄膜用水性柔印油墨目录",
+      "sourceUrl": "https://www.fgp-polska.pl/produkty.html",
+      "verifiedAt": "2026-12-02"
+    },
+    "profile": {
+      "website": "https://www.fgp-polska.pl/",
+      "contactPage": "https://fgp-polska.pl/kontakt.html",
+      "generalEmail": "fgp-polska@fgp-polska.pl",
+      "generalEmailEvidence": {
+        "company": "FGP Polska Sp. z o.o.",
+        "value": "fgp-polska@fgp-polska.pl",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网公司业务联系入口",
+            "url": "https://fgp-polska.pl/kontakt.html",
+            "summary": "官网联系页在同一法人及地址下公开该公司通用邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "generalPhone": "+48 61 8178 113",
+      "generalPhoneEvidence": {
+        "company": "FGP Polska Sp. z o.o.",
+        "value": "+48 61 8178 113",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网公司业务联系入口",
+            "url": "https://fgp-polska.pl/kontakt.html",
+            "summary": "官网在公司信息栏明确公布的业务总机。"
+          }
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "ul. Fałkowo 145, 62-260 Łubowo, Poland",
+      "sources": [
+        {
+          "label": "官网自主生产说明",
+          "url": "https://www.fgp-polska.pl/"
+        },
+        {
+          "label": "原厂薄膜用水性柔印油墨目录",
+          "url": "https://www.fgp-polska.pl/produkty.html"
+        },
+        {
+          "label": "官网法人地址与公开业务联系入口",
+          "url": "https://fgp-polska.pl/kontakt.html"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "fgp-polska-falkowo",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi FGP Polska Sp. z o.o. Team,\n\nYour packaging ink range includes water-based flexographic inks for film substrates.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your packaging ink range includes water-based flexographic inks for film substrates.",
+      "evidenceUrl": "https://www.fgp-polska.pl/produkty.html",
+      "verifiedAt": "2026-12-02",
+      "bodyWordCount": 80
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
