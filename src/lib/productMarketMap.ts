@@ -69701,4 +69701,207 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 82
     }
   }
+]).concat([
+  {
+    "id": "especialistas-color-recubrimientos-cali",
+    "company": "Especialistas en Color y Recubrimientos S.A.S.",
+    "productId": "nl-h-860",
+    "country": "Colombia",
+    "countryZh": "哥伦比亚",
+    "city": "Cali, Valle del Cauca（卡利城市级示意点）",
+    "latitude": 3.4516,
+    "longitude": -76.532,
+    "fit": "可开发候选",
+    "signal": "Especialistas 在哥伦比亚卡利自行设计并生产印刷涂料。官网水性丙烯酸清漆系列列出标准光泽清漆和水性底涂。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "Especialistas 在哥伦比亚卡利自行设计并生产印刷涂料。官网水性丙烯酸清漆系列列出标准光泽清漆和水性底涂。 可按 NL-H-860 原始 TDS 评估水性清漆配方的润湿和渗透，具体相容性、监管符合性和采购待确认。",
+    "targetCompanyTypeId": "nlh860-waterborne-varnishes-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "复核官网自制说明和公开产品范围，产品为水性丙烯酸清漆、UV 清漆、印刷涂料和广告油墨等成品。在所核范围未见氯化聚丙烯分散体或同类原料外售，未将成品底涂当成原料。"
+    },
+    "contact": {
+      "label": "官网公开业务联系入口",
+      "email": "info@especialistascyr.com",
+      "phone": "+57 320 677 3920",
+      "contactUrl": "https://especialistascyr.com/index.php/contacto/"
+    },
+    "source": {
+      "label": "官网水性丙烯酸清漆产品目录",
+      "url": "https://especialistascyr.com/index.php/productos/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-waterborne-varnishes",
+      "statement": "Especialistas 在哥伦比亚卡利自行设计并生产印刷涂料。官网水性丙烯酸清漆系列列出标准光泽清漆和水性底涂。",
+      "sourceName": "官网水性丙烯酸清漆产品目录",
+      "sourceUrl": "https://especialistascyr.com/index.php/productos/",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://especialistascyr.com/",
+      "contactPage": "https://especialistascyr.com/index.php/contacto/",
+      "generalEmail": "info@especialistascyr.com",
+      "generalEmailEvidence": {
+        "company": "Especialistas en Color y Recubrimientos S.A.S.",
+        "value": "info@especialistascyr.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网联系页",
+            "url": "https://especialistascyr.com/index.php/contacto/",
+            "summary": "联系页列出的公司公开业务邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalPhone": "+57 320 677 3920",
+      "generalPhoneEvidence": {
+        "company": "Especialistas en Color y Recubrimientos S.A.S.",
+        "value": "+57 320 677 3920",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网联系页",
+            "url": "https://especialistascyr.com/index.php/contacto/",
+            "summary": "联系页列出的公司公开业务电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Carrera 2 #36ª-18, barrio Santander, Cali, Colombia",
+      "sources": [
+        {
+          "label": "企业自主设计及制造",
+          "url": "https://especialistascyr.com/index.php/nosotros/"
+        },
+        {
+          "label": "官网水性丙烯酸清漆产品目录",
+          "url": "https://especialistascyr.com/index.php/productos/"
+        },
+        {
+          "label": "公司公开业务联系及地址",
+          "url": "https://especialistascyr.com/index.php/contacto/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "especialistas-color-recubrimientos-cali",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Especialistas en Color y Recubrimientos S.A.S. Team,\n\nYour water-based acrylic varnish range includes a standard-gloss varnish and a water-based primer.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based chlorinated polypropylene dispersion for wetting and penetration trials in water-based varnish formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your water-based acrylic varnish range includes a standard-gloss varnish and a water-based primer.",
+      "evidenceUrl": "https://especialistascyr.com/index.php/productos/",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 85
+    }
+  },
+  {
+    "id": "quimica-ecologica-colombiana-candelaria",
+    "company": "Química Ecológica Colombiana",
+    "productId": "nl-h-860",
+    "country": "Colombia",
+    "countryZh": "哥伦比亚",
+    "city": "Candelaria, Valle del Cauca（哥伦比亚国家级示意点）",
+    "latitude": 4.6,
+    "longitude": -74.1,
+    "fit": "可开发候选",
+    "signal": "Química Ecológica Colombiana 自行开发并制造工业产品。其印刷产品页列出用于笔记本划线的水性柔印油墨，明确用于胶版纸。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "Química Ecológica Colombiana 自行开发并制造工业产品。其印刷产品页列出用于笔记本划线的水性柔印油墨，明确用于胶版纸。 可按 NL-H-860 原始 TDS 对水性油墨配方初评润湿和渗透；树脂、色料、基材的适配性和采购情况尚待确认。",
+    "targetCompanyTypeId": "nlh860-waterborne-inks-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "复核官网研发生产原文、印刷产品及其他业务目录。所列范围包括纸张水性墨、紫外成品清漆、印刷用清洁剂及相关工业助剂，未见同类氯化聚丙烯分散体原料对外供应。结论限所查公开产品。"
+    },
+    "contact": {
+      "label": "官网公开业务联系入口",
+      "email": "Comercial@quimicaecologicacolombiana.com",
+      "phone": "+57 317 658 2524",
+      "contactUrl": "https://www.quimicaecologicacolombiana.com/contacto"
+    },
+    "source": {
+      "label": "官网纸张水性柔印油墨产品目录",
+      "url": "https://www.quimicaecologicacolombiana.com/artes-graficas"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nlh860-waterborne-inks",
+      "statement": "Química Ecológica Colombiana 自行开发并制造工业产品。其印刷产品页列出用于笔记本划线的水性柔印油墨，明确用于胶版纸。",
+      "sourceName": "官网纸张水性柔印油墨产品目录",
+      "sourceUrl": "https://www.quimicaecologicacolombiana.com/artes-graficas",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://www.quimicaecologicacolombiana.com/",
+      "contactPage": "https://www.quimicaecologicacolombiana.com/contacto",
+      "generalEmail": "Comercial@quimicaecologicacolombiana.com",
+      "generalEmailEvidence": {
+        "company": "Química Ecológica Colombiana",
+        "value": "Comercial@quimicaecologicacolombiana.com",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网联系页",
+            "url": "https://www.quimicaecologicacolombiana.com/contacto",
+            "summary": "联系页列出的公司公开业务邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalPhone": "+57 317 658 2524",
+      "generalPhoneEvidence": {
+        "company": "Química Ecológica Colombiana",
+        "value": "+57 317 658 2524",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "企业官网联系页",
+            "url": "https://www.quimicaecologicacolombiana.com/contacto",
+            "summary": "联系页列出的公司公开业务电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Km 1.5 Vía Cavasa, Condominio Industrial La Nubia 1, Bodega 46, Candelaria, Valle del Cauca, Colombia",
+      "sources": [
+        {
+          "label": "企业自主设计及制造",
+          "url": "https://www.quimicaecologicacolombiana.com/nuestra-empresa"
+        },
+        {
+          "label": "官网纸张水性柔印油墨产品目录",
+          "url": "https://www.quimicaecologicacolombiana.com/artes-graficas"
+        },
+        {
+          "label": "公司公开业务联系及地址",
+          "url": "https://www.quimicaecologicacolombiana.com/contacto"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "quimica-ecologica-colombiana-candelaria",
+      "productId": "nl-h-860",
+      "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+      "body": "Hi Química Ecológica Colombiana Team,\n\nYour water-based flexographic inks for notebook ruling are designed for printing on bond paper.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based chlorinated polypropylene dispersion for wetting and penetration trials in water-based ink formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your water-based flexographic inks for notebook ruling are designed for printing on bond paper.",
+      "evidenceUrl": "https://www.quimicaecologicacolombiana.com/artes-graficas",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 83
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
