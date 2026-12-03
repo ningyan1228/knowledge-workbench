@@ -69086,4 +69086,106 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 82
     }
   }
+]).concat([
+  {
+    "id": "industry-coats-cz-ostrava",
+    "company": "Industry Coats CZ, s.r.o.",
+    "productId": "elo",
+    "country": "Czech Republic",
+    "countryZh": "捷克",
+    "city": "Ostrava-Hrabová（工业区示意）",
+    "latitude": 49.77,
+    "longitude": 18.27,
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "可评估 ELO 作为环氧功能型添加剂用于已核实的工业涂料配方。防腐市场扩展依据是特定实验配方研究，客户适用性、性能和采购意向均待确认。",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "已查成品环氧、环氧酯、醇酸、聚氨酯涂料及配套固化剂、稀释剂。未见向外供应 ELO 或同类环氧化植物油原料；不据此判断未查业务。"
+    },
+    "targetCompanyTypeId": "elo-anticorrosion-coating-formulator",
+    "fit": "可开发候选",
+    "signal": "公司原厂资料列出 ANOZINK ER 20-ZN 双组分锌环氧金属底漆，用于桥梁、护栏等结构的防护。",
+    "checkedAt": "2026-12-03",
+    "contact": {
+      "label": "企业官网生产部公开业务邮箱和电话",
+      "email": "vedoucivyroby@industrycoats.cz",
+      "phone": "+420 596 783 848",
+      "contactUrl": "https://industrycoats.cz/kontakty/"
+    },
+    "source": {
+      "label": "ANOZINK ER 20-ZN 原厂技术表",
+      "url": "https://www.industrycoats.cz/wp-content/uploads/2019/09/ANOZINK-ER-20-ZN.pdf"
+    },
+    "companyEvidence": {
+      "sourceUrl": "https://www.industrycoats.cz/wp-content/uploads/2019/09/ANOZINK-ER-20-ZN.pdf",
+      "verifiedAt": "2026-12-03",
+      "statement": "公司原厂资料列出 ANOZINK ER 20-ZN 双组分锌环氧金属底漆，用于桥梁、护栏等结构的防护。",
+      "applicationLayer": "market-extended",
+      "applicationId": "elo-anticorrosion-coating-research",
+      "sourceName": "ANOZINK ER 20-ZN 原厂技术表"
+    },
+    "profile": {
+      "website": "https://industrycoats.cz/",
+      "contactPage": "https://industrycoats.cz/kontakty/",
+      "generalPhone": "+420 596 783 848",
+      "generalEmail": "vedoucivyroby@industrycoats.cz",
+      "generalPhoneEvidence": {
+        "company": "Industry Coats CZ, s.r.o.",
+        "value": "+420 596 783 848",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网生产部联系方式",
+            "url": "https://industrycoats.cz/kontakty/",
+            "summary": "官网在生产部门和 Ostrava-Hrabová 运营地址栏目公开该部门电话与企业域名邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalEmailEvidence": {
+        "company": "Industry Coats CZ, s.r.o.",
+        "value": "vedoucivyroby@industrycoats.cz",
+        "kind": "department",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "官网生产部联系方式",
+            "url": "https://industrycoats.cz/kontakty/",
+            "summary": "官网在生产部门和 Ostrava-Hrabová 运营地址栏目公开该部门电话与企业域名邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "U Řeky 805, 720 00 Ostrava-Hrabová, Czechia",
+      "sources": [
+        {
+          "label": "官网原厂技术表",
+          "url": "https://www.industrycoats.cz/wp-content/uploads/2019/09/ANOZINK-ER-20-ZN.pdf"
+        },
+        {
+          "label": "官网自产工业涂料产品系列",
+          "url": "https://industrycoats.cz/nabidka-barev/"
+        },
+        {
+          "label": "官网生产部联系方式",
+          "url": "https://industrycoats.cz/kontakty/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "industry-coats-cz-ostrava",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Industry Coats CZ, s.r.o. Team,\n\nYou manufacture ANOZINK ER 20-ZN, a two-component zinc epoxy primer for metal structures such as bridges and guardrails.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "You manufacture ANOZINK ER 20-ZN, a two-component zinc epoxy primer for metal structures such as bridges and guardrails.",
+      "evidenceUrl": "https://www.industrycoats.cz/wp-content/uploads/2019/09/ANOZINK-ER-20-ZN.pdf",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 81
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

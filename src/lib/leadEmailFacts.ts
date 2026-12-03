@@ -836,4 +836,5 @@ export const leadEmailFacts: Record<string, string> = {
   'peletizar-bogota': "You manufacture flexible PVC compounds for extrusion, including compounds for electrical cables and hoses.",
   'tilmex-tlalnepantla': "Your water-based overprint varnishes are designed for paper, board and low-porosity substrates.",
   'dimacci-monterrey': "You make your own water-based flexographic inks, and your product range includes varnishes for formulating those inks.",
+  'industry-coats-cz-ostrava': "You manufacture ANOZINK ER 20-ZN, a two-component zinc epoxy primer for metal structures such as bridges and guardrails.",
 }
