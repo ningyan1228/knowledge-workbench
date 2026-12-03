@@ -71306,4 +71306,94 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 83
     }
   }
+]).concat([
+  {
+    "id": "black-country-paints-wolverhampton",
+    "company": "Black Country Paints Ltd (BC Paints)",
+    "productId": "elo",
+    "country": "United Kingdom",
+    "countryZh": "英国",
+    "city": "Wolverhampton (approximate municipal marker)",
+    "latitude": 52.586,
+    "longitude": -2.128,
+    "fit": "可开发候选",
+    "signal": "英国 Black Country Paints 自制工业涂料。其双组分富锌环氧底漆用作钢材防腐底涂。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "英国 Black Country Paints 自制工业涂料。其双组分富锌环氧底漆用作钢材防腐底涂。 可依既有防腐涂层研究方向初评 ELO 的树脂改性和柔韧性。具体配方适配和采购需求待确认。",
+    "targetCompanyTypeId": "elo-anticorrosion-coating-formulator",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "官网确认在英国自制成品工业涂料，厂方范围与 TA Paints 产品原文独立交叉确认该底漆由 B.C Paints 制造。已读成品范围及配套品类未见销售环氧化亚麻油、环氧化大豆油或同类环氧化植物油原料。合并网站、称谓与共用地址，按同一主体去重。"
+    },
+    "contact": {
+      "label": "企业官网公开业务邮箱及联系页",
+      "email": "post@blackcountrypaints.co.uk",
+      "contactUrl": "https://www.bcpaints.com/contact-us/"
+    },
+    "source": {
+      "label": "TA Paints 产品原文，标明由 B.C Paints 制造",
+      "url": "https://www.taindustrialpaints.co.uk/collections/trailer-paint/products/two-pack-epoxy-zinc-rich-primer-high-anti-corrosion-metal-paint"
+    },
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "elo-anticorrosion-coating-research",
+      "statement": "英国 Black Country Paints 自制工业涂料。其双组分富锌环氧底漆用作钢材防腐底涂。",
+      "sourceName": "TA Paints 产品原文，标明由 B.C Paints 制造",
+      "sourceUrl": "https://www.taindustrialpaints.co.uk/collections/trailer-paint/products/two-pack-epoxy-zinc-rich-primer-high-anti-corrosion-metal-paint",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://www.bcpaints.com/",
+      "contactPage": "https://www.bcpaints.com/contact-us/",
+      "generalEmail": "post@blackcountrypaints.co.uk",
+      "generalEmailEvidence": {
+        "company": "Black Country Paints Ltd (BC Paints)",
+        "value": "post@blackcountrypaints.co.uk",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Black Country Paints 公开业务联系页",
+            "url": "https://www.bcpaints.com/contact-us/",
+            "summary": "公司官网联系信息与环氧产品页均列同一公开业务邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "European House, Salisbury Street, Wolverhampton, West Midlands, WV3 0BG, United Kingdom",
+      "sources": [
+        {
+          "label": "TA Paints 产品原文，标明由 B.C Paints 制造",
+          "url": "https://www.taindustrialpaints.co.uk/collections/trailer-paint/products/two-pack-epoxy-zinc-rich-primer-high-anti-corrosion-metal-paint"
+        },
+        {
+          "label": "Black Country Paints 自主制造介绍",
+          "url": "https://www.bcpaints.com/"
+        },
+        {
+          "label": "Black Country Paints 环氧产品目录",
+          "url": "https://www.bcpaints.com/epoxy-paints/"
+        },
+        {
+          "label": "公开业务联系页与地址",
+          "url": "https://www.bcpaints.com/contact-us/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "black-country-paints-wolverhampton",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Black Country Paints Ltd (BC Paints) Team,\n\nYour two-pack zinc-rich epoxy primer is formulated to protect steel against corrosion.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply epoxidized linseed oil (ELO), an epoxy-functional additive for evaluating flexibility and resin modification in epoxy coatings.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your two-pack zinc-rich epoxy primer is formulated to protect steel against corrosion.",
+      "evidenceUrl": "https://www.taindustrialpaints.co.uk/collections/trailer-paint/products/two-pack-epoxy-zinc-rich-primer-high-anti-corrosion-metal-paint",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 85
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
