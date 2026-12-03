@@ -72243,4 +72243,104 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "companyId": "teraplast-saratel",
     "verifiedAt": "2026-12-03"
   }
+}]).concat([{
+  "id": "engler-italia-casnate-con-bernate",
+  "company": "ENGLER Italia s.r.l.",
+  "productId": "nl-8260",
+  "country": "Italy",
+  "countryZh": "意大利",
+  "city": "Casnate con Bernate (approximate municipal marker)",
+  "latitude": 45.76,
+  "longitude": 9.08,
+  "fit": "可开发候选",
+  "signal": "ENGLER 自制柔印和凹印材料。AQUAFLEX 水性聚氨酯柔印光油适用于 PVC、经处理的纸和纸板。",
+  "checkedAt": "2026-12-03",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "demandSideReason": "ENGLER 自制柔印和凹印材料。AQUAFLEX 水性聚氨酯柔印光油适用于 PVC、经处理的纸和纸板。 可评估 NL-8260 在 PVC 水性光油中的附着效果。",
+  "targetCompanyTypeId": "nl8260-pvc-epdm-coatings-manufacturer",
+  "supplierCompetitorCheck": {
+    "conclusion": "官网主营下游油墨与光油，所审目录未见销售同类水性氯化聚烯烃原料。",
+    "checkedAt": "2026-12-03"
+  },
+  "contact": {
+    "email": "info@engler.it",
+    "phone": "+39 031 396116",
+    "contactUrl": "https://www.engler.it/contatti/",
+    "label": "公开业务邮箱及电话"
+  },
+  "source": {
+    "label": "AQUAFLEX 官方产品说明",
+    "url": "https://www.engler.it/inchiostri-flessografici-e-rotocalco-a-base-acqua/"
+  },
+  "companyEvidence": {
+    "sourceName": "AQUAFLEX 官方产品说明",
+    "applicationId": "nl8260-pvc-epdm-coatings",
+    "statement": "ENGLER 自制柔印和凹印材料。AQUAFLEX 水性聚氨酯柔印光油适用于 PVC、经处理的纸和纸板。",
+    "applicationLayer": "tds-verified",
+    "sourceUrl": "https://www.engler.it/inchiostri-flessografici-e-rotocalco-a-base-acqua/",
+    "verifiedAt": "2026-12-03"
+  },
+  "profile": {
+    "address": "Via Socrate, 17C, 22070 Casnate con Bernate (CO), Italy",
+    "sources": [
+      {
+        "label": "AQUAFLEX 官方产品说明",
+        "url": "https://www.engler.it/inchiostri-flessografici-e-rotocalco-a-base-acqua/"
+      },
+      {
+        "label": "ENGLER 公司及业务联系方式",
+        "url": "https://www.engler.it/"
+      },
+      {
+        "label": "柔印及凹印制造说明",
+        "url": "https://www.engler.it/inchiostri-flessografici-e-rotocalco/"
+      }
+    ],
+    "departmentEmails": [],
+    "generalPhoneEvidence": {
+      "company": "ENGLER Italia s.r.l.",
+      "kind": "general",
+      "sources": [
+        {
+          "summary": "官网页脚列明公司业务联系方式。",
+          "label": "ENGLER 公司及业务联系方式",
+          "url": "https://www.engler.it/"
+        }
+      ],
+      "value": "+39 031 396116",
+      "verifiedAt": "2026-12-03",
+      "publicBusiness": true
+    },
+    "generalEmailEvidence": {
+      "company": "ENGLER Italia s.r.l.",
+      "kind": "general",
+      "sources": [
+        {
+          "summary": "官网页脚列明公司业务联系方式。",
+          "label": "ENGLER 公司及业务联系方式",
+          "url": "https://www.engler.it/"
+        }
+      ],
+      "value": "info@engler.it",
+      "verifiedAt": "2026-12-03",
+      "publicBusiness": true
+    },
+    "contactPage": "https://www.engler.it/contatti/",
+    "generalEmail": "info@engler.it",
+    "generalPhone": "+39 031 396116",
+    "website": "https://www.engler.it/",
+    "contacts": []
+  },
+  "outreachDraft": {
+    "body": "Hi ENGLER Italia s.r.l. Team,\n\nYour AQUAFLEX water-based polyurethane flexographic varnish lists PVC among its substrates.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne chlorinated polyolefin adhesion promoter for evaluating adhesion to PVC in water-based coatings.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf another colleague handles raw material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "bodyWordCount": 81,
+    "evidenceUrl": "https://www.engler.it/inchiostri-flessografici-e-rotocalco-a-base-acqua/",
+    "companyFact": "Your AQUAFLEX water-based polyurethane flexographic varnish lists PVC among its substrates.",
+    "verifiedAt": "2026-12-03",
+    "companyId": "engler-italia-casnate-con-bernate",
+    "format": "brief-introduction-20261127",
+    "productId": "nl-8260",
+    "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction"
+  }
 }]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
