@@ -837,4 +837,5 @@ export const leadEmailFacts: Record<string, string> = {
   'tilmex-tlalnepantla': "Your water-based overprint varnishes are designed for paper, board and low-porosity substrates.",
   'dimacci-monterrey': "You make your own water-based flexographic inks, and your product range includes varnishes for formulating those inks.",
   'industry-coats-cz-ostrava': "You manufacture ANOZINK ER 20-ZN, a two-component zinc epoxy primer for metal structures such as bridges and guardrails.",
+  'pyramid-paint-pune': "Your PP Primer is designed for polypropylene, PP/EPDM and TPO components before topcoating.",
 }

@@ -69188,4 +69188,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 81
     }
   }
+]).concat([
+  {
+    "id": "pyramid-paint-pune",
+    "company": "Pyramid Paint Pvt. Ltd.",
+    "productId": "nl-8260",
+    "country": "India",
+    "countryZh": "印度",
+    "city": "Pune, Maharashtra（浦那城市级示意点）",
+    "latitude": 18.52,
+    "longitude": 73.86,
+    "fit": "可开发候选",
+    "signal": "Pyramid Paint 在印度浦那经营塑料及金属专用涂料制造业务。其 PP Primer 明确面向 PP、PP+EPDM 和 TPO 部件，用作塑料和面漆之间的附着底漆。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "Pyramid Paint 在印度浦那经营塑料及金属专用涂料制造业务。其 PP Primer 明确面向 PP、PP+EPDM 和 TPO 部件，用作塑料和面漆之间的附着底漆。 NL-8260 可供其技术团队评估水性 PP/TPO 涂料的附着配方。该底漆现用载体、配方相容性及采购情况待确认。",
+    "targetCompanyTypeId": "nl8260-pp-tpo-coatings-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "复核官网制造业务、PP Primer 产品及完整产品列表。目录披露可施工底漆、基色漆、罩光漆等成品，未见氯化聚烯烃分散体或同类配方用附着促进原料对外销售，结论限所查公开范围。"
+    },
+    "contact": {
+      "label": "官网公开公司邮箱、电话及联系页",
+      "email": "info@pyramidpaints.com",
+      "phone": "+91 7700953772",
+      "contactUrl": "https://www.pyramidpaints.com/contact.php"
+    },
+    "source": {
+      "label": "Pyramid Paint 官网 PP Primer 产品资料",
+      "url": "https://www.pyramidpaints.com/pp-primers.php"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "nl8260-pp-tpo-coatings",
+      "statement": "Pyramid Paint 在印度浦那经营塑料及金属专用涂料制造业务。其 PP Primer 明确面向 PP、PP+EPDM 和 TPO 部件，用作塑料和面漆之间的附着底漆。",
+      "sourceName": "Pyramid Paint PP Primers and specialty-coatings manufacturing pages",
+      "sourceUrl": "https://www.pyramidpaints.com/pp-primers.php",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://www.pyramidpaints.com/",
+      "contactPage": "https://www.pyramidpaints.com/contact.php",
+      "generalEmail": "info@pyramidpaints.com",
+      "generalEmailEvidence": {
+        "company": "Pyramid Paint Pvt. Ltd.",
+        "value": "info@pyramidpaints.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Pyramid Paint 官网联系页",
+            "url": "https://www.pyramidpaints.com/contact.php",
+            "summary": "联系页页脚在公司名称下明确公布的通用业务邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalPhone": "+91 7700953772",
+      "generalPhoneEvidence": {
+        "company": "Pyramid Paint Pvt. Ltd.",
+        "value": "+91 7700953772",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Pyramid Paint 官网联系页",
+            "url": "https://www.pyramidpaints.com/contact.php",
+            "summary": "联系页 Call Our Team 栏所列公司业务电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "departmentEmails": [],
+      "contacts": [],
+      "address": "Gat No-181, Opp. ZP School, Barge Vasti, Chimbali, Tal-Khed, Dist. Pune 412105, Maharashtra, India",
+      "sources": [
+        {
+          "label": "PP、PP+EPDM 和 TPO 底漆产品用途",
+          "url": "https://www.pyramidpaints.com/pp-primers.php"
+        },
+        {
+          "label": "专用涂料制造商及生产设施说明",
+          "url": "https://www.pyramidpaints.com/about.php"
+        },
+        {
+          "label": "官网成品涂料目录及同行排除",
+          "url": "https://www.pyramidpaints.com/products.php"
+        },
+        {
+          "label": "公司地址、咨询入口及公开业务邮箱",
+          "url": "https://www.pyramidpaints.com/contact.php"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "pyramid-paint-pune",
+      "productId": "nl-8260",
+      "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+      "body": "Hi Pyramid Paint Pvt. Ltd. Team,\n\nYour PP Primer is designed for polypropylene, PP/EPDM and TPO components before topcoating.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne chlorinated polyolefin adhesion promoter for evaluating adhesion to PP and TPO in coating formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your PP Primer is designed for polypropylene, PP/EPDM and TPO components before topcoating.",
+      "evidenceUrl": "https://www.pyramidpaints.com/pp-primers.php",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 85
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
