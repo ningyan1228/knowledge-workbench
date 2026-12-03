@@ -861,4 +861,5 @@ export const leadEmailFacts: Record<string, string> = {
   'black-country-paints-wolverhampton': "Your two-pack zinc-rich epoxy primer is formulated to protect steel against corrosion.",
   'polirecubrimientos-albi-global-paint-mexico-city': "Your GLOBAPOXY HS is a two-component zinc phosphate epoxy primer for protecting steel structures against corrosion.",
   'servicolores-jose-leon-suarez': "Your ServiPol solvent-based flexographic ink lists corona-treated BOPP film as an intended substrate.",
+  'australian-mineral-fertilisers-tenterden': "Your KH-N technical sheet describes a polymer-coated urea grade that you coat locally.",
 }

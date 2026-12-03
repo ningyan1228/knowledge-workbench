@@ -71585,4 +71585,114 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 74
     }
   }
+]).concat([
+  {
+    "id": "australian-mineral-fertilisers-tenterden",
+    "company": "Australian Mineral Fertilisers Pty Ltd (Grow Safe)",
+    "productId": "fertilizer-coating",
+    "country": "Australia",
+    "countryZh": "澳大利亚",
+    "city": "Tenterden, Western Australia (approximate town marker)",
+    "latitude": -34.362,
+    "longitude": 117.554,
+    "fit": "可开发候选",
+    "signal": "澳大利亚 Australian Mineral Fertilisers 在 Tenterden 自营肥料生产。其 KH-N 为当地聚合物包膜尿素。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "原厂技术表显示企业在澳洲本地对 KH-N 尿素实施聚合物包膜。可讨论反应型包膜原料的配方初评。当前包膜化学体系、采购需求和相容性待确认。",
+    "targetCompanyTypeId": "polymer-coated-urea-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "官网、原厂技术表及销售条款确认澳洲经营主体和自制 KH-N。当前公开范围为成品肥料、混配及农用产品，未见销售聚氨酯反应型包膜原料。已按法定实体、品牌、域名、ABN 和地址跨产品去重。"
+    },
+    "contact": {
+      "label": "企业官网联系页、公开邮箱及电话",
+      "email": "contact@growsafe.com.au",
+      "phone": "+61 8 9851 7222",
+      "contactUrl": "https://www.growsafe.com.au/contact/"
+    },
+    "source": {
+      "label": "Grow Safe 原厂 KH-N 技术表",
+      "url": "https://www.growsafe.com.au/wp-content/uploads/2023/10/Controlled-Slow-Release-Nitrogen-Tech-Sheet-01.02.pdf"
+    },
+    "companyEvidence": {
+      "applicationLayer": "tds-verified",
+      "applicationId": "coated-urea",
+      "statement": "澳大利亚 Australian Mineral Fertilisers 在 Tenterden 自营肥料生产。其 KH-N 为当地聚合物包膜尿素。",
+      "sourceName": "Grow Safe 原厂 KH-N 技术表",
+      "sourceUrl": "https://www.growsafe.com.au/wp-content/uploads/2023/10/Controlled-Slow-Release-Nitrogen-Tech-Sheet-01.02.pdf",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://www.growsafe.com.au/",
+      "contactPage": "https://www.growsafe.com.au/contact/",
+      "generalEmail": "contact@growsafe.com.au",
+      "generalPhone": "+61 8 9851 7222",
+      "generalEmailEvidence": {
+        "company": "Australian Mineral Fertilisers Pty Ltd (Grow Safe)",
+        "value": "contact@growsafe.com.au",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Grow Safe 官网联系页",
+            "url": "https://www.growsafe.com.au/contact/",
+            "summary": "官网联系页直接公开公司域名业务邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalPhoneEvidence": {
+        "company": "Australian Mineral Fertilisers Pty Ltd (Grow Safe)",
+        "value": "+61 8 9851 7222",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Grow Safe 官网联系页",
+            "url": "https://www.growsafe.com.au/contact/",
+            "summary": "官网联系页公开公司固定业务电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Lot 4 Albany Highway, Tenterden WA 6322, Australia",
+      "sources": [
+        {
+          "label": "Grow Safe 原厂 KH-N 技术表",
+          "url": "https://www.growsafe.com.au/wp-content/uploads/2023/10/Controlled-Slow-Release-Nitrogen-Tech-Sheet-01.02.pdf"
+        },
+        {
+          "label": "Grow Safe 官网",
+          "url": "https://www.growsafe.com.au/"
+        },
+        {
+          "label": "自有肥料生产和包膜",
+          "url": "https://www.growsafe.com.au/about/"
+        },
+        {
+          "label": "官网公开业务联系入口",
+          "url": "https://www.growsafe.com.au/contact/"
+        },
+        {
+          "label": "AMF 法定名称及 ABN",
+          "url": "https://www.growsafe.com.au/wp-content/uploads/2023/11/AMF-Fertiliser-Sales-Agreement-FSATC001.1.pdf"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "australian-mineral-fertilisers-tenterden",
+      "productId": "fertilizer-coating",
+      "subject": "controlled-release fertilizer coating material — a brief introduction",
+      "body": "Hi Australian Mineral Fertilisers Pty Ltd (Grow Safe) Team,\n\nYour KH-N technical sheet describes a polymer-coated urea grade that you coat locally.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply a reactive raw material for polyurethane fertilizer-coating formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your KH-N technical sheet describes a polymer-coated urea grade that you coat locally.",
+      "evidenceUrl": "https://www.growsafe.com.au/wp-content/uploads/2023/10/Controlled-Slow-Release-Nitrogen-Tech-Sheet-01.02.pdf",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 80
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
