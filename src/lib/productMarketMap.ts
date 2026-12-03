@@ -70918,4 +70918,102 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 80
     }
   }
+]).concat([
+  {
+    "id": "pinturas-felsa-arte-paint-carabayllo",
+    "company": "Pinturas Felsa S.A.C. / Pinturas Arte Paint S.A.C.",
+    "productId": "elo",
+    "country": "Peru",
+    "countryZh": "秘鲁",
+    "city": "Carabayllo, Lima (approximate district marker)",
+    "latitude": -11.8902,
+    "longitude": -77.037,
+    "fit": "可开发候选",
+    "signal": "秘鲁 PRODUCE 批文核实 Felsa 与 Arte Paint 在利马 Carabayllo 生产涂料和工业覆层。联合官网的 Arte Paint 锌铬酸盐环氧底漆用于保护工业和海洋环境中的金属结构及设备。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "秘鲁 PRODUCE 批文核实 Felsa 与 Arte Paint 在利马 Carabayllo 生产涂料和工业覆层。联合官网的 Arte Paint 锌铬酸盐环氧底漆用于保护工业和海洋环境中的金属结构及设备。 可按 ELO 现有独立防腐涂料研究方向初评柔韧性或改性。牌号适用、实际采购和涂层表现需确认。",
+    "targetCompanyTypeId": "elo-anticorrosion-coating-formulator",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "秘鲁生产部联合文件确认两家法人从事配方、分散和混合，销售范围包含下游配方成品。公司产品页与生产部文件未显示对外销售 ELO、环氧化大豆油或同类环氧化植物油原料。两家法人共享品牌站点及联系渠道，以一个关联账户计数，未推定股权关系。"
+    },
+    "contact": {
+      "label": "联合官网公开公司业务联系",
+      "email": "ventas@pinturasfelsa.com",
+      "phone": "+51 994 158 409",
+      "contactUrl": "https://pinturasfelsa.com/producto/base-zincromato-epoxico/"
+    },
+    "source": {
+      "label": "Pinturas Felsa／Arte Paint 官网环氧防腐底漆",
+      "url": "https://pinturasfelsa.com/producto/base-zincromato-epoxico/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "elo-anticorrosion-coating-research",
+      "statement": "秘鲁 PRODUCE 批文核实 Felsa 与 Arte Paint 在利马 Carabayllo 生产涂料和工业覆层。联合官网的 Arte Paint 锌铬酸盐环氧底漆用于保护工业和海洋环境中的金属结构及设备。",
+      "sourceName": "Pinturas Felsa／Arte Paint 官网环氧防腐底漆",
+      "sourceUrl": "https://pinturasfelsa.com/producto/base-zincromato-epoxico/",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://pinturasfelsa.com/",
+      "contactPage": "https://pinturasfelsa.com/producto/base-zincromato-epoxico/",
+      "generalEmail": "ventas@pinturasfelsa.com",
+      "generalEmailEvidence": {
+        "company": "Pinturas Felsa S.A.C. / Pinturas Arte Paint S.A.C.",
+        "value": "ventas@pinturasfelsa.com",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "联合官网产品页及公开业务联系",
+            "url": "https://pinturasfelsa.com/producto/base-zincromato-epoxico/",
+            "summary": "联合官网页脚公开列出该业务邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalPhone": "+51 994 158 409",
+      "generalPhoneEvidence": {
+        "company": "Pinturas Felsa S.A.C. / Pinturas Arte Paint S.A.C.",
+        "value": "+51 994 158 409",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "联合官网产品页及公开业务联系",
+            "url": "https://pinturasfelsa.com/producto/base-zincromato-epoxico/",
+            "summary": "联合官网页脚列出的业务电话，统一为秘鲁国家区号格式。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Mz. A Lote 04, Asociación de Industrias Unidas, Carabayllo, Lima, Peru",
+      "sources": [
+        {
+          "label": "Pinturas Felsa／Arte Paint 官网环氧防腐底漆",
+          "url": "https://pinturasfelsa.com/producto/base-zincromato-epoxico/"
+        },
+        {
+          "label": "秘鲁 PRODUCE 联合工厂与工艺核验文件",
+          "url": "https://cdn.www.gob.pe/uploads/document/file/4921632/rd%20422-2023-produce-dgaami.pdf"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "pinturas-felsa-arte-paint-carabayllo",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Pinturas Felsa S.A.C. / Pinturas Arte Paint S.A.C. Team,\n\nYour Arte Paint zinc chromate epoxy primer is formulated to protect metal equipment and structures in industrial and marine environments.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply epoxidized linseed oil (ELO), an epoxy-functional additive for evaluating flexibility and resin modification in epoxy coatings.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Arte Paint zinc chromate epoxy primer is formulated to protect metal equipment and structures in industrial and marine environments.",
+      "evidenceUrl": "https://pinturasfelsa.com/producto/base-zincromato-epoxico/",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 95
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

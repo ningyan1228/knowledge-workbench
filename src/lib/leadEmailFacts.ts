@@ -854,4 +854,5 @@ export const leadEmailFacts: Record<string, string> = {
   'atece-graphic-products-uitgeest': "Your Uitgeest plant makes Galaxy water-based coatings, including varnishes for paper and cardboard.",
   'duquebel-coimbroes-viseu': "Your Viseu operation makes a two-component epoxy primer for protecting ferrous metals and metal structures in industrial environments.",
   'il-gabbiano-zibido-san-giacomo': "You manufacture solvent-based flexographic inks, including 21F Multifilm and 24P Polifan for printing on polypropylene.",
+  'pinturas-felsa-arte-paint-carabayllo': "Your Arte Paint zinc chromate epoxy primer is formulated to protect metal equipment and structures in industrial and marine environments.",
 }
