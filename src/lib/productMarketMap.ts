@@ -71809,4 +71809,118 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 83
     }
   }
+]).concat([
+  {
+    "id": "rottolin-werk-bayreuth",
+    "company": "Rottolin-Werk Julius Rotter & Co. KG",
+    "productId": "elo",
+    "country": "Germany",
+    "countryZh": "德国",
+    "city": "Bayreuth, Bavaria (approximate city marker)",
+    "latitude": 49.948,
+    "longitude": 11.579,
+    "fit": "可开发候选",
+    "signal": "德国 Rottolin 在 Bayreuth 自行配方和生产软质 PVC 混配料，公开用途包括密封件及工业型材。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "企业配制用于密封件和工业型材的软质 PVC 混配料。已有 ELO 作为 PVC 辅助增塑剂的独立研究依据，可评估其在客户适用配方中的相容性与加工表现。采购需求及配方适用性待确认。",
+    "targetCompanyTypeId": "pvc-compound-manufacturer",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "企业官网支持自主配方和制造软质、硬质 PVC、PVC 塑溶胶及 TPE-S 成品料；已读公开产品经营范围未见环氧化亚麻油、ESBO 或同用途环氧化植物油原料外售。按法定主体、HRA、品牌、域名和地址跨产品去重。"
+    },
+    "contact": {
+      "label": "企业官网联系页、公开业务邮箱及电话",
+      "email": "info@rottolin.de",
+      "phone": "+49 921 7850 0",
+      "contactUrl": "https://www.rottolin.de/contact-us/"
+    },
+    "source": {
+      "label": "Rottolin 原厂软质 PVC 配方与用途",
+      "url": "https://www.rottolin.de/inside/pvc-weich/"
+    },
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "elo-pvc-plasticizer",
+      "statement": "德国 Rottolin 在 Bayreuth 自行配方和生产软质 PVC 混配料，公开用途包括密封件及工业型材。",
+      "sourceName": "Rottolin 原厂软质 PVC 配方与用途",
+      "sourceUrl": "https://www.rottolin.de/inside/pvc-weich/",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://www.rottolin.de/",
+      "contactPage": "https://www.rottolin.de/contact-us/",
+      "generalEmail": "info@rottolin.de",
+      "generalPhone": "+49 921 7850 0",
+      "generalEmailEvidence": {
+        "company": "Rottolin-Werk Julius Rotter & Co. KG",
+        "value": "info@rottolin.de",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Rottolin 官网联系页",
+            "url": "https://www.rottolin.de/contact-us/",
+            "summary": "官网联系页和企业登记说明公开同一邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalPhoneEvidence": {
+        "company": "Rottolin-Werk Julius Rotter & Co. KG",
+        "value": "+49 921 7850 0",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "Rottolin 官网联系页",
+            "url": "https://www.rottolin.de/contact-us/",
+            "summary": "官网联系页明确将号码标记为总机。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Friedrich-Ebert-Str. 78-84, 95448 Bayreuth, Germany",
+      "sources": [
+        {
+          "label": "Rottolin 原厂软质 PVC 配方与用途",
+          "url": "https://www.rottolin.de/inside/pvc-weich/"
+        },
+        {
+          "label": "原厂生产与产品范围",
+          "url": "https://www.rottolin.de/produktion/"
+        },
+        {
+          "label": "原厂 PVC 塑溶胶配方",
+          "url": "https://www.rottolin.de/inside/pvc-plastisole/"
+        },
+        {
+          "label": "企业沿革和生产设施",
+          "url": "https://www.rottolin.de/chronik/"
+        },
+        {
+          "label": "官网公开业务联系入口",
+          "url": "https://www.rottolin.de/contact-us/"
+        },
+        {
+          "label": "公司登记身份及经营地址",
+          "url": "https://www.rottolin.de/impressum/"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "rottolin-werk-bayreuth",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi Rottolin-Werk Julius Rotter & Co. KG Team,\n\nYour flexible PVC compound range includes custom formulations for seals and technical profiles.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply epoxidized linseed oil (ELO) for secondary-plasticizer trials in flexible PVC formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your flexible PVC compound range includes custom formulations for seals and technical profiles.",
+      "evidenceUrl": "https://www.rottolin.de/inside/pvc-weich/",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 81
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
