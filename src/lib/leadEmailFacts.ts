@@ -852,4 +852,5 @@ export const leadEmailFacts: Record<string, string> = {
   'tecnovinil-roasio': "Your Roasio operation produces flexible PVC compounds for electrical-cable, tubing and industrial-profile extrusion.",
   'polytex-environmental-inks-helmond': "Your product range includes waterborne gravure and flexographic inks for printing gift wrap paper.",
   'atece-graphic-products-uitgeest': "Your Uitgeest plant makes Galaxy water-based coatings, including varnishes for paper and cardboard.",
+  'duquebel-coimbroes-viseu': "Your Viseu operation makes a two-component epoxy primer for protecting ferrous metals and metal structures in industrial environments.",
 }

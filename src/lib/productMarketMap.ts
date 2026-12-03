@@ -70718,4 +70718,102 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
       "bodyWordCount": 82
     }
   }
+]).concat([
+  {
+    "id": "duquebel-coimbroes-viseu",
+    "company": "DUQUEBEL – Fábrica de Tintas e Vernizes, Lda.",
+    "productId": "elo",
+    "country": "Portugal",
+    "countryZh": "葡萄牙",
+    "city": "Viseu, Coimbrões (approximate area marker)",
+    "latitude": 40.625255,
+    "longitude": -7.888647,
+    "fit": "可开发候选",
+    "signal": "葡萄牙 Viseu 工厂自制涂料；原厂 5-0043 Rev.8 双组分环氧底漆用于工业环境中铁基金属与金属结构的防腐。",
+    "checkedAt": "2026-12-03",
+    "commercialRole": "demand_side",
+    "leadEligible": true,
+    "demandSideReason": "葡萄牙 Viseu 工厂自制涂料；原厂 5-0043 Rev.8 双组分环氧底漆用于工业环境中铁基金属与金属结构的防腐。 可按 ELO 现有独立防腐涂料研究方向初评柔韧或树脂改性。实际采购、配方相容、涂层表现与合规待确认。",
+    "targetCompanyTypeId": "elo-anticorrosion-coating-formulator",
+    "supplierCompetitorCheck": {
+      "checkedAt": "2026-12-03",
+      "conclusion": "复用此前完整官网原文核实 Viseu 自制涂料及成品产品域，新增完整原厂 Rev.8 成品环氧底漆 TDS 核实工业金属防腐用途。所读工业、维修、建筑、木器及相关底涂范围为下游成品，未见环氧化亚麻油、环氧化大豆油及同类环氧化植物油原料供货。该结论仅限实际读到的经营范围。早期 CPP/CPO 应用缺口仍按原核验留存，未新增该产品匹配。当前第六次来源耗尽公司共享额度。"
+    },
+    "contact": {
+      "label": "官网及原厂技术资料公开业务联系",
+      "email": "geral@duquebel.pt",
+      "phone": "+351 232 470 590",
+      "contactUrl": "https://duquebel.pt/quemsomos.html"
+    },
+    "source": {
+      "label": "Duquebel 原厂 5-0043 Rev.8 工业防腐环氧底漆 TDS",
+      "url": "https://www.duquebel.pt/ft/5-0043%20-%20PRIM%C3%81RIO%20EPOXI%20ANTICORROSIVO-%20REV.8.pdf"
+    },
+    "companyEvidence": {
+      "applicationLayer": "market-extended",
+      "applicationId": "elo-anticorrosion-coating-research",
+      "statement": "葡萄牙 Viseu 工厂自制涂料；原厂 5-0043 Rev.8 双组分环氧底漆用于工业环境中铁基金属与金属结构的防腐。",
+      "sourceName": "Duquebel 原厂 5-0043 Rev.8 工业防腐环氧底漆 TDS",
+      "sourceUrl": "https://www.duquebel.pt/ft/5-0043%20-%20PRIM%C3%81RIO%20EPOXI%20ANTICORROSIVO-%20REV.8.pdf",
+      "verifiedAt": "2026-12-03"
+    },
+    "profile": {
+      "website": "https://duquebel.pt/",
+      "contactPage": "https://duquebel.pt/quemsomos.html",
+      "generalEmail": "geral@duquebel.pt",
+      "generalEmailEvidence": {
+        "company": "DUQUEBEL – Fábrica de Tintas e Vernizes, Lda.",
+        "value": "geral@duquebel.pt",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "原厂 TDS 公开公司联系",
+            "url": "https://www.duquebel.pt/ft/5-0043%20-%20PRIM%C3%81RIO%20EPOXI%20ANTICORROSIVO-%20REV.8.pdf",
+            "summary": "原厂产品 TDS 两页页眉均列出公司业务邮箱。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "generalPhone": "+351 232 470 590",
+      "generalPhoneEvidence": {
+        "company": "DUQUEBEL – Fábrica de Tintas e Vernizes, Lda.",
+        "value": "+351 232 470 590",
+        "kind": "general",
+        "publicBusiness": true,
+        "sources": [
+          {
+            "label": "原厂 TDS 公开公司联系",
+            "url": "https://www.duquebel.pt/ft/5-0043%20-%20PRIM%C3%81RIO%20EPOXI%20ANTICORROSIVO-%20REV.8.pdf",
+            "summary": "原厂产品 TDS 及公司介绍列出的公司业务电话。"
+          }
+        ],
+        "verifiedAt": "2026-12-03"
+      },
+      "contacts": [],
+      "departmentEmails": [],
+      "address": "Parque Industrial de Coimbrões, Lotes 119 a 121, 3500-618 Viseu, Portugal",
+      "sources": [
+        {
+          "label": "企业官网｜Viseu 制造",
+          "url": "https://duquebel.pt/quemsomos.html"
+        },
+        {
+          "label": "Duquebel 原厂 5-0043 Rev.8 工业防腐环氧底漆 TDS",
+          "url": "https://www.duquebel.pt/ft/5-0043%20-%20PRIM%C3%81RIO%20EPOXI%20ANTICORROSIVO-%20REV.8.pdf"
+        }
+      ]
+    },
+    "outreachDraft": {
+      "format": "brief-introduction-20261127",
+      "companyId": "duquebel-coimbroes-viseu",
+      "productId": "elo",
+      "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+      "body": "Hi DUQUEBEL – Fábrica de Tintas e Vernizes, Lda. Team,\n\nYour Viseu operation makes a two-component epoxy primer for protecting ferrous metals and metal structures in industrial environments.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply epoxidized linseed oil (ELO), an epoxy-functional, bio-based additive for flexibility and resin-modification trials in epoxy coatings.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+      "companyFact": "Your Viseu operation makes a two-component epoxy primer for protecting ferrous metals and metal structures in industrial environments.",
+      "evidenceUrl": "https://www.duquebel.pt/ft/5-0043%20-%20PRIM%C3%81RIO%20EPOXI%20ANTICORROSIVO-%20REV.8.pdf",
+      "verifiedAt": "2026-12-03",
+      "bodyWordCount": 93
+    }
+  }
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
