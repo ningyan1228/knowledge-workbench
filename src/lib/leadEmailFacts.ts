@@ -883,4 +883,5 @@ export const leadEmailFacts: Record<string, string> = {
   'polaris-team-cacak': 'You manufacture water-based flexographic inks for paper and cardboard.',
   "vuong-phat-ink-ho-chi-minh": "Your company manufactures gravure inks for PP and OPP plastic packaging films.",
   "flexoink-itatiba": "Your company manufactures water-based flexographic inks for corrugated cardboard, labels and multiwall paper bags.",
+  "sulflex-tintas-icara": "Your company manufactures water-based flexographic inks for cardboard boxes and sacks.",
 }

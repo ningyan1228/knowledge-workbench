@@ -73665,4 +73665,89 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 85
   }
 }
+]).concat([{
+  "id": "sulflex-tintas-icara",
+  "company": "SulFlex Tintas",
+  "productId": "nl-h-860",
+  "country": "Brazil",
+  "countryZh": "巴西",
+  "city": "Içara, Santa Catarina（城市级示意点）",
+  "latitude": -28.7133,
+  "longitude": -49.3,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "nlh860-waterborne-inks-manufacturer",
+  "signal": "自主开发生产印刷油墨；水性柔印墨用于纸箱及袋类包装，水性丝印墨用于纸箱。",
+  "demandSideReason": "自主开发生产印刷油墨；水性柔印墨用于纸箱及袋类包装，水性丝印墨用于纸箱。 可按用户NL-H-860 Rev01水性油墨功能助剂用途初评润湿与渗透；需求及配方适用性未确认。",
+  "checkedAt": "2026-12-04",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-04",
+    "conclusion": "独立核对实际官网首页完整HTML、官网9类成品油墨目录及ABRE协会主体/域名条目。首页明确生产及技术开发，目录列水性柔印、水性丝印、UV各类印刷墨及地毯用乙烯基墨。所读公开范围未见CPP/CPO、水性聚烯烃分散体或同类附着树脂原料外售。有限公开范围排查通过，不声称隐藏配方或全部股权审计。CPP搜索发现后仅按独立核验的NL-H-860 Rev01水性油墨润湿/渗透用途入库，未把UV塑料墨拼成PP溶剂墨，不添加CPP或已暂停1201匹配。协会列contato邮箱，当前实际官网公开comercial业务邮箱，采用后者。SulFlex/Sulflex Tintas及域名、Içara地址跨880家去重无正式匹配；法定完整名称/CNPJ未核验，保留公开商号，不造另一法人。About直接请求返回验证页，不作为制造证据。原文网页目录版本较旧，其9类产品与本轮直接首页同列内容一致。没有已确认采购、用量或我方材料相容证据，不引用客户宣传为我方性能/认证承诺。"
+  },
+  "contact": {
+    "label": "官网公开商业部门邮箱及联系入口",
+    "email": "comercial@sulflextintas.com.br",
+    "contactUrl": "https://www.sulflextintas.com.br/"
+  },
+  "source": {
+    "label": "SulFlex own ink catalog, water-based flexographic and screen ink applications",
+    "url": "https://www.sulflextintas.com.br/produtos"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "nlh860-waterborne-inks",
+    "statement": "自主开发生产印刷油墨；水性柔印墨用于纸箱及袋类包装，水性丝印墨用于纸箱。",
+    "sourceName": "SulFlex own ink catalog, water-based flexographic and screen ink applications",
+    "sourceUrl": "https://www.sulflextintas.com.br/produtos",
+    "verifiedAt": "2026-12-04"
+  },
+  "profile": {
+    "website": "https://www.sulflextintas.com.br/",
+    "contactPage": "https://www.sulflextintas.com.br/",
+    "generalEmail": "comercial@sulflextintas.com.br",
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "SulFlex own ink catalog, water-based flexographic and screen ink applications",
+        "url": "https://www.sulflextintas.com.br/produtos"
+      },
+      {
+        "label": "Current original official manufacture and business contact footer",
+        "url": "https://www.sulflextintas.com.br/"
+      },
+      {
+        "label": "ABRE original supplier identity and website entry",
+        "url": "https://www.abre.org.br/fornecedores/sulflex-tintas/"
+      }
+    ],
+    "generalEmailEvidence": {
+      "company": "SulFlex Tintas",
+      "value": "comercial@sulflextintas.com.br",
+      "kind": "department",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Current official home company footer and business mailto",
+          "url": "https://www.sulflextintas.com.br/",
+          "summary": "Footer and mailto publish comercial@sulflextintas.com.br as company commercial route. Not assigned to a named person. The association contato address is not substituted for this current original source."
+        }
+      ],
+      "verifiedAt": "2026-12-04"
+    },
+    "address": "Rua Dimer Pizzetti, 358, Presidente Vargas, Içara-SC, CEP88820-000. 官网业务地址；地图仅城市示意，法定名称及CNPJ未独立核验。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "sulflex-tintas-icara",
+    "productId": "nl-h-860",
+    "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+    "body": "Hi SulFlex Tintas Team,\n\nYour company manufactures water-based flexographic inks for cardboard boxes and sacks.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your company manufactures water-based flexographic inks for cardboard boxes and sacks.",
+    "evidenceUrl": "https://www.sulflextintas.com.br/produtos",
+    "verifiedAt": "2026-12-04",
+    "bodyWordCount": 77
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
