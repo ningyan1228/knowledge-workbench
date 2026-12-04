@@ -72838,4 +72838,89 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "productId": "elo",
     "evidenceUrl": "https://www.celcodeguatemala.com/wp-content/uploads/2024/02/HT-Esmalte-Epoxico.pdf"
   }
+},
+{
+  "id": "coblex-leiria",
+  "company": "Luz Costa & Rodrigues, Lda (Coblex)",
+  "productId": "elo",
+  "country": "Portugal",
+  "countryZh": "葡萄牙",
+  "city": "Leiria",
+  "latitude": 39.7572,
+  "longitude": -8.82898,
+  "fit": "可开发候选",
+  "signal": "官网确认自主制造定制热塑性配混料，产品目录列有增塑软质 PVC。",
+  "checkedAt": "2026-12-04",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "demandSideReason": "自主生产增塑软质 PVC 配混料，可评估 ELO 的辅助增塑用途。",
+  "targetCompanyTypeId": "pvc-compound-manufacturer",
+  "supplierCompetitorCheck": {
+    "conclusion": "官网目录展示 PVC、TPR-SBS 及经销的 TPE-SEBS 配混料，所查目录未见对外销售同类环氧化油。",
+    "checkedAt": "2026-12-04"
+  },
+  "contact": {
+    "label": "官网业务邮箱及电话",
+    "contactUrl": "https://www.coblex.pt/pt/contactos",
+    "email": "info@coblex.pt",
+    "phone": "+351 244 824 287"
+  },
+  "source": {
+    "url": "https://www.coblex.pt/pt/produtos",
+    "label": "PVC 配混料目录"
+  },
+  "companyEvidence": {
+    "sourceName": "PVC 配混料目录",
+    "statement": "官网确认自主制造定制热塑性配混料，产品目录列有增塑软质 PVC。",
+    "sourceUrl": "https://www.coblex.pt/pt/produtos",
+    "verifiedAt": "2026-12-04",
+    "applicationId": "elo-pvc-plasticizer",
+    "applicationLayer": "market-extended"
+  },
+  "profile": {
+    "contacts": [],
+    "generalPhone": "+351 244 824 287",
+    "contactPage": "https://www.coblex.pt/pt/contactos",
+    "departmentEmails": [
+      {
+        "department": "General",
+        "source": {
+          "url": "https://www.coblex.pt/pt/contactos",
+          "label": "公司业务联系页"
+        },
+        "email": "info@coblex.pt"
+      }
+    ],
+    "address": "Rua do Cruzeiro, 44, Parceiros, 2400-441 Leiria",
+    "sources": [
+      {
+        "url": "https://www.coblex.pt/pt/empresa",
+        "label": "公司与制造业务"
+      },
+      {
+        "url": "https://www.coblex.pt/pt/produtos",
+        "label": "PVC 配混料目录"
+      },
+      {
+        "url": "https://www.coblex.pt/pt/contactos",
+        "label": "公司业务联系页"
+      },
+      {
+        "url": "https://www.coblex.pt/pt/politica-de-privacidade",
+        "label": "法定主体与税号"
+      }
+    ],
+    "website": "https://www.coblex.pt/"
+  },
+  "outreachDraft": {
+    "evidenceUrl": "https://www.coblex.pt/pt/produtos",
+    "companyFact": "You manufacture custom thermoplastic compounds, including plasticised flexible PVC grades.",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Hi Luz Costa & Rodrigues, Lda (Coblex) Team,\n\nYou manufacture custom thermoplastic compounds, including plasticised flexible PVC grades.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply epoxidized linseed oil, a bio-based additive for evaluating secondary plasticization in flexible PVC formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf someone else handles raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "verifiedAt": "2026-12-04",
+    "companyId": "coblex-leiria",
+    "format": "brief-introduction-20261127",
+    "bodyWordCount": 81,
+    "productId": "elo"
+  }
 }]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

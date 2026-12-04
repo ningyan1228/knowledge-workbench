@@ -873,4 +873,5 @@ export const leadEmailFacts: Record<string, string> = {
   'quimicos-andina-lima': "Your industrial coatings range includes ANDINA EPOXY PRIMER 600 FD, a two-component epoxy polyamide primer.",
   'ekmen-plastik-tuzla': "Your team manufactures soft PVC granules for hoses and develops custom formulations for individual applications.",
   'celco-villa-nueva': "Your two-component epoxy-polyamide enamel is used on storage tanks and machinery.",
+  'coblex-leiria': "You manufacture custom thermoplastic compounds, including plasticised flexible PVC grades.",
 }
