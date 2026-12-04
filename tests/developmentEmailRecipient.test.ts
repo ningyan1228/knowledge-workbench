@@ -87,14 +87,16 @@ describe('development email recipient matches verified contact selection', () =>
       const greeting = recipient.name ? recipient.name.trim().split(/\s+/)[0] : `${customer.company} Team`
       if (recipient.name) expect(customer.profile.contacts.some(contact => contact.name === recipient.name && contact.email === recipient.email && namedEmailVerified(customer.company, contact)), customer.id).toBe(true)
       if (draft) {
-        expect(draft.body, customer.id).toContain(`Hi ${greeting},`)
+        if (customer.outreachDraft) expect(draft.body, customer.id).toBe(customer.outreachDraft.body)
+        else expect(draft.body, customer.id).toContain(`Hi ${greeting},`)
         expect(draft.body, customer.id).toContain(conciseCompanyFact(customer.id))
         expect(draft.evidenceUrl, customer.id).toBe(customer.companyEvidence.sourceUrl)
         expect(draft.text, customer.id).toBe(`Subject: ${draft.subject}\n\n${draft.body}`)
       }
       const reference = developmentEmailVersion(customer, null).email
       if (reference) {
-        expect(reference.body, customer.id).toContain(`Hi ${greeting},`)
+        if (customer.outreachDraft) expect(reference.body, customer.id).toBe(customer.outreachDraft.body)
+        else expect(reference.body, customer.id).toContain(`Hi ${greeting},`)
         expect(reference.body, customer.id).toContain(leadEmailFacts[customer.id])
         expect(reference.evidenceUrl, customer.id).toBe(customer.companyEvidence.sourceUrl)
       }

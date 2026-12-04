@@ -73332,4 +73332,83 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "verifiedAt": "2026-12-04",
     "bodyWordCount": 79
   }
+},{
+  "id": "millpolimeros-ambato",
+  "company": "Millpolímeros S.A.",
+  "productId": "elo",
+  "country": "Ecuador",
+  "countryZh": "厄瓜多尔",
+  "city": "Ambato（城市示意点）",
+  "latitude": -1.25,
+  "longitude": -78.62,
+  "fit": "可开发候选",
+  "signal": "Millpolímeros 在安巴托生产柔性 PVC 配混料，应用包括鞋材和电缆。",
+  "checkedAt": "2026-12-04",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "demandSideReason": "自主配制柔性 PVC，可评估 ELO 的辅助增塑用途。",
+  "targetCompanyTypeId": "pvc-compound-manufacturer",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-04",
+    "conclusion": "官网及展商目录列出 PVC 配混料，未见环氧植物油供应业务。已按 Grupo Mil、Milboots 和 Milplast 核对集团身份。"
+  },
+  "contact": {
+    "email": "info@millpolimeros.com.ec",
+    "label": "公司公开邮箱",
+    "contactUrl": "https://millpolimeros.com.ec/millpolimeros/"
+  },
+  "source": {
+    "url": "https://millpolimeros.com.ec/millpolimeros/",
+    "label": "公司产品与联系页"
+  },
+  "companyEvidence": {
+    "applicationLayer": "market-extended",
+    "statement": "Millpolímeros 在安巴托生产柔性 PVC 配混料，应用包括鞋材和电缆。",
+    "sourceUrl": "https://millpolimeros.com.ec/millpolimeros/",
+    "sourceName": "公司产品与联系页",
+    "applicationId": "elo-pvc-plasticizer",
+    "verifiedAt": "2026-12-04"
+  },
+  "profile": {
+    "website": "https://millpolimeros.com.ec/millpolimeros/",
+    "contactPage": "https://millpolimeros.com.ec/millpolimeros/",
+    "sources": [
+      {
+        "url": "https://millpolimeros.com.ec/millpolimeros/",
+        "label": "公司产品与联系页"
+      },
+      {
+        "label": "IPLAS 产品目录及集团身份",
+        "url": "https://www.iplasecuador.com/feria/millpolimeros-s-a/"
+      }
+    ],
+    "contacts": [],
+    "departmentEmails": [],
+    "generalEmail": "info@millpolimeros.com.ec",
+    "generalEmailEvidence": {
+      "company": "Millpolímeros S.A.",
+      "value": "info@millpolimeros.com.ec",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "url": "https://millpolimeros.com.ec/millpolimeros/",
+          "label": "公司产品与联系页",
+          "summary": "Company contact section lists info@millpolimeros.com.ec at the Ambato office."
+        }
+      ],
+      "verifiedAt": "2026-12-04"
+    }
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "millpolimeros-ambato",
+    "productId": "elo",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Hi Millpolímeros S.A. Team,\n\nYou manufacture flexible PVC compounds for footwear and electrical cables in Ambato.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply epoxidized linseed oil (ELO) for evaluation as a secondary plasticizer in flexible PVC compounds.\n\nWould your technical team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "You manufacture flexible PVC compounds for footwear and electrical cables in Ambato.",
+    "evidenceUrl": "https://millpolimeros.com.ec/millpolimeros/",
+    "verifiedAt": "2026-12-04",
+    "bodyWordCount": 77
+  }
 }]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
