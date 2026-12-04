@@ -73228,4 +73228,108 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "subject": "epoxidized linseed oil (ELO) — a brief introduction",
     "productId": "elo"
   }
+},{
+  "id": "bacanas-montevideo",
+  "company": "Bacanas",
+  "productId": "nl-h-860",
+  "country": "Uruguay",
+  "countryZh": "乌拉圭",
+  "city": "Montevideo (approximate city marker)",
+  "latitude": -34.9,
+  "longitude": -56.16,
+  "fit": "可开发候选",
+  "signal": "在乌拉圭自行制造装饰清漆；300 cc 水性透明缎光清漆用于已涂装家具，明确列出木材基材。",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-04",
+    "conclusion": "已读制造说明、品牌沿革、保护涂层目录及清漆产品页。所列外售品为装饰涂料、蜡及工具，未发现销售同类氯化聚丙烯分散体。Blue Duck 为原品牌。"
+  },
+  "contact": {
+    "label": "官网公开通用业务邮箱和电话",
+    "email": "contacto@bacanas.com.uy",
+    "phone": "2707 5453 int. 301",
+    "contactUrl": "https://www.bacanas.com.uy/quienes-somos/"
+  },
+  "source": {
+    "label": "水性家具清漆产品说明",
+    "url": "https://www.bacanas.com.uy/productos/hidrolaca-proteccion/barniz-bacanas-barniz-al-agua-300cc/"
+  },
+  "checkedAt": "2026-12-04",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "demandSideReason": "自制水性木器清漆，可就 NL-H-860 在水性配方中的润湿与渗透作用开展初步评估。",
+  "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "nlh860-wood-coatings",
+    "statement": "在乌拉圭自行制造装饰清漆；300 cc 水性透明缎光清漆用于已涂装家具，明确列出木材基材。",
+    "sourceName": "水性家具清漆产品说明",
+    "sourceUrl": "https://www.bacanas.com.uy/productos/hidrolaca-proteccion/barniz-bacanas-barniz-al-agua-300cc/",
+    "verifiedAt": "2026-12-04"
+  },
+  "profile": {
+    "website": "https://www.bacanas.com.uy/",
+    "contactPage": "https://www.bacanas.com.uy/quienes-somos/",
+    "generalEmail": "contacto@bacanas.com.uy",
+    "generalPhone": "2707 5453 int. 301",
+    "generalEmailEvidence": {
+      "company": "Bacanas",
+      "value": "contacto@bacanas.com.uy",
+      "kind": "general",
+      "publicBusiness": true,
+      "verifiedAt": "2026-12-04",
+      "sources": [
+        {
+          "label": "官网品牌及业务联系信息",
+          "url": "https://www.bacanas.com.uy/quienes-somos/",
+          "summary": "品牌官网列明的通用业务邮箱。"
+        }
+      ]
+    },
+    "generalPhoneEvidence": {
+      "company": "Bacanas",
+      "value": "2707 5453 int. 301",
+      "kind": "general",
+      "publicBusiness": true,
+      "verifiedAt": "2026-12-04",
+      "sources": [
+        {
+          "label": "官网品牌及业务联系信息",
+          "url": "https://www.bacanas.com.uy/quienes-somos/",
+          "summary": "官网电话及原分机号。"
+        }
+      ]
+    },
+    "contacts": [],
+    "departmentEmails": [],
+    "address": "Av. Brasil 2543, Montevideo",
+    "sources": [
+      {
+        "label": "水性家具清漆产品说明",
+        "url": "https://www.bacanas.com.uy/productos/hidrolaca-proteccion/barniz-bacanas-barniz-al-agua-300cc/"
+      },
+      {
+        "label": "品牌沿革及自制业务",
+        "url": "https://www.bacanas.com.uy/quienes-somos/"
+      },
+      {
+        "label": "清漆与保护涂层目录",
+        "url": "https://www.bacanas.com.uy/categoria-producto/hidrolaca-proteccion/"
+      },
+      {
+        "label": "制造与公开业务联系",
+        "url": "https://www.bacanas.com.uy/exhibidores/qr/"
+      }
+    ]
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "bacanas-montevideo",
+    "productId": "nl-h-860",
+    "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+    "body": "Hi Bacanas Team,\n\nYour clear satin water-based varnish protects painted furniture and can be applied to wood.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your clear satin water-based varnish protects painted furniture and can be applied to wood.",
+    "evidenceUrl": "https://www.bacanas.com.uy/productos/hidrolaca-proteccion/barniz-bacanas-barniz-al-agua-300cc/",
+    "verifiedAt": "2026-12-04",
+    "bodyWordCount": 79
+  }
 }]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
