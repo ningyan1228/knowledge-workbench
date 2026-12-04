@@ -73160,4 +73160,72 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "productId": "elo",
     "evidenceUrl": "https://www.eurocable-group.com/en/company-profile"
   }
+},
+{
+  "id": "previnil-alverca",
+  "company": "PREVINIL – Empresa Preparadora de Compostos Vinílicos, S.A.",
+  "productId": "elo",
+  "country": "Portugal",
+  "countryZh": "葡萄牙",
+  "city": "Alverca（城镇示意点）",
+  "latitude": 38.89,
+  "longitude": -9.04,
+  "fit": "可开发候选",
+  "signal": "PREVINIL 自行配制软质 PVC，用于电缆绝缘及护套。",
+  "checkedAt": "2026-12-04",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "demandSideReason": "自主配制软质 PVC，可评估 ELO 辅助增塑用途。",
+  "targetCompanyTypeId": "pvc-compound-manufacturer",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-04",
+    "conclusion": "PREVINIL 和 CYGSA 同属信越集团。所查产品目录以 PVC 配混料等为主，未见环氧植物油同类原料。"
+  },
+  "contact": {
+    "contactUrl": "https://www.previnil.pt/language/en/",
+    "label": "官网联系表单"
+  },
+  "source": {
+    "url": "https://www.previnil.pt/language/en/",
+    "label": "公司配混料应用及联系表单"
+  },
+  "companyEvidence": {
+    "applicationLayer": "market-extended",
+    "statement": "PREVINIL 自行配制软质 PVC，用于电缆绝缘及护套。",
+    "sourceUrl": "https://www.previnil.pt/language/en/",
+    "sourceName": "公司配混料应用及联系表单",
+    "applicationId": "elo-pvc-plasticizer",
+    "verifiedAt": "2026-12-04"
+  },
+  "profile": {
+    "contactPage": "https://www.previnil.pt/language/en/",
+    "sources": [
+      {
+        "url": "https://www.previnil.pt/language/en/",
+        "label": "公司配混料应用及联系表单"
+      },
+      {
+        "url": "https://cygsa.es/en/nosotros/",
+        "label": "姐妹公司与集团配混业务"
+      },
+      {
+        "url": "https://www.shinetsu.co.jp/jp/products/",
+        "label": "集团产品目录"
+      }
+    ],
+    "website": "https://www.previnil.pt/language/en/",
+    "contacts": [],
+    "departmentEmails": []
+  },
+  "outreachDraft": {
+    "companyId": "previnil-alverca",
+    "verifiedAt": "2026-12-04",
+    "companyFact": "Your flexible PVC compounds include grades for cable insulation and sheathing.",
+    "format": "brief-introduction-20261127",
+    "evidenceUrl": "https://www.previnil.pt/language/en/",
+    "bodyWordCount": 75,
+    "body": "Hi PREVINIL Team,\n\nYour flexible PVC compounds include grades for cable insulation and sheathing.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply epoxidized linseed oil, a bio-based additive for evaluating secondary plasticization in flexible PVC formulations.\n\nWould your technical team review its TDS for an initial evaluation?\n\nIf someone else handles raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "productId": "elo"
+  }
 }]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

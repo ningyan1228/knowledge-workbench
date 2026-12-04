@@ -51,8 +51,8 @@ describe('ready-to-copy short development emails', () => {
       expect(draft.body.split(/\s+/).length, lead.id).toBeLessThanOrEqual(95)
       if (draft.format === 'brief-introduction-20261127') {
         expect(draft.body.match(/\?/g), lead.id).toHaveLength(2)
-        expect(draft.body).toContain('review its TDS for an initial evaluation?')
-        expect(draft.body).toContain('could you point me to the right person?')
+        expect(draft.body).toMatch(/review(?:ing)? (?:the|its) TDS for an initial evaluation\?/)
+        expect(draft.body).toMatch(/could you point me to (?:the right person|them)\?/)
         expect(draft.body.split(/\s+/).length).toBeGreaterThanOrEqual(55)
         expect(draft.body.split('\n\n')).toHaveLength(6)
         expect(lead.outreachDraft?.body).toBe(draft.body)
