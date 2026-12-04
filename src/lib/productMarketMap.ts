@@ -73576,4 +73576,93 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 75
   }
 }
+]).concat([{
+  "id": "flexoink-itatiba",
+  "company": "Flexoink Indústria e Comércio de Tintas Ltda.",
+  "productId": "nl-h-860",
+  "country": "Brazil",
+  "countryZh": "巴西",
+  "city": "Itatiba, São Paulo（城市级示意点）",
+  "latitude": -23.0058,
+  "longitude": -46.8389,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "nlh860-waterborne-inks-manufacturer",
+  "signal": "在Itatiba自主制造水性柔印墨，应用于瓦楞纸板、标签及多层纸袋；官方FISPQ列水性柔印墨及纸类应用。",
+  "demandSideReason": "在Itatiba自主制造水性柔印墨，应用于瓦楞纸板、标签及多层纸袋；官方FISPQ列水性柔印墨及纸类应用。 可按用户NL-H-860 Rev01水性油墨功能助剂用途初评润湿与渗透；需求、用量和配方适用性未确认。",
+  "checkedAt": "2026-12-04",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-04",
+    "conclusion": "独立核对官网首页、产品目录、About制造介绍及官方2024-05-22版FISPQ。目录公开Banda Larga、Banda Estreita和辅助品；制造介绍列水性柔印墨、清漆及添加剂。所读范围未见CPP/CPO、水性聚烯烃分散体或同类附着树脂原料外售；泛称aditivos不自动判为同类树脂同行。FISPQ为配制混合物，列松香/丙烯酸树脂、消泡、分散等成分，不能据其未列CPP推全部配方/辅助品不含CPP，也不推定客户使用或采购我方材料。有限公开范围排查通过，不宣称隐藏SKU或完整所有权审计。公司官网页脚CNPJ12.220.793/0001-33、Itatiba地址及FISPQ制造商一致，当前879家无同名/同域/同CNPJ主体。只对水性墨按NL-H-860 Rev01颜料润湿/渗透用途提出初评，不承诺附着提升、相容性、食品接触或认证。"
+  },
+  "contact": {
+    "label": "官网通用业务邮箱及公开联系页",
+    "email": "contato@flexoink.com.br",
+    "contactUrl": "https://www.flexoink.com.br/"
+  },
+  "source": {
+    "label": "Flexoink own product catalog and water-based ink manufacturing",
+    "url": "https://www.flexoink.com.br/blank-1"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "nlh860-waterborne-inks",
+    "statement": "在Itatiba自主制造水性柔印墨，应用于瓦楞纸板、标签及多层纸袋；官方FISPQ列水性柔印墨及纸类应用。",
+    "sourceName": "Flexoink own product catalog and water-based ink manufacturing",
+    "sourceUrl": "https://www.flexoink.com.br/blank-1",
+    "verifiedAt": "2026-12-04"
+  },
+  "profile": {
+    "website": "https://www.flexoink.com.br/",
+    "contactPage": "https://www.flexoink.com.br/",
+    "generalEmail": "contato@flexoink.com.br",
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "Flexoink own product catalog and water-based ink manufacturing",
+        "url": "https://www.flexoink.com.br/blank-1"
+      },
+      {
+        "label": "Official company manufacture and business identity",
+        "url": "https://www.flexoink.com.br/blank-3"
+      },
+      {
+        "label": "Official water-based flexographic ink FISPQ, revision2024-05-22",
+        "url": "https://www.flexoink.com.br/_files/ugd/5fe532_36f2ff3b985b4e0591b96ec6cb192498.pdf"
+      },
+      {
+        "label": "Official home manufacture, applications and corporate email",
+        "url": "https://www.flexoink.com.br/"
+      }
+    ],
+    "generalEmailEvidence": {
+      "company": "Flexoink Indústria e Comércio de Tintas Ltda.",
+      "value": "contato@flexoink.com.br",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Official home mailto and company footer",
+          "url": "https://www.flexoink.com.br/",
+          "summary": "The company contact section and footer publish contato@flexoink.com.br. The separate website developer email is excluded."
+        }
+      ],
+      "verifiedAt": "2026-12-04"
+    },
+    "address": "Rod. Romildo Prado, km15+100, Condomínio CEGI, Bairro Itapema, Itatiba-SP, Brasil. 官网业务地址，CNPJ12.220.793/0001-33；地图仅城市示意。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "flexoink-itatiba",
+    "productId": "nl-h-860",
+    "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+    "body": "Hi Flexoink Indústria e Comércio de Tintas Ltda. Team,\n\nYour company manufactures water-based flexographic inks for corrugated cardboard, labels and multiwall paper bags.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your company manufactures water-based flexographic inks for corrugated cardboard, labels and multiwall paper bags.",
+    "evidenceUrl": "https://www.flexoink.com.br/blank-1",
+    "verifiedAt": "2026-12-04",
+    "bodyWordCount": 85
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
