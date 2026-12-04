@@ -73750,4 +73750,81 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 77
   }
 }
+]).concat([{
+  "id": "novalake-itaquaquecetuba",
+  "company": "Novalake",
+  "productId": "nl-h-860",
+  "country": "Brazil",
+  "countryZh": "巴西",
+  "city": "Itaquaquecetuba, São Paulo（城市级示意点）",
+  "latitude": -23.4869,
+  "longitude": -46.3481,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "nlh860-waterborne-varnishes-manufacturer",
+  "signal": "官网说明自主制造水性及UV清漆；水性产品为丙烯酸清漆，用于宣传印刷品及包装，并提供技术开发服务。",
+  "demandSideReason": "官网说明自主制造水性及UV清漆；水性产品为丙烯酸清漆，用于宣传印刷品及包装，并提供技术开发服务。 可按用户NL-H-860Rev01水性清漆功能助剂用途初评润湿与渗透；需求及实际配方适用性未确认。",
+  "checkedAt": "2026-12-04",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-04",
+    "conclusion": "独立复核实际完整官网单页原文。页面公开水性丙烯酸清漆和UV清漆两大类，UV用途包括offset、柔印、丝印及压光，部分UV栏目列覆膜胶应用。页面明确自身制造清漆及技术部门开发。已读公开产品范围未见水性CPP/CPO、聚烯烃分散体或同类附着促进树脂原料外售。仅有限公开范围排查，不声称已读隐藏目录、SDS或工商股权。网页Empresa/Produtos/Contato均为本页锚点；Saiba mais为WhatsApp商业入口，未当作另一份技术资料或提交消息。NL8260纸张基材未明确，未新增该匹配；仅按用户NL-H-860Rev01水性清漆功能助剂用途独立评估润湿和渗透，不推定相容、实际使用、采购或性能认证。当前881家按Novalake/Nova Lake、域名及Itaquaquecetuba地址去重无正式主体匹配。官网仅公开商号，法定全称/CNPJ未独立核验。响应Last-Modified为2020年，未将抓取日期冒充内容发布日期、近期投产或工商存续证明；仅表述当前公开网站的业务说明。"
+  },
+  "contact": {
+    "label": "官网商业部门公开邮箱及联系入口",
+    "email": "comercial@novalake.com.br",
+    "contactUrl": "https://www.novalake.com.br/"
+  },
+  "source": {
+    "label": "Novalake original home, water-based acrylic varnish and own manufacture",
+    "url": "https://www.novalake.com.br/"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "nlh860-waterborne-varnishes",
+    "statement": "官网说明自主制造水性及UV清漆；水性产品为丙烯酸清漆，用于宣传印刷品及包装，并提供技术开发服务。",
+    "sourceName": "Novalake original home, water-based acrylic varnish and own manufacture",
+    "sourceUrl": "https://www.novalake.com.br/",
+    "verifiedAt": "2026-12-04"
+  },
+  "profile": {
+    "website": "https://www.novalake.com.br/",
+    "contactPage": "https://www.novalake.com.br/",
+    "generalEmail": "comercial@novalake.com.br",
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "Novalake original home, water-based acrylic varnish and own manufacture",
+        "url": "https://www.novalake.com.br/"
+      }
+    ],
+    "generalEmailEvidence": {
+      "company": "Novalake",
+      "value": "comercial@novalake.com.br",
+      "kind": "department",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Official company footer and business mailto",
+          "url": "https://www.novalake.com.br/",
+          "summary": "Company footer and matching mailto explicitly publish comercial@novalake.com.br as commercial business contact. No named contact inferred."
+        }
+      ],
+      "verifiedAt": "2026-12-04"
+    },
+    "address": "Rua dos Bolivianos, 192, Jardim Primavera, Itaquaquecetuba-SP, 08579-355. 官网业务地址；城市级地图示意，法定全称/CNPJ未独立核验。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "novalake-itaquaquecetuba",
+    "productId": "nl-h-860",
+    "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+    "body": "Hi Novalake Team,\n\nYour company manufactures water-based acrylic varnishes for promotional prints and packaging.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your company manufactures water-based acrylic varnishes for promotional prints and packaging.",
+    "evidenceUrl": "https://www.novalake.com.br/",
+    "verifiedAt": "2026-12-04",
+    "bodyWordCount": 76
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

@@ -884,4 +884,5 @@ export const leadEmailFacts: Record<string, string> = {
   "vuong-phat-ink-ho-chi-minh": "Your company manufactures gravure inks for PP and OPP plastic packaging films.",
   "flexoink-itatiba": "Your company manufactures water-based flexographic inks for corrugated cardboard, labels and multiwall paper bags.",
   "sulflex-tintas-icara": "Your company manufactures water-based flexographic inks for cardboard boxes and sacks.",
+  "novalake-itaquaquecetuba": "Your company manufactures water-based acrylic varnishes for promotional prints and packaging.",
 }
