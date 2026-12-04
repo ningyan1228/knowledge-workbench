@@ -72547,4 +72547,93 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "productId": "elo",
     "evidenceUrl": "https://ekmenplastik.com/pvc-granul-ureticileri/"
   }
+},
+{
+  "id": "tintas-link-santa-catarina",
+  "company": "Tintas Link",
+  "productId": "nl-8260",
+  "country": "Mexico",
+  "countryZh": "墨西哥",
+  "city": "Santa Catarina, Nuevo León（城市示意点）",
+  "latitude": 25.67,
+  "longitude": -100.46,
+  "fit": "可开发候选",
+  "signal": "官网确认自主制造用于牛皮纸袋及瓦楞纸箱的水性柔印油墨。",
+  "checkedAt": "2026-12-04",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "demandSideReason": "可初评 NL-8260 在纸张柔印油墨中的附着表现。采购意向未经确认。",
+  "targetCompanyTypeId": "nl8260-paper-coatings-manufacturer",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-04",
+    "conclusion": "所审官网目录列售成品柔印油墨，未见对外供应同类氯化聚烯烃附着促进原料。"
+  },
+  "contact": {
+    "label": "公司公开电话与官网表单",
+    "phone": "81 21050004",
+    "contactUrl": "https://www.tintaslink.com/contacto"
+  },
+  "source": {
+    "label": "产品与纸张基材",
+    "url": "https://www.tintaslink.com/productos"
+  },
+  "companyEvidence": {
+    "sourceName": "产品与纸张基材",
+    "applicationLayer": "tds-verified",
+    "applicationId": "nl8260-paper-coatings",
+    "verifiedAt": "2026-12-04",
+    "statement": "官网确认自主制造用于牛皮纸袋及瓦楞纸箱的水性柔印油墨。",
+    "sourceUrl": "https://www.tintaslink.com/productos"
+  },
+  "profile": {
+    "website": "https://www.tintaslink.com/",
+    "contactPage": "https://www.tintaslink.com/contacto",
+    "generalPhone": "81 21050004",
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "公司制造业务",
+        "url": "https://www.tintaslink.com/acerca-de-nosotros"
+      },
+      {
+        "label": "产品与纸张基材",
+        "url": "https://www.tintaslink.com/productos"
+      },
+      {
+        "label": "公开电话与表单",
+        "url": "https://www.tintaslink.com/contacto"
+      },
+      {
+        "label": "经营地址名录",
+        "url": "https://www.cosmos.com.mx/empresa/tintas-link-hbbz.html"
+      }
+    ],
+    "address": "Movimiento Obrero 200-B9, Fraccionamiento Las Vivenzias, Santa Catarina, Nuevo León, México（名录经营地址）",
+    "generalPhoneEvidence": {
+      "company": "Tintas Link",
+      "value": "81 21050004",
+      "kind": "general",
+      "publicBusiness": true,
+      "verifiedAt": "2026-12-04",
+      "sources": [
+        {
+          "label": "公开电话与表单",
+          "url": "https://www.tintaslink.com/contacto",
+          "summary": "官网页脚公开公司电话。"
+        }
+      ]
+    }
+  },
+  "outreachDraft": {
+    "companyId": "tintas-link-santa-catarina",
+    "companyFact": "You manufacture water-based flexographic inks for kraft paper sacks and corrugated boxes.",
+    "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+    "body": "Hi Tintas Link Team,\n\nYou manufacture water-based flexographic inks for kraft paper sacks and corrugated boxes.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne chlorinated polyolefin adhesion promoter for evaluating ink adhesion to paper.\n\nWould your technical team review its TDS for an initial evaluation?\n\nIf a colleague handles raw material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "bodyWordCount": 77,
+    "verifiedAt": "2026-12-04",
+    "format": "brief-introduction-20261127",
+    "productId": "nl-8260",
+    "evidenceUrl": "https://www.tintaslink.com/productos"
+  }
 }]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
