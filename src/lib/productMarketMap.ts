@@ -73411,4 +73411,88 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "verifiedAt": "2026-12-04",
     "bodyWordCount": 77
   }
+},{
+  "id": "pinturas-brizz-la-cisterna",
+  "company": "Pinturas Brizz SpA",
+  "productId": "nl-h-860",
+  "country": "Chile",
+  "countryZh": "智利",
+  "city": "La Cisterna, Santiago（市镇示意点）",
+  "latitude": -33.53,
+  "longitude": -70.66,
+  "checkedAt": "2026-12-04",
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "signal": "在智利制造装饰和工业涂料，水性聚氨酯清漆用于木材。",
+  "demandSideReason": "自行配制水性木器涂料，可评估 NL-H-860 在配方中的润湿与渗透作用。",
+  "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-04",
+    "conclusion": "官网介绍为家族涂料制造企业，所查目录涵盖成品漆、木器清漆与封闭剂，未见供应同类水性氯化聚丙烯分散体。"
+  },
+  "contact": {
+    "label": "公司公开业务邮箱",
+    "email": "Contactos@pinturasbrizz.cl",
+    "contactUrl": "https://pinturasbrizz.cl/product-category/pinturas-base/"
+  },
+  "source": {
+    "label": "水性聚氨酯木器清漆技术及安全资料",
+    "url": "https://pinturasbrizz.cl/wp-content/uploads/2024/07/Ficha-Tecnica-Barniz-Poliuretano-Al-Agua.pdf"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "nlh860-wood-coatings",
+    "statement": "在智利制造装饰和工业涂料，水性聚氨酯清漆用于木材。",
+    "sourceName": "水性聚氨酯木器清漆技术及安全资料",
+    "sourceUrl": "https://pinturasbrizz.cl/wp-content/uploads/2024/07/Ficha-Tecnica-Barniz-Poliuretano-Al-Agua.pdf",
+    "verifiedAt": "2026-12-04"
+  },
+  "profile": {
+    "website": "https://pinturasbrizz.cl/",
+    "contactPage": "https://pinturasbrizz.cl/product-category/pinturas-base/",
+    "address": "Calle El Parrón 0862, La Cisterna, Santiago, Chile",
+    "generalEmail": "Contactos@pinturasbrizz.cl",
+    "generalEmailEvidence": {
+      "company": "Pinturas Brizz SpA",
+      "value": "Contactos@pinturasbrizz.cl",
+      "kind": "general",
+      "publicBusiness": true,
+      "verifiedAt": "2026-12-04",
+      "sources": [
+        {
+          "label": "官网产品目录与公司业务联系方式",
+          "url": "https://pinturasbrizz.cl/product-category/pinturas-base/",
+          "summary": "公司官网页脚将邮箱与圣地亚哥办公地址一同列出。"
+        }
+      ]
+    },
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "水性聚氨酯木器清漆技术及安全资料",
+        "url": "https://pinturasbrizz.cl/wp-content/uploads/2024/07/Ficha-Tecnica-Barniz-Poliuretano-Al-Agua.pdf"
+      },
+      {
+        "label": "官网产品目录与公司业务联系方式",
+        "url": "https://pinturasbrizz.cl/product-category/pinturas-base/"
+      },
+      {
+        "label": "公司制造业务",
+        "url": "https://pinturasbrizz.cl/about-us-3/"
+      }
+    ]
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "pinturas-brizz-la-cisterna",
+    "productId": "nl-h-860",
+    "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+    "body": "Hi Pinturas Brizz SpA Team,\n\nYour water-based polyurethane varnish is formulated for wood.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based chlorinated polypropylene dispersion for evaluating wetting and penetration in waterborne wood coatings.\n\nWould your technical team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your water-based polyurethane varnish is formulated for wood.",
+    "evidenceUrl": "https://pinturasbrizz.cl/wp-content/uploads/2024/07/Ficha-Tecnica-Barniz-Poliuretano-Al-Agua.pdf",
+    "verifiedAt": "2026-12-04",
+    "bodyWordCount": 75
+  }
 }]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

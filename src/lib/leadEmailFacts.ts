@@ -874,6 +874,7 @@ export const leadEmailFacts: Record<string, string> = {
   'ekmen-plastik-tuzla': "Your team manufactures soft PVC granules for hoses and develops custom formulations for individual applications.",
   'celco-villa-nueva': "Your two-component epoxy-polyamide enamel is used on storage tanks and machinery.",
   'drvoplast-buzet': "You manufacture soft PVC granules for extrusion and injection moulding, with grades starting at 50 Shore A.",
+  "pinturas-brizz-la-cisterna": "Your water-based polyurethane varnish is formulated for wood.",
   "millpolimeros-ambato": "You manufacture flexible PVC compounds for footwear and electrical cables in Ambato.",
   "bacanas-montevideo": "Your clear satin water-based varnish protects painted furniture and can be applied to wood.",
   'previnil-alverca': 'Your flexible PVC compounds include grades for cable insulation and sheathing.',
