@@ -72923,4 +72923,81 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 81,
     "productId": "elo"
   }
+},
+{
+  "id": "polaris-team-cacak",
+  "company": "Polaris Team DOO",
+  "productId": "nl-8260",
+  "country": "Serbia",
+  "countryZh": "塞尔维亚",
+  "city": "Čačak（城市示意点）",
+  "latitude": 43.89,
+  "longitude": 20.35,
+  "fit": "可开发候选",
+  "signal": "官网确认自行制造水性柔印油墨，目录明确列出纸张和纸板。",
+  "checkedAt": "2026-12-04",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "demandSideReason": "其水性柔印油墨可评估 NL-8260 在纸张上的附着表现。",
+  "targetCompanyTypeId": "nl8260-paper-coatings-manufacturer",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-04",
+    "conclusion": "官网列售成品柔印油墨及胶黏剂，所查目录未见外售同类氯化聚烯烃原料。"
+  },
+  "contact": {
+    "email": "polaristeam032@gmail.com",
+    "label": "公司官网公开业务邮箱及电话",
+    "phone": "032/556-26-26",
+    "contactUrl": "https://www.polaris-team.rs/o-nama"
+  },
+  "source": {
+    "url": "https://www.polaris-team.rs/proizvodi",
+    "label": "水性柔印油墨及纸张、纸板基材"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "sourceUrl": "https://www.polaris-team.rs/proizvodi",
+    "statement": "官网确认自行制造水性柔印油墨，目录明确列出纸张和纸板。",
+    "applicationId": "nl8260-paper-coatings",
+    "sourceName": "水性柔印油墨及纸张、纸板基材",
+    "verifiedAt": "2026-12-04"
+  },
+  "profile": {
+    "address": "Javorska 11, 32103 Čačak",
+    "sources": [
+      {
+        "label": "公司制造业务及联系资料",
+        "url": "https://www.polaris-team.rs/o-nama"
+      },
+      {
+        "url": "https://www.polaris-team.rs/proizvodi",
+        "label": "水性柔印油墨及纸张、纸板基材"
+      }
+    ],
+    "generalPhone": "032/556-26-26",
+    "contactPage": "https://www.polaris-team.rs/o-nama",
+    "website": "https://www.polaris-team.rs/",
+    "departmentEmails": [
+      {
+        "email": "polaristeam032@gmail.com",
+        "source": {
+          "label": "公司官网",
+          "url": "https://www.polaris-team.rs/o-nama"
+        },
+        "department": "General"
+      }
+    ],
+    "contacts": []
+  },
+  "outreachDraft": {
+    "body": "Dear Polaris Team,\n\nYou manufacture water-based flexographic inks for paper and cardboard.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne chlorinated polyolefin adhesion promoter for evaluating ink adhesion to paper.\n\nWould your technical or sourcing team like to review the TDS for an initial evaluation?\n\nIf another colleague evaluates ink raw materials, could you point me to them?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "You manufacture water-based flexographic inks for paper and cardboard.",
+    "productId": "nl-8260",
+    "bodyWordCount": 75,
+    "companyId": "polaris-team-cacak",
+    "evidenceUrl": "https://www.polaris-team.rs/proizvodi",
+    "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+    "verifiedAt": "2026-12-04",
+    "format": "brief-introduction-20261127"
+  }
 }]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
