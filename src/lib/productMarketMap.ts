@@ -73000,4 +73000,85 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "verifiedAt": "2026-12-04",
     "format": "brief-introduction-20261127"
   }
+},
+{
+  "id": "drvoplast-buzet",
+  "productId": "elo",
+  "company": "Drvoplast d.d. Buzet",
+  "country": "Croatia",
+  "countryZh": "克罗地亚",
+  "city": "Buzet（城市示意点）",
+  "latitude": 45.41,
+  "longitude": 13.97,
+  "fit": "可开发候选",
+  "signal": "公司在 Buzet 自制用于挤出和注塑的软质 PVC 粒料，最低硬度为 50 Shore A。",
+  "checkedAt": "2026-12-04",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "demandSideReason": "软质 PVC 配混生产商，可评估 ELO 的辅助增塑用途。",
+  "targetCompanyTypeId": "pvc-compound-manufacturer",
+  "supplierCompetitorCheck": {
+    "conclusion": "官网产品目录列有型材、PVC 粒料、注塑与模具，未见对外供应同类环氧化油。",
+    "checkedAt": "2026-12-04"
+  },
+  "contact": {
+    "label": "官网公开业务邮箱及电话",
+    "email": "drvoplast@drvoplast.com.hr",
+    "phone": "+385 (0) 52 662 868",
+    "contactUrl": "https://www.drvoplast.com.hr/pvc-granulat-2/"
+  },
+  "source": {
+    "label": "软质 PVC 粒料产品页",
+    "url": "https://www.drvoplast.com.hr/pvc-granulat-2/"
+  },
+  "companyEvidence": {
+    "sourceName": "软质 PVC 粒料产品页",
+    "statement": "公司在 Buzet 自制用于挤出和注塑的软质 PVC 粒料，最低硬度为 50 Shore A。",
+    "sourceUrl": "https://www.drvoplast.com.hr/pvc-granulat-2/",
+    "verifiedAt": "2026-12-04",
+    "applicationId": "elo-pvc-plasticizer",
+    "applicationLayer": "market-extended"
+  },
+  "profile": {
+    "contacts": [],
+    "generalPhone": "+385 (0) 52 662 868",
+    "contactPage": "https://www.drvoplast.com.hr/pvc-granulat-2/",
+    "departmentEmails": [
+      {
+        "department": "General",
+        "source": {
+          "label": "软质 PVC 粒料产品页",
+          "url": "https://www.drvoplast.com.hr/pvc-granulat-2/"
+        },
+        "email": "drvoplast@drvoplast.com.hr"
+      }
+    ],
+    "address": "Ivana Sancina 3, 52420 Buzet, Hrvatska",
+    "sources": [
+      {
+        "label": "软质 PVC 粒料产品页",
+        "url": "https://www.drvoplast.com.hr/pvc-granulat-2/"
+      },
+      {
+        "url": "https://www.drvoplast.com.hr/o-nama/",
+        "label": "公司与生产业务"
+      },
+      {
+        "url": "https://infobiz.fina.hr/tvrtka/drvoplast-d-d/OIB-99521876871",
+        "label": "经营主体登记"
+      }
+    ],
+    "website": "https://www.drvoplast.com.hr/"
+  },
+  "outreachDraft": {
+    "companyId": "drvoplast-buzet",
+    "companyFact": "You manufacture soft PVC granules for extrusion and injection moulding, with grades starting at 50 Shore A.",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Dear Drvoplast Team,\n\nYou manufacture soft PVC granules for extrusion and injection moulding, with grades starting at 50 Shore A.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply epoxidized linseed oil for evaluating secondary plasticization in flexible PVC compounds.\n\nWould your technical team be interested in reviewing the TDS for an initial evaluation?\n\nIf another colleague evaluates plasticizers, could you point me to them?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "bodyWordCount": 78,
+    "verifiedAt": "2026-12-04",
+    "format": "brief-introduction-20261127",
+    "productId": "elo",
+    "evidenceUrl": "https://www.drvoplast.com.hr/pvc-granulat-2/"
+  }
 }]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
