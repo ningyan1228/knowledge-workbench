@@ -72735,4 +72735,107 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "productId": "elo",
     "evidenceUrl": "https://www.grupoandina.pe/linea-deproductos"
   }
+},
+{
+  "id": "celco-villa-nueva",
+  "company": "Celulosas y Colorantes de Guatemala, Sociedad Anónima (Pinturas CELCO)",
+  "productId": "elo",
+  "country": "Guatemala",
+  "countryZh": "危地马拉",
+  "city": "Villa Nueva（城市示意点）",
+  "latitude": 14.526,
+  "longitude": -90.588,
+  "fit": "可开发候选",
+  "signal": "官网确认制造涂料；同一法人技术表列出用于机械及储罐的双组分环氧聚酰胺面漆。",
+  "checkedAt": "2026-12-04",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "demandSideReason": "工业涂料制造商，可初步评估 ELO 对配方柔韧性的影响。采购及相容性未经确认。",
+  "targetCompanyTypeId": "elo-anticorrosion-coating-formulator",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-04",
+    "conclusion": "所查公司介绍、成品技术表及目录展示成品涂料，未发现对外销售同类环氧化油。"
+  },
+  "contact": {
+    "label": "官网销售邮箱及业务电话",
+    "email": "ventas@celcodeguatemala.com",
+    "phone": "+502 6644 2100",
+    "contactUrl": "https://www.celcodeguatemala.com/contacto/"
+  },
+  "source": {
+    "label": "CELCO 工业环氧面漆技术表",
+    "url": "https://www.celcodeguatemala.com/wp-content/uploads/2024/02/HT-Esmalte-Epoxico.pdf"
+  },
+  "companyEvidence": {
+    "sourceName": "CELCO 工业环氧面漆技术表",
+    "applicationLayer": "market-extended",
+    "applicationId": "elo-anticorrosion-coating-research",
+    "verifiedAt": "2026-12-04",
+    "statement": "官网确认制造涂料；同一法人技术表列出用于机械及储罐的双组分环氧聚酰胺面漆。",
+    "sourceUrl": "https://www.celcodeguatemala.com/wp-content/uploads/2024/02/HT-Esmalte-Epoxico.pdf"
+  },
+  "profile": {
+    "website": "https://www.celcodeguatemala.com/",
+    "contactPage": "https://www.celcodeguatemala.com/contacto/",
+    "generalPhone": "+502 6644 2100",
+    "contacts": [],
+    "departmentEmails": [
+      {
+        "department": "Sales",
+        "email": "ventas@celcodeguatemala.com",
+        "source": {
+          "label": "官网销售部门邮箱",
+          "url": "https://www.celcodeguatemala.com/contacto/"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "CELCO 工业环氧面漆技术表",
+        "url": "https://www.celcodeguatemala.com/wp-content/uploads/2024/02/HT-Esmalte-Epoxico.pdf"
+      },
+      {
+        "label": "公司制造业务",
+        "url": "https://www.celcodeguatemala.com/nosotros/"
+      },
+      {
+        "label": "成品目录",
+        "url": "https://www.celcodeguatemala.com/productos/"
+      },
+      {
+        "label": "公开销售渠道",
+        "url": "https://www.celcodeguatemala.com/contacto/"
+      },
+      {
+        "label": "ELO 防护涂料独立研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8588247/"
+      }
+    ],
+    "address": "1a. Avenida A 2-65, Zona 6, Villa Nueva",
+    "generalPhoneEvidence": {
+      "company": "Celulosas y Colorantes de Guatemala, Sociedad Anónima (Pinturas CELCO)",
+      "value": "+502 6644 2100",
+      "kind": "general",
+      "publicBusiness": true,
+      "verifiedAt": "2026-12-04",
+      "sources": [
+        {
+          "url": "https://www.celcodeguatemala.com/contacto/",
+          "summary": "公司公开总机",
+          "label": "CELCO 联系页"
+        }
+      ]
+    }
+  },
+  "outreachDraft": {
+    "companyId": "celco-villa-nueva",
+    "companyFact": "Your two-component epoxy-polyamide enamel is used on storage tanks and machinery.",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Hi Celulosas y Colorantes de Guatemala, Sociedad Anónima (Pinturas CELCO) Team,\n\nYour two-component epoxy-polyamide enamel is used on storage tanks and machinery.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply epoxidized linseed oil (ELO), a bio-based additive with reactive epoxy groups for evaluating flexibility in coating formulations.\n\nWould your technical team review its TDS for an initial evaluation?\n\nIf another colleague handles raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "bodyWordCount": 86,
+    "verifiedAt": "2026-12-04",
+    "format": "brief-introduction-20261127",
+    "productId": "elo",
+    "evidenceUrl": "https://www.celcodeguatemala.com/wp-content/uploads/2024/02/HT-Esmalte-Epoxico.pdf"
+  }
 }]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

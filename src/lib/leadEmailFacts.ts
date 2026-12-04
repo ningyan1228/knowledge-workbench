@@ -872,4 +872,5 @@ export const leadEmailFacts: Record<string, string> = {
   'tintas-link-santa-catarina': "You manufacture water-based flexographic inks for kraft paper sacks and corrugated boxes.",
   'quimicos-andina-lima': "Your industrial coatings range includes ANDINA EPOXY PRIMER 600 FD, a two-component epoxy polyamide primer.",
   'ekmen-plastik-tuzla': "Your team manufactures soft PVC granules for hoses and develops custom formulations for individual applications.",
+  'celco-villa-nueva': "Your two-component epoxy-polyamide enamel is used on storage tanks and machinery.",
 }
