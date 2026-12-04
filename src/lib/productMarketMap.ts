@@ -73081,4 +73081,83 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "productId": "elo",
     "evidenceUrl": "https://www.drvoplast.com.hr/pvc-granulat-2/"
   }
+},
+{
+  "id": "eurocable-group-jakovlje",
+  "company": "Eurocable Group d.o.o.",
+  "productId": "elo",
+  "country": "Croatia",
+  "countryZh": "克罗地亚",
+  "city": "Jakovlje（城镇示意点）",
+  "latitude": 45.94,
+  "longitude": 15.85,
+  "fit": "可开发候选",
+  "signal": "Jakovlje 工厂按自有配方生产低压电缆用 PVC 粒料。",
+  "checkedAt": "2026-12-04",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "demandSideReason": "自制电缆 PVC 配混料，历史工艺资料列有增塑剂，可评估 ELO 辅助增塑用途。",
+  "targetCompanyTypeId": "pvc-compound-manufacturer",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-04",
+    "conclusion": "官网列售电线、电缆及导体，所查目录未见同类环氧化油产品。"
+  },
+  "contact": {
+    "label": "公司官网公开邮箱",
+    "email": "info@eurocable-group.com",
+    "contactUrl": "https://www.eurocable-group.com/en/contact"
+  },
+  "source": {
+    "url": "https://www.eurocable-group.com/en/company-profile",
+    "label": "公司与自制 PVC 粒料"
+  },
+  "companyEvidence": {
+    "sourceName": "公司与自制 PVC 粒料",
+    "statement": "Jakovlje 工厂按自有配方生产低压电缆用 PVC 粒料。",
+    "sourceUrl": "https://www.eurocable-group.com/en/company-profile",
+    "verifiedAt": "2026-12-04",
+    "applicationId": "elo-pvc-plasticizer",
+    "applicationLayer": "market-extended"
+  },
+  "profile": {
+    "website": "https://www.eurocable-group.com/",
+    "contactPage": "https://www.eurocable-group.com/en/contact",
+    "address": "Jakovljanska 40, 10297 Jakovlje, Hrvatska",
+    "contacts": [],
+    "departmentEmails": [
+      {
+        "department": "General",
+        "email": "info@eurocable-group.com",
+        "source": {
+          "url": "https://www.eurocable-group.com/en/contact",
+          "label": "公司联系方式"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.eurocable-group.com/en/company-profile",
+        "label": "公司与自制 PVC 粒料"
+      },
+      {
+        "url": "https://www.eurocable-group.com/en/contact",
+        "label": "公司联系方式"
+      },
+      {
+        "url": "https://mingo.gov.hr/UserDocsImages/Okoli%C5%A1na%20dozvola/OUZO-postoje%C4%87e/tehnicko-tehnolosko_rjesenje_%28eurocable_group%29.pdf#page=6",
+        "label": "历史工艺文件：PVC 配混及增塑剂"
+      }
+    ]
+  },
+  "outreachDraft": {
+    "companyId": "eurocable-group-jakovlje",
+    "companyFact": "Your Jakovlje plant makes its own PVC granules for low-voltage cables using formulations developed for your production lines.",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Dear Eurocable Team,\n\nYour Jakovlje plant makes its own PVC granules for low-voltage cables using formulations developed for your production lines.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply epoxidized linseed oil for evaluating secondary plasticization in flexible PVC compounds.\n\nWould your technical team like to review the TDS for an initial evaluation?\n\nIf another colleague evaluates plasticizers, could you point me to them?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "bodyWordCount": 78,
+    "verifiedAt": "2026-12-04",
+    "format": "brief-introduction-20261127",
+    "productId": "elo",
+    "evidenceUrl": "https://www.eurocable-group.com/en/company-profile"
+  }
 }]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
