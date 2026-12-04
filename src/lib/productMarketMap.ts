@@ -73495,4 +73495,85 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "verifiedAt": "2026-12-04",
     "bodyWordCount": 75
   }
-}]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
+}]).concat([{
+  "id": "vuong-phat-ink-ho-chi-minh",
+  "company": "Công ty TNHH Vượng Phát Ink",
+  "productId": "cpp-cpo",
+  "country": "Vietnam",
+  "countryZh": "越南",
+  "city": "Ho Chi Minh City（城市级示意点）",
+  "latitude": 10.8231,
+  "longitude": 106.6297,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "cpp-solvent-ink-manufacturer",
+  "signal": "自主生产用于PE、PP、PET、OPP等薄膜的凹印墨，提供配套稀释溶剂及研发配色服务。",
+  "demandSideReason": "自主生产用于PE、PP、PET、OPP等薄膜的凹印墨，提供配套稀释溶剂及研发配色服务。 可按用户CPP/CPO指南的PP附着方向评估油墨配方用途，实际需求与配方适用性待确认。",
+  "checkedAt": "2026-12-04",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-04",
+    "conclusion": "独立复读已存首页及介绍页，另读完整产品目录和凹印墨详情。目录覆盖成品凹印墨、Solvent Dye、溶剂、PVC薄膜、泵和印刷设备，说明自主生产和研发配色。已读目录未见CPP/CPO、MAH改性聚烯烃或同类附着树脂原料外售。此前介绍页笼统原塑料业务疑点按当前具体目录核对，薄膜与通用塑料不能自动等同所选树脂同行。仅作有限公开范围排查，不宣称读过隐藏目录、SDS或工商股权。Vượng Phát/Vuong Phat/mucinbaobi同一账户跨产品查重，当前878家无同名同域匹配。台湾技术描述不据以推台湾主体或母公司。无实际采购、使用CPP或配方相容证据，不转述客户自报出口、食品接触、性能认证为我方承诺。"
+  },
+  "contact": {
+    "label": "官网公司通用业务邮箱；未核验具名采购联系人",
+    "email": "info@mucinbaobi.com",
+    "contactUrl": "https://www.mucinbaobi.com/san-pham"
+  },
+  "source": {
+    "label": "Vượng Phát Ink official gravure-ink manufacturing and PP film product page",
+    "url": "https://www.mucinbaobi.com/san-pham/muc-in-ong-dong-vuong-phat"
+  },
+  "companyEvidence": {
+    "applicationLayer": "market-extended",
+    "applicationId": "cpp-pp-printing-ink",
+    "statement": "自主生产用于PE、PP、PET、OPP等薄膜的凹印墨，提供配套稀释溶剂及研发配色服务。",
+    "sourceName": "Vượng Phát Ink official gravure-ink manufacturing and PP film product page",
+    "sourceUrl": "https://www.mucinbaobi.com/san-pham/muc-in-ong-dong-vuong-phat",
+    "verifiedAt": "2026-12-04"
+  },
+  "profile": {
+    "website": "https://www.mucinbaobi.com/",
+    "contactPage": "https://www.mucinbaobi.com/san-pham",
+    "generalEmail": "info@mucinbaobi.com",
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "Vượng Phát Ink official gravure-ink manufacturing and PP film product page",
+        "url": "https://www.mucinbaobi.com/san-pham/muc-in-ong-dong-vuong-phat"
+      },
+      {
+        "label": "Official full product catalog and public business contact",
+        "url": "https://www.mucinbaobi.com/san-pham"
+      }
+    ],
+    "generalEmailEvidence": {
+      "company": "Công ty TNHH Vượng Phát Ink",
+      "value": "info@mucinbaobi.com",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Official catalog email link and company footer",
+          "url": "https://www.mucinbaobi.com/san-pham",
+          "summary": "Header mailto and company footer publish info@mucinbaobi.com as the corporate business email."
+        }
+      ],
+      "verifiedAt": "2026-12-04"
+    },
+    "address": "60 Nguyễn Thông, Phường Nhiêu Lộc, TP. Hồ Chí Minh. 官网业务地址；地图仅城市示意，不代表工厂门口。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "vuong-phat-ink-ho-chi-minh",
+    "productId": "cpp-cpo",
+    "subject": "MAH-modified CPP/CPO — a brief introduction",
+    "body": "Hi Công ty TNHH Vượng Phát Ink Team,\n\nYour company manufactures gravure inks for PP and OPP plastic packaging films.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply MAH-modified CPP/CPO for PP adhesion-formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your company manufactures gravure inks for PP and OPP plastic packaging films.",
+    "evidenceUrl": "https://www.mucinbaobi.com/san-pham/muc-in-ong-dong-vuong-phat",
+    "verifiedAt": "2026-12-04",
+    "bodyWordCount": 75
+  }
+}
+]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

@@ -881,4 +881,5 @@ export const leadEmailFacts: Record<string, string> = {
   'eurocable-group-jakovlje': "Your Jakovlje plant makes its own PVC granules for low-voltage cables using formulations developed for your production lines.",
   'coblex-leiria': "You manufacture custom thermoplastic compounds, including plasticised flexible PVC grades.",
   'polaris-team-cacak': 'You manufacture water-based flexographic inks for paper and cardboard.',
+  "vuong-phat-ink-ho-chi-minh": "Your company manufactures gravure inks for PP and OPP plastic packaging films.",
 }
