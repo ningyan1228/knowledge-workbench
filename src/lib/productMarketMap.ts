@@ -72439,4 +72439,112 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "productId": "elo",
     "evidenceUrl": "https://pks.com.tr/granuller.html"
   }
+}]).concat([{
+  "id": "ekmen-plastik-tuzla",
+  "company": "Ekmen Plastik Sanayi ve Ticaret Limited Şirketi",
+  "productId": "elo",
+  "country": "Turkey",
+  "countryZh": "土耳其",
+  "city": "Tuzla, İstanbul（地区示意）",
+  "latitude": 40.85,
+  "longitude": 29.3,
+  "fit": "可开发候选",
+  "signal": "Ekmen 自产软质 PVC 粒料，生产软管及电缆用料，并按应用开发配方。",
+  "checkedAt": "2026-12-04",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "demandSideReason": "可在软质 PVC 配方中评估 ELO 的辅助增塑用途。实际使用和采购意向待确认。",
+  "targetCompanyTypeId": "pvc-compound-manufacturer",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-04",
+    "conclusion": "所审官网产品类别及特殊产品均为下游 PVC 配混料，未见同类环氧油增塑剂对外销售。"
+  },
+  "contact": {
+    "label": "采购部门邮箱和公司总机",
+    "email": "satinalma@ekmenplastik.com",
+    "phone": "+90 216 3942550",
+    "contactUrl": "https://ekmenplastik.com/iletisim/"
+  },
+  "source": {
+    "label": "Ekmen 自产 PVC 粒料说明",
+    "url": "https://ekmenplastik.com/pvc-granul-ureticileri/"
+  },
+  "companyEvidence": {
+    "sourceName": "Ekmen 自产 PVC 粒料说明",
+    "applicationLayer": "market-extended",
+    "applicationId": "elo-pvc-plasticizer",
+    "verifiedAt": "2026-12-04",
+    "statement": "Ekmen 自产软质 PVC 粒料，生产软管及电缆用料，并按应用开发配方。",
+    "sourceUrl": "https://ekmenplastik.com/pvc-granul-ureticileri/"
+  },
+  "profile": {
+    "address": "İstanbul Deri Organize Sanayi Bölgesi, Kazlicesme Caddesi No:54 H-1, Tuzla, İstanbul, Türkiye",
+    "website": "https://ekmenplastik.com/",
+    "generalPhone": "+90 216 3942550",
+    "contactPage": "https://ekmenplastik.com/iletisim/",
+    "contacts": [],
+    "departmentEmails": [
+      {
+        "department": "Procurement",
+        "email": "satinalma@ekmenplastik.com",
+        "source": {
+          "label": "Ekmen 官方采购邮箱与总机",
+          "url": "https://ekmenplastik.com/iletisim/"
+        },
+        "emailEvidence": {
+          "company": "Ekmen Plastik Sanayi ve Ticaret Limited Şirketi",
+          "value": "satinalma@ekmenplastik.com",
+          "kind": "department",
+          "publicBusiness": true,
+          "verifiedAt": "2026-12-04",
+          "sources": [
+            {
+              "label": "Ekmen 官方采购邮箱与总机",
+              "url": "https://ekmenplastik.com/iletisim/",
+              "summary": "官网 İletişim 页面分别列出 Satınalma 采购邮箱与 Telefon 总机。"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ekmen 自产 PVC 粒料说明",
+        "url": "https://ekmenplastik.com/pvc-granul-ureticileri/"
+      },
+      {
+        "label": "Ekmen 按用途开发配方的说明",
+        "url": "https://ekmenplastik.com/ozel-urunler/"
+      },
+      {
+        "label": "Ekmen 官方采购邮箱与总机",
+        "url": "https://ekmenplastik.com/iletisim/"
+      }
+    ],
+    "generalPhoneEvidence": {
+      "company": "Ekmen Plastik Sanayi ve Ticaret Limited Şirketi",
+      "value": "+90 216 3942550",
+      "kind": "general",
+      "publicBusiness": true,
+      "verifiedAt": "2026-12-04",
+      "sources": [
+        {
+          "label": "Ekmen 官方采购邮箱与总机",
+          "url": "https://ekmenplastik.com/iletisim/",
+          "summary": "官网 İletişim 页面分别列出 Satınalma 采购邮箱与 Telefon 总机。"
+        }
+      ]
+    }
+  },
+  "outreachDraft": {
+    "companyId": "ekmen-plastik-tuzla",
+    "companyFact": "Your team manufactures soft PVC granules for hoses and develops custom formulations for individual applications.",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Hi Ekmen Plastik Sanayi ve Ticaret Limited Şirketi Team,\n\nYour team manufactures soft PVC granules for hoses and develops custom formulations for individual applications.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply epoxidized linseed oil for evaluation as a secondary plasticizer in flexible PVC formulations.\n\nWould your technical team review its TDS for an initial evaluation?\n\nIf another colleague handles raw material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "bodyWordCount": 85,
+    "verifiedAt": "2026-12-04",
+    "format": "brief-introduction-20261127",
+    "productId": "elo",
+    "evidenceUrl": "https://ekmenplastik.com/pvc-granul-ureticileri/"
+  }
 }]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

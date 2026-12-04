@@ -869,4 +869,5 @@ export const leadEmailFacts: Record<string, string> = {
   'teraplast-saratel': "Your company produces plasticized PVC granules for cable sheathing, footwear soles and hoses.",
   'engler-italia-casnate-con-bernate': "Your AQUAFLEX water-based polyurethane flexographic varnish lists PVC among its substrates.",
   'pks-plastik-bursa': "Your Bursa facility develops PVC granule formulations for cable sheaths, hoses and seals.",
+  'ekmen-plastik-tuzla': "Your team manufactures soft PVC granules for hoses and develops custom formulations for individual applications.",
 }
