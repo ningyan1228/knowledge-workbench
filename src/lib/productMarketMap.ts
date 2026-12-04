@@ -72636,4 +72636,103 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "productId": "nl-8260",
     "evidenceUrl": "https://www.tintaslink.com/productos"
   }
+},
+{
+  "id": "quimicos-andina-lima",
+  "company": "Químicos Andina del Perú S.A.C.",
+  "productId": "elo",
+  "country": "Peru",
+  "countryZh": "秘鲁",
+  "city": "Lima（城市示意点）",
+  "latitude": -12.0464,
+  "longitude": -77.0428,
+  "fit": "可开发候选",
+  "signal": "在利马制造工业涂料；自有目录列有 ANDINA EPOXY PRIMER 600 FD 双组分环氧聚酰胺底漆。",
+  "checkedAt": "2026-12-04",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "demandSideReason": "自产环氧底漆，可评估 ELO 在涂料配方中的柔韧性作用。采购意向未经确认。",
+  "targetCompanyTypeId": "elo-anticorrosion-coating-formulator",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-04",
+    "conclusion": "自有目录为成品底漆、面漆及稀释剂，未见对外销售同类环氧化油；代理涂料与自有产品分别核对。"
+  },
+  "contact": {
+    "label": "官网销售邮箱及业务电话",
+    "email": "ventas@grupoandina.pe",
+    "phone": "919459459",
+    "contactUrl": "https://www.grupoandina.pe/"
+  },
+  "source": {
+    "label": "Andina 自有工业涂料产品目录",
+    "url": "https://www.grupoandina.pe/linea-deproductos"
+  },
+  "companyEvidence": {
+    "sourceName": "Andina 自有工业涂料产品目录",
+    "applicationLayer": "market-extended",
+    "applicationId": "elo-anticorrosion-coating-research",
+    "verifiedAt": "2026-12-04",
+    "statement": "在利马制造工业涂料；自有目录列有 ANDINA EPOXY PRIMER 600 FD 双组分环氧聚酰胺底漆。",
+    "sourceUrl": "https://www.grupoandina.pe/linea-deproductos"
+  },
+  "profile": {
+    "website": "https://www.grupoandina.pe/",
+    "contactPage": "https://www.grupoandina.pe/",
+    "generalPhone": "919459459",
+    "contacts": [],
+    "departmentEmails": [
+      {
+        "department": "Sales",
+        "email": "ventas@grupoandina.pe",
+        "source": {
+          "label": "Andina 官网销售联系入口",
+          "url": "https://www.grupoandina.pe/"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Andina 自有工业涂料产品目录",
+        "url": "https://www.grupoandina.pe/linea-deproductos"
+      },
+      {
+        "label": "Andina 官网销售联系入口",
+        "url": "https://www.grupoandina.pe/"
+      },
+      {
+        "label": "企业访谈：利马工厂及代理业务",
+        "url": "https://gestion.pe/economia/empresas/de-ferreterias-a-grandes-obras-la-estrategia-que-pinta-el-futuro-de-quimicos-andina-noticia/"
+      },
+      {
+        "label": "ELO 防护涂料独立研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8588247/"
+      }
+    ],
+    "address": "Lima, Peru（仅城市级；工厂街址未核实）",
+    "generalPhoneEvidence": {
+      "company": "Químicos Andina del Perú S.A.C.",
+      "value": "919459459",
+      "kind": "general",
+      "publicBusiness": true,
+      "verifiedAt": "2026-12-04",
+      "sources": [
+        {
+          "label": "Andina 官网销售联系入口",
+          "url": "https://www.grupoandina.pe/",
+          "summary": "官网列示业务电话。"
+        }
+      ]
+    }
+  },
+  "outreachDraft": {
+    "companyId": "quimicos-andina-lima",
+    "companyFact": "Your industrial coatings range includes ANDINA EPOXY PRIMER 600 FD, a two-component epoxy polyamide primer.",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Hi Químicos Andina del Perú S.A.C. Team,\n\nYour industrial coatings range includes ANDINA EPOXY PRIMER 600 FD, a two-component epoxy polyamide primer.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply epoxidized linseed oil (ELO), an epoxy-functional additive for evaluating flexibility in coating formulations.\n\nWould your technical team review its TDS for an initial evaluation?\n\nIf another colleague handles raw material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "bodyWordCount": 83,
+    "verifiedAt": "2026-12-04",
+    "format": "brief-introduction-20261127",
+    "productId": "elo",
+    "evidenceUrl": "https://www.grupoandina.pe/linea-deproductos"
+  }
 }]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

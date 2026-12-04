@@ -870,5 +870,6 @@ export const leadEmailFacts: Record<string, string> = {
   'engler-italia-casnate-con-bernate': "Your AQUAFLEX water-based polyurethane flexographic varnish lists PVC among its substrates.",
   'pks-plastik-bursa': "Your Bursa facility develops PVC granule formulations for cable sheaths, hoses and seals.",
   'tintas-link-santa-catarina': "You manufacture water-based flexographic inks for kraft paper sacks and corrugated boxes.",
+  'quimicos-andina-lima': "Your industrial coatings range includes ANDINA EPOXY PRIMER 600 FD, a two-component epoxy polyamide primer.",
   'ekmen-plastik-tuzla': "Your team manufactures soft PVC granules for hoses and develops custom formulations for individual applications.",
 }
