@@ -72343,4 +72343,100 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "productId": "nl-8260",
     "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction"
   }
+}]).concat([{
+  "id": "pks-plastik-bursa",
+  "company": "PKS Plastik Kauçuk Metal Sanayi Ticaret Ltd. Şti.",
+  "productId": "elo",
+  "country": "Turkey",
+  "countryZh": "土耳其",
+  "city": "Nilüfer, Bursa（城市示意）",
+  "latitude": 40.2,
+  "longitude": 29,
+  "fit": "可开发候选",
+  "signal": "PKS 在布尔萨自配 PVC 粒料，用于电缆护套、软管和密封件。",
+  "checkedAt": "2026-12-04",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "demandSideReason": "自配柔性 PVC 的工艺适合初评 ELO 的辅助增塑用途，具体配方及采购意向待确认。",
+  "targetCompanyTypeId": "pvc-compound-manufacturer",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-04",
+    "conclusion": "官网将主营业务列为 PVC 粒料和塑料型材制造；所查产品目录未列同类增塑剂。"
+  },
+  "contact": {
+    "label": "公开业务邮箱和电话",
+    "email": "pks@pks.com.tr",
+    "phone": "+90 224 411 19 35",
+    "contactUrl": "https://pks.com.tr/granuller.html"
+  },
+  "source": {
+    "label": "PKS 自配 PVC 粒料及公开联系方式",
+    "url": "https://pks.com.tr/granuller.html"
+  },
+  "companyEvidence": {
+    "sourceName": "PKS 自配 PVC 粒料及公开联系方式",
+    "applicationLayer": "market-extended",
+    "applicationId": "elo-pvc-plasticizer",
+    "verifiedAt": "2026-12-04",
+    "statement": "PKS 在布尔萨自配 PVC 粒料，用于电缆护套、软管和密封件。",
+    "sourceUrl": "https://pks.com.tr/granuller.html"
+  },
+  "profile": {
+    "address": "Minareliçavuş OSB N.305 Sk. No:2, 16220 Nilüfer, Bursa, Türkiye",
+    "website": "https://pks.com.tr/",
+    "generalEmail": "pks@pks.com.tr",
+    "generalPhone": "+90 224 411 19 35",
+    "contactPage": "https://pks.com.tr/granuller.html",
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "PKS 自配 PVC 粒料及公开联系方式",
+        "url": "https://pks.com.tr/granuller.html"
+      },
+      {
+        "label": "PKS 产品目录与法人说明",
+        "url": "https://pks.com.tr/urunler.html"
+      }
+    ],
+    "generalEmailEvidence": {
+      "company": "PKS Plastik Kauçuk Metal Sanayi Ticaret Ltd. Şti.",
+      "value": "pks@pks.com.tr",
+      "kind": "general",
+      "publicBusiness": true,
+      "verifiedAt": "2026-12-04",
+      "sources": [
+        {
+          "label": "PKS 自配 PVC 粒料及公开联系方式",
+          "url": "https://pks.com.tr/granuller.html",
+          "summary": "公司官网页脚列出业务邮箱和电话。"
+        }
+      ]
+    },
+    "generalPhoneEvidence": {
+      "company": "PKS Plastik Kauçuk Metal Sanayi Ticaret Ltd. Şti.",
+      "value": "+90 224 411 19 35",
+      "kind": "general",
+      "publicBusiness": true,
+      "verifiedAt": "2026-12-04",
+      "sources": [
+        {
+          "label": "PKS 自配 PVC 粒料及公开联系方式",
+          "url": "https://pks.com.tr/granuller.html",
+          "summary": "公司官网页脚列出业务邮箱和电话。"
+        }
+      ]
+    }
+  },
+  "outreachDraft": {
+    "companyId": "pks-plastik-bursa",
+    "companyFact": "Your Bursa facility develops PVC granule formulations for cable sheaths, hoses and seals.",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Hi PKS Plastik Kauçuk Metal Sanayi Ticaret Ltd. Şti. Team,\n\nYour Bursa facility develops PVC granule formulations for cable sheaths, hoses and seals.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply epoxidized linseed oil, a bio-based additive for evaluation as a secondary plasticizer in flexible PVC compounds.\n\nWould your technical team review its TDS for an initial evaluation?\n\nIf a colleague handles raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "bodyWordCount": 86,
+    "verifiedAt": "2026-12-04",
+    "format": "brief-introduction-20261127",
+    "productId": "elo",
+    "evidenceUrl": "https://pks.com.tr/granuller.html"
+  }
 }]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

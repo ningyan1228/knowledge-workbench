@@ -868,4 +868,5 @@ export const leadEmailFacts: Record<string, string> = {
   'alcoplast-bogota': "Your Bogotá team manufactures industrial plastisols, and your website describes their use in molding parts and coating metal components.",
   'teraplast-saratel': "Your company produces plasticized PVC granules for cable sheathing, footwear soles and hoses.",
   'engler-italia-casnate-con-bernate': "Your AQUAFLEX water-based polyurethane flexographic varnish lists PVC among its substrates.",
+  'pks-plastik-bursa': "Your Bursa facility develops PVC granule formulations for cable sheaths, hoses and seals.",
 }
