@@ -74100,4 +74100,114 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 77
   }
 }
+]).concat([{
+  "id": "inkstream-colour-howrah",
+  "company": "Inkstream Colour Private Limited",
+  "productId": "nl-h-860",
+  "country": "India",
+  "countryZh": "印度",
+  "city": "Howrah, West Bengal（城市级示意点）",
+  "latitude": 22.5958,
+  "longitude": 88.2636,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "nlh860-waterborne-inks-manufacturer",
+  "signal": "官网明确自行设计制造窄幅柔印油墨。原厂MARS技术表说明其为水性颜料油墨，用于窄幅柔印及涂布、未涂布纸等自粘标签；2025产品总目录独立列水性Mars/Royal及水性OPV。",
+  "demandSideReason": "官网明确自行设计制造窄幅柔印油墨。原厂MARS技术表说明其为水性颜料油墨，用于窄幅柔印及涂布、未涂布纸等自粘标签；2025产品总目录独立列水性Mars/Royal及水性OPV。 可按NL-H-860 Rev.01在水性油墨中初评颜料润湿与渗透；不是已确认使用、采购或配方适用。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立重读官网完整首页、实际水性油墨及UV胶黏剂/底涂分类页，下载并逐页视觉查看官网链接的2025产品总目录及原厂MARS单页TDS。总目录覆盖UV/UVLED/水性窄幅油墨、UV及水性OPV、UV复合/冷烫胶、网纹辊清洗剂，属于下游印刷配方成品；其中胶类明确为UV复合胶与UV冷烫胶，不将首页一般附着底涂描述推为水性CPP/CPO树脂原料。所读公开产品范围未见水性CPP/CPO、聚烯烃分散体或同类附着促进树脂原料销售，结论限已读范围，不声称隐藏SDS或股权均已核实。原厂PDF为图像页、机器提取为空，实际渲染后视觉核对，不拿空提取当技术证据。TDS保留原始Updated on 02-01-2025，不冒称2026修订或新投产；不采用食品接触、认证有效性、印速或相容性作为我方承诺。官网2004品牌/2018公司沿革按原文保留，不作为独立工商核验。Inkstream/Inkstream Colour Private Limited、inkstreamink.com、Howrah/Tikiapara地址及公开邮箱/电话与885家正式库、私有frontier、终身来源索引和队列无重复；完整历史检索此前仅本轮发现记录。公司名称来自官网，CIN/股权未独立核验；地址是公司明示通讯地址，不冒充已勘验工厂，地图为Howrah城市级示意。NL-H-860仅按Rev01水性油墨功能助剂用途初评润湿/渗透，不推定具体塑料、客户添加剂、配方相容或采购。"
+  },
+  "contact": {
+    "label": "官网公开公司业务邮箱、电话及首页联系区；采购职责未核实",
+    "email": "chinmay@inkstreamink.com",
+    "phone": "+91-9830515768",
+    "contactUrl": "https://inkstreamink.com/"
+  },
+  "source": {
+    "label": "Inkstream original MARS water-based narrow-web flexo ink TDS",
+    "url": "https://inkstreamink.com/wp-content/uploads/2025/07/Product-Data-Sheet-2025-Mars.pdf"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "nlh860-waterborne-inks",
+    "statement": "官网明确自行设计制造窄幅柔印油墨。原厂MARS技术表说明其为水性颜料油墨，用于窄幅柔印及涂布、未涂布纸等自粘标签；2025产品总目录独立列水性Mars/Royal及水性OPV。",
+    "sourceName": "Inkstream original MARS water-based narrow-web flexo ink TDS",
+    "sourceUrl": "https://inkstreamink.com/wp-content/uploads/2025/07/Product-Data-Sheet-2025-Mars.pdf",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://inkstreamink.com/",
+    "contactPage": "https://inkstreamink.com/",
+    "generalEmail": "chinmay@inkstreamink.com",
+    "generalEmailEvidence": {
+      "company": "Inkstream Colour Private Limited",
+      "value": "chinmay@inkstreamink.com",
+      "kind": "named-business",
+      "personName": "Chinmay Samanta",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Inkstream official home Contact and company footer",
+          "url": "https://inkstreamink.com/",
+          "summary": "Official site lists Chinmay Samanta for Kolkata with this exact business email and repeats it in the company contact footer. No job title or purchasing responsibility established; retained as company business route, no named buyer record or personal greeting."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+91-9830515768",
+    "generalPhoneEvidence": {
+      "company": "Inkstream Colour Private Limited",
+      "value": "+91-9830515768",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Inkstream official company contact footer",
+          "url": "https://inkstreamink.com/",
+          "summary": "Company footer explicitly publishes this business number. It is not treated as WhatsApp and no private contact or purchasing role inferred."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "Inkstream original MARS water-based narrow-web flexo ink TDS",
+        "url": "https://inkstreamink.com/wp-content/uploads/2025/07/Product-Data-Sheet-2025-Mars.pdf"
+      },
+      {
+        "label": "Inkstream official manufacture and company contact",
+        "url": "https://inkstreamink.com/"
+      },
+      {
+        "label": "Inkstream water-based ink range",
+        "url": "https://inkstreamink.com/water-based-inks/"
+      },
+      {
+        "label": "Inkstream UV adhesive/primer category",
+        "url": "https://inkstreamink.com/uv-adhesive-primers/"
+      },
+      {
+        "label": "Inkstream 2025 original full product line",
+        "url": "https://inkstreamink.com/wp-content/uploads/2025/07/Product-Line-2025.pdf"
+      }
+    ],
+    "address": "46/7, Chatterjee Para Lane, Tikiapara, Howrah–711101, India. 官网与TDS公开通讯/办公室地址，城市级地图示意；不声称工厂实测位置或工商独立核验。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "inkstream-colour-howrah",
+    "productId": "nl-h-860",
+    "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+    "body": "Hi Inkstream Colour Private Limited Team,\n\nYour Mars water-based inks are designed for narrow-web flexographic printing on coated and uncoated paper labels.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your Mars water-based inks are designed for narrow-web flexographic printing on coated and uncoated paper labels.",
+    "evidenceUrl": "https://inkstreamink.com/wp-content/uploads/2025/07/Product-Data-Sheet-2025-Mars.pdf",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 84
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
