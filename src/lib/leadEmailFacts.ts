@@ -886,4 +886,5 @@ export const leadEmailFacts: Record<string, string> = {
   "sulflex-tintas-icara": "Your company manufactures water-based flexographic inks for cardboard boxes and sacks.",
   "novalake-itaquaquecetuba": "Your company manufactures water-based acrylic varnishes for promotional prints and packaging.",
   "argal-quimica-sao-caetano-do-sul": "Your company produces water-based graphic varnishes for toy and food packaging.",
+  "anatin-tintas-guarulhos": "Your company manufactures anticorrosive coatings, including high-solids and solvent-free epoxy systems.",
 }

@@ -73916,4 +73916,90 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 77
   }
 }
+]).concat([{
+  "id": "anatin-tintas-guarulhos",
+  "company": "ANATIN Tintas Ltda",
+  "productId": "elo",
+  "country": "Brazil",
+  "countryZh": "巴西",
+  "city": "Guarulhos, São Paulo（城市级示意点）",
+  "latitude": -23.4543,
+  "longitude": -46.5337,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "elo-anticorrosion-coating-formulator",
+  "signal": "官网明确自行生产工业及防腐涂料，列低VOC、常规和100%固体环氧、富锌环氧与防腐底漆，并说明高固含及无溶剂产品方向。",
+  "demandSideReason": "官网明确自行生产工业及防腐涂料，列低VOC、常规和100%固体环氧、富锌环氧与防腐底漆，并说明高固含及无溶剂产品方向。 可按ELO环氧功能及配方相关柔韧性方向作初步原料评估；不是已确认使用、相容或采购。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立重读官网结构维护防腐涂料完整原文、实际环氧目录及联系页。公司明确ANATIN Tintas Ltda自行生产工业防腐成品，公开说明其产品范围由环氧、煤焦油环氧、富锌环氧、防腐底漆、有色金属附着底涂、醇酸、硅耐热、丙烯酸、脂肪族聚氨酯等下游体系构成；环氧目录具体列Anapoxi HB系列、Primer Epóxi ER、tar free等。所读公开经营范围未见ELO、ESBO、环氧化植物油、生物基增塑剂或同类原料外售；有色金属附着底涂属于公开下游成品，不据此推定CPP/CPO原料销售。列表总目录请求失败，公司页旧链接404；不冒称读通这些页面，排除结论限已读原文。环氧目录含占位拉丁文，该部分不作产品性能或制造证据；采用结构维护页的明确生产及体系原文，目录具体品名仅辅助。ANATIN/Anatin Tintas Ltda、anatin.com.br、Guarulhos地址及公开电话对照最新main的883家正式库、私有frontier/终身来源索引/队列及历史文件；历史仅协会目录和搜索提及，没有定向公司请求，不另计集团/品牌/厂址。公司商号和Ltda表述来自官网，CNPJ及未披露股权未独立核实；地图为城市级示意。材料仅按ELO涂层功能及已存独立防腐涂层研究应用初评配方相关柔韧性，不推定客户现有添加剂、相容性、采购或耐腐蚀提升。"
+  },
+  "contact": {
+    "label": "官网业务表单、公开电话及明示WhatsApp；未核得业务邮箱",
+    "phone": "+55 11 2413-2077",
+    "contactUrl": "https://anatin.com.br/onde-estamos/"
+  },
+  "source": {
+    "label": "ANATIN official own anticorrosive coating manufacture and epoxy systems",
+    "url": "https://anatin.com.br/tintas-para-estruturas-e-manutencao/"
+  },
+  "companyEvidence": {
+    "applicationLayer": "market-extended",
+    "applicationId": "elo-anticorrosion-coating-research",
+    "statement": "官网明确自行生产工业及防腐涂料，列低VOC、常规和100%固体环氧、富锌环氧与防腐底漆，并说明高固含及无溶剂产品方向。",
+    "sourceName": "ANATIN official own anticorrosive coating manufacture and epoxy systems",
+    "sourceUrl": "https://anatin.com.br/tintas-para-estruturas-e-manutencao/",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://anatin.com.br/",
+    "contactPage": "https://anatin.com.br/onde-estamos/",
+    "generalPhone": "+55 11 2413-2077",
+    "generalPhoneEvidence": {
+      "company": "ANATIN Tintas Ltda",
+      "value": "+55 11 2413-2077",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "ANATIN public business contact page",
+          "url": "https://anatin.com.br/onde-estamos/",
+          "summary": "Official contact page publishes this telephone, Guarulhos business address and a business enquiry form. Separate explicit WhatsApp links also appear in its HTML."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "whatsapp": "https://api.whatsapp.com/send?phone=5511995000112&text=ContatoViaSite",
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "ANATIN official own anticorrosive coating manufacture and epoxy systems",
+        "url": "https://anatin.com.br/tintas-para-estruturas-e-manutencao/"
+      },
+      {
+        "label": "ANATIN epoxy finished-product range",
+        "url": "https://anatin.com.br/tintas-epoxi/"
+      },
+      {
+        "label": "ANATIN official business enquiry form and WhatsApp links",
+        "url": "https://anatin.com.br/onde-estamos/"
+      }
+    ],
+    "address": "Rua Guarani D'Oeste, 38, Guarulhos-SP, CEP 07223-270. 官网公开地址，城市级地图示意；CNPJ未独立核验。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "anatin-tintas-guarulhos",
+    "productId": "elo",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Hi ANATIN Tintas Ltda Team,\n\nYour company manufactures anticorrosive coatings, including high-solids and solvent-free epoxy systems.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your company manufactures anticorrosive coatings, including high-solids and solvent-free epoxy systems.",
+    "evidenceUrl": "https://anatin.com.br/tintas-para-estruturas-e-manutencao/",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 73
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
