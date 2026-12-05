@@ -75744,4 +75744,206 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 79
   }
 }
+]).concat([{
+  "id": "jemkon-private-pune",
+  "company": "Jemkon Private Limited",
+  "productId": "elo",
+  "country": "India",
+  "countryZh": "印度",
+  "city": "Pune / Dhanore, Maharashtra（官网制造单元；浦那城市级示意）",
+  "latitude": 18.52,
+  "longitude": 73.86,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "elo-coating-manufacturer",
+  "signal": "官网公司介绍明确自有研发和环氧地坪制造，列Dhanore制造单元；当前防腐环氧底漆页描述用于工业再涂装，技术资料目录另直接提供自有JEMGUARD900双组分环氧混合涂料TDS。",
+  "demandSideReason": "官网公司介绍明确自有研发和环氧地坪制造，列Dhanore制造单元；当前防腐环氧底漆页描述用于工业再涂装，技术资料目录另直接提供自有JEMGUARD900双组分环氧混合涂料TDS。 可据用户ELO TDS涂料用途提出柔韧/树脂改性初评，现用、相容及采购需求未确认。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立完整复读公司介绍、具体防腐环氧底漆页、技术资料索引，以及实际下载的JEMGUARD900两页PDF。About自述制造和研发团队并列具体制造单元，产品页同时称施工服务商，保留制造+施工双重角色，不把全国服务城市当工厂。成品范围为环氧/PU/水性混合地坪、混凝土修补、地坪密封、墙面/屋面涂层、防水、瓷砖胶/填缝与防腐底面漆；索引列18个产品技术入口。原PDF Edition01-Feb-20/Ver03，当前索引仍链接；2页pypdf提取、pypdfium2渲染并逐页目视复读。PDF明确水性环氧混合墙/地/露台涂料和按桶比例混合施工的成套A/B组分，非所售ELO功能原料。3个HTML加1个PDF的有限成品经营范围未识别ELO/ESBO/环氧植物油或同类生物增塑输入外售，ELO涂料潜在配方用途与自主制造方向闭合。未把2020旧TDS的性能、UV/VOC、固化配比、数值或施工相容性转成我方保证，也不把JEMGUARD900的水性结论移到未明载体的防腐底漆。技术资料路径由自有静态HTML中JSON的实际HTTP原链接取得，未执行远程JS；单GET200PDF，无改协议/跳转/重试。通用enquiry邮箱取当前About可见页脚，不采用2020PDF的旧info邮箱/座机替代；Marketing/HR/PurchaseLogistics页头链接只有空mailto，不伪造部门地址或负责人。未核工厂实地/股权/ISO认证，也未审18份全部PDF。同行排除针对所选ELO/ESBO/环氧植物油及同类生物增塑功能原料；现用和采购未确认。下游双组分涂料的环氧树脂A组分/固化剂B组分不自动等于ELO同类原料外售；已读有限经营范围不能冒充全SKU、全部关联方或工商实地审计。"
+  },
+  "contact": {
+    "label": "官网公开通用业务邮箱、电话；采购负责人未核实",
+    "email": "enquiry@jemkon.com",
+    "phone": "+91 89567 40753",
+    "contactUrl": "https://jemkon.com/about-us/"
+  },
+  "source": {
+    "label": "Jemkon original anti-corrosive epoxy primer and industrial refinish application",
+    "url": "https://jemkon.com/anti-corrosive-epoxy-primer/"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "coatings",
+    "statement": "官网公司介绍明确自有研发和环氧地坪制造，列Dhanore制造单元；当前防腐环氧底漆页描述用于工业再涂装，技术资料目录另直接提供自有JEMGUARD900双组分环氧混合涂料TDS。",
+    "sourceName": "Jemkon original anti-corrosive epoxy primer and industrial refinish application",
+    "sourceUrl": "https://jemkon.com/anti-corrosive-epoxy-primer/",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://jemkon.com/",
+    "contactPage": "https://jemkon.com/about-us/",
+    "generalEmail": "enquiry@jemkon.com",
+    "generalEmailEvidence": {
+      "company": "Jemkon Private Limited",
+      "value": "enquiry@jemkon.com",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Jemkon Private Limited official public company business contacts",
+          "url": "https://jemkon.com/about-us/",
+          "summary": "Own visible business footer explicitly publishes enquiry@jemkon.com and +91 89567 40753. General company routes;no named procurement person or deliverability verification."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+91 89567 40753",
+    "generalPhoneEvidence": {
+      "company": "Jemkon Private Limited",
+      "value": "+91 89567 40753",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Jemkon Private Limited official public company business contacts",
+          "url": "https://jemkon.com/about-us/",
+          "summary": "Own visible business footer explicitly publishes enquiry@jemkon.com and +91 89567 40753. General company routes;no named procurement person or deliverability verification."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "Jemkon Private Limited original document 1",
+        "url": "https://jemkon.com/about-us/"
+      },
+      {
+        "label": "Jemkon Private Limited original document 2",
+        "url": "https://jemkon.com/anti-corrosive-epoxy-primer/"
+      },
+      {
+        "label": "Jemkon Private Limited original document 3",
+        "url": "https://jemkon.com/technical-data-sheet/"
+      },
+      {
+        "label": "Jemkon Private Limited original document 4",
+        "url": "http://www.jemkon.com/wp-content/uploads/2022/09/JEMGUARD-900-VER.3.pdf"
+      }
+    ],
+    "address": "Office: Plot No1, Survey795/2, Opp.Mahindra Gate2, Subhashwadi, Nighoje-TalawadeRoad, Nighoje, Chakan, Pune410501；Manufacturing Unit: GAT63, Dhanore-NirgudiRoad, Dhanore, TalKhed, Pune412105, Maharashtra, India。地图18.52,73.86仅浦那城市级示意，非上述办公室或厂门实测。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "jemkon-private-pune",
+    "productId": "elo",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Hi Jemkon Private Limited Team,\n\nYour anti-corrosive epoxy primer is described for industrial refinish applications.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your anti-corrosive epoxy primer is described for industrial refinish applications.",
+    "evidenceUrl": "https://jemkon.com/anti-corrosive-epoxy-primer/",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 72
+  }
+},
+{
+  "id": "mahadev-indocryl-ghaziabad",
+  "company": "Mahadev Construction Chemicals (Indocryl)",
+  "productId": "elo",
+  "country": "India",
+  "countryZh": "印度",
+  "city": "Mohan Nagar, Ghaziabad, Uttar Pradesh（公开总部；地图为印度国家级示意）",
+  "latitude": 20.5937,
+  "longitude": 78.9629,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "elo-coating-manufacturer",
+  "signal": "Indocryl官网自述为Mahadev Construction Chemicals工业业务，明确从化学配方到现场施工的自主制造；INDO710详情原文为工业空间用双组分无溶剂环氧涂料。",
+  "demandSideReason": "Indocryl官网自述为Mahadev Construction Chemicals工业业务，明确从化学配方到现场施工的自主制造；INDO710详情原文为工业空间用双组分无溶剂环氧涂料。 可据用户ELO TDS涂料用途提出柔韧/树脂改性初评，现用、相容及采购需求未确认。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立完整复读官网Home和实际INDO710产品页。Home明确Indocryl为Mahadev Construction Chemicals工业业务，从chemical formulation到site application并控制reactor-to-site的制造角色；不是仅由施工行业标签推制造。自述与施工服务并存，未据营销“unlike traders”给出实地核验结论。可见经营范围为环氧地坪和PU混凝土体系，列INDO910/750/710/620/610/510六产品，并有汽车装配、物流、实验室等服务方向；INDO710实际正文确认为双组分无溶剂环氧涂料用于industrial spaces。六款未逐页读取，不能将代码当化学配方。产品页夹有CreateYourFirstProject/ManageProjects平台模板残留，保留质量限制，未作为案例、项目在产或客户证据；Home自述客户、HACCP/GMP/FDA、法律合规、抗菌/耐久等说法均未独立核验，也未搬到公开公司事实/开发信/我方性能。已读有限经营范围正面为成套地坪成品，未识别ELO/ESBO/环氧植物油或同类生物增塑输入外售；不把全部其他未知业务声称已审。总部地址仅MohanNagar区域和通用业务邮箱电话，不推厂址/具名采购/WhatsApp。Mahadev与Indocryl同一账户，不从相似Mahadev企业名或施工客户推集团。未获取客户产品PDF/SDS或工商注册；两HTML都是完整实际原文，按明确自有制造+实际成品+业务入口进行有限准入。同行排除针对所选ELO/ESBO/环氧植物油及同类生物增塑功能原料；现用和采购未确认。下游双组分涂料的环氧树脂A组分/固化剂B组分不自动等于ELO同类原料外售；已读有限经营范围不能冒充全SKU、全部关联方或工商实地审计。"
+  },
+  "contact": {
+    "label": "官网公开通用业务邮箱、电话；采购负责人未核实",
+    "email": "info@indocryl.com",
+    "phone": "+91 97160 53305",
+    "contactUrl": "https://www.indocryl.com/"
+  },
+  "source": {
+    "label": "Indocryl own INDO710 two-component solvent-free industrial epoxy coating",
+    "url": "https://www.indocryl.com/portfolio-collections/featured/indo-710"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "coatings",
+    "statement": "Indocryl官网自述为Mahadev Construction Chemicals工业业务，明确从化学配方到现场施工的自主制造；INDO710详情原文为工业空间用双组分无溶剂环氧涂料。",
+    "sourceName": "Indocryl own INDO710 two-component solvent-free industrial epoxy coating",
+    "sourceUrl": "https://www.indocryl.com/portfolio-collections/featured/indo-710",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://www.indocryl.com/",
+    "contactPage": "https://www.indocryl.com/",
+    "generalEmail": "info@indocryl.com",
+    "generalEmailEvidence": {
+      "company": "Mahadev Construction Chemicals (Indocryl)",
+      "value": "info@indocryl.com",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Mahadev Construction Chemicals (Indocryl) official public company business contacts",
+          "url": "https://www.indocryl.com/",
+          "summary": "Own visible business footer explicitly publishes info@indocryl.com and +91 97160 53305. General company routes;no named procurement person or deliverability verification."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+91 97160 53305",
+    "generalPhoneEvidence": {
+      "company": "Mahadev Construction Chemicals (Indocryl)",
+      "value": "+91 97160 53305",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Mahadev Construction Chemicals (Indocryl) official public company business contacts",
+          "url": "https://www.indocryl.com/",
+          "summary": "Own visible business footer explicitly publishes info@indocryl.com and +91 97160 53305. General company routes;no named procurement person or deliverability verification."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "Mahadev Construction Chemicals (Indocryl) original document 1",
+        "url": "https://www.indocryl.com/"
+      },
+      {
+        "label": "Mahadev Construction Chemicals (Indocryl) original document 2",
+        "url": "https://www.indocryl.com/portfolio-collections/featured/indo-710"
+      }
+    ],
+    "address": "Head Office: Mahadev Construction Chemicals, Mohan Nagar, Ghaziabad, Uttar Pradesh, India。仅公开总部区域，工厂街址及实际厂城未独立披露，不把总部写成已定位厂址。地图20.5937,78.9629沿用印度国家级示意，非Ghaziabad城市或制造厂坐标。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "mahadev-indocryl-ghaziabad",
+    "productId": "elo",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Hi Mahadev Construction Chemicals (Indocryl) Team,\n\nYour INDO 710 is a two-component, solvent-free epoxy coating for industrial spaces.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your INDO 710 is a two-component, solvent-free epoxy coating for industrial spaces.",
+    "evidenceUrl": "https://www.indocryl.com/portfolio-collections/featured/indo-710",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 75
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

@@ -902,4 +902,6 @@ export const leadEmailFacts: Record<string, string> = {
   "luxor-paints-jet-park": "Your AGA 8 primer is designed for spray application onto polypropylene bumpers.",
   "jagannath-colour-inks-vapi": "Your water-based flexographic and gravure inks list PP among their printing substrates.",
   "kout-recubrimientos-barranquilla": "Your KOUT LINING CR 100 is a solvent-free epoxy coating for steel and concrete tank interiors.",
+  "jemkon-private-pune": "Your anti-corrosive epoxy primer is described for industrial refinish applications.",
+  "mahadev-indocryl-ghaziabad": "Your INDO 710 is a two-component, solvent-free epoxy coating for industrial spaces.",
 }
