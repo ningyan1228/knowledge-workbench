@@ -75524,4 +75524,114 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 73
   }
 }
+]).concat([{
+  "id": "jagannath-colour-inks-vapi",
+  "company": "Jagannath Colour Inks Private Limited",
+  "productId": "nl-8260",
+  "country": "India",
+  "countryZh": "印度",
+  "city": "Karvad, Vapi（官网工业园地图示意，非厂门测绘）",
+  "latitude": 20.35385948105322,
+  "longitude": 72.96659311128484,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "nl8260-pp-opp-inks-manufacturer",
+  "signal": "官网Home及About明确Jagannath Colour Inks在印度Vapi自行制造柔版和凹版油墨；独立水性油墨页在Gravure/Flexography工艺下明确列出Kraft paper、LDPE、PP及HM印刷基材，支持水性PP油墨配方评估。",
+  "demandSideReason": "官网Home及About明确Jagannath Colour Inks在印度Vapi自行制造柔版和凹版油墨；独立水性油墨页在Gravure/Flexography工艺下明确列出Kraft paper、LDPE、PP及HM印刷基材，支持水性PP油墨配方评估。 可依据NL-8260用户TDS作附着促进初评；不等于已使用或有当前采购需求。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立复核Home、About、水性油墨、HDPE/PP表印墨和Contact五个官网原文，依据实际可见正文及经营范围判断。产品导航和制造说明覆盖溶剂/水性柔凹墨、PP/PE表印、BOPP/聚酯复合、耐热/冷冻/箔/PVC收缩及专用成品油墨；PP表印页另列JCIPL稀释剂和缓干剂，未核其成分，不能称无配套添加剂外售。限已读业务范围，未识别CPP/CPO、聚烯烃树脂/分散体及同类附着促进配方原料外售；未穷尽全部叶页、TDS/SDS或股权。水性页自身可见基材表有PP，不从另一个PP织物墨页推水性，也不将其未处理PP说明移用于水性产品或我方保证。原始HTML含被注释的主题样例、美国地址/示例人员和醇类稀释段，已与可见内容分开，均不作联系人、体系或制造证据；不使用网页年限、产能和食品相关用途作我方认证或需求证据。公司别称JCIPL与所有产品按同一主体；暂无其他关联集团证据。仅按NL-8260 TDS提出水性PP墨附着配方试验，客户现用、兼容、采购及印刷性能未确认。"
+  },
+  "contact": {
+    "label": "官网公开通用业务邮箱、电话、WhatsApp及联系页；采购负责人未核实",
+    "email": "jagannathcolourinkspvtltd@gmail.com",
+    "phone": "+91 87960 14555",
+    "contactUrl": "https://jagannathcolourinks.com/jagannath_contactus"
+  },
+  "source": {
+    "label": "Jagannath official water-based ink process and PP substrate table",
+    "url": "https://jagannathcolourinks.com/jagannath_waterbased"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "nl8260-pp-opp-inks",
+    "statement": "官网Home及About明确Jagannath Colour Inks在印度Vapi自行制造柔版和凹版油墨；独立水性油墨页在Gravure/Flexography工艺下明确列出Kraft paper、LDPE、PP及HM印刷基材，支持水性PP油墨配方评估。",
+    "sourceName": "Jagannath official water-based ink process and PP substrate table",
+    "sourceUrl": "https://jagannathcolourinks.com/jagannath_waterbased",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://jagannathcolourinks.com/jagannath_home",
+    "contactPage": "https://jagannathcolourinks.com/jagannath_contactus",
+    "generalEmail": "jagannathcolourinkspvtltd@gmail.com",
+    "generalEmailEvidence": {
+      "company": "Jagannath Colour Inks Private Limited",
+      "value": "jagannathcolourinkspvtltd@gmail.com",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Jagannath official Vapi company business contacts",
+          "url": "https://jagannathcolourinks.com/jagannath_contactus",
+          "summary": "VisibleContact prints exact Gmail business mailbox,company phone andPunamjiIndustrialPark address;no named purchasing contact. OfficialHome explicitly linksWhatsApp tosame publishedcompany phone."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+91 87960 14555",
+    "generalPhoneEvidence": {
+      "company": "Jagannath Colour Inks Private Limited",
+      "value": "+91 87960 14555",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Jagannath official Vapi company business contacts",
+          "url": "https://jagannathcolourinks.com/jagannath_contactus",
+          "summary": "VisibleContact prints exact Gmail business mailbox,company phone andPunamjiIndustrialPark address;no named purchasing contact. OfficialHome explicitly linksWhatsApp tosame publishedcompany phone."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "whatsapp": "https://api.whatsapp.com/send?phone=+918796014555&text=Hi, I am contacting you from your website Jagannath Colour Inks Private Limited",
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "Jagannath own ink manufacturing and product-range statement",
+        "url": "https://jagannathcolourinks.com/jagannath_home"
+      },
+      {
+        "label": "Jagannath water-based ink actual PP substrate table",
+        "url": "https://jagannathcolourinks.com/jagannath_waterbased"
+      },
+      {
+        "label": "Jagannath separate HDPE/PP fabric printing-ink application",
+        "url": "https://jagannathcolourinks.com/jagannath_flexohdpe"
+      },
+      {
+        "label": "Jagannath own manufacturing/quality-control description",
+        "url": "https://jagannathcolourinks.com/jagannath_aboutus"
+      },
+      {
+        "label": "Jagannath visible company business contact and industrial-park map",
+        "url": "https://jagannathcolourinks.com/jagannath_contactus"
+      }
+    ],
+    "address": "Contact主体地址：Punamji Industrial Park, Gala15/16, Survey959, DharampurRoad, nearMilestoneIndustrialPark, Karvad, Vapi, Gujarat396195, India。页首另印396191，邮编差异待确认；不改写为已核工商地址。地图取官网联系页PUNAMJI工业园嵌图显示中心，非Jagannath厂门实测；工业园不推为母公司。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "jagannath-colour-inks-vapi",
+    "productId": "nl-8260",
+    "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+    "body": "Hi Jagannath Colour Inks Private Limited Team,\n\nYour water-based flexographic and gravure inks list PP among their printing substrates.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for ink formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your water-based flexographic and gravure inks list PP among their printing substrates.",
+    "evidenceUrl": "https://jagannathcolourinks.com/jagannath_waterbased",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 78
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
