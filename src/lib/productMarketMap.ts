@@ -74347,4 +74347,137 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 79
   }
 }
+]).concat([{
+  "id": "azteca-inks-mexico-city",
+  "company": "Azteca Inks, S.A. de C.V.",
+  "productId": "nl-h-860",
+  "country": "Mexico",
+  "countryZh": "墨西哥",
+  "city": "Mexico City（城市级示意点）",
+  "latitude": 19.4326,
+  "longitude": -99.1332,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "nlh860-waterborne-inks-manufacturer",
+  "signal": "自有Quienes Somos声明制造水性柔印墨，Control de Calidad确认AZTECA INKS,S.A.de C.V.及实际产品质控部门；纸墨原页明确水性体系和铜版纸、热转印纸/卡纸，水性罩光油原页明确按各客户需要配制。",
+  "demandSideReason": "自有Quienes Somos声明制造水性柔印墨，Control de Calidad确认AZTECA INKS,S.A.de C.V.及实际产品质控部门；纸墨原页明确水性体系和铜版纸、热转印纸/卡纸，水性罩光油原页明确按各客户需要配制。 可按NL-H-860 Rev.01提出水性油墨润湿与渗透配方初评；不是已确认使用、需求或配方相容。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立复核五份有效当前自有HTML（QuienesSomos、ControlCalidad、纸张水墨、Barnices水性罩光油、Home）及第六次技术服务请求的验证页。官网制造声明、法名质控部门、实际水性纸墨体系及专门按客户需要配制罩光油共同支持下游配方企业；未声称有独立工商/工厂现场或产能核验。完整主要导航为水性/UV柔印成品墨、金属色印刷墨、罩光油/特殊印刷效果、贴膜/冷烫、二手机械及网纹辊清洗，保留其机械贸易与服务业务，不把它们当自制墨证据或因此认定纯经销。所读经营及产品说明未见外售水性CPP/CPO/PO分散体或同类附着促进原料，排除结论限有效五份原文，不声称穷尽隐藏配方/SDS/股权/未读叶页；浓缩墨类别不自动当聚烯烃树脂原料。第六次HTTP200技术页实际仅Loader/verification内容，已计入六次额度，未取得技术业务正文，不冒充完整六份业务原文、不重试或换提供者。NL-H-860仅按Rev01水性油墨功能助剂初评润湿/渗透，不由纸墨泛化塑料、不承诺纸墨相容或客户采购。当前887正式公司、root、私有frontier/来源索引/队列及全史域名、法名、邮箱、电话均无同一公司；旧Azteca三组命中只是Search。SiteOrigin是主题署名，不是母公司。官网联系地址按通信地点保存，地图仅墨西哥城市级示意。"
+  },
+  "contact": {
+    "label": "官网公开公司业务邮箱、Sales邮箱、联系表单、电话与WhatsApp链接；未核采购负责人",
+    "email": "aztecainks@live.com.mx",
+    "phone": "55 5690 6748",
+    "contactUrl": "https://aztecainks.com/quienes-somos/"
+  },
+  "source": {
+    "label": "Azteca original water-based flexographic paper ink",
+    "url": "https://aztecainks.com/flexografia-base-agua/tinta-para-papel/"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "nlh860-waterborne-inks",
+    "statement": "自有Quienes Somos声明制造水性柔印墨，Control de Calidad确认AZTECA INKS,S.A.de C.V.及实际产品质控部门；纸墨原页明确水性体系和铜版纸、热转印纸/卡纸，水性罩光油原页明确按各客户需要配制。",
+    "sourceName": "Azteca original water-based flexographic paper ink",
+    "sourceUrl": "https://aztecainks.com/flexografia-base-agua/tinta-para-papel/",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://aztecainks.com/",
+    "contactPage": "https://aztecainks.com/quienes-somos/",
+    "generalEmail": "aztecainks@live.com.mx",
+    "generalEmailEvidence": {
+      "company": "Azteca Inks, S.A. de C.V.",
+      "value": "aztecainks@live.com.mx",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Azteca official company footer and contact form",
+          "url": "https://aztecainks.com/quienes-somos/",
+          "summary": "The exact general mailbox, Sales mailbox and business telephone are openly printed together with the Mexico City company address. Shared mailboxes are not named procurement contacts. Actual page includes name/email/phone/message form; no submission."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "55 5690 6748",
+    "generalPhoneEvidence": {
+      "company": "Azteca Inks, S.A. de C.V.",
+      "value": "55 5690 6748",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Azteca official company footer and contact form",
+          "url": "https://aztecainks.com/quienes-somos/",
+          "summary": "The exact general mailbox, Sales mailbox and business telephone are openly printed together with the Mexico City company address. Shared mailboxes are not named procurement contacts. Actual page includes name/email/phone/message form; no submission."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "whatsapp": "https://api.whatsapp.com/send?phone=5215520995930",
+    "contacts": [],
+    "departmentEmails": [
+      {
+        "department": "Sales",
+        "email": "ventas@aztecainks.com",
+        "source": {
+          "label": "Azteca official company footer and contact form",
+          "url": "https://aztecainks.com/quienes-somos/"
+        },
+        "emailEvidence": {
+          "company": "Azteca Inks, S.A. de C.V.",
+          "value": "ventas@aztecainks.com",
+          "kind": "department",
+          "publicBusiness": true,
+          "sources": [
+            {
+              "label": "Azteca official company footer and contact form",
+              "url": "https://aztecainks.com/quienes-somos/",
+              "summary": "The exact general mailbox, Sales mailbox and business telephone are openly printed together with the Mexico City company address. Shared mailboxes are not named procurement contacts. Actual page includes name/email/phone/message form; no submission."
+            }
+          ],
+          "verifiedAt": "2026-12-05"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Azteca original water-based flexographic paper ink",
+        "url": "https://aztecainks.com/flexografia-base-agua/tinta-para-papel/"
+      },
+      {
+        "label": "Azteca own manufacture declaration and company contact",
+        "url": "https://aztecainks.com/quienes-somos/"
+      },
+      {
+        "label": "Azteca legal company name and quality-control area",
+        "url": "https://aztecainks.com/control-de-calidad/"
+      },
+      {
+        "label": "Azteca own customer-formulated aqueous varnishes",
+        "url": "https://aztecainks.com/flexografia-base-agua/barnices-y-especialidades-base-agua/"
+      },
+      {
+        "label": "Azteca current main business and product navigation",
+        "url": "https://aztecainks.com/"
+      }
+    ],
+    "address": "Mérida 11, Col. San Sebastián Tecoloxtitlan, Alcaldía Iztapalapa, C.P.09520, Ciudad de México. 官网通信地址，未独立勘验厂区；地图仅城市级示意。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "azteca-inks-mexico-city",
+    "productId": "nl-h-860",
+    "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+    "body": "Hi Azteca Inks, S.A. de C.V. Team,\n\nYour water-based flexographic inks are designed for coated paper, thermal-transfer substrates and paperboard.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your water-based flexographic inks are designed for coated paper, thermal-transfer substrates and paperboard.",
+    "evidenceUrl": "https://aztecainks.com/flexografia-base-agua/tinta-para-papel/",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 82
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

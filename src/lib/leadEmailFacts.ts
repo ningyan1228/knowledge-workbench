@@ -890,4 +890,5 @@ export const leadEmailFacts: Record<string, string> = {
   "fittycor-bauru": "Your company develops water-based inks for notebook ruling, packaging and flexographic printing.",
   "inkstream-colour-howrah": "Your Mars water-based inks are designed for narrow-web flexographic printing on coated and uncoated paper labels.",
   "avion-inks-morbi": "Your water-based inks support high-speed flexographic printing on shopping and grocery paper bags.",
+  "azteca-inks-mexico-city": "Your water-based flexographic inks are designed for coated paper, thermal-transfer substrates and paperboard.",
 }
