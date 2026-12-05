@@ -904,4 +904,5 @@ export const leadEmailFacts: Record<string, string> = {
   "kout-recubrimientos-barranquilla": "Your KOUT LINING CR 100 is a solvent-free epoxy coating for steel and concrete tank interiors.",
   "jemkon-private-pune": "Your anti-corrosive epoxy primer is described for industrial refinish applications.",
   "mahadev-indocryl-ghaziabad": "Your INDO 710 is a two-component, solvent-free epoxy coating for industrial spaces.",
+  "indokote-industries-manesar": "Your IK-70 solventborne primer is applied directly to polypropylene and TPO plastics before subsequent coatings.",
 }

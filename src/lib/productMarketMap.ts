@@ -75946,4 +75946,105 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 75
   }
 }
+]).concat([{
+  "id": "indokote-industries-manesar",
+  "company": "Indokote Industries Pvt Ltd",
+  "productId": "cpp-cpo",
+  "country": "India",
+  "countryZh": "印度",
+  "city": "IMT Manesar, Gurgaon, Haryana（官网注册办公室及一厂；地图为印度国家级示意）",
+  "latitude": 20.5937,
+  "longitude": 78.9629,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "cpp-plastic-primer-formulator",
+  "signal": "官网IK-70具体产品页说明单组分溶剂型氯化聚烯烃成品底涂，直接喷涂于PP/TPO塑料后接续面漆；公司页明确自行制造汽车及工业涂料、配方定制和研发，联系页列同一公司Manesar及Bawal两厂。",
+  "demandSideReason": "官网IK-70具体产品页说明单组分溶剂型氯化聚烯烃成品底涂，直接喷涂于PP/TPO塑料后接续面漆；公司页明确自行制造汽车及工业涂料、配方定制和研发，联系页列同一公司Manesar及Bawal两厂。 可提出MAH改性CPP/CPO用于PP附着配方初评，现用、相容及采购需求未确认。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立第二次从原始HTML本地完整复读IK70、About和Contact三页，先去除注释与脚本，非Search片段准入。全站共同导航及经营说明显示产品范围为PU/环氧/丙烯酸/改性醇酸底、中、面漆，成品直涂金属漆、环氧罐衬/地坪、硅酸锌/耐热涂层及IK70塑料底涂。IK70虽明载CPO化学类别和adhesion promoter名称，但具体用法为直接施工塑料表面、ConventionalSprayOnly、ReadyToUse及面漆覆涂的成品涂层；不是加入油墨/胶黏剂的原料树脂或配方添加剂，不能仅同名误列同行。有限完整经营范围未识别外售CPP/CPO树脂、聚烯烃分散原料或同类原料级附着促进输入；不冒称全SKU、SDS、品牌联盟及股权已审计。About的技术/原料战略合作未披露供应商身份，不推集团关系或外购CPO事实；不把客户成品CPO、参数、认证/VOC营销转为我方相容或性能保证。当前联系页法定贸易名称IndokoteIndustriesPvtLtd，两厂同一账户；Gurgaon的Level18地址为销售办公室，不写生产厂；未工商注册/现场核厂。已核具体PP/TPO汽车塑料底涂扩展应用和需求侧制造角色，当前采购、MAH含量、树脂来源、相容及替代意向仍未确认。"
+  },
+  "contact": {
+    "label": "官网公开通用业务邮箱、工厂联系电话与联系页；采购负责人未核实",
+    "email": "info@indokote.in",
+    "phone": "+91 124 430 1776",
+    "contactUrl": "https://www.indokote.in/contact-us"
+  },
+  "source": {
+    "label": "Indokote own IK70 ready-to-spray PP/TPO solventborne plastic primer",
+    "url": "https://www.indokote.in/specialities-coatings/miscellaneous-coating/indokote-ik-70"
+  },
+  "companyEvidence": {
+    "applicationLayer": "market-extended",
+    "applicationId": "cpp-pp-tpo-primer",
+    "statement": "官网IK-70具体产品页说明单组分溶剂型氯化聚烯烃成品底涂，直接喷涂于PP/TPO塑料后接续面漆；公司页明确自行制造汽车及工业涂料、配方定制和研发，联系页列同一公司Manesar及Bawal两厂。",
+    "sourceName": "Indokote own IK70 product application and manufacturing/plant originals",
+    "sourceUrl": "https://www.indokote.in/specialities-coatings/miscellaneous-coating/indokote-ik-70",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://www.indokote.in/",
+    "contactPage": "https://www.indokote.in/contact-us",
+    "generalEmail": "info@indokote.in",
+    "generalEmailEvidence": {
+      "company": "Indokote Industries Pvt Ltd",
+      "value": "info@indokote.in",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Indokote official registered office and Plant-1 public business contacts",
+          "url": "https://www.indokote.in/contact-us",
+          "summary": "Contact page associates IndokoteIndustriesPvtLtd registered office/Plant1 atManesar with info@indokote.in and+911244301776. General company routes;not namedbuyer or deliverability proof."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+91 124 430 1776",
+    "generalPhoneEvidence": {
+      "company": "Indokote Industries Pvt Ltd",
+      "value": "+91 124 430 1776",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Indokote official registered office and Plant-1 public business contacts",
+          "url": "https://www.indokote.in/contact-us",
+          "summary": "Contact page associates IndokoteIndustriesPvtLtd registered office/Plant1 atManesar with info@indokote.in and+911244301776. General company routes;not namedbuyer or deliverability proof."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "Indokote IK70 actual PP/TPO finished primer",
+        "url": "https://www.indokote.in/specialities-coatings/miscellaneous-coating/indokote-ik-70"
+      },
+      {
+        "label": "Indokote autonomous coating manufacture and R&D",
+        "url": "https://www.indokote.in/about-us"
+      },
+      {
+        "label": "Indokote legal company name,Plant1/Plant2 and public business contacts",
+        "url": "https://www.indokote.in/contact-us"
+      }
+    ],
+    "address": "Registered office & Plant-1: Indokote Industries Pvt Ltd, Plot93, Sector5, IMTManesar, Gurgaon,Haryana122050,India；Plant-2: Plot160,Sector3,IMTBawal,Rewari,Haryana123501,India。销售办公室Level18,OneHorizonCenter,GolfCourseRoad,DLFPhase5,Gurgaon122002，不当生产厂。地图20.5937,78.9629沿用印度国家级示意，非上述厂门、Manesar或Bawal城市坐标。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "indokote-industries-manesar",
+    "productId": "cpp-cpo",
+    "subject": "MAH-modified CPP/CPO — a brief introduction",
+    "body": "Hi Indokote Industries Pvt Ltd Team,\n\nYour IK-70 solventborne primer is applied directly to polypropylene and TPO plastics before subsequent coatings.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply MAH-modified CPP/CPO for PP adhesion-formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your IK-70 solventborne primer is applied directly to polypropylene and TPO plastics before subsequent coatings.",
+    "evidenceUrl": "https://www.indokote.in/specialities-coatings/miscellaneous-coating/indokote-ik-70",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 76
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
