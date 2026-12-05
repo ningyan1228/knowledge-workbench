@@ -74002,4 +74002,102 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 73
   }
 }
+]).concat([{
+  "id": "fittycor-bauru",
+  "company": "Fittycor",
+  "productId": "nl-h-860",
+  "country": "Brazil",
+  "countryZh": "巴西",
+  "city": "Bauru, São Paulo（城市级示意点）",
+  "latitude": -22.3145,
+  "longitude": -49.0607,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "nlh860-waterborne-inks-manufacturer",
+  "signal": "官网说明自主开发水性笔记本划线、包装及柔版印刷油墨，并提供定制解决方案；产品图卡标注纸箱、纸袋、纸张、热敏卷纸、标签等下游油墨。",
+  "demandSideReason": "官网说明自主开发水性笔记本划线、包装及柔版印刷油墨，并提供定制解决方案；产品图卡标注纸箱、纸袋、纸张、热敏卷纸、标签等下游油墨。 可按用户NL-H-860 Rev.01水性油墨功能助剂用途评估颜料润湿与渗透；体系适用性及采购未确认。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立重读Fittycor完整官网单页原文、产品图卡原始alt及单独下载的辅助产品图卡。公司明确自2015年开展水性包装/柔印油墨开发，现有水性笔记本划线油墨、定制服务及制造油墨使命；按自主开发/配方企业核验，不从目录厂商标签或照片推定自有厂房产权。官网公开12张产品图卡，其中11项为纸箱、纸袋、纸张、热敏卷、炭袋、笔记本和标签等成品油墨方向；辅助产品原图明确网纹辊清洗，不当作水性CPP/CPO树脂原料。所读公开文本、图卡标签及该辅助图原文未见水性CPP/CPO、聚烯烃分散体或同类附着促进树脂原料外售。仅一张辅助图实际下载查看，不冒称所有图片/隐藏目录/SDS均已读。官网所有导航为本页锚点，没有假造多页来源。CPP/CPO所需PP溶剂墨基材/体系未建立，不新增CPP匹配；只按用户NL-H-860Rev01水性油墨润湿/渗透助剂方向独立评估，不推定具体塑料、相容、现有材料或采购。Fittycor、旧JME称谓、域名、Bauru地址、公开邮箱和电话对照884家正式库、私有frontier、终身来源索引及队列无重复；历史命中仅搜索中的企业视频摘要。官网称2006年成立并继承旧JME，历史关系保留且不另设旧品牌账户；未独立确认完整法定名称/CNPJ、隐含股权或认证有效性。地图为城市级示意点，不冒充厂门。"
+  },
+  "contact": {
+    "label": "官网销售部门公开邮箱、表单及明示WhatsApp",
+    "email": "vendas@fittycor.com.br",
+    "phone": "+55 14 3231-2229",
+    "contactUrl": "https://www.fittycor.com.br/#Contato"
+  },
+  "source": {
+    "label": "Fittycor official water-based ink development, products and corporate contact",
+    "url": "https://www.fittycor.com.br/"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "nlh860-waterborne-inks",
+    "statement": "官网说明自主开发水性笔记本划线、包装及柔版印刷油墨，并提供定制解决方案；产品图卡标注纸箱、纸袋、纸张、热敏卷纸、标签等下游油墨。",
+    "sourceName": "Fittycor official water-based ink development, products and corporate contact",
+    "sourceUrl": "https://www.fittycor.com.br/",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://www.fittycor.com.br/",
+    "contactPage": "https://www.fittycor.com.br/#Contato",
+    "generalEmail": "vendas@fittycor.com.br",
+    "generalEmailEvidence": {
+      "company": "Fittycor",
+      "value": "vendas@fittycor.com.br",
+      "kind": "department",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Fittycor company contact/footer and mailto",
+          "url": "https://www.fittycor.com.br/",
+          "summary": "Original official page explicitly publishes vendas@fittycor.com.br as sales business mailbox with Bauru address; no named purchaser inferred."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+55 14 3231-2229",
+    "generalPhoneEvidence": {
+      "company": "Fittycor",
+      "value": "+55 14 3231-2229",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Fittycor official Atendimento contact block",
+          "url": "https://www.fittycor.com.br/",
+          "summary": "Public company contact block explicitly gives this office telephone; WhatsApp is a separate explicit link, not guessed from the number."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "whatsapp": "https://api.whatsapp.com/send?phone=5514996078062",
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "Fittycor official water-based ink development, products and corporate contact",
+        "url": "https://www.fittycor.com.br/"
+      },
+      {
+        "label": "Fittycor auxiliary products: anilox cleaning",
+        "url": "https://www.fittycor.com.br/images/empresa/0360109001697206165.webp"
+      }
+    ],
+    "address": "Rua Leo Greatti Neto 2-120, Distrito Industrial III, Bauru-SP, 17064-857. 官网公开业务地址；城市级地图示意，完整法定名称/CNPJ未独立核验。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "fittycor-bauru",
+    "productId": "nl-h-860",
+    "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+    "body": "Hi Fittycor Team,\n\nYour company develops water-based inks for notebook ruling, packaging and flexographic printing.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your company develops water-based inks for notebook ruling, packaging and flexographic printing.",
+    "evidenceUrl": "https://www.fittycor.com.br/",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 77
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
