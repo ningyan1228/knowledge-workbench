@@ -76153,4 +76153,117 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 82
   }
 }
+]).concat([{
+  "id": "fmprint-vietnam-thuan-giao",
+  "company": "FM PRINT Co., Ltd.",
+  "productId": "nl-h-860",
+  "country": "Vietnam",
+  "countryZh": "越南",
+  "city": "Thuan Giao, Ho Chi Minh City（官网业务地址；地图为越南国家级示意）",
+  "latitude": 14.0583,
+  "longitude": 108.2772,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "nlh860-waterborne-varnishes-manufacturer",
+  "signal": "官网公司介绍明确自有水性光油／水墨制造设施及研发配色实验室；具体产品页列水性亮光／哑光光油用于印后表面涂布，并把水性与UV选项分别列示。",
+  "demandSideReason": "官网公司介绍明确自有水性光油／水墨制造设施及研发配色实验室；具体产品页列水性亮光／哑光光油用于印后表面涂布，并把水性与UV选项分别列示。 可按用户NL-H-860 Rev.01清漆功能助剂用途提出配方润湿/渗透初评，现用、相容及采购需求未确认。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立第二次完整复读6份自有HTML：About、产品总目录、印后处理类别、水性/UV光油具体产品、配套辅助品、印刷化学品。保留自有水性光油/水墨制造与印刷设备、油墨、印版等代理经销双重角色，不将所有外购品牌或UV产品当自制。About明确ourwaterbasedvarnish/waterinkmanufacturingfacility及研发/配色测试中心，产品页实际列waterbasedgloss/mattvarnish选项，闭合水性光油配方制造方向；没有PP/OPP水性墨直接证据，不补NL8260或其他基材匹配。所读经营包括印版、设备、油墨、橡皮布、印后光油/层压胶/粉、减粘/调墨油/催干/防结皮配套及润版、清洗和印版养护品。配套辅助类别有9项主类型和7个具体产品入口，印刷化学品列润版液/无醇润版/IPA/显影/护版/洗车水/橡皮布与胶辊养护/防结皮等实际用途；润湿印版、机器润滑及洗车用途成品，不自动等同外售CPP/CPO/聚烯烃分散体或原料级附着促进输入。有限完整主要经营与已读配套类别未识别所选同类原料外售，未穷尽1000余商品、所有品牌/SDS及隐含成分；不称无添加剂/无原料经销或绝对无同业业务。2011为公司自述前身/设施历史，不冒当前法定主体独立注册日期；3703180697仅自披露税号。关于自主设施的厂址未单独披露，ThuanGiao公开地址是公司业务地址，不当实测制造厂门；经营设备代理关系不是海外母公司股权。各页AI客服/询价按钮未触发，银行账户等附带私人内容不进入公开档案。产品页面2026-07-20更新日不当本轮首次入库日；无PDF/TDS/SDS实际下载，不采用其认证、印量、价格、稳定/耐磨/耐候性能或客户数量做我方保证。NLH860仅用户Rev01水性清漆功能助剂及润湿/渗透初评，不推即用光油现场添加、现用CPO/MAH、配方已相容或采购。"
+  },
+  "contact": {
+    "label": "官网公开通用业务邮箱和电话；采购负责人未核实",
+    "email": "fmprint@fmprint.vn",
+    "phone": "0274-3990238",
+    "contactUrl": "https://fmprint.vn/en/contact/"
+  },
+  "source": {
+    "label": "FMPRINT own water-based gloss and matt varnishes for post-press coating",
+    "url": "https://fmprint.vn/en/products/catalog/water-uv-varnish/"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "nlh860-waterborne-varnishes",
+    "statement": "官网公司介绍明确自有水性光油／水墨制造设施及研发配色实验室；具体产品页列水性亮光／哑光光油用于印后表面涂布，并把水性与UV选项分别列示。",
+    "sourceName": "FMPRINT actual water-based varnish product and own manufacturing disclosure",
+    "sourceUrl": "https://fmprint.vn/en/products/catalog/water-uv-varnish/",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://fmprint.vn/",
+    "contactPage": "https://fmprint.vn/en/contact/",
+    "generalEmail": "fmprint@fmprint.vn",
+    "generalEmailEvidence": {
+      "company": "FM PRINT Co., Ltd.",
+      "value": "fmprint@fmprint.vn",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "FMPRINT actual About and product footers public business contacts",
+          "url": "https://fmprint.vn/en/about/",
+          "summary": "OwnAboutandactualproductfooters explicitlypublish fmprint@fmprint.vn andphone0274-3990238 separatelyfromfax0274-3990237. Generalcompanyroutes,notnamedprocurement/currentdemand or testedcommunication."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "0274-3990238",
+    "generalPhoneEvidence": {
+      "company": "FM PRINT Co., Ltd.",
+      "value": "0274-3990238",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "FMPRINT actual About and product footers public business contacts",
+          "url": "https://fmprint.vn/en/about/",
+          "summary": "OwnAboutandactualproductfooters explicitlypublish fmprint@fmprint.vn andphone0274-3990238 separatelyfromfax0274-3990237. Generalcompanyroutes,notnamedprocurement/currentdemand or testedcommunication."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "FMPRINT own manufacture and company identity",
+        "url": "https://fmprint.vn/en/about/"
+      },
+      {
+        "label": "FMPRINT actual eight main business categories",
+        "url": "https://fmprint.vn/en/products/"
+      },
+      {
+        "label": "FMPRINT postpress finishing materials",
+        "url": "https://fmprint.vn/en/products/post-press-finishing/"
+      },
+      {
+        "label": "FMPRINT actual water-based and UV varnish options",
+        "url": "https://fmprint.vn/en/products/catalog/water-uv-varnish/"
+      },
+      {
+        "label": "FMPRINT auxiliary printing supplies and functions",
+        "url": "https://fmprint.vn/en/products/auxiliary-supplies/"
+      },
+      {
+        "label": "FMPRINT pressroom chemicals and specific uses",
+        "url": "https://fmprint.vn/en/products/printing-chemicals/"
+      }
+    ],
+    "address": "Company disclosed business address:1/478,Group5,HoaLan2Quarter,ThuanGiaoWard,HoChiMinhCity,Vietnam。自有制造设施厂址未单独核实，不将业务地址当厂门；地图14.0583,108.2772仅越南国家级示意，非HoChiMinh/ThuanGiao定位。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "fmprint-vietnam-thuan-giao",
+    "productId": "nl-h-860",
+    "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+    "body": "Hi FM PRINT Co., Ltd. Team,\n\nYour water-based gloss and matt varnishes are used for post-press surface coating.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your water-based gloss and matt varnishes are used for post-press surface coating.",
+    "evidenceUrl": "https://fmprint.vn/en/products/catalog/water-uv-varnish/",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 80
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
