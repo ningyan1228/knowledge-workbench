@@ -901,4 +901,5 @@ export const leadEmailFacts: Record<string, string> = {
   "posa-industries-budumburam": "Your 2K floor coating is described for airport hangars, warehouses and factory floors.",
   "luxor-paints-jet-park": "Your AGA 8 primer is designed for spray application onto polypropylene bumpers.",
   "jagannath-colour-inks-vapi": "Your water-based flexographic and gravure inks list PP among their printing substrates.",
+  "kout-recubrimientos-barranquilla": "Your KOUT LINING CR 100 is a solvent-free epoxy coating for steel and concrete tank interiors.",
 }

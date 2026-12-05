@@ -75634,4 +75634,114 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 78
   }
 }
+]).concat([{
+  "id": "kout-recubrimientos-barranquilla",
+  "company": "KOUT Recubrimientos Especializados S.A.S.",
+  "productId": "elo",
+  "country": "Colombia",
+  "countryZh": "哥伦比亚",
+  "city": "Barranquilla, Atlántico（官网厂城；地图为哥伦比亚国家级示意）",
+  "latitude": 4.57,
+  "longitude": -74.29,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "elo-coating-manufacturer",
+  "signal": "官网公司页明确KOUT在哥伦比亚Barranquilla自主研发、生产工业金属防护涂料；Oil & Gas原文列KOUT LINING CR 100无溶剂环氧罐内衬，用于钢和混凝土罐内壁，并列其自主底漆及面漆。",
+  "demandSideReason": "官网公司页明确KOUT在哥伦比亚Barranquilla自主研发、生产工业金属防护涂料；Oil & Gas原文列KOUT LINING CR 100无溶剂环氧罐内衬，用于钢和混凝土罐内壁，并列其自主底漆及面漆。 可依据ELO用户TDS涂料用途提出柔韧/树脂改性初评；未确认现用、配方相容或采购需求。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立完整复读Home、公司介绍、Soluciones导航、Oil & Gas产品原文，以及自有《POLÍTICA INTEGRAL DE GESTIÓN》Version1单页PDF；PDF已真实下载、pypdf提取、pypdfium2渲染并逐页目视核对，PDF只为公司管理声明，不冒充产品TDS、注册证明或认证。公司介绍明确研发生产成品防护涂料，产品页逐一解释7款自有成品体系：SHELL IR100、LINING CR100、PRIMER FZ62、ZINC FLAKE53、SELF PRIMER HS80、MASTIC HS80及PURTOP HP55，均为环氧底漆/罐内衬或聚氨酯面漆；Soluciones只列行业入口，不算完整配方或全部产品技术档案。在这份有限且正面披露的成品涂料经营范围中未识别ELO、ESBO、环氧植物油或同类生物增塑输入外售；成品环氧树脂基涂料不自动等于ELO同行。未读取六个行业的全部叶页、7份产品TDS/SDS、工商股权和未披露业务，不能声称穷尽关联方审计。Home夹有博彩链接及拉丁模板评价，已将完整原文保留以揭示内容完整性风险，所有博彩、模板评价、客户名称、施工量及独家/技术领先说法均未用于准入或开发信；制造和应用判断依无此夹杂的公司介绍、具体产品页和独立存档PDF相互对应。源站页面异常不等于公司欺诈结论。PDF自述法名与KOUT品牌为同一账户；未将法定代表人冒称采购联系人。所有业务页明确同一Barranquilla邮箱/电话/地址，未猜联系人、工商状态、送达性或WhatsApp身份；WhatsApp仅取自身显式链接。地图沿用正式库哥伦比亚国家示意点，非Barranquilla城市或厂门定位。ELO仅按用户TDS的涂料应用及环氧功能、配方依赖柔韧试验提出初评，不承诺可直接用于其2K体系、不写耐腐蚀提升或相容/采购已确认。无NLW1201或其他产品匹配。5公司请求/5返回，其中Soluciones仅行业导航，其他4份具实质业务正文；终身余1，未用完配额不续抓。"
+  },
+  "contact": {
+    "label": "官网公开通用业务邮箱、电话及显式WhatsApp；采购负责人未核实",
+    "email": "info@kout.co",
+    "phone": "+57 300 546 2839",
+    "contactUrl": "https://kout.co/nuestra-empresa/"
+  },
+  "source": {
+    "label": "KOUT original Oil & Gas product descriptions: LINING CR 100 tank coating",
+    "url": "https://kout.co/oil-gas/"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "coatings",
+    "statement": "官网公司页明确KOUT在哥伦比亚Barranquilla自主研发、生产工业金属防护涂料；Oil & Gas原文列KOUT LINING CR 100无溶剂环氧罐内衬，用于钢和混凝土罐内壁，并列其自主底漆及面漆。",
+    "sourceName": "KOUT original Oil & Gas product descriptions: LINING CR 100 tank coating",
+    "sourceUrl": "https://kout.co/oil-gas/",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://kout.co/nuestra-empresa/",
+    "contactPage": "https://kout.co/nuestra-empresa/",
+    "generalEmail": "info@kout.co",
+    "generalEmailEvidence": {
+      "company": "KOUT Recubrimientos Especializados S.A.S.",
+      "value": "info@kout.co",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "KOUT original company page footer: public business channels",
+          "url": "https://kout.co/nuestra-empresa/",
+          "summary": "Own company page prints info@kout.co, business mobile +573005462839 and Calle110 3-79 Europark Bodega16 Barranquilla. Exact own WhatsApp link is visible; no named purchasing contact or email deliverability confirmed."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+57 300 546 2839",
+    "generalPhoneEvidence": {
+      "company": "KOUT Recubrimientos Especializados S.A.S.",
+      "value": "+57 300 546 2839",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "KOUT original company page footer: public business channels",
+          "url": "https://kout.co/nuestra-empresa/",
+          "summary": "Own company page prints info@kout.co, business mobile +573005462839 and Calle110 3-79 Europark Bodega16 Barranquilla. Exact own WhatsApp link is visible; no named purchasing contact or email deliverability confirmed."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "whatsapp": "https://api.whatsapp.com/send?phone=573005462839&text=%C2%A1Hola!%20Estoy%20buscando%20asesor%C3%ADa%20sobre%20los%20productos%20Kout.",
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "KOUT home manufacturing FAQ (unrelated injected/template content excluded)",
+        "url": "https://kout.co/"
+      },
+      {
+        "label": "KOUT original company manufacturing and R&D statement",
+        "url": "https://kout.co/nuestra-empresa/"
+      },
+      {
+        "label": "KOUT solutions industry navigation only",
+        "url": "https://kout.co/soluciones/"
+      },
+      {
+        "label": "KOUT detailed own finished protective-coating range",
+        "url": "https://kout.co/oil-gas/"
+      },
+      {
+        "label": "KOUT Version1 management policy original PDF: legal-name and production statement",
+        "url": "https://kout.co/wp-content/uploads/2025/11/POLITICA-INTEGRAL-DE-GESTION.pdf"
+      }
+    ],
+    "address": "Calle 110 3-79 Europark, Bodega 16, Barranquilla, Colombia（官网业务地址，未作工商或厂门实测）。管理声明PDF自述KOUT Recubrimientos Especializados S.A.S.；非注册或认证核验。地图4.57,-74.29沿用哥伦比亚国家示意，非Barranquilla坐标。首页含非业务链接和模板评价，未作为公司案例/业绩依据；主要联系入口指向公司介绍页。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "kout-recubrimientos-barranquilla",
+    "productId": "elo",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Hi KOUT Recubrimientos Especializados S.A.S. Team,\n\nYour KOUT LINING CR 100 is a solvent-free epoxy coating for steel and concrete tank interiors.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your KOUT LINING CR 100 is a solvent-free epoxy coating for steel and concrete tank interiors.",
+    "evidenceUrl": "https://kout.co/oil-gas/",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 79
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
