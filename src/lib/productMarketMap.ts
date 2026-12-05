@@ -74593,4 +74593,161 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 81
   }
 }
+]).concat([{
+  "id": "flexocolor-riba-roja",
+  "company": "PECTRO SL (Flexocolor)",
+  "productId": "nl-h-860",
+  "country": "Spain",
+  "countryZh": "西班牙",
+  "city": "Riba-roja de Túria, Valencia（城市级示意）",
+  "latitude": 39.546,
+  "longitude": -0.568,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "nlh860-waterborne-inks-manufacturer",
+  "signal": "本轮自有首页明确家族企业制造柔印/凹印油墨及自有实验室；2026-12-02保存的完整自有水性墨原文明确Ecoflex用于kraft、test或再生纸瓦楞纸板。隐私页披露网站经营主体PECTRO SL和同一Ribarroja地址。",
+  "demandSideReason": "本轮自有首页明确家族企业制造柔印/凹印油墨及自有实验室；2026-12-02保存的完整自有水性墨原文明确Ecoflex用于kraft、test或再生纸瓦楞纸板。隐私页披露网站经营主体PECTRO SL和同一Ribarroja地址。 可按NL-H-860 Rev.01在水性墨中初评润湿和渗透，未确认客户需求、使用或相容。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立重新审读两份2026-12-02完整自有提取正文（水性油墨93行、Barnices75行）和本轮四份完整原HTML（Home、溶剂墨、配色浓缩基料、Privacy），累计六来源，不把旧提取冒称本轮HTML或新核验日期。Home明确制造与实验室，旧水墨系列明确自己的Ecoflex产品和技术部门配方开发；所读完整四类主要经营为水性/溶剂成品墨、印刷配色浓缩基料/计量系统、对应印墨系列用调墨清漆及纸用罩光/防滑清漆。配色基料页明确用于Pantone/NCS配色和按需制墨，Barnices为印墨系列调墨系统及纸用覆印/防滑用途；不能仅因bases/barnices字样推为CPP/CPO原料树脂，同样不虚构其具体树脂化学或称无任何输入型业务。实际可见范围未识别外售CPP/CPO/PO分散体或同类附着促进树脂，排除结论限六份原文，不声称穷尽隐藏SDS、所有配方组成或股权。当前溶剂墨页未列PP基材，不能拿旧水墨PP句子拼成PP溶剂墨，因此不添加CPP/CPO匹配。旧水墨全文直接列film:polipropi leno（原排版断词），仅支持水性PP墨方向，不推OPP、未处理PP、食品认证或NL8260相容。隐私页PECTRO SL是网站披露的经营/数据主体，旧法条和flexocolor.com邮箱保留为历史页面信息，不作独立当前工商/新邮箱认证；只使用当前反复明示的info@flexocolor.es。全量889正式、root、frontier/终身索引/队列及全史法名PECTRO/双域名/电话查重无同主体，旧PECTRO为行业报表Search提及，不是公司原文GET。首页AIMPLAS/ITENE是关联机构链接，不认定股权；品牌及两域名一账户，不额外计数。旧待核项补齐同一公司，首次公开时间仍由本次Git提交产生，不用2026-12-02私有发现日期冒充。"
+  },
+  "contact": {
+    "label": "官网公开通用业务邮箱及电话；无已核实采购负责人",
+    "email": "info@flexocolor.es",
+    "phone": "+34 961666013",
+    "contactUrl": "https://flexocolor.es/"
+  },
+  "source": {
+    "label": "Flexocolor original Ecoflex water-based corrugated-board ink, archived2026-12-02",
+    "url": "https://flexocolor.es/tintas-liquidas-base-agua/"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "nlh860-waterborne-inks",
+    "statement": "本轮自有首页明确家族企业制造柔印/凹印油墨及自有实验室；2026-12-02保存的完整自有水性墨原文明确Ecoflex用于kraft、test或再生纸瓦楞纸板。隐私页披露网站经营主体PECTRO SL和同一Ribarroja地址。",
+    "sourceName": "Flexocolor original Ecoflex water-based corrugated-board ink, archived2026-12-02",
+    "sourceUrl": "https://flexocolor.es/tintas-liquidas-base-agua/",
+    "verifiedAt": "2026-12-02"
+  },
+  "profile": {
+    "website": "https://flexocolor.es/",
+    "contactPage": "https://flexocolor.es/",
+    "generalEmail": "info@flexocolor.es",
+    "generalEmailEvidence": {
+      "company": "PECTRO SL (Flexocolor)",
+      "value": "info@flexocolor.es",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Flexocolor current official company footer",
+          "url": "https://flexocolor.es/",
+          "summary": "Current original body prints this exact general business mailbox, business phone and Ribarroja contact address. No named purchasing role or WhatsApp ownership disclosed."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+34 961666013",
+    "generalPhoneEvidence": {
+      "company": "PECTRO SL (Flexocolor)",
+      "value": "+34 961666013",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Flexocolor current official company footer",
+          "url": "https://flexocolor.es/",
+          "summary": "Current original body prints this exact general business mailbox, business phone and Ribarroja contact address. No named purchasing role or WhatsApp ownership disclosed."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "Flexocolor original Ecoflex water-based corrugated-board ink, archived2026-12-02",
+        "url": "https://flexocolor.es/tintas-liquidas-base-agua/"
+      },
+      {
+        "label": "Flexocolor own manufacture and laboratory",
+        "url": "https://flexocolor.es/"
+      },
+      {
+        "label": "Flexocolor current colour-concentrate systems",
+        "url": "https://flexocolor.es/base-concentrados/"
+      },
+      {
+        "label": "Flexocolor printing varnish original, archived2026-12-02",
+        "url": "https://flexocolor.es/barnices-uv-y-productos-auxiliares/"
+      },
+      {
+        "label": "PECTRO SL identity disclosed by current site Privacy page",
+        "url": "https://flexocolor.es/politica-de-privacidad/"
+      },
+      {
+        "label": "Flexocolor actual solvent ink range without PP specification",
+        "url": "https://flexocolor.es/tintas-liquidas-base-solvente/"
+      }
+    ],
+    "address": "Pol. EL OLIVERAL, C/K Nave 2, Ribarroja, Valencia, España46190；隐私页为PECTRO SL同址。官网联系地址，城市级地图示意，未做工商或工厂实地测绘。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "flexocolor-riba-roja",
+    "productId": "nl-h-860",
+    "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+    "body": "Hi PECTRO SL (Flexocolor) Team,\n\nYour Ecoflex water-based inks are developed for corrugated board made from kraft, test or recycled papers.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your Ecoflex water-based inks are developed for corrugated board made from kraft, test or recycled papers.",
+    "evidenceUrl": "https://flexocolor.es/tintas-liquidas-base-agua/",
+    "verifiedAt": "2026-12-02",
+    "bodyWordCount": 83
+  },
+  "productMatches": [
+    {
+      "productId": "nl-8260",
+      "targetCompanyTypeId": "nl8260-pp-opp-inks-manufacturer",
+      "demandSideReason": "2026-12-02保存的完整自有水性油墨页，纸/纸板用途之后直接列薄膜polipropi leno和poliestireno；本轮首页独立确认自有柔印/凹印墨制造与实验室。仅按水性PP油墨附着方向评估，不推OPP或未处理PP。",
+      "fact": "Your water-based printing inks cover polypropylene film as well as paper and board.",
+      "checkedAt": "2026-12-05",
+      "sourceExcerpt": "Sobre film: polipropi leno, poliestireno…（原水性墨页排版断词）",
+      "verificationStatus": "independently-qualified",
+      "companyEvidence": {
+        "applicationLayer": "tds-verified",
+        "applicationId": "nl8260-pp-opp-inks",
+        "statement": "2026-12-02保存的完整自有水性油墨页，纸/纸板用途之后直接列薄膜polipropi leno和poliestireno；本轮首页独立确认自有柔印/凹印墨制造与实验室。仅按水性PP油墨附着方向评估，不推OPP或未处理PP。",
+        "sourceName": "Flexocolor original water-based ink substrates, archived2026-12-02",
+        "sourceUrl": "https://flexocolor.es/tintas-liquidas-base-agua/",
+        "verifiedAt": "2026-12-02"
+      },
+      "supplierCompetitorCheck": {
+        "checkedAt": "2026-12-05",
+        "conclusion": "独立重新审读两份2026-12-02完整自有提取正文（水性油墨93行、Barnices75行）和本轮四份完整原HTML（Home、溶剂墨、配色浓缩基料、Privacy），累计六来源，不把旧提取冒称本轮HTML或新核验日期。Home明确制造与实验室，旧水墨系列明确自己的Ecoflex产品和技术部门配方开发；所读完整四类主要经营为水性/溶剂成品墨、印刷配色浓缩基料/计量系统、对应印墨系列用调墨清漆及纸用罩光/防滑清漆。配色基料页明确用于Pantone/NCS配色和按需制墨，Barnices为印墨系列调墨系统及纸用覆印/防滑用途；不能仅因bases/barnices字样推为CPP/CPO原料树脂，同样不虚构其具体树脂化学或称无任何输入型业务。实际可见范围未识别外售CPP/CPO/PO分散体或同类附着促进树脂，排除结论限六份原文，不声称穷尽隐藏SDS、所有配方组成或股权。当前溶剂墨页未列PP基材，不能拿旧水墨PP句子拼成PP溶剂墨，因此不添加CPP/CPO匹配。旧水墨全文直接列film:polipropi leno（原排版断词），仅支持水性PP墨方向，不推OPP、未处理PP、食品认证或NL8260相容。隐私页PECTRO SL是网站披露的经营/数据主体，旧法条和flexocolor.com邮箱保留为历史页面信息，不作独立当前工商/新邮箱认证；只使用当前反复明示的info@flexocolor.es。全量889正式、root、frontier/终身索引/队列及全史法名PECTRO/双域名/电话查重无同主体，旧PECTRO为行业报表Search提及，不是公司原文GET。首页AIMPLAS/ITENE是关联机构链接，不认定股权；品牌及两域名一账户，不额外计数。旧待核项补齐同一公司，首次公开时间仍由本次Git提交产生，不用2026-12-02私有发现日期冒充。"
+      },
+      "inputReviewSources": [
+        {
+          "label": "Complete colour-concentrate scope",
+          "url": "https://flexocolor.es/base-concentrados/"
+        },
+        {
+          "label": "Printing-varnish scope, original2026-12-02",
+          "url": "https://flexocolor.es/barnices-uv-y-productos-auxiliares/"
+        }
+      ],
+      "outreachDraft": {
+        "format": "brief-introduction-20261127",
+        "companyId": "flexocolor-riba-roja",
+        "productId": "nl-8260",
+        "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+        "body": "Hi PECTRO SL (Flexocolor) Team,\n\nYour water-based printing inks cover polypropylene film as well as paper and board.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for ink formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+        "companyFact": "Your water-based printing inks cover polypropylene film as well as paper and board.",
+        "evidenceUrl": "https://flexocolor.es/tintas-liquidas-base-agua/",
+        "verifiedAt": "2026-12-02",
+        "bodyWordCount": 77
+      }
+    }
+  ]
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

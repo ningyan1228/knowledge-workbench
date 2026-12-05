@@ -892,4 +892,5 @@ export const leadEmailFacts: Record<string, string> = {
   "avion-inks-morbi": "Your water-based inks support high-speed flexographic printing on shopping and grocery paper bags.",
   "azteca-inks-mexico-city": "Your water-based flexographic inks are designed for coated paper, thermal-transfer substrates and paperboard.",
   "cfc-egypt-giza": "Your EGYPRO 211 PR epoxy primer is designed for anticorrosion protection of metal surfaces.",
+  "flexocolor-riba-roja": "Your Ecoflex water-based inks are developed for corrugated board made from kraft, test or recycled papers.",
 }
