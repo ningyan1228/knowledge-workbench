@@ -74210,4 +74210,141 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 84
   }
 }
+]).concat([{
+  "id": "avion-inks-morbi",
+  "company": "Avion Inks LLP",
+  "productId": "nl-8260",
+  "country": "India",
+  "countryZh": "印度",
+  "city": "Morbi, Gujarat（城市级示意点）",
+  "latitude": 22.8252,
+  "longitude": 70.8491,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "nl8260-paper-coatings-manufacturer",
+  "signal": "官网首页及About说明自有Morbi制造设施、配方与批次检验；纸袋油墨原页明确水性墨用于购物袋及杂货袋高速柔印，标签页另列自粘纸、涂布与未涂布纸。按NL-8260 TDS的纸张及油墨方向提出附着配方初评。",
+  "demandSideReason": "官网首页及About说明自有Morbi制造设施、配方与批次检验；纸袋油墨原页明确水性墨用于购物袋及杂货袋高速柔印，标签页另列自粘纸、涂布与未涂布纸。按NL-8260 TDS的纸张及油墨方向提出附着配方初评。 未确认使用我方CPO、现有配方相容或当前采购。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立复核六份已保存当前官网完整HTML：首页、About、标签/薄膜墨、纸袋水性墨、Contact及溶剂型编织袋墨。首页明确颜料、树脂和助剂从供应商采购并自行配方、制造、检验及包装；所读主要经营目录为纸袋/纸板/纸杯/纸巾/标签等水性成品墨、HDPE/PP编织包装溶剂型成品墨以及一般UV油墨/罩光油方向，未见外售CPO/CPP/PO分散体或同类附着促进原料。结论限六份当前公开原文，不声称穷尽隐藏SDS、全部股权及所有SKU。薄膜标签页只明确纸类基材，不把标题film或水性分类推为PP/OPP水性墨；第六页PP编织袋为溶剂体系，未把它与水性纸墨拼接成水性PP应用或宣称NL-8260可直接加入。自主制造、配方和产品用途来自各自原文，不从宣传产能、ISO/RoHS或客户logo推定已审证、采购或相容。Avion Inks LLP及avioninks.com在当前886公开、root、私有frontier/来源索引/队列无同一主体；历史两条Avion命中是搜索结果，不是公司原文请求。WaterBond同名也见Seven11，不能仅凭品牌词合并法人；当前自有Contact的Avion LLP、Morbi地址/邮箱/电话不同于旧Seven11主体，未发现明示集团关系，不虚构最终股权结论。Contact主区Nava Sadulka地址与页脚Makansar地址不同，保留为官网两处联系地址，不认定搬迁时间或已勘验厂址。"
+  },
+  "contact": {
+    "label": "官网公开公司业务邮箱、Sales邮箱、联系页、总机及WhatsApp；采购职责未核实",
+    "email": "avioninks@gmail.com",
+    "phone": "+91 99983 32282",
+    "contactUrl": "https://avioninks.com/contact-us/"
+  },
+  "source": {
+    "label": "Avion original water-based inks for high-speed flexo paper bags",
+    "url": "https://avioninks.com/inks-for-high-speed-flexo-paper-bag/"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "nl8260-paper-coatings",
+    "statement": "官网首页及About说明自有Morbi制造设施、配方与批次检验；纸袋油墨原页明确水性墨用于购物袋及杂货袋高速柔印，标签页另列自粘纸、涂布与未涂布纸。按NL-8260 TDS的纸张及油墨方向提出附着配方初评。",
+    "sourceName": "Avion original water-based inks for high-speed flexo paper bags",
+    "sourceUrl": "https://avioninks.com/inks-for-high-speed-flexo-paper-bag/",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://avioninks.com/",
+    "contactPage": "https://avioninks.com/contact-us/",
+    "generalEmail": "avioninks@gmail.com",
+    "generalEmailEvidence": {
+      "company": "Avion Inks LLP",
+      "value": "avioninks@gmail.com",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Avion official Contact page header/footer business channels",
+          "url": "https://avioninks.com/contact-us/",
+          "summary": "Exact public corporate email links are encoded in static Cloudflare attributes; decoded locally from the original HTML, without executing remote code or guessing. Header general mailbox and footer Sales mailbox are distinct. Corporate shared telephone and explicit WhatsApp link are printed; no named buyer inferred."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+91 99983 32282",
+    "generalPhoneEvidence": {
+      "company": "Avion Inks LLP",
+      "value": "+91 99983 32282",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Avion official Contact page header/footer business channels",
+          "url": "https://avioninks.com/contact-us/",
+          "summary": "Exact public corporate email links are encoded in static Cloudflare attributes; decoded locally from the original HTML, without executing remote code or guessing. Header general mailbox and footer Sales mailbox are distinct. Corporate shared telephone and explicit WhatsApp link are printed; no named buyer inferred."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "whatsapp": "https://wa.me/+919998332282",
+    "contacts": [],
+    "departmentEmails": [
+      {
+        "department": "Sales",
+        "email": "sales.avioninks@gmail.com",
+        "source": {
+          "label": "Avion official Contact page header/footer business channels",
+          "url": "https://avioninks.com/contact-us/"
+        },
+        "emailEvidence": {
+          "company": "Avion Inks LLP",
+          "value": "sales.avioninks@gmail.com",
+          "kind": "department",
+          "publicBusiness": true,
+          "sources": [
+            {
+              "label": "Avion official Contact page header/footer business channels",
+              "url": "https://avioninks.com/contact-us/",
+              "summary": "Exact public corporate email links are encoded in static Cloudflare attributes; decoded locally from the original HTML, without executing remote code or guessing. Header general mailbox and footer Sales mailbox are distinct. Corporate shared telephone and explicit WhatsApp link are printed; no named buyer inferred."
+            }
+          ],
+          "verifiedAt": "2026-12-05"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Avion original water-based inks for high-speed flexo paper bags",
+        "url": "https://avioninks.com/inks-for-high-speed-flexo-paper-bag/"
+      },
+      {
+        "label": "Avion official manufacturing and bought-in raw materials",
+        "url": "https://avioninks.com/"
+      },
+      {
+        "label": "Avion original About and formulations",
+        "url": "https://avioninks.com/about/"
+      },
+      {
+        "label": "Avion original paper-label ink substrates",
+        "url": "https://avioninks.com/inks-for-flexographic-label-and-film-printing/"
+      },
+      {
+        "label": "Avion official legal business name and contact locations",
+        "url": "https://avioninks.com/contact-us/"
+      },
+      {
+        "label": "Avion original solvent-based PP woven finished inks",
+        "url": "https://avioninks.com/solvent-based-poly-woven-printing-inks/"
+      }
+    ],
+    "address": "Contact主区：Survey No.181P1,P3 (New Survey No.338P), Ground Floor, Plot No.11, Khokhara Hanuman Road, Opp.Maruti CNG Re-testing, Nava Sadulka, Morbi363641, Gujarat, India；页脚另列Survey No.133/1, National Ceramics, 8-A National Highway, Makansar, Morbi363642。两处均为官网自述联系地址，未核搬迁/厂址；地图仅城市示意。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "avion-inks-morbi",
+    "productId": "nl-8260",
+    "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+    "body": "Hi Avion Inks LLP Team,\n\nYour water-based inks support high-speed flexographic printing on shopping and grocery paper bags.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for adhesion trials in paper-ink formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your water-based inks support high-speed flexographic printing on shopping and grocery paper bags.",
+    "evidenceUrl": "https://avioninks.com/inks-for-high-speed-flexo-paper-bag/",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 79
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
