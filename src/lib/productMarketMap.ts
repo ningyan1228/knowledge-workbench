@@ -76594,4 +76594,117 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 73
   }
 }
+]).concat([{
+  "id": "varcotec-stuttgart",
+  "company": "Varcotec GmbH",
+  "productId": "nl-8260",
+  "country": "Germany",
+  "countryZh": "德国",
+  "city": "Stuttgart（官网营业/登记地址；地图为德国国家级示意，非厂门坐标）",
+  "latitude": 51.1657,
+  "longitude": 10.4515,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "nl8260-paper-coatings-manufacturer",
+  "signal": "官网说明自主研发图文印刷涂料并参与研发与制造协作；VPG 470 原始技术页明确为纸张/纸板用、可加水稀释的成品光泽底涂，供印刷涂布后覆膜、UV罩光或烫箔前处理。",
+  "demandSideReason": "官网说明自主研发图文印刷涂料并参与研发与制造协作；VPG 470 原始技术页明确为纸张/纸板用、可加水稀释的成品光泽底涂，供印刷涂布后覆膜、UV罩光或烫箔前处理。 与NL8260原始TDS纸张涂层附着配方构成潜在评估链；客户实际配方、CPO现用与采购需求未确认。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立完整复读本轮4份实际200官网HTML（首页、Products、About、Impressum）及2份实际PDF（VPG470技术页1页、2020-06-15产品概览11页共77编号产品）；PDF已提取全部页并视觉检查VPG470及概览第1/3页。当前官网仍链接旧概览，保留其2020日期，不宣称2026新版。正面经营边界为直接印刷涂布成品：BaseLine/SelectLine水性分散光泽/哑光/保护/阻隔/覆膜底涂、FoodLine成品清漆及UV/LE/HUV/LED/油性印刷罩光。VPG470、VPHG476、VPM475和VDL478虽使用primer/Haftvermittler用语，原文给印刷机涂布、纸/板或后覆膜用途，按成品底涂判断；不是凭primer名称作CPO原料结论。有限已读目录未识别外售CPO/CPP/水性聚烯烃分散体或同类附着促进原料；未穷尽全部叶页、未披露配方、SDS或按需产品，不作全站无原料保证。About自述研发人员和制造协作，未实地核厂、核最终股权或断言自有独资生产厂。首页将Print Industry称合作伙伴；历史AtéCé原文为共同开发Lock3，不据合作/同名印刷行业词推定股权，但同品牌/域名/产品及任何后续核实关联继续共享本账户6来源。Deutsche Druckfarben已由AtéCé原始About证实自有品牌，明确不另计新增。NL8260仅依用户TDS纸张涂层/附着用途提出初评；不将客户食品、抗菌、耐磨、附着或其他性能/认证移植我方，不声称相容、现用或采购。仅新增NL8260匹配，不补暂停的1201。"
+  },
+  "contact": {
+    "label": "官网Impressum及页脚公开通用业务邮箱、电话；具名采购负责人未核实",
+    "email": "info@varcotec.de",
+    "phone": "+49 711 21956240",
+    "contactUrl": "https://www.varcotec.online/impressum"
+  },
+  "source": {
+    "label": "Varcotec actual current Products and linked own VPG470 technical PDF",
+    "url": "https://www.varcotec.online/produkte"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "nl8260-paper-coatings",
+    "statement": "官网说明自主研发图文印刷涂料并参与研发与制造协作；VPG 470 原始技术页明确为纸张/纸板用、可加水稀释的成品光泽底涂，供印刷涂布后覆膜、UV罩光或烫箔前处理。",
+    "sourceName": "Own VPG470 one-page technical PDF linked from current Products;About own development/manufacture and legal business route separately verified",
+    "sourceUrl": "https://cdn.website-editor.net/s/7ab19c6725c5425d853c329968fa6c69/files/uploaded/Primer%2520Glanzlack%2520SelectLine%2520VPG%2520470.pdf?Expires=1799010429&Signature=qYNVdceJwz5I06joYQVm8~ZBjH43IN7dfBeU23hIg2h~ki65iKcEMkbW-h86hioSsuvhmsa1rbMFCD-YTD8YEurXGE5Yk3L3Qz~B8FDiQUgztjXZvbtZQ6UuFx70uABGcSWhkkkWfKGO0xrTEEHsqWvmwLbQuUo0TGWJ1PmEe9I8rLZVl4807mmZNQf~Ln3j975gsalG19ty9ensVJbmJWf9NLIOjLyB0vPJL1rLnbKzNgqAaU5TsVexbACF76Jdv7Cr254PUh0QkVpMOX2a6evXOUABynOQ7V7NJMyRGF3Lx3lFNP3gBAZFfQ3PiZXOq0lhSRKRa0v3tcf4ld2ZDQ__&Key-Pair-Id=K2NXBXLF010TJW",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://www.varcotec.online/",
+    "contactPage": "https://www.varcotec.online/impressum",
+    "generalEmail": "info@varcotec.de",
+    "generalEmailEvidence": {
+      "company": "Varcotec GmbH",
+      "value": "info@varcotec.de",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Varcotec own Impressum and four HTML footers",
+          "url": "https://www.varcotec.online/impressum",
+          "summary": "Own legal notice publishes Varcotec GmbH,Stuttgart HRB757200,exact info@varcotec.de and +49(0)711-21956240. Corporate general business channels;no named procurement mailbox or WhatsApp attribution."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+49 711 21956240",
+    "generalPhoneEvidence": {
+      "company": "Varcotec GmbH",
+      "value": "+49 711 21956240",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Varcotec own Impressum and four HTML footers",
+          "url": "https://www.varcotec.online/impressum",
+          "summary": "Own legal notice publishes Varcotec GmbH,Stuttgart HRB757200,exact info@varcotec.de and +49(0)711-21956240. Corporate general business channels;no named procurement mailbox or WhatsApp attribution."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "Varcotec actual complete own business HTML",
+        "url": "https://www.varcotec.online/"
+      },
+      {
+        "label": "Varcotec actual complete own business HTML",
+        "url": "https://www.varcotec.online/produkte"
+      },
+      {
+        "label": "Varcotec actual complete own business HTML",
+        "url": "https://www.varcotec.online/newpage"
+      },
+      {
+        "label": "Varcotec actual complete own business HTML",
+        "url": "https://www.varcotec.online/impressum"
+      },
+      {
+        "label": "Varcotec actually obtained original technical/product PDF",
+        "url": "https://cdn.website-editor.net/s/7ab19c6725c5425d853c329968fa6c69/files/uploaded/Primer%2520Glanzlack%2520SelectLine%2520VPG%2520470.pdf?Expires=1799010429&Signature=qYNVdceJwz5I06joYQVm8~ZBjH43IN7dfBeU23hIg2h~ki65iKcEMkbW-h86hioSsuvhmsa1rbMFCD-YTD8YEurXGE5Yk3L3Qz~B8FDiQUgztjXZvbtZQ6UuFx70uABGcSWhkkkWfKGO0xrTEEHsqWvmwLbQuUo0TGWJ1PmEe9I8rLZVl4807mmZNQf~Ln3j975gsalG19ty9ensVJbmJWf9NLIOjLyB0vPJL1rLnbKzNgqAaU5TsVexbACF76Jdv7Cr254PUh0QkVpMOX2a6evXOUABynOQ7V7NJMyRGF3Lx3lFNP3gBAZFfQ3PiZXOq0lhSRKRa0v3tcf4ld2ZDQ__&Key-Pair-Id=K2NXBXLF010TJW"
+      },
+      {
+        "label": "Varcotec actually obtained original technical/product PDF",
+        "url": "https://cdn.website-editor.net/s/7ab19c6725c5425d853c329968fa6c69/files/uploaded/Produktinformation%2520Varcotec%2520mit%2520Logo%2520%2528D%2529.pdf?Expires=1799010429&Signature=e2eqmTr~i-5hr1y8pajf-6ot0dX9~RmGnSBfkwf4pOaVJv1xRp91pbJO2N-qhHZJ3xmkXNa~oq7NqgdDY45dwkCMrKjzUMei9ULSbibSZZ9a~bvKNhFQ4BPUqIBrNopiy2lg9~WCHlgMIr2ZamFyVQyNa32VbUaacVZ64bKWQtnO0UVYMiimLPIdqo3I9hGWDqvzNC4ffHgTgnvx1O3ve-x5X3stCMmAl1frzSrH4G0AnvxpDZs1hE~7EGKzsGORK4v5fqtPgVbwk4lpmQFEEAfcwzSrxP44vVgfIVlHHwm6G27X-ltjf62X3~G3U7sF~EywbhOO8LL5PwWDqjgSng__&Key-Pair-Id=K2NXBXLF010TJW"
+      }
+    ],
+    "address": "Own legal/business address:Curiestraße2,D-70563Stuttgart,Germany;self-published legal identity HRB757200,not an independent commercial-register or equity audit. About describes development and manufacture collaboration,not a verified wholly owned plant at this address. Print Industry partner and AtéCé product collaboration not asserted common ownership. 51.1657,10.4515 only Germany national illustration,not Stuttgart or factory GPS. Current product page links a 2020-06-15 overview;no new document revision inferred. No contact form/message/email submitted."
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "varcotec-stuttgart",
+    "productId": "nl-8260",
+    "subject": "waterborne chlorinated polyolefin adhesion promoter — a brief introduction",
+    "body": "Hi Varcotec GmbH Team,\n\nYour VPG 470 is a water-dilutable primer for paper and board.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-8260, a waterborne CPO adhesion promoter for coating formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your VPG 470 is a water-dilutable primer for paper and board.",
+    "evidenceUrl": "https://cdn.website-editor.net/s/7ab19c6725c5425d853c329968fa6c69/files/uploaded/Primer%2520Glanzlack%2520SelectLine%2520VPG%2520470.pdf?Expires=1799010429&Signature=qYNVdceJwz5I06joYQVm8~ZBjH43IN7dfBeU23hIg2h~ki65iKcEMkbW-h86hioSsuvhmsa1rbMFCD-YTD8YEurXGE5Yk3L3Qz~B8FDiQUgztjXZvbtZQ6UuFx70uABGcSWhkkkWfKGO0xrTEEHsqWvmwLbQuUo0TGWJ1PmEe9I8rLZVl4807mmZNQf~Ln3j975gsalG19ty9ensVJbmJWf9NLIOjLyB0vPJL1rLnbKzNgqAaU5TsVexbACF76Jdv7Cr254PUh0QkVpMOX2a6evXOUABynOQ7V7NJMyRGF3Lx3lFNP3gBAZFfQ3PiZXOq0lhSRKRa0v3tcf4ld2ZDQ__&Key-Pair-Id=K2NXBXLF010TJW",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 74
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
