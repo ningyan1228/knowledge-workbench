@@ -74480,4 +74480,117 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 82
   }
 }
+]).concat([{
+  "id": "cfc-egypt-giza",
+  "company": "Construction & Foundries Chemicals Industrial Co. (CFC Egypt)",
+  "productId": "elo",
+  "country": "Egypt",
+  "countryZh": "埃及",
+  "city": "Giza（总部城市级示意；另有Sadat City工厂）",
+  "latitude": 30.0131,
+  "longitude": 31.2089,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "elo-coating-manufacturer",
+  "signal": "自有Manufacturing与About明确Sadat City自有制造厂及建筑/冶金产品生产线；原Protective Coating目录列EGYPRO 211 PR为双组分溶剂型防腐环氧富锌金属底漆，并列煤焦油环氧及无溶剂防护成品。",
+  "demandSideReason": "自有Manufacturing与About明确Sadat City自有制造厂及建筑/冶金产品生产线；原Protective Coating目录列EGYPRO 211 PR为双组分溶剂型防腐环氧富锌金属底漆，并列煤焦油环氧及无溶剂防护成品。 可按ELO TDS涂料应用提出潜在配方评估，未证实客户买用ELO、已有需求或配方相容。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立复核六份当前完整自有HTML：防护涂料、Manufacturing、Metallurgical Raw Materials、Trading Division、About及Contact。制造页明确Sadat City厂和自有生产线，具体防护成品由独立产品目录确认，不把泛能量贸易导航占位文案当石油原料业务证据。保留实际冶金原料/贸易：原Raw Materials列EGYFLUX SSF氟硅酸钠，贸易目录列铁合金、石墨/焦炭、耐火材料、金属及母合金，非ELO/ESBO/环氧化植物油或生物增塑剂。所读建筑成品与两原料/贸易目录未见同类ELO输入原料外售；结论限六份可见原文，不宣称无任何原料业务、全部隐藏SDS/股权/合作供应商均已审尽。About时间线披露开始内制此前进口的主要原料但未说明化学类型，保留未知，不推成ELO、也不推无原料合成。普通环氧/PU成品涂层和金属用无机助剂不因名称就等同ELO同行；未虚构外购例外。About自述25年经验与2018成立时间线不等同已独立核工商沿革，未采用85%市占或认证性能数字。ELO仅按TDS涂料用途提出环氧功能和配方依赖柔韧/树脂改性评估，客户成品防腐效果不转为我方ELO承诺。全量888正式、root、私有frontier/终身来源索引/队列、历史法名/域名/EGYPRO及邮箱电话去重未见同主体；旧CFC命中为Search，Codev是建站署名和开发镜像不另计数；BOSS METALS是披露的铝锭合作，不推母子公司。公开总部Giza与Sadat厂址分别保留，城市地图仅Giza总部示意，不冒工厂GPS。"
+  },
+  "contact": {
+    "label": "官网公开通用业务邮箱、总部电话和联系表单；采购负责人未核实",
+    "email": "info@cfcegypt.com",
+    "phone": "(+2) 0233806027",
+    "contactUrl": "https://cfcegypt.com/contact-us/"
+  },
+  "source": {
+    "label": "CFC original industrial protective coatings and EGYPRO211PR primer",
+    "url": "https://cfcegypt.com/products/construction-chemicals/protective-coating/"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "coatings",
+    "statement": "自有Manufacturing与About明确Sadat City自有制造厂及建筑/冶金产品生产线；原Protective Coating目录列EGYPRO 211 PR为双组分溶剂型防腐环氧富锌金属底漆，并列煤焦油环氧及无溶剂防护成品。",
+    "sourceName": "CFC original industrial protective coatings and EGYPRO211PR primer",
+    "sourceUrl": "https://cfcegypt.com/products/construction-chemicals/protective-coating/",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://cfcegypt.com/",
+    "contactPage": "https://cfcegypt.com/contact-us/",
+    "generalEmail": "info@cfcegypt.com",
+    "generalEmailEvidence": {
+      "company": "Construction & Foundries Chemicals Industrial Co. (CFC Egypt)",
+      "value": "info@cfcegypt.com",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "CFC official headquarters and factory contact page",
+          "url": "https://cfcegypt.com/contact-us/",
+          "summary": "Exact general company business mailbox is printed with Sadat factory and the Giza headquarters telephone/address. No named procurement role or personal email disclosed. Contact form was read, never submitted."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "(+2) 0233806027",
+    "generalPhoneEvidence": {
+      "company": "Construction & Foundries Chemicals Industrial Co. (CFC Egypt)",
+      "value": "(+2) 0233806027",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "CFC official headquarters and factory contact page",
+          "url": "https://cfcegypt.com/contact-us/",
+          "summary": "Exact general company business mailbox is printed with Sadat factory and the Giza headquarters telephone/address. No named procurement role or personal email disclosed. Contact form was read, never submitted."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "CFC original industrial protective coatings and EGYPRO211PR primer",
+        "url": "https://cfcegypt.com/products/construction-chemicals/protective-coating/"
+      },
+      {
+        "label": "CFC own Sadat production facilities",
+        "url": "https://cfcegypt.com/about-us/manufacturing/"
+      },
+      {
+        "label": "CFC original metallurgical raw-material catalogue",
+        "url": "https://cfcegypt.com/products/metallurgical-chemicals/raw-materials/"
+      },
+      {
+        "label": "CFC actual trading division scope",
+        "url": "https://cfcegypt.com/products/trading-division/"
+      },
+      {
+        "label": "CFC identity and company timeline",
+        "url": "https://cfcegypt.com/about-us/"
+      },
+      {
+        "label": "CFC official headquarters and factory contact page",
+        "url": "https://cfcegypt.com/contact-us/"
+      }
+    ],
+    "address": "总部：6B-Altharwa El-madanyia ST, Gate1, Hadabyt AL Ahram, Giza, Egypt；工厂：Factory No.9, 4th Industrial Zone, Sadat City, Egypt。均按官网自述保存；地图为Giza总部城市级示意，非工厂实测GPS或工商核验。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "cfc-egypt-giza",
+    "productId": "elo",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Hi Construction & Foundries Chemicals Industrial Co. (CFC Egypt) Team,\n\nYour EGYPRO 211 PR epoxy primer is designed for anticorrosion protection of metal surfaces.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your EGYPRO 211 PR epoxy primer is designed for anticorrosion protection of metal surfaces.",
+    "evidenceUrl": "https://cfcegypt.com/products/construction-chemicals/protective-coating/",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 81
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
