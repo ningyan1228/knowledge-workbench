@@ -74964,4 +74964,105 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 77
   }
 }
+]).concat([{
+  "id": "adhesivos-patel-pudahuel",
+  "company": "Química & Adhesivos Patel Ltda.",
+  "productId": "elo",
+  "country": "Chile",
+  "countryZh": "智利",
+  "city": "Pudahuel, Santiago（城市级示意，非实测厂址）",
+  "latitude": -33.4333,
+  "longitude": -70.7167,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "adhesive-manufacturer",
+  "signal": "官网明确Química & Adhesivos Patel Ltda.自主配方和生产化学品及胶黏剂；同一目录的Adhesivo de Contacto 60明确为氯丁橡胶与树脂溶液配方，面向PVC、聚氨酯、橡胶、鞋底和木材等粘接，并明确排除PP。",
+  "demandSideReason": "官网明确Química & Adhesivos Patel Ltda.自主配方和生产化学品及胶黏剂；同一目录的Adhesivo de Contacto 60明确为氯丁橡胶与树脂溶液配方，面向PVC、聚氨酯、橡胶、鞋底和木材等粘接，并明确排除PP。 可按ELO TDS胶黏剂用途提出潜在配方评估，未证实其需求、现用或相容。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立复核本轮四个Patel实际请求：AICO行业制造商原文、www根301显式跳转、跳转目标根200完整原文、Packaging&Papelería完整目录200；三份可用业务正文中两份为自有原文。www与裸域共一个账户，跳转计1，不隐藏/重置；另Coprin两个原文后确认分销业务，故本范围总6STOP，Patel终身4/rem2。自有首页明确formulación y elaboración，AICO制造商描述作旁证，不只因销售成品就推制造。目录Contact60明确氯丁橡胶及树脂溶液，不能把policloropreno误当CPP/CPO；原文明确“不用于polipropileno y poliestireno”，禁止对其PP用途开发。主页水性技术总述和ColaFría名称不构成具体产品水性纸胶证据；Patelwall是加水使用的粉末墙纸胶，不据此声称NL8260水性分散体已适配其产品形式。故本次只独立匹配用户ELO TDS胶黏剂用途，功能限环氧功能及配方依赖柔韧/树脂改性初评，不改称胶体系已相容、替代溶剂或现买ELO。有限实际经营总览及十一成品目录包括接触胶、热熔胶、木工/墙纸胶、喷胶、清洗润滑、喷漆、PU泡沫等；最畅销导航另有高吸水聚合物Aquacontrol，未读其叶页，不抹除其输入型产品，也不将水吸收聚合物无据等同ELO/ESBO/环氧植物油或生物增塑剂。所读有限经营范围未识别同类ELO输入外售，不声称全部隐藏SDS、树脂化学、全站全品类或股权已经审尽。客户自述环保、无甲苯、认证、替代品牌和性能不转为我方ELO保证；不把其他品牌名写入开发信。全892正式、root、frontier/终身来源索引/队列与历史韩/英无关Patel人名排除后，按官网域、法名、PuertoVespucio9692和当前邮箱电话无同主体；原命中均Search，不制造新来源预算。当前www到裸域、同址AICO和所有Patel品牌一个公司，不为技术平台/工商后缀/2004起点重计。info邮箱及公司业务电话由当前自有页反复明示，不推采购名或送达；WhatsApp组件文字未独立确立账号，不猜跳转。地图沿用现正式Pudahuel城市级示意点-33.4333,-70.7167，不称厂门坐标或独立实测。"
+  },
+  "contact": {
+    "label": "官网公开通用业务邮箱和电话；采购负责人未核实",
+    "email": "info@patel.cl",
+    "phone": "+56 2 2856 5500",
+    "contactUrl": "https://patel.cl/"
+  },
+  "source": {
+    "label": "Patel official Contacto60 formulation and finished adhesive catalogue",
+    "url": "https://patel.cl/categoria-producto/packaging-y-papeleria/"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "adhesives",
+    "statement": "官网明确Química & Adhesivos Patel Ltda.自主配方和生产化学品及胶黏剂；同一目录的Adhesivo de Contacto 60明确为氯丁橡胶与树脂溶液配方，面向PVC、聚氨酯、橡胶、鞋底和木材等粘接，并明确排除PP。",
+    "sourceName": "Patel official Contacto60 formulation and finished adhesive catalogue",
+    "sourceUrl": "https://patel.cl/categoria-producto/packaging-y-papeleria/",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://patel.cl/",
+    "contactPage": "https://patel.cl/",
+    "generalEmail": "info@patel.cl",
+    "generalEmailEvidence": {
+      "company": "Química & Adhesivos Patel Ltda.",
+      "value": "info@patel.cl",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Patel complete official home and public contact footer",
+          "url": "https://patel.cl/",
+          "summary": "Exact info mailbox and business telephone printed with Puerto Vespucio9692/Pudahuel and Química&AdhesivosPatelLtda. Contact form link observed but not submitted; no named purchasing identity."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+56 2 2856 5500",
+    "generalPhoneEvidence": {
+      "company": "Química & Adhesivos Patel Ltda.",
+      "value": "+56 2 2856 5500",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Patel complete official home and public contact footer",
+          "url": "https://patel.cl/",
+          "summary": "Exact info mailbox and business telephone printed with Puerto Vespucio9692/Pudahuel and Química&AdhesivosPatelLtda. Contact form link observed but not submitted; no named purchasing identity."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "Patel official Contacto60 formulation and finished adhesive catalogue",
+        "url": "https://patel.cl/categoria-producto/packaging-y-papeleria/"
+      },
+      {
+        "label": "Patel complete official home and public contact footer",
+        "url": "https://patel.cl/"
+      },
+      {
+        "label": "AICO industry directory explicitly describing Patel manufacture",
+        "url": "https://centrodenegociosaico.org/index.php/component/virtuemart/industria-man/adhesivos/quimica-y-adhesivos-patel-ltda-detail?Itemid=0"
+      }
+    ],
+    "address": "Puerto Vespucio 9692, Pudahuel, Región Metropolitana, Santiago, Chile；按当前官网/行业目录同址。地图沿用Pudahuel城市级示意，非实测厂门；工商与股权未独立验证。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "adhesivos-patel-pudahuel",
+    "productId": "elo",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Hi Química & Adhesivos Patel Ltda. Team,\n\nYour Adhesivo de Contacto 60 is formulated with polychloroprene and resins for bonding PVC, polyurethane, rubber and wood.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your Adhesivo de Contacto 60 is formulated with polychloroprene and resins for bonding PVC, polyurethane, rubber and wood.",
+    "evidenceUrl": "https://patel.cl/categoria-producto/packaging-y-papeleria/",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 82
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
