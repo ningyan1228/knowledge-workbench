@@ -75197,4 +75197,113 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 80
   }
 }
+]).concat([{
+  "id": "ecopaint-nov-santa-catarina",
+  "company": "Ecopaint, S.A. (Grupo NOV; Roadpaint / Profitinta)",
+  "productId": "elo",
+  "country": "Portugal",
+  "countryZh": "葡萄牙",
+  "city": "Santa Catarina da Serra（官网联系地址及办公室坐标，非工厂定位）",
+  "latitude": 39.687913888889,
+  "longitude": -8.5526944444444,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "elo-coating-manufacturer",
+  "signal": "集团官网明确Ecopaint负责Roadpaint及Profitinta品牌涂料的生产和销售；Roadpaint自有研发及生产说明，与具体产品页的水性丙烯酸道路标线漆相互对应，非施工服务或单纯经销商。",
+  "demandSideReason": "集团官网明确Ecopaint负责Roadpaint及Profitinta品牌涂料的生产和销售；Roadpaint自有研发及生产说明，与具体产品页的水性丙烯酸道路标线漆相互对应，非施工服务或单纯经销商。 可按ELO TDS涂料用途提出配方评估；实际买用、相容及采购需求未确认。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立复读五份完整自有HTTP200原文：Roadpaint制造研发及联系、NOV工业子集团总览、Roadpaint完整可见产品类别、水性丙烯酸标线漆实际叶页、Ecopaint生产主体及研发范围。Roadpaint/Profitinta/Ecodimulti/Ecopaint/NOV Indústria按Grupo NOV一个账户，旧Roadpaint SA厂址及品牌不另计；源文合并年份2008与2009表述不一致，保留原文且不在事实句中断言合并日期。总览列Ecopaint成品建筑/标线涂料、Novinertes骨料及沥青混合料、Lenobetão预拌混凝土、Viamarca道路标志/标线、Equimetra设备运输维护；Roadpaint类别列玻璃微珠、热塑标线材料、水性/溶剂型丙烯酸成品漆。有限所读实际业务未识别ELO/ESBO/环氧化植物油/同类生物增塑输入的生产外售；不将玻璃微珠、沥青、预拌混凝土或成品热塑标线材料笼统认作ELO同行。未读Profitinta全部SKU、集团全球业务、隐藏SDS/配方和工商股权，不声称全站全品类审尽。仅按用户ELO TDS涂料及配方依赖柔韧/树脂改性作潜在评估，不保证直接混入其水性丙烯酸体系、干燥/反光/防滑/附着/耐候改善或符合道路标准；原文EN/ISO/研发认证与客户效果不转成我方认证。虽发现于NL-H-860范围，但具体道路标线用途尚无独立NLH860匹配核验，不新增该产品匹配，也无PP底漆/油墨/CPP证据；不补暂停的NL-W1201。五请求终身5/rem1，加另公司验证墙1次使本范围总6STOP，不换范围/provider续抓。全894公开客户、root及私有域名/品牌/合并前名来源历史去重无旧正式账户或既有公司请求。官网geral@ecopaint.pt及+351249544551为一般业务渠道，无具名采购、WhatsApp或送达证据。公司原文联系地址Santa Catarina da Serra与制造地Seiça/Ourém分开保存；所列GPS反复同时用于办公室和工厂，不把它确定成工厂坐标。地图39.687913888889,-8.5526944444444仅按官网联系坐标作办公室标记并明示非工厂定位。"
+  },
+  "contact": {
+    "label": "官网公开通用业务邮箱及电话；采购负责人未核实",
+    "email": "geral@ecopaint.pt",
+    "phone": "+351 249 544 551",
+    "contactUrl": "https://www.novindustria.pt/PT/empresas-roadpaint/servicos"
+  },
+  "source": {
+    "label": "Ecopaint / Roadpaint official water-based acrylic road-marking paint",
+    "url": "https://www.novindustria.pt/PT/empresas-roadpaint/produtos/7/tintas-a-frio-acrilicas-tintas-base-aquosa"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "coatings",
+    "statement": "集团官网明确Ecopaint负责Roadpaint及Profitinta品牌涂料的生产和销售；Roadpaint自有研发及生产说明，与具体产品页的水性丙烯酸道路标线漆相互对应，非施工服务或单纯经销商。",
+    "sourceName": "Ecopaint / Roadpaint official water-based acrylic road-marking paint",
+    "sourceUrl": "https://www.novindustria.pt/PT/empresas-roadpaint/produtos/7/tintas-a-frio-acrilicas-tintas-base-aquosa",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://www.novindustria.pt/PT/empresas-ecopaint",
+    "contactPage": "https://www.novindustria.pt/PT/empresas-roadpaint/servicos",
+    "generalEmail": "geral@ecopaint.pt",
+    "generalEmailEvidence": {
+      "company": "Ecopaint, S.A. (Grupo NOV; Roadpaint / Profitinta)",
+      "value": "geral@ecopaint.pt",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Roadpaint official business contacts within NOV industrial group",
+          "url": "https://www.novindustria.pt/PT/empresas-roadpaint/servicos",
+          "summary": "Original company page publishes Ecopaint general mailbox and business telephone with office and plant addresses. No named buyer or WhatsApp attribution."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+351 249 544 551",
+    "generalPhoneEvidence": {
+      "company": "Ecopaint, S.A. (Grupo NOV; Roadpaint / Profitinta)",
+      "value": "+351 249 544 551",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Roadpaint official business contacts within NOV industrial group",
+          "url": "https://www.novindustria.pt/PT/empresas-roadpaint/servicos",
+          "summary": "Original company page publishes Ecopaint general mailbox and business telephone with office and plant addresses. No named buyer or WhatsApp attribution."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "Roadpaint official manufacture, laboratory and business contact",
+        "url": "https://www.novindustria.pt/PT/empresas-roadpaint/servicos"
+      },
+      {
+        "label": "NOV industrial subholding and actual company activities",
+        "url": "https://www.novindustria.pt/PT/quem-somos"
+      },
+      {
+        "label": "Roadpaint finished-product range",
+        "url": "https://www.novindustria.pt/PT/empresas-roadpaint/produtos"
+      },
+      {
+        "label": "Roadpaint water-based acrylic road-marking paint",
+        "url": "https://www.novindustria.pt/PT/empresas-roadpaint/produtos/7/tintas-a-frio-acrilicas-tintas-base-aquosa"
+      },
+      {
+        "label": "Ecopaint actual manufacturing operator and R&D scope",
+        "url": "https://www.novindustria.pt/PT/empresas-ecopaint"
+      }
+    ],
+    "address": "官网联系地址：Rua de Tomar, n.º 80 - Quinta da Sardinha, 2495-185 Santa Catarina da Serra, Portugal；厂址另列Zona Industrial - Casal dos Frades, lote 96, 2435-661 Seiça, Ourém。官网坐标用于联系办公室标记，非经独立测绘的厂门坐标；法人与股权未作工商核验。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "ecopaint-nov-santa-catarina",
+    "productId": "elo",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Hi Ecopaint, S.A. (Grupo NOV; Roadpaint / Profitinta) Team,\n\nYou manufacture water-based acrylic road-marking paints under the Roadpaint brand.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "You manufacture water-based acrylic road-marking paints under the Roadpaint brand.",
+    "evidenceUrl": "https://www.novindustria.pt/PT/empresas-roadpaint/produtos/7/tintas-a-frio-acrilicas-tintas-base-aquosa",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 76
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
