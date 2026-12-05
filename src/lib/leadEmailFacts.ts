@@ -896,4 +896,5 @@ export const leadEmailFacts: Record<string, string> = {
   "jschem-wanju": "Your 세폰1337 epoxy primer is designed for corrosion protection of steel and offshore structures.",
   "dilit-bogota": "Your SELLALIT seaming adhesives are developed for shrink-sleeve sealing on PVC and other substrates.",
   "adhesivos-patel-pudahuel": "Your Adhesivo de Contacto 60 is formulated with polychloroprene and resins for bonding PVC, polyurethane, rubber and wood.",
+  "kenya-adhesive-products-mombasa": "Your Hotbond polyurethane adhesives are developed for bonding rubber, PU and PVC soles to leather uppers.",
 }

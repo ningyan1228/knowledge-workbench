@@ -75065,4 +75065,136 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 82
   }
 }
+]).concat([{
+  "id": "kenya-adhesive-products-mombasa",
+  "company": "Kenya Adhesive Products Limited (KAPL)",
+  "productId": "elo",
+  "country": "Kenya",
+  "countryZh": "肯尼亚",
+  "city": "Mombasa（官网厂城；地图为肯尼亚国家级示意）",
+  "latitude": -0.02,
+  "longitude": 37.91,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "adhesive-manufacturer",
+  "signal": "官网BrandStory明确Kenya Adhesive Products Limited在Mombasa制造胶黏剂并持续研发；OEM页明确自主开发定制配方和当地实验室。Hotbond页明确聚氨酯鞋材胶用于橡胶、PU及PVC鞋底与皮革鞋面的粘接。",
+  "demandSideReason": "官网BrandStory明确Kenya Adhesive Products Limited在Mombasa制造胶黏剂并持续研发；OEM页明确自主开发定制配方和当地实验室。Hotbond页明确聚氨酯鞋材胶用于橡胶、PU及PVC鞋底与皮革鞋面的粘接。 可按ELO TDS胶黏剂用途作潜在配方评估，未证实买用、相容或当前需求。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立复读五份自有完整HTTP200HTML（Kenlac成品范围、Hotbond用途、BrandStory自制研发、OEM/Partners实际配方生产及Contact）；另YouTube原链接读取失败计1，未播放视频、未按片段虚构原文、未重复/换provider恢复。首次直接官网URL来自历史已执行Search真实结果，不由邮箱猜域。六请求累计6STOP，同主体各品牌/产品/合作项目不重置。Kenlac列工业溶剂、稀释剂、木器成品清漆、虫胶和成品木工胶；Hotbond为热活化PU鞋胶；OEM明确代客开发胶配方、生产和包装，合作Tembo/Braybond为产品代工，不把OEM关系推为股权控制或另建其客户。五份有限经营范围未识别ELO/ESBO/环氧化植物油/同类生物增塑输入外售；工业溶剂、白电油、成品PU胶和清漆不因化工名称就等同ELO同行。未读全SKU/SDS、真实胶树脂/增塑配方或工商股权，不宣称全站/全原料审尽。没有PP/TPO或溶剂型PP墨/底漆证据，因此不添加CPP/CPO匹配；亦无具体水性胶/木漆证据，不加NL8260/NLH860。ELO只依用户TDS胶黏剂及配方依赖柔韧/树脂改性提出初评，不声称现用、可直接混入Hotbond、符合其热活化条件、增强耐水/油/粘接或有采购需求。客户自述80°C、1971起点、KEBS、环保、库存/产能和效果仅为公司披露，不转为我方性能/认证。全893正式、root、frontier/终身索引/队列及全史域名/法名/Kenlac/Braybond/邮件查重无同主体；旧3命中为Search，Ideal Manufacturing与KAPL无同主体证据，不因名称含制造就合并。明确实际厂城Mombasa，不将本轮Kenya域出现的南非Classiq当肯尼亚新增。公司公开sales部门邮箱、info通用邮箱及电话原文可核；未具名采购，WhatsApp组件无精确账号链接不猜。官网地图iframe仅查询公司名称无经纬度，未抓地图或做第七请求；显示沿用肯尼亚国家级示意点-0.02,37.91并明确非Mombasa城市/厂址测绘。"
+  },
+  "contact": {
+    "label": "官网公开销售邮箱、通用邮箱及电话；采购负责人未核实",
+    "email": "sales@kenyaadhesive.com",
+    "phone": "+254 701 925449",
+    "contactUrl": "https://kenyaadhesive.com/contact-us/"
+  },
+  "source": {
+    "label": "KAPL official Hotbond polyurethane footwear adhesive application",
+    "url": "https://kenyaadhesive.com/hot-bond/"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "adhesives",
+    "statement": "官网BrandStory明确Kenya Adhesive Products Limited在Mombasa制造胶黏剂并持续研发；OEM页明确自主开发定制配方和当地实验室。Hotbond页明确聚氨酯鞋材胶用于橡胶、PU及PVC鞋底与皮革鞋面的粘接。",
+    "sourceName": "KAPL official Hotbond polyurethane footwear adhesive application",
+    "sourceUrl": "https://kenyaadhesive.com/hot-bond/",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://kenyaadhesive.com/",
+    "contactPage": "https://kenyaadhesive.com/contact-us/",
+    "generalEmail": "info@kenyaadhesive.com",
+    "generalEmailEvidence": {
+      "company": "Kenya Adhesive Products Limited (KAPL)",
+      "value": "info@kenyaadhesive.com",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "KAPL official Mombasa factory contact and sales routes",
+          "url": "https://kenyaadhesive.com/contact-us/",
+          "summary": "Complete company Contact page prints MainFactoryMombasa,exact sales and general mailboxes,and Sales&Orders phone. No named procurement or deliverability evidence."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+254 701 925449",
+    "generalPhoneEvidence": {
+      "company": "Kenya Adhesive Products Limited (KAPL)",
+      "value": "+254 701 925449",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "KAPL official Mombasa factory contact and sales routes",
+          "url": "https://kenyaadhesive.com/contact-us/",
+          "summary": "Complete company Contact page prints MainFactoryMombasa,exact sales and general mailboxes,and Sales&Orders phone. No named procurement or deliverability evidence."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "contacts": [],
+    "departmentEmails": [
+      {
+        "department": "Sales",
+        "email": "sales@kenyaadhesive.com",
+        "source": {
+          "label": "KAPL official Mombasa factory contact and sales routes",
+          "url": "https://kenyaadhesive.com/contact-us/"
+        },
+        "emailEvidence": {
+          "company": "Kenya Adhesive Products Limited (KAPL)",
+          "value": "sales@kenyaadhesive.com",
+          "kind": "department",
+          "publicBusiness": true,
+          "sources": [
+            {
+              "label": "KAPL official Mombasa factory contact and sales routes",
+              "url": "https://kenyaadhesive.com/contact-us/",
+              "summary": "Complete company Contact page prints MainFactoryMombasa,exact sales and general mailboxes,and Sales&Orders phone. No named procurement or deliverability evidence."
+            }
+          ],
+          "verifiedAt": "2026-12-05"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "KAPL complete Kenlac finished-product/solvent scope",
+        "url": "https://kenyaadhesive.com/kenlac/"
+      },
+      {
+        "label": "KAPL Hotbond polyurethane footwear adhesive",
+        "url": "https://kenyaadhesive.com/hot-bond/"
+      },
+      {
+        "label": "KAPL own manufacturing and R&D story",
+        "url": "https://kenyaadhesive.com/about-us/"
+      },
+      {
+        "label": "KAPL OEM/custom formulation business",
+        "url": "https://kenyaadhesive.com/our-partners/"
+      },
+      {
+        "label": "KAPL original factory and business contacts",
+        "url": "https://kenyaadhesive.com/contact-us/"
+      }
+    ],
+    "address": "Main Factory: Mombasa, Kenya，按官网Contact自述；未采用仅Search视频简介里的SaramalaStreet。地图-0.02,37.91仅肯尼亚国家级示意，非Mombasa厂门或城市测绘；未独立核工商/股权。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "kenya-adhesive-products-mombasa",
+    "productId": "elo",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Hi Kenya Adhesive Products Limited (KAPL) Team,\n\nYour Hotbond polyurethane adhesives are developed for bonding rubber, PU and PVC soles to leather uppers.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your Hotbond polyurethane adhesives are developed for bonding rubber, PU and PVC soles to leather uppers.",
+    "evidenceUrl": "https://kenyaadhesive.com/hot-bond/",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 80
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
