@@ -76266,4 +76266,109 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 80
   }
 }
+]).concat([{
+  "id": "chemiprotect-engineers-ahmedabad",
+  "company": "Chemiprotect Engineers",
+  "productId": "elo",
+  "country": "India",
+  "countryZh": "印度",
+  "city": "Vatva, Ahmedabad, Gujarat（官网业务地址；地图为印度国家级示意）",
+  "latitude": 20.5937,
+  "longitude": 78.9629,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "elo-coating-manufacturer",
+  "signal": "官网明确自制并施工工业环氧地坪涂层和罐衬；环氧产品目录列MIPRO-EC涂层、MIPRO-EP底漆及混合环氧/水性环氧等实际成品体系，About另说明按客户要求定制防腐与耐酸材料。",
+  "demandSideReason": "官网明确自制并施工工业环氧地坪涂层和罐衬；环氧产品目录列MIPRO-EC涂层、MIPRO-EP底漆及混合环氧/水性环氧等实际成品体系，About另说明按客户要求定制防腐与耐酸材料。 可按用户ELO涂料用途提出环氧功能/配方柔韧初评，现用、相容及采购需求未确认。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立第二次完整复读四份实际200官网业务HTML：环氧地坪/罐衬制造施工、About、环氧产品、建筑化学品。制造与施工双重角色保留；不从网站设计公司或工程师称谓推法人股权、具名采购/工厂实地检查。可见主要经营为耐酸/碱砂浆、砖瓦、玻璃鳞片涂层/衬里、环氧地坪/防护涂层/底漆/修补/瓷砖胶/砂浆、PU地坪、防水及建筑成品材料。环氧目录10项包括MIPRO-E S/L、MIPRO-EC(HYB)、MIPRO-EC、MIPRO-EP、MIPRO-EPR、MIPRO-ESLS、MIPRO-ETA、MIPRO-ETS、MIPRO-WBE和环氧灌浆；未逐份TDS/SDS读取。建筑化学品八项明确为锂硅酸盐混凝土致密剂、冷涂道路划线漆、水泥基瓷砖胶、速凝堵漏、增强瓷砖胶、填缝、即用水性沥青橡胶防水涂层与防火处理成品；该“chemicals”类别并非因此自动认定为原料同行。有限正面经营/成品目录未识别ELO/ESBO/环氧植物油或同类生物增塑功能输入外售，ELO潜在涂料配方评估链闭合，不以未出现关键词称审计全部SKU、隐藏经销或集团全球原料。既有环氧/PU/沥青体系不等于我方牌号已相容、确定采购或可施工现场添加。公司since1970、质量/认证、环保、防火、零VOC、耐久/防腐寿命及样板客户等自述未独立核验，不搬到我方产品/开发信；计数动画初值0不当真实项目为0。Plot2114地址是实际公司业务入口，不额外声称已定位制造车间或所有关联方。只准备ELO用户资料所支持涂料/环氧功能与配方依赖柔韧初评，不报价、免费样品或采购断言。"
+  },
+  "contact": {
+    "label": "官网公开通用业务邮箱、电话和联系页；采购负责人未核实",
+    "email": "info@chemiprotectengineers.com",
+    "phone": "+91 9825042932",
+    "contactUrl": "https://acidproofindia.com/contact-us/"
+  },
+  "source": {
+    "label": "Chemiprotect actual MIPRO-EC epoxy coating and MIPRO-EP primer range",
+    "url": "https://acidproofindia.com/epoxy-products/"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "coatings",
+    "statement": "官网明确自制并施工工业环氧地坪涂层和罐衬；环氧产品目录列MIPRO-EC涂层、MIPRO-EP底漆及混合环氧/水性环氧等实际成品体系，About另说明按客户要求定制防腐与耐酸材料。",
+    "sourceName": "Chemiprotect own epoxy product range and explicit coating manufacture",
+    "sourceUrl": "https://acidproofindia.com/epoxy-products/",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://acidproofindia.com/",
+    "contactPage": "https://acidproofindia.com/contact-us/",
+    "generalEmail": "info@chemiprotectengineers.com",
+    "generalEmailEvidence": {
+      "company": "Chemiprotect Engineers",
+      "value": "info@chemiprotectengineers.com",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Chemiprotect actual company About and product footers public business channels",
+          "url": "https://acidproofindia.com/about-us/",
+          "summary": "Fourownbusinessfooters publish info@chemiprotectengineers.com,+919825042932 andPlot2114VatvaAhmedabad address;generalcompanyroutes,notnamedprocurementor testedcommunication."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+91 9825042932",
+    "generalPhoneEvidence": {
+      "company": "Chemiprotect Engineers",
+      "value": "+91 9825042932",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Chemiprotect actual company About and product footers public business channels",
+          "url": "https://acidproofindia.com/about-us/",
+          "summary": "Fourownbusinessfooters publish info@chemiprotectengineers.com,+919825042932 andPlot2114VatvaAhmedabad address;generalcompanyroutes,notnamedprocurementor testedcommunication."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "Chemiprotect own epoxyflooring/tankliningmanufacture andapplication",
+        "url": "https://acidproofindia.com/epoxy-flooring-coating-and-tank-lining-systems/"
+      },
+      {
+        "label": "Chemiprotect own customized coating/materialmanufacture andbusinesscontacts",
+        "url": "https://acidproofindia.com/about-us/"
+      },
+      {
+        "label": "Chemiprotect ten-item namedepoxyfinishedproductrange",
+        "url": "https://acidproofindia.com/epoxy-products/"
+      },
+      {
+        "label": "Chemiprotect eightnamedconstructionfinishedmaterialsandapplications",
+        "url": "https://acidproofindia.com/construction-chemicals/"
+      }
+    ],
+    "address": "Company disclosed business address:PlotNo.2114,Phase3,GIDCEstate,Vatva,Ahmedabad382445,Gujarat,India。实际生产车间范围、工厂门和股权未独立核查；地图20.5937,78.9629仅印度国家级示意，非Ahmedabad/Vatva或厂门定位。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "chemiprotect-engineers-ahmedabad",
+    "productId": "elo",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Hi Chemiprotect Engineers Team,\n\nYour MIPRO-EC epoxy coating is offered alongside MIPRO-EP epoxy primer.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your MIPRO-EC epoxy coating is offered alongside MIPRO-EP epoxy primer.",
+    "evidenceUrl": "https://acidproofindia.com/epoxy-products/",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 71
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

@@ -907,4 +907,5 @@ export const leadEmailFacts: Record<string, string> = {
   "indokote-industries-manesar": "Your IK-70 solventborne primer is applied directly to polypropylene and TPO plastics before subsequent coatings.",
   "plustra-putra-mandiri-bantul": "Your Aqua Wood Lacquer is a water-based wood coating for furniture production.",
   "fmprint-vietnam-thuan-giao": "Your water-based gloss and matt varnishes are used for post-press surface coating.",
+  "chemiprotect-engineers-ahmedabad": "Your MIPRO-EC epoxy coating is offered alongside MIPRO-EP epoxy primer.",
 }
