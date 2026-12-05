@@ -894,4 +894,5 @@ export const leadEmailFacts: Record<string, string> = {
   "cfc-egypt-giza": "Your EGYPRO 211 PR epoxy primer is designed for anticorrosion protection of metal surfaces.",
   "flexocolor-riba-roja": "Your Ecoflex water-based inks are developed for corrugated board made from kraft, test or recycled papers.",
   "jschem-wanju": "Your 세폰1337 epoxy primer is designed for corrosion protection of steel and offshore structures.",
+  "dilit-bogota": "Your SELLALIT seaming adhesives are developed for shrink-sleeve sealing on PVC and other substrates.",
 }

@@ -74863,4 +74863,105 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 76
   }
 }
+]).concat([{
+  "id": "dilit-bogota",
+  "company": "Distribuidora Litográfica DILIT S.A.S.",
+  "productId": "elo",
+  "country": "Colombia",
+  "countryZh": "哥伦比亚",
+  "city": "Bogotá（城市级示意，非实测厂址）",
+  "latitude": 4.6,
+  "longitude": -74.1,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "adhesive-manufacturer",
+  "signal": "官网完整单页明确DILIT四十余年自主开发图文印刷用专用配方，并列SELLALIT为PVC、PETG、CPET、OPS、SPS及聚烯烃收缩套标接缝胶；另明确开发定制溶剂与清洗配方，非仅由“Distribuidora”公司名推经销或制造。",
+  "demandSideReason": "官网完整单页明确DILIT四十余年自主开发图文印刷用专用配方，并列SELLALIT为PVC、PETG、CPET、OPS、SPS及聚烯烃收缩套标接缝胶；另明确开发定制溶剂与清洗配方，非仅由“Distribuidora”公司名推经销或制造。 可按ELO TDS胶黏剂用途提出潜在配方评估；未证实现用、相容或采购需求。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立重新审读完整自有HTTP200首页原HTML与被动正文。该站实际主导航是同页Sellalit、Otros、Contacto三锚点；读取一次完整页面同时包含公司自述、接缝胶、其他配方、地址和业务渠道，锚点不另算独立URL来源，不为凑数重复请求或虚构第二来源。官网明确四十余年开发特定配方及“Desarrollamos formulaciones especiales”，因此按有自有开发证据的成品胶配方商判断，而不是因公司名含Distribuidora就认定纯经销。实际有限经营范围为SELLALIT成品收缩套标接缝胶、Actilit印版活化剂、Alcolit印刷酒精及SolvelitLebo胶印油墨清洗剂/定制溶剂清洗配方；没有在所读完整经营页面识别ELO、ESBO、环氧化植物油或同类生物增塑输入外售。普通酒精、清洗剂或溶剂业务并不等于同类ELO原料；不声称完全没有其他输入业务、隐藏SDS/配方组成/股权已审尽。SELLALIT明确PVC等及POLIOLEFINA，但未指明PP/TPO或CPP配方，因此没有CPP/CPO匹配；水性/溶剂型胶体系也未说明，不添加NL8260或NLH860。ELO仅依用户TDS胶黏剂/树脂改性及配方依赖柔韧方向提出初评，不声称可直接加入其现配方、现用ELO、替代其溶剂、提升密封性能或已有采购需求。客户自述FDA原料及效果保证不经独立验证，不转为我方ELO食品接触认证或性能。全891正式、root、frontier/终身来源索引/队列与no-ignore历史按法名、域名、邮箱、电话查重无同主体；旧两命中只为Search，不是公司原文GET。工商股权未独立核，不另为SELLALIT品牌或Bogotá办公室计数。info邮箱及+573108540004由当前完整官网明示，均为公司通用业务联系，不绑虚构采购名或推WhatsApp。地图4.6,-74.1沿用现正式Bogotá城市级粗略标记，非Cra11C122-41实测坐标。"
+  },
+  "contact": {
+    "label": "官网通用业务邮箱、电话及联系区段；采购负责人未核实",
+    "email": "info@dilit.co",
+    "phone": "+57 310 8540004",
+    "contactUrl": "https://dilit.co/#contact"
+  },
+  "source": {
+    "label": "DILIT official SELLALIT seaming adhesive and in-house formulation page",
+    "url": "https://dilit.co/#sellalit"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "adhesives",
+    "statement": "官网完整单页明确DILIT四十余年自主开发图文印刷用专用配方，并列SELLALIT为PVC、PETG、CPET、OPS、SPS及聚烯烃收缩套标接缝胶；另明确开发定制溶剂与清洗配方，非仅由“Distribuidora”公司名推经销或制造。",
+    "sourceName": "DILIT official SELLALIT seaming adhesive and in-house formulation page",
+    "sourceUrl": "https://dilit.co/#sellalit",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://dilit.co/",
+    "contactPage": "https://dilit.co/#contact",
+    "generalEmail": "info@dilit.co",
+    "generalEmailEvidence": {
+      "company": "Distribuidora Litográfica DILIT S.A.S.",
+      "value": "info@dilit.co",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "DILIT official public contact section",
+          "url": "https://dilit.co/#contact",
+          "summary": "Exact general business mailbox and telephone appear beside Bogotá address on the complete official page. No named employee or procurement role and no explicit WhatsApp link verified."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+57 310 8540004",
+    "generalPhoneEvidence": {
+      "company": "Distribuidora Litográfica DILIT S.A.S.",
+      "value": "+57 310 8540004",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "DILIT official public contact section",
+          "url": "https://dilit.co/#contact",
+          "summary": "Exact general business mailbox and telephone appear beside Bogotá address on the complete official page. No named employee or procurement role and no explicit WhatsApp link verified."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "DILIT official SELLALIT seaming adhesive and in-house formulation page",
+        "url": "https://dilit.co/#sellalit"
+      },
+      {
+        "label": "DILIT complete operating/product scope, same original page",
+        "url": "https://dilit.co/#otros"
+      },
+      {
+        "label": "DILIT official public contact section",
+        "url": "https://dilit.co/#contact"
+      }
+    ],
+    "address": "Cra 11C No 122-41, Bogotá, Colombia，官网当前地址。仅城市级粗略地图点4.6,-74.1，沿用正式库Bogotá示意，不冒实测厂门坐标；官网披露DILITS.A.S.，未独立核工商/股权。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "dilit-bogota",
+    "productId": "elo",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Hi Distribuidora Litográfica DILIT S.A.S. Team,\n\nYour SELLALIT seaming adhesives are developed for shrink-sleeve sealing on PVC and other substrates.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your SELLALIT seaming adhesives are developed for shrink-sleeve sealing on PVC and other substrates.",
+    "evidenceUrl": "https://dilit.co/#sellalit",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 77
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
