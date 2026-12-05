@@ -911,4 +911,5 @@ export const leadEmailFacts: Record<string, string> = {
   "baron-paints-manjusar": "Your Mahotsav Aluminum Paint is a varnish-based finish specified for metal substrates.",
   "dibha-paints-vapi": "Your DIBHAPOXY-430 is a two-component epoxy top finish for primer-coated industrial steel.",
   "varcotec-stuttgart": "Your VPG 470 is a water-dilutable primer for paper and board.",
+  "inkgenio-fiorano-modenese": "Your IKC water-based pigment inks are formulated and made in Italy for corrugated cardboard printing.",
 }

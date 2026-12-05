@@ -76707,4 +76707,117 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 74
   }
 }
+]).concat([{
+  "id": "inkgenio-fiorano-modenese",
+  "company": "InkGenio srl (NEOS Group)",
+  "productId": "nl-h-860",
+  "country": "Italy",
+  "countryZh": "意大利",
+  "city": "Fiorano Modenese, Modena（官网自述公司地址；地图为意大利国家级示意）",
+  "latitude": 41.8719,
+  "longitude": 12.5674,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "nlh860-waterborne-inks-manufacturer",
+  "signal": "官网制造设施/研发说明及IKC原始页明确：在意大利设计、配方并制造水性颜料型数字喷墨油墨，供瓦楞纸板及相关吸收性纤维素基材直接印刷；官网自述属于NEOS集团。",
+  "demandSideReason": "官网制造设施/研发说明及IKC原始页明确：在意大利设计、配方并制造水性颜料型数字喷墨油墨，供瓦楞纸板及相关吸收性纤维素基材直接印刷；官网自述属于NEOS集团。 与用户NL-H-860 Rev01水性油墨功能性助剂方向形成潜在配方评估链；实际配方、CPP现用及采购需求未确认。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立完整复读6份实际200官网HTML：About、IKC纸板水性油墨、KP-WB颜料分散体、Products、Contacts及KP-UV颜料分散体；0跳转/失败/自动重试/PDF。既有经营导航为8类成品数字喷墨油墨（升华、层压纸、玻璃、纺织、油性编码、纸板、蓝背纸、水性编码）及4类颜料/染料分散体。已读KP-WB为颜料+高分子分散剂+水、无树脂的颜料浓缩物，KP-UV为颜料+分散剂+丙烯酸酯单体；这些颜料配制中间体不等于CPO/CPP聚烯烃树脂分散体，保留其上游颜料业务而非假装只卖成品。有限已读业务未识别外售同类CPO/CPP/水性聚烯烃树脂或附着促进原料；SU/OL等未读叶页、未披露分散剂配方、SDS和完整所有SKU不作穷尽保证。IKC原文明示自主设计配方制造和水性车辆，纸板可配成品primer施工不证明外售primer原料或已用CPO。首次官网证实NEOS集团关系，集团及品牌同账户6来源，不拆打印机业务/新域名/其他油墨系列再计新增；不声称完成股权注册核查。仅NL-H-860原始Rev01水性油墨润湿/渗透方向初评，不移植客户喷头、颜色、食品接触、性能/环保宣传，不承诺体系相容/现用/采购。NL8260未独立匹配，NLW1201暂停不补抓。联系页返回英文正文但HTTP200无Location；Your message has been sent为静态表单模板文字，未提交表单或发送任何消息。"
+  },
+  "contact": {
+    "label": "官网Contacts公开公司通用邮箱与电话；具名采购/研发负责人未核实",
+    "email": "info@ink-genio.it",
+    "phone": "+39 0536 1813161",
+    "contactUrl": "https://www.ink-genio.it/it/contatta-inkgenio-fabbrica-italiana-inchiostri"
+  },
+  "source": {
+    "label": "InkGenio actual IKC water-based digital pigment ink formulation/manufacture page",
+    "url": "https://www.ink-genio.it/it/1-inchiostri/15-ikc"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "nlh860-waterborne-inks",
+    "statement": "官网制造设施/研发说明及IKC原始页明确：在意大利设计、配方并制造水性颜料型数字喷墨油墨，供瓦楞纸板及相关吸收性纤维素基材直接印刷；官网自述属于NEOS集团。",
+    "sourceName": "Own complete IKC application/formulation/manufacture original;About disclosed NEOS group and own production;finite pigment versus selected resin input business distinction",
+    "sourceUrl": "https://www.ink-genio.it/it/1-inchiostri/15-ikc",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://www.ink-genio.it/",
+    "contactPage": "https://www.ink-genio.it/it/contatta-inkgenio-fabbrica-italiana-inchiostri",
+    "generalEmail": "info@ink-genio.it",
+    "generalEmailEvidence": {
+      "company": "InkGenio srl (NEOS Group)",
+      "value": "info@ink-genio.it",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "InkGenio actual own Contacts corporate channels",
+          "url": "https://www.ink-genio.it/it/contatta-inkgenio-fabbrica-italiana-inchiostri",
+          "summary": "Contacts explicitly names Inkgenio srl,viaGiardini32/H,FioranoModenese,info@ink-genio.it,+3905361813161;footerVAT03600150365. General business channels,not a named procurement mailbox or WhatsApp."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+39 0536 1813161",
+    "generalPhoneEvidence": {
+      "company": "InkGenio srl (NEOS Group)",
+      "value": "+39 0536 1813161",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "InkGenio actual own Contacts corporate channels",
+          "url": "https://www.ink-genio.it/it/contatta-inkgenio-fabbrica-italiana-inchiostri",
+          "summary": "Contacts explicitly names Inkgenio srl,viaGiardini32/H,FioranoModenese,info@ink-genio.it,+3905361813161;footerVAT03600150365. General business channels,not a named procurement mailbox or WhatsApp."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "InkGenio actually read complete own business original",
+        "url": "https://www.ink-genio.it/it/inkgenio-produzione-inchiostri-dispersioni-inkjet"
+      },
+      {
+        "label": "InkGenio actually read complete own business original",
+        "url": "https://www.ink-genio.it/it/1-inchiostri/15-ikc"
+      },
+      {
+        "label": "InkGenio actually read complete own business original",
+        "url": "https://www.ink-genio.it/it/2-dispersioni-digitali/7-kp-wb-series"
+      },
+      {
+        "label": "InkGenio actually read complete own business original",
+        "url": "https://www.ink-genio.it/it/inchiostri-digitali-dispersioni-acqua-olio-uv"
+      },
+      {
+        "label": "InkGenio actually read complete own business original",
+        "url": "https://www.ink-genio.it/it/contatta-inkgenio-fabbrica-italiana-inchiostri"
+      },
+      {
+        "label": "InkGenio actually read complete own business original",
+        "url": "https://www.ink-genio.it/it/2-dispersioni-digitali/9-kp-uv-series"
+      }
+    ],
+    "address": "Own disclosed company address:viaGiardini32/H,41042FioranoModenese,Modena,Italy;self-published VAT03600150365,Contacts names Inkgenio srl. About discloses NEOS Group;one group/account/source pool,not a registry/equity or factory-gate audit. 41.8719,12.5674 only Italy country illustration,not city/factory GPS. Six actual HTML,no PDF/SDS/allSKU audit. Italian Contacts URL returned English200 without redirect;static form success wording not an executed send.No form/email/message sent."
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "inkgenio-fiorano-modenese",
+    "productId": "nl-h-860",
+    "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+    "body": "Hi InkGenio srl (NEOS Group) Team,\n\nYour IKC water-based pigment inks are formulated and made in Italy for corrugated cardboard printing.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your IKC water-based pigment inks are formulated and made in Italy for corrugated cardboard printing.",
+    "evidenceUrl": "https://www.ink-genio.it/it/1-inchiostri/15-ikc",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 83
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
