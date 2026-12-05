@@ -75415,4 +75415,113 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 75
   }
 }
+]).concat([{
+  "id": "luxor-paints-jet-park",
+  "company": "Luxor Paints (Pty) Limited",
+  "productId": "cpp-cpo",
+  "country": "South Africa",
+  "countryZh": "南非",
+  "city": "Jet Park, Boksburg（官网总部地图示意，非厂区测绘）",
+  "latitude": -26.153702983460324,
+  "longitude": 28.213061315028877,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "cpp-plastic-primer-formulator",
+  "signal": "官网历史页明确Luxor Paints自行制造汽车及工业涂料，并提供私人标签产品；Autogold系列AGA 8具体产品页说明，该即用型底漆设计用于喷涂新的聚丙烯保险杠表面，再进行汽车修补涂装。",
+  "demandSideReason": "官网历史页明确Luxor Paints自行制造汽车及工业涂料，并提供私人标签产品；Autogold系列AGA 8具体产品页说明，该即用型底漆设计用于喷涂新的聚丙烯保险杠表面，再进行汽车修补涂装。 对应已保存的PP/TPO塑料底漆扩展应用，可提出CPP/CPO附着配方评估；当前需求和实际材料使用未确认。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "已核对官网制造说明、AGA 8具体用途、可见产品系列、Autogold四项配套条目及公开联系页。AGA 8按喷涂PP保险杠的成品表面底漆核验，不将其描述成原料级CPP/CPO，也不推定它实际含MAH或CPO树脂。公司同时经营自有与国际品牌、私人标签、溶剂及设备；四配套为防鱼眼、快干、消光和接驳添加剂，未核各成分，不能称无添加剂外售。限已读公开业务范围，未识别CPP/CPO、聚烯烃树脂/分散体或同类附着促进配方原料外售；未穷尽全部SKU、TDS/SDS、代表品牌或股权。页首通用2K高固含填充底漆文案与AGA 8具体描述并列，不将其2K、防腐、打磨或干燥性能移给AGA 8或我方产品。Nash Paints另有进货Luxor品牌的记录，供销关系不自动等于集团控制；Luxor各品牌与地区配送中心合为同一账户。仅提出MAH改性CPP/CPO用于PP附着配方初评，实际采购、树脂组成、替代及相容性未确认。"
+  },
+  "contact": {
+    "label": "官网公开通用业务邮箱、总部电话及联系页；采购负责人未核实",
+    "email": "info@luxorpaints.co.za",
+    "phone": "+27 11 397 6622",
+    "contactUrl": "https://luxorpaints.co.za/contact/"
+  },
+  "source": {
+    "label": "Luxor official AGA 8 polypropylene bumper primer application",
+    "url": "https://luxorpaints.co.za/product/aga-8-polyprop-plastic-primer/"
+  },
+  "companyEvidence": {
+    "applicationLayer": "market-extended",
+    "applicationId": "cpp-pp-tpo-primer",
+    "statement": "官网历史页明确Luxor Paints自行制造汽车及工业涂料，并提供私人标签产品；Autogold系列AGA 8具体产品页说明，该即用型底漆设计用于喷涂新的聚丙烯保险杠表面，再进行汽车修补涂装。",
+    "sourceName": "Luxor official AGA 8 polypropylene bumper primer application",
+    "sourceUrl": "https://luxorpaints.co.za/product/aga-8-polyprop-plastic-primer/",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://luxorpaints.co.za/",
+    "contactPage": "https://luxorpaints.co.za/contact/",
+    "generalEmail": "info@luxorpaints.co.za",
+    "generalEmailEvidence": {
+      "company": "Luxor Paints (Pty) Limited",
+      "value": "info@luxorpaints.co.za",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Luxor official Jet Park head-office business contacts",
+          "url": "https://luxorpaints.co.za/contact/",
+          "summary": "Head-office section publishes info@luxorpaints.co.za,0113976622 and8WankelStreet/JetParkBoksburg. General business route,no namedprocurement or deliverability evidence."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+27 11 397 6622",
+    "generalPhoneEvidence": {
+      "company": "Luxor Paints (Pty) Limited",
+      "value": "+27 11 397 6622",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Luxor official Jet Park head-office business contacts",
+          "url": "https://luxorpaints.co.za/contact/",
+          "summary": "Head-office section publishes info@luxorpaints.co.za,0113976622 and8WankelStreet/JetParkBoksburg. General business route,no namedprocurement or deliverability evidence."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "Luxor AGA8 actual PP bumper primer",
+        "url": "https://luxorpaints.co.za/product/aga-8-polyprop-plastic-primer/"
+      },
+      {
+        "label": "Luxor own manufacturing,brands and private-label operations",
+        "url": "https://luxorpaints.co.za/our-history/"
+      },
+      {
+        "label": "Luxor visible product-range navigation (category links only)",
+        "url": "https://luxorpaints.co.za/products/"
+      },
+      {
+        "label": "Luxor complete visible Autogold accessory list (four items)",
+        "url": "https://luxorpaints.co.za/product-category/automotive/autogold/autogold-accessories/"
+      },
+      {
+        "label": "Luxor head office and regional business contacts",
+        "url": "https://luxorpaints.co.za/contact/"
+      }
+    ],
+    "address": "Head Office: Cnr Griffiths & Jet Park Roads, entrance8WankelStreet, JetPark, Boksburg, Gauteng, SouthAfrica。地图采用官网总部嵌入图的显示中心，非独立测绘的厂门或生产厂坐标；地区配送点不另计客户。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "luxor-paints-jet-park",
+    "productId": "cpp-cpo",
+    "subject": "MAH-modified CPP/CPO — a brief introduction",
+    "body": "Hi Luxor Paints (Pty) Limited Team,\n\nYour AGA 8 primer is designed for spray application onto polypropylene bumpers.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply MAH-modified CPP/CPO for PP adhesion-formulation trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your AGA 8 primer is designed for spray application onto polypropylene bumpers.",
+    "evidenceUrl": "https://luxorpaints.co.za/product/aga-8-polyprop-plastic-primer/",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 73
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

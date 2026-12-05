@@ -899,4 +899,5 @@ export const leadEmailFacts: Record<string, string> = {
   "kenya-adhesive-products-mombasa": "Your Hotbond polyurethane adhesives are developed for bonding rubber, PU and PVC soles to leather uppers.",
   "ecopaint-nov-santa-catarina": "You manufacture water-based acrylic road-marking paints under the Roadpaint brand.",
   "posa-industries-budumburam": "Your 2K floor coating is described for airport hangars, warehouses and factory floors.",
+  "luxor-paints-jet-park": "Your AGA 8 primer is designed for spray application onto polypropylene bumpers.",
 }
