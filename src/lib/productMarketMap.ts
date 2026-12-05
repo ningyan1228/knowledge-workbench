@@ -73827,4 +73827,93 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 76
   }
 }
+]).concat([{
+  "id": "argal-quimica-sao-caetano-do-sul",
+  "company": "ARGAL QUÍMICA",
+  "productId": "nl-h-860",
+  "country": "Brazil",
+  "countryZh": "巴西",
+  "city": "São Caetano do Sul, São Paulo（城市级示意点）",
+  "latitude": -23.6229,
+  "longitude": -46.5512,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "nlh860-waterborne-varnishes-manufacturer",
+  "signal": "官网明确自行生产图文印刷清漆，列水性清漆并说明用于玩具及食品包装；同时经营工业水处理产品与技术服务。",
+  "demandSideReason": "官网明确自行生产图文印刷清漆，列水性清漆并说明用于玩具及食品包装；同时经营工业水处理产品与技术服务。 可按NL-H-860 Rev.01水性清漆功能助剂用途初评润湿与渗透，实际需求和体系适用性未确认。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立重读官网图文清漆、公司介绍、公开产品目录及联系页原文。图文清漆页明确Produzimos，并将水性清漆与玩具/食品包装相连；公司介绍说明工业水处理、环保、生物技术及图文清漆业务。公开目录列Biotecnologia、ETE/ETA/Reuso、冷却系统、蒸汽系统、Vernizes Gráficos，属于水处理化学品/服务及下游清漆，未在已读范围发现水性CPP/CPO、聚烯烃分散体或同类附着促进树脂原料销售。其他化学品业务不泛化为不存在，也不直接等同所选产品的同类输入。目录分类页并非完整逐品种SDS，排除结论仅限所读公开范围。按ARGAL/Argal Química、argal.com.br、邮箱域argalquimica.com.br及São Caetano do Sul地址核对最新main与882家正式库、私有frontier、终身来源索引和队列，无同主体/已知集团重复。官网公开商号与家庭股东介绍，未独立确认完整法定名称/CNPJ或最终集团股权。NL-H-860仅按Rev01水性清漆功能助剂的润湿/渗透方向初评；包装用途不构成食品接触认证，不推定具体基材、相容、实际使用、采购或性能。历史成立日期不当近期投产或工商存续证明。"
+  },
+  "contact": {
+    "label": "官网公开公司邮箱及业务联系页",
+    "email": "argal@argalquimica.com.br",
+    "contactUrl": "https://www.argal.com.br/site/contato/"
+  },
+  "source": {
+    "label": "ARGAL official graphic varnish manufacture and water-based packaging uses",
+    "url": "https://www.argal.com.br/site/produtos/vernizes-graficos/"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "nlh860-waterborne-varnishes",
+    "statement": "官网明确自行生产图文印刷清漆，列水性清漆并说明用于玩具及食品包装；同时经营工业水处理产品与技术服务。",
+    "sourceName": "ARGAL official graphic varnish manufacture and water-based packaging uses",
+    "sourceUrl": "https://www.argal.com.br/site/produtos/vernizes-graficos/",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://www.argal.com.br/site/",
+    "contactPage": "https://www.argal.com.br/site/contato/",
+    "generalEmail": "argal@argalquimica.com.br",
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "ARGAL official graphic varnish manufacture and water-based packaging uses",
+        "url": "https://www.argal.com.br/site/produtos/vernizes-graficos/"
+      },
+      {
+        "label": "ARGAL company and business scope",
+        "url": "https://www.argal.com.br/site/a-empresa/"
+      },
+      {
+        "label": "ARGAL public product categories",
+        "url": "https://www.argal.com.br/site/produtos/"
+      },
+      {
+        "label": "ARGAL public contact",
+        "url": "https://www.argal.com.br/site/contato/"
+      }
+    ],
+    "generalEmailEvidence": {
+      "company": "ARGAL QUÍMICA",
+      "value": "argal@argalquimica.com.br",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "ARGAL official contact page footer and mailto",
+          "url": "https://www.argal.com.br/site/contato/",
+          "summary": "Official company contact page explicitly publishes this exact business email and São Caetano do Sul address; mailbox domain differs from website domain but is directly attributed by the company."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "address": "Rua Major Carlo Del Prete, 1596/1608, CEP 09530-001, São Caetano do Sul-SP. 官网公开业务地址；城市级示意点，完整法定名称/CNPJ未独立核验。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "argal-quimica-sao-caetano-do-sul",
+    "productId": "nl-h-860",
+    "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+    "body": "Hi ARGAL QUÍMICA Team,\n\nYour company produces water-based graphic varnishes for toy and food packaging.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your company produces water-based graphic varnishes for toy and food packaging.",
+    "evidenceUrl": "https://www.argal.com.br/site/produtos/vernizes-graficos/",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 77
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
