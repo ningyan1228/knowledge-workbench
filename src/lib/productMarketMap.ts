@@ -75306,4 +75306,113 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 76
   }
 }
+]).concat([{
+  "id": "posa-industries-budumburam",
+  "company": "Posa Industries Limited",
+  "productId": "elo",
+  "country": "Ghana",
+  "countryZh": "加纳",
+  "city": "Kasoa / Budumburam（官网厂城；地图为加纳国家级示意）",
+  "latitude": 8.1,
+  "longitude": -1.2,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "elo-coating-manufacturer",
+  "signal": "官网当前About明确Posa Industries Limited在加纳Budumburam制造涂料，并列2K工业地坪涂料；自有2021公司手册PDF第8页对应双组分重载地坪漆，明确用于机场机库、仓库和工厂地面，当前产品目录亦有自主品牌涂料。",
+  "demandSideReason": "官网当前About明确Posa Industries Limited在加纳Budumburam制造涂料，并列2K工业地坪涂料；自有2021公司手册PDF第8页对应双组分重载地坪漆，明确用于机场机库、仓库和工厂地面，当前产品目录亦有自主品牌涂料。 可按ELO TDS涂料用途提出初步配方评估；其现用、相容与采购需求未确认。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立复读五份自有原文：当前About、2021公司手册13页原始PDF、Shop两页全部18项可见清单、当前Contact。PDF以pypdf完整提取并用Poppler实际渲染13页，查看全册缩略及第8/13页大图；产品用途在可见第8页正文明确，未把提取器读到的隐藏重复文字当额外产品。当前About明确制造研发，涂料覆盖2K PU车用/木器清漆、硝基/丙烯酸木器漆、工业地坪与道路标线；实际商店类别有清漆、硬化剂、稀释剂、木器漆、清洗剂、柴油添加剂和封闭底漆。About另外说明燃油添加剂、发动机/液压/齿轮润滑油及可开发喷泡、FRP树脂/胶衣和腻子填料能力；不把能力清单写成每项已商业生产，也不删去其输入型树脂/固化剂业务。有限已读经营范围没有识别ELO/ESBO/环氧植物油或同类生物增塑输入外售；柴油清洗/润滑添加剂、通用涂料固化剂、泡沫或FRP树脂不因化学名称就自动等于所选ELO同行。未读18项全部叶页、PDS/SDS、精确燃油/树脂配方或全部关联业务，不声称穷尽审核。官网自述Canadian-Ghanaian及同品牌制造为一个公司账户，不拆加拿大、加纳、产品线和工厂新增；未独立核工商股权、NorthAmerican/ASTM/VOC等自述认证。公司手册路径2021及版权旧年份原样保留；以当前About持续列明的工业地坪范围对应具体原始用途，不将核验日期冒充资料发行日/投产日。ELO仅依用户TDS涂料及环氧功能、配方依赖柔韧/树脂改性提出评估，不写已买用、直接混入2K PU、固化/防滑/耐磨/化学/防腐性能或认证保证。官网当前Contact明示通用业务电话，邮箱为自身Cloudflare编码：按页面明确数据原样解码出info@posaind.com，并与手册明印INFO@POSAIND.COM交叉对应；不是域名猜邮箱，不用旧手册电话号码替换当前电话。未具名采购、送达或WhatsApp账号核验，照片文件名WhatsApp不当渠道。地图iframe仅公司名无经纬度，本轮不再联网定位；沿用正式库加纳示意点8.1,-1.2并明确非Kasoa/Budumburam厂址或城市坐标。全895正式、root、私有索引/队列及域名/法名/品牌全史去重；旧Posa只在Search及无关Duron历史预检所嵌Search中出现，非既有公司抓取。Posa终身5/rem1，CGL占位网页1，共范围6STOP，不以换域/产品/provider续抓；没有具体水性或PP产品证据，不添加NL8260/NLH860/CPP或暂停的NLW匹配。"
+  },
+  "contact": {
+    "label": "官网公开通用业务邮箱、电话和联系页；采购负责人未核实",
+    "email": "info@posaind.com",
+    "phone": "+233 30 297 5359",
+    "contactUrl": "https://posaind.com/contact-us/"
+  },
+  "source": {
+    "label": "Posa original company booklet: 2K industrial floor coating, PDF page 8 (printed page 7), 2021",
+    "url": "https://posaind.com/wp-content/uploads/2021/07/POSA_Company_Booklet_11x8_20_apr_2021-2.pdf"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "coatings",
+    "statement": "官网当前About明确Posa Industries Limited在加纳Budumburam制造涂料，并列2K工业地坪涂料；自有2021公司手册PDF第8页对应双组分重载地坪漆，明确用于机场机库、仓库和工厂地面，当前产品目录亦有自主品牌涂料。",
+    "sourceName": "Posa original company booklet: 2K industrial floor coating, PDF page 8 (printed page 7), 2021",
+    "sourceUrl": "https://posaind.com/wp-content/uploads/2021/07/POSA_Company_Booklet_11x8_20_apr_2021-2.pdf",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://posaind.com/",
+    "contactPage": "https://posaind.com/contact-us/",
+    "generalEmail": "info@posaind.com",
+    "generalEmailEvidence": {
+      "company": "Posa Industries Limited",
+      "value": "info@posaind.com",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Posa current official business contact and published protected email",
+          "url": "https://posaind.com/contact-us/",
+          "summary": "Contact page explicitly prints Main Office Kasoa Budumburam and +233302975359; its own data-cfemail decodes exactly to info@posaind.com,also printed as INFO@POSAIND.COM in original booklet. No personal identity or deliverability claim."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+233 30 297 5359",
+    "generalPhoneEvidence": {
+      "company": "Posa Industries Limited",
+      "value": "+233 30 297 5359",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Posa current official business contact and published protected email",
+          "url": "https://posaind.com/contact-us/",
+          "summary": "Contact page explicitly prints Main Office Kasoa Budumburam and +233302975359; its own data-cfemail decodes exactly to info@posaind.com,also printed as INFO@POSAIND.COM in original booklet. No personal identity or deliverability claim."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "Posa current manufacturing/R&D identity and whole stated business scope",
+        "url": "https://posaind.com/about-us/"
+      },
+      {
+        "label": "Posa 2021 original company booklet, 13 PDF pages",
+        "url": "https://posaind.com/wp-content/uploads/2021/07/POSA_Company_Booklet_11x8_20_apr_2021-2.pdf"
+      },
+      {
+        "label": "Posa current finished-product shop, items1-9",
+        "url": "https://posaind.com/shop/"
+      },
+      {
+        "label": "Posa current company business contact",
+        "url": "https://posaind.com/contact-us/"
+      },
+      {
+        "label": "Posa current finished-product shop, items10-18",
+        "url": "https://posaind.com/shop/page/2/"
+      }
+    ],
+    "address": "Main Office: Kasoa Budumburam, Ghana；About说明产品在Budumburam, Central Region of Ghana制造；公开数字地址CG-1008-0844。地图8.1,-1.2仅加纳国家级示意，非厂址或Kasoa城市测绘；不把加拿大联系号拆成第二客户。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "posa-industries-budumburam",
+    "productId": "elo",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Hi Posa Industries Limited Team,\n\nYour 2K floor coating is described for airport hangars, warehouses and factory floors.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your 2K floor coating is described for airport hangars, warehouses and factory floors.",
+    "evidenceUrl": "https://posaind.com/wp-content/uploads/2021/07/POSA_Company_Booklet_11x8_20_apr_2021-2.pdf",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 75
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)

@@ -898,4 +898,5 @@ export const leadEmailFacts: Record<string, string> = {
   "adhesivos-patel-pudahuel": "Your Adhesivo de Contacto 60 is formulated with polychloroprene and resins for bonding PVC, polyurethane, rubber and wood.",
   "kenya-adhesive-products-mombasa": "Your Hotbond polyurethane adhesives are developed for bonding rubber, PU and PVC soles to leather uppers.",
   "ecopaint-nov-santa-catarina": "You manufacture water-based acrylic road-marking paints under the Roadpaint brand.",
+  "posa-industries-budumburam": "Your 2K floor coating is described for airport hangars, warehouses and factory floors.",
 }
