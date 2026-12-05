@@ -909,4 +909,5 @@ export const leadEmailFacts: Record<string, string> = {
   "fmprint-vietnam-thuan-giao": "Your water-based gloss and matt varnishes are used for post-press surface coating.",
   "chemiprotect-engineers-ahmedabad": "Your MIPRO-EC epoxy coating is offered alongside MIPRO-EP epoxy primer.",
   "baron-paints-manjusar": "Your Mahotsav Aluminum Paint is a varnish-based finish specified for metal substrates.",
+  "dibha-paints-vapi": "Your DIBHAPOXY-430 is a two-component epoxy top finish for primer-coated industrial steel.",
 }

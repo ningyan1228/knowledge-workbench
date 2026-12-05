@@ -76480,4 +76480,118 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 73
   }
 }
+]).concat([{
+  "id": "dibha-paints-vapi",
+  "company": "Dibha Paints",
+  "productId": "elo",
+  "country": "India",
+  "countryZh": "印度",
+  "city": "Vapi, Valsad, Gujarat（官网自述制造地址；地图为印度国家级示意）",
+  "latitude": 20.5937,
+  "longitude": 78.9629,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "elo-coating-manufacturer",
+  "signal": "官网首页与About明确在Vapi制造环氧/丙烯酸涂料和树脂；实际DIBHAPOXY-430页面列双组分溶剂型环氧面漆，用于已涂底漆钢材及工业防护系统。",
+  "demandSideReason": "官网首页与About明确在Vapi制造环氧/丙烯酸涂料和树脂；实际DIBHAPOXY-430页面列双组分溶剂型环氧面漆，用于已涂底漆钢材及工业防护系统。 可按ELO资料开展环氧功能/配方柔韧初评，现用、相容及采购需求未确认。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立完整复读6份实际200官网经营HTML：首页、环氧分类、丙烯酸粘结料、全部产品概览、DIBHAPOXY-430实际详情、About；0跳转/失败/自动重试。正面经营范围为工业环氧/丙烯酸防护涂料、地坪/墙面、防水、柔性环氧和沼气罩涂层；产品概览实际8类及10项命名参考，未读取额外8地坪/6墙面叶页或全部SKU/SDS。Durocemix丙烯酸聚合物明确用于水泥砂浆、抹灰、修补和建筑掺合用途，不把原料角色隐藏，也不因所有树脂都含环氧就误判ELO同行；About历史基础环氧树脂制造和环氧FAQ询问当前原料牌号与现有成品涂料角色分别保留。有限正面业务/命名化学范围未识别ELO/ESBO/环氧植物油或同类生物增塑功能输入外售，不以关键词未出现称全球集团/全部原料清白。DIBHAPOXY-430实际HTML明确溶剂型树脂+固化剂环氧面漆；其文中同时提示旧sheet应用列表含priming字样，不能把面漆当底漆或推断我方相容性。HTML引用PDF预览不等于下载/渲染PDF；未获取目录/客户TDS/SDS/报价单。1986/1988历史、性能、比例/耐腐蚀/认证等公司自述不作为我方参数与保证；城市SEO目录不当255生产厂或经销商，Vapi制造地址是公司自述未实地/股权/GPS核查。只按用户ELO涂料资料提出环氧功能/配方依赖柔韧初评，不虚构现用、订单、替换、节约或防护寿命。当前仅准入ELO，不借此补NLW1201或擅增其他产品匹配。"
+  },
+  "contact": {
+    "label": "官网公开通用业务邮箱、电话、WhatsApp及联系页；采购负责人未核实",
+    "email": "dibhaemart@gmail.com",
+    "phone": "+91 63520 50444",
+    "contactUrl": "https://dibhapolymols.com/contact.html"
+  },
+  "source": {
+    "label": "Dibha own DIBHAPOXY-430 epoxy top finish product page",
+    "url": "https://dibhapolymols.com/product-dp-430.html"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "coatings",
+    "statement": "官网首页与About明确在Vapi制造环氧/丙烯酸涂料和树脂；实际DIBHAPOXY-430页面列双组分溶剂型环氧面漆，用于已涂底漆钢材及工业防护系统。",
+    "sourceName": "Dibha own coating manufacture and actual two-component epoxy top finish",
+    "sourceUrl": "https://dibhapolymols.com/product-dp-430.html",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://dibhapolymols.com/",
+    "contactPage": "https://dibhapolymols.com/contact.html",
+    "whatsapp": "https://wa.me/916352050444",
+    "generalEmail": "dibhaemart@gmail.com",
+    "generalEmailEvidence": {
+      "company": "Dibha Paints",
+      "value": "dibhaemart@gmail.com",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Dibha actual own Home/About/product footers public business channels",
+          "url": "https://dibhapolymols.com/",
+          "summary": "Own current company FAQ and six HTML footers publish dibhaemart@gmail.com,+916352050444 and Vapi address. Home actually links wa.me/916352050444; corporate route,not named procurement or tested communication."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+91 63520 50444",
+    "generalPhoneEvidence": {
+      "company": "Dibha Paints",
+      "value": "+91 63520 50444",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Dibha actual own Home/About/product footers public business channels",
+          "url": "https://dibhapolymols.com/",
+          "summary": "Own current company FAQ and six HTML footers publish dibhaemart@gmail.com,+916352050444 and Vapi address. Home actually links wa.me/916352050444; corporate route,not named procurement or tested communication."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "Dibha actual own manufacture/product/input family evidence",
+        "url": "https://dibhapolymols.com/"
+      },
+      {
+        "label": "Dibha actual own manufacture/product/input family evidence",
+        "url": "https://dibhapolymols.com/epoxybasedcoating.html"
+      },
+      {
+        "label": "Dibha actual own manufacture/product/input family evidence",
+        "url": "https://dibhapolymols.com/acrylicbinders.html"
+      },
+      {
+        "label": "Dibha actual own manufacture/product/input family evidence",
+        "url": "https://dibhapolymols.com/products.html"
+      },
+      {
+        "label": "Dibha actual own manufacture/product/input family evidence",
+        "url": "https://dibhapolymols.com/product-dp-430.html"
+      },
+      {
+        "label": "Dibha actual own manufacture/product/input family evidence",
+        "url": "https://dibhapolymols.com/about.html"
+      }
+    ],
+    "address": "Company disclosed manufacturing/business address:J/6102/5,4th Phase,G.I.D.C.Estate,Vapi396195,Valsad,Gujarat,India。制造地址为公司自述，未实地核厂/查股权；地图20.5937,78.9629仅印度国家级示意，非Vapi或厂门GPS。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "dibha-paints-vapi",
+    "productId": "elo",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Hi Dibha Paints Team,\n\nYour DIBHAPOXY-430 is a two-component epoxy top finish for primer-coated industrial steel.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your DIBHAPOXY-430 is a two-component epoxy top finish for primer-coated industrial steel.",
+    "evidenceUrl": "https://dibhapolymols.com/product-dp-430.html",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 73
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
