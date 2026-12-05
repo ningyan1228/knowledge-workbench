@@ -74750,4 +74750,117 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     }
   ]
 }
+]).concat([{
+  "id": "jschem-wanju",
+  "company": "주식회사 정석케미칼 (JSChem)",
+  "productId": "elo",
+  "country": "South Korea",
+  "countryZh": "韩国",
+  "city": "Wanju-gun, Jeonbuk（官网地址；地图为韩国国家级示意点）",
+  "latitude": 36,
+  "longitude": 128,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "elo-coating-manufacturer",
+  "signal": "官网企业信息及生产现状明确주식회사 정석케미칼在完州制造涂料，并自制合成树脂用于涂料；重防腐产品页明确세폰1337为适用于钢结构、海上结构的交联型环氧防锈底漆。",
+  "demandSideReason": "官网企业信息及生产现状明确주식회사 정석케미칼在完州制造涂料，并自制合成树脂用于涂料；重防腐产品页明确세폰1337为适用于钢结构、海上结构的交联型环氧防锈底漆。 可按ELO TDS涂料应用提出潜在配方评估；未证实采购、客户需求或相容性。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立重新审读六份完整自有HTTP200原HTML：重防腐产品目录、企业信息、生产现状、全国营业网点/贸易团队、天然环保成品目录、联系地址。生产页明确自制合成树脂用于自家涂料，保留该事实，不将一般合成树脂自制自动认定ELO同行，也不虚构其化学组成、外购量或外购例外。经营总述为涂料、合成树脂、水处理剂、玻璃珠、机械等；实际网站目录主要为地坪/防水、重防腐、道路、工业、天然环保成品及其他品类，另有硫化锂导航。环保目录是水性硅丙、丙烯酸等成品涂层，非单凭“天然”推植物油或原料销售；六份实际原文未识别ELO、ESBO、环氧化植物油或同类生物增塑输入外售。结论限有限经营总览与已读目录，不宣称审尽未读全部品类/SDS、树脂化学、股权或所有添加剂。重防腐页的客户成品性能及KC/环保/专利等自述不转为我方ELO性能、认证或防腐承诺。ELO仅按用户TDS涂料用途提出环氧功能和配方依赖柔韧/树脂改性初评，不声称客户现用、相容或有采购需求。全890正式、私有frontier/终身来源索引/队列及no-ignore历史按jschem、韩文法名、jnsinc页尾链接、工商号、邮箱查重未见同正式主体；旧命中为Search，肥料史jungseok1217仅博客用户名且原轮0公司请求，不伪合并或重置。页尾外链jnsinc.kr/email.html仅邮件收集政策链接，未认定另一个工厂或母子公司。完整六原文当前同主体139-81-05073，仅计一个公司/集团，6来源STOP。官网位置页直接公布kklee邮箱但无姓名职务；作为未具名的公司公开业务联系入口，不推Lee姓名、采购或邮箱送达。公开电话按原文保留，不推WhatsApp。地址为韩国全北特别自治道完州郡凤东邑完州产业园5路192；无独立实测坐标，地图采用明确披露的韩国国家级示意点36,128，不冒充完州城市或厂门GPS。"
+  },
+  "contact": {
+    "label": "官网公布业务邮箱（未具名）、总机及联系地址页；采购负责人未核实",
+    "email": "kklee@jschem.co.kr",
+    "phone": "+82-1588-8121",
+    "contactUrl": "https://www.jschem.co.kr/html/location.html"
+  },
+  "source": {
+    "label": "JSChem official heavy-duty coatings and 세폰1337 epoxy primer",
+    "url": "https://www.jschem.co.kr/html/product_list.html?ca_id=1020"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "coatings",
+    "statement": "官网企业信息及生产现状明确주식회사 정석케미칼在完州制造涂料，并自制合成树脂用于涂料；重防腐产品页明确세폰1337为适用于钢结构、海上结构的交联型环氧防锈底漆。",
+    "sourceName": "JSChem official heavy-duty coatings and 세폰1337 epoxy primer",
+    "sourceUrl": "https://www.jschem.co.kr/html/product_list.html?ca_id=1020",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://www.jschem.co.kr/",
+    "contactPage": "https://www.jschem.co.kr/html/location.html",
+    "generalEmail": "kklee@jschem.co.kr",
+    "generalEmailEvidence": {
+      "company": "주식회사 정석케미칼 (JSChem)",
+      "value": "kklee@jschem.co.kr",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "JSChem official directions and public business contact",
+          "url": "https://www.jschem.co.kr/html/location.html",
+          "summary": "Company directions page prints this exact email and general business phone with the same Wanju address and company name; no named recipient identity/title or deliverability verified."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+82-1588-8121",
+    "generalPhoneEvidence": {
+      "company": "주식회사 정석케미칼 (JSChem)",
+      "value": "+82-1588-8121",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "JSChem official directions and public business contact",
+          "url": "https://www.jschem.co.kr/html/location.html",
+          "summary": "Company directions page prints this exact email and general business phone with the same Wanju address and company name; no named recipient identity/title or deliverability verified."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "JSChem heavy-duty finished coatings",
+        "url": "https://www.jschem.co.kr/html/product_list.html?ca_id=1020"
+      },
+      {
+        "label": "JSChem legal identity and manufacturing business",
+        "url": "https://www.jschem.co.kr/html/info.html"
+      },
+      {
+        "label": "JSChem resin and paint production plants",
+        "url": "https://www.jschem.co.kr/html/product.html"
+      },
+      {
+        "label": "JSChem sales locations and trade team",
+        "url": "https://www.jschem.co.kr/html/office.html"
+      },
+      {
+        "label": "JSChem natural/environmental finished coating catalogue",
+        "url": "https://www.jschem.co.kr/html/product_list.html?ca_id=1050"
+      },
+      {
+        "label": "JSChem official directions and business contacts",
+        "url": "https://www.jschem.co.kr/html/location.html"
+      }
+    ],
+    "address": "(55323) 전북특별자치도 완주군 봉동읍 완주산단5로 192, South Korea。官网同主体工商号139-81-05073；未独立核工商。地图36,128仅为人为选取的韩国国家级示意点，非城市/厂址定位或测绘。公开邮箱未披露具名员工或岗位，不作个人身份认证。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "jschem-wanju",
+    "productId": "elo",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Hi 주식회사 정석케미칼 (JSChem) Team,\n\nYour 세폰1337 epoxy primer is designed for corrosion protection of steel and offshore structures.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your 세폰1337 epoxy primer is designed for corrosion protection of steel and offshore structures.",
+    "evidenceUrl": "https://www.jschem.co.kr/html/product_list.html?ca_id=1020",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 76
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
