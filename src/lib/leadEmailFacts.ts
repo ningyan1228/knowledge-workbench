@@ -905,4 +905,5 @@ export const leadEmailFacts: Record<string, string> = {
   "jemkon-private-pune": "Your anti-corrosive epoxy primer is described for industrial refinish applications.",
   "mahadev-indocryl-ghaziabad": "Your INDO 710 is a two-component, solvent-free epoxy coating for industrial spaces.",
   "indokote-industries-manesar": "Your IK-70 solventborne primer is applied directly to polypropylene and TPO plastics before subsequent coatings.",
+  "plustra-putra-mandiri-bantul": "Your Aqua Wood Lacquer is a water-based wood coating for furniture production.",
 }

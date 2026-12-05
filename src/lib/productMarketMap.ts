@@ -76047,4 +76047,110 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 76
   }
 }
+]).concat([{
+  "id": "plustra-putra-mandiri-bantul",
+  "company": "CV. Putra Mandiri Indonesia (Plus 'Tra)",
+  "productId": "nl-h-860",
+  "country": "Indonesia",
+  "countryZh": "印度尼西亚",
+  "city": "Piyungan, Bantul, Yogyakarta（官网办公及工厂地址；地图为印尼国家级示意）",
+  "latitude": -0.7893,
+  "longitude": 113.9213,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "nlh860-wood-coatings-manufacturer",
+  "signal": "官网英文业务页明确CV. Putra Mandiri Indonesia以PlusTra品牌运营Piyungan自有工厂，生产包含水性木器体系的涂料；具体Aqua Wood Lacquer页明列水为载体、木材表面和家具生产喷涂/刷涂用途。",
+  "demandSideReason": "官网英文业务页明确CV. Putra Mandiri Indonesia以PlusTra品牌运营Piyungan自有工厂，生产包含水性木器体系的涂料；具体Aqua Wood Lacquer页明列水为载体、木材表面和家具生产喷涂/刷涂用途。 可按用户NL-H-860 Rev.01水性木器用途提出配方润湿/渗透初评，现用、相容及采购未确认。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "第二次本地完整复读Home、AquaWoodLacquer、Catalogue、Export四份HTML及一份仅用于动画的v2.js静态文本。Catalogue表面空产品网格，但原HTML内varPRODUCTS为27项JSON字面量，已仅JSON.parse读取并保存，不执行任何远程JS。27项为水/溶剂/油性木材着色剂、仿古釉、丙烯酸木/金属成品涂层、1KPU、Aqua木漆、家具蜡、墙/屋面/防水/木地板维护涂层，以及NC/酸固化/PU/环氧/聚酯/乙烯基漆和配套稀释剂等；已读有限目录与经营范围未识别外售CPP/CPO/聚烯烃分散体或同类原料级附着促进输入。不是因无关键词就称全部SDS或未知SKU已审。Export明确同一工厂生产范围涵盖waterbased/solvent/oil木器体系，AquaWoodLacquer具体正文与之吻合，支持该方向自主制造；不是从一般厂商标签推出全部产品自制。Home多基材产品另称德国进口技术/单产品路线，该产品与选定AquaWoodLacquer分开，不借此证明德国股权、所有原料产地或全部SKU自制。没有获取客户PDF/TDS/SDS、14页简介、认证/防火报告；产能80/40吨、豪华酒店案例、推荐信、ASTM防火/环保安全和干速/耐久等均为未独立核验营销，不借作公司事实、我方性能或采购证据。Home数字动画初值0也不当产能倒闭事实。UDLestari/PlusTra/CVPutraMandiri同一账户，办公厂址按公司自披露，非工商或实地核厂。NLH860仅按用户Rev01水性木器涂料及润湿/渗透初评用途，不借NL8260参数、离子型、MAH或确定相容/附着提升。当前采购、现用体系和具体添加量仍待客户确认。"
+  },
+  "contact": {
+    "label": "官网公开销售邮箱、业务电话和明确WhatsApp；采购负责人未核实",
+    "email": "sales@plustra.com",
+    "phone": "+62 816-650-592",
+    "contactUrl": "https://plustracoatings.com/kontak/"
+  },
+  "source": {
+    "label": "PlusTra AquaWoodLacquer actual water-based wood coating",
+    "url": "https://plustracoatings.com/produk/aqua-wood-lacquer/"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "nlh860-wood-coatings",
+    "statement": "官网英文业务页明确CV. Putra Mandiri Indonesia以PlusTra品牌运营Piyungan自有工厂，生产包含水性木器体系的涂料；具体Aqua Wood Lacquer页明列水为载体、木材表面和家具生产喷涂/刷涂用途。",
+    "sourceName": "PlusTra AquaWoodLacquer and own English waterborne-coating manufacture",
+    "sourceUrl": "https://plustracoatings.com/produk/aqua-wood-lacquer/",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://plustracoatings.com/",
+    "contactPage": "https://plustracoatings.com/kontak/",
+    "whatsapp": "https://wa.me/62816650592",
+    "generalEmail": "sales@plustra.com",
+    "generalEmailEvidence": {
+      "company": "CV. Putra Mandiri Indonesia (Plus 'Tra)",
+      "value": "sales@plustra.com",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "PlusTra official public business footer on original home and export pages",
+          "url": "https://plustracoatings.com/",
+          "summary": "Own company footer publishes sales@plustra.com andJosemarketingbusinessphone +62816650592 with explicitwa.me/62816650592. Generalbusinessroute,notnamedprocurement,deliverability orindependentemploymentproof."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+62 816-650-592",
+    "generalPhoneEvidence": {
+      "company": "CV. Putra Mandiri Indonesia (Plus 'Tra)",
+      "value": "+62 816-650-592",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "PlusTra official public business footer on original home and export pages",
+          "url": "https://plustracoatings.com/",
+          "summary": "Own company footer publishes sales@plustra.com andJosemarketingbusinessphone +62816650592 with explicitwa.me/62816650592. Generalbusinessroute,notnamedprocurement,deliverability orindependentemploymentproof."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "PlusTra own company history and plant/business contacts",
+        "url": "https://plustracoatings.com/"
+      },
+      {
+        "label": "PlusTra actual AquaWoodLacquer water-based wood application",
+        "url": "https://plustracoatings.com/produk/aqua-wood-lacquer/"
+      },
+      {
+        "label": "PlusTra 27-item literal finished-product catalogue",
+        "url": "https://plustracoatings.com/katalog/"
+      },
+      {
+        "label": "PlusTra English own plant and waterbornewood manufacturing range",
+        "url": "https://plustracoatings.com/export/"
+      }
+    ],
+    "address": "Head office & factory (company disclosure): Kws.IndustriBanyakan,Jl.Banyakan1,Sitimulyo,Piyungan,Bantul,Yogyakarta55792,Indonesia。地图-0.7893,113.9213仅印尼国家级示意，不是Yogyakarta/Bantul或厂门实测。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "plustra-putra-mandiri-bantul",
+    "productId": "nl-h-860",
+    "subject": "water-based chlorinated polypropylene dispersion — a brief introduction",
+    "body": "Hi CV. Putra Mandiri Indonesia (Plus 'Tra) Team,\n\nYour Aqua Wood Lacquer is a water-based wood coating for furniture production.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply NL-H-860, a water-based CPP dispersion for wetting and penetration trials in water-based formulations.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your Aqua Wood Lacquer is a water-based wood coating for furniture production.",
+    "evidenceUrl": "https://plustracoatings.com/produk/aqua-wood-lacquer/",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 82
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
