@@ -76371,4 +76371,113 @@ export const publicLeads: PublicLead[] = previouslyVerifiedPublicLeads.concat(ve
     "bodyWordCount": 71
   }
 }
+]).concat([{
+  "id": "baron-paints-manjusar",
+  "company": "Baron Paints",
+  "productId": "elo",
+  "country": "India",
+  "countryZh": "印度",
+  "city": "Manjusar, Savli, Vadodara, Gujarat（官网业务地址；地图为印度国家级示意）",
+  "latitude": 20.5937,
+  "longitude": 78.9629,
+  "fit": "可开发候选",
+  "commercialRole": "demand_side",
+  "leadEligible": true,
+  "targetCompanyTypeId": "elo-coating-manufacturer",
+  "signal": "官网明确制造装饰/工业涂料，并有供内部使用的树脂厂；实际Mahotsav Aluminum Paint产品页列清漆基料、金属基材、通用稀释剂及配套Ten Premium Red Oxide Metal Primer。",
+  "demandSideReason": "官网明确制造装饰/工业涂料，并有供内部使用的树脂厂；实际Mahotsav Aluminum Paint产品页列清漆基料、金属基材、通用稀释剂及配套Ten Premium Red Oxide Metal Primer。 可按ELO资料开展环氧功能/配方柔韧初评，现用及采购需求未确认。",
+  "checkedAt": "2026-12-05",
+  "supplierCompetitorCheck": {
+    "checkedAt": "2026-12-05",
+    "conclusion": "独立完整复读5份实际200经营HTML及1份301响应：About、木器产品分类、工业漆5项分类、水稀释道路标线漆实际详情、铝漆实际详情；301空体单独计额，仅按其Location手动跟随，不作经营原文。About明确树脂厂为captive use内部供漆，不把自用树脂能力冒充外售原料；有限正面业务为自制成品装饰漆、工业漆、木/金属/墙面底漆及surfacer，所读工业漆实际5项为铝漆、金漆、黑板漆与水/溶剂稀释标线漆；木器分清漆、合成瓷漆与底漆。所读公司制造和成品目录未识别ELO/ESBO/环氧植物油或同类生物增塑输入外售，不以关键词未出现声称全SKU/SDS/集团原料审计。About所述未来Epoxy/PV/Stoving/Chlorinated Rubber扩展仅规划，不当已投产；ISO规划与页脚认证叙述不一致均不采用，版权2017-21不当成立/核验日期。水性标线产品名与工业分类正面但详情Uses写内外墙、技术表写Plaster Surface，水性木器也未与具体产品闭合，因此不正式新增NLH860或NL8260/1201匹配。铝漆具体技术表Metal、矿物松节油稀释与金属底漆配套支持ELO涂料配方评估；页面通用墙面用途文字不搬作道路、墙面或我方性能保证。无采购、相容、防腐寿命、节约、认证或我方现场施工断言；不猜WhatsApp/联系人。"
+  },
+  "contact": {
+    "label": "官网公开通用业务邮箱、电话及联系页；采购负责人未核实",
+    "email": "contact@baronpaints.com",
+    "phone": "+91 99244 43684",
+    "contactUrl": "https://www.baronpaints.com/contact"
+  },
+  "source": {
+    "label": "Baron own Mahotsav Aluminum Paint metal-coating technical page",
+    "url": "https://www.baronpaints.com/industrial-products/paints/mahotsav-aluminum-paint"
+  },
+  "companyEvidence": {
+    "applicationLayer": "tds-verified",
+    "applicationId": "coatings",
+    "statement": "官网明确制造装饰/工业涂料，并有供内部使用的树脂厂；实际Mahotsav Aluminum Paint产品页列清漆基料、金属基材、通用稀释剂及配套Ten Premium Red Oxide Metal Primer。",
+    "sourceName": "Baron own coating manufacture, captive resin plant and actual metal coating product",
+    "sourceUrl": "https://www.baronpaints.com/industrial-products/paints/mahotsav-aluminum-paint",
+    "verifiedAt": "2026-12-05"
+  },
+  "profile": {
+    "website": "https://www.baronpaints.com/",
+    "contactPage": "https://www.baronpaints.com/contact",
+    "generalEmail": "contact@baronpaints.com",
+    "generalEmailEvidence": {
+      "company": "Baron Paints",
+      "value": "contact@baronpaints.com",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Baron own About and actual product footers public business channels",
+          "url": "https://www.baronpaints.com/about-us",
+          "summary": "Five actual own business HTML footers publish contact@baronpaints.com,+919924443684 and Plot374 Manjusar address; general business routes, not a named purchaser or tested communication."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "generalPhone": "+91 99244 43684",
+    "generalPhoneEvidence": {
+      "company": "Baron Paints",
+      "value": "+91 99244 43684",
+      "kind": "general",
+      "publicBusiness": true,
+      "sources": [
+        {
+          "label": "Baron own About and actual product footers public business channels",
+          "url": "https://www.baronpaints.com/about-us",
+          "summary": "Five actual own business HTML footers publish contact@baronpaints.com,+919924443684 and Plot374 Manjusar address; general business routes, not a named purchaser or tested communication."
+        }
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    "contacts": [],
+    "departmentEmails": [],
+    "sources": [
+      {
+        "label": "Baron actual own business/product evidence",
+        "url": "https://www.baronpaints.com/about-us"
+      },
+      {
+        "label": "Baron actual own business/product evidence",
+        "url": "https://www.baronpaints.com/decorative-products/wood-surface"
+      },
+      {
+        "label": "Baron actual own business/product evidence",
+        "url": "https://www.baronpaints.com/industrial-products/paints"
+      },
+      {
+        "label": "Baron actual own business/product evidence",
+        "url": "https://www.baronpaints.com/industrial-products/paints/mahotsav-road-marking-paint-water-thinable"
+      },
+      {
+        "label": "Baron actual own business/product evidence",
+        "url": "https://www.baronpaints.com/industrial-products/paints/mahotsav-aluminum-paint"
+      }
+    ],
+    "address": "Company disclosed business address:Plot No.374,GIDC,Manjusar,Ta.Savli,Vadodara,Gujarat,India。业务地址和自用树脂厂为官网自述，未实地核厂/查股权；地图20.5937,78.9629仅印度国家级示意，非Vadodara/Manjusar或厂门定位。"
+  },
+  "outreachDraft": {
+    "format": "brief-introduction-20261127",
+    "companyId": "baron-paints-manjusar",
+    "productId": "elo",
+    "subject": "epoxidized linseed oil (ELO) — a brief introduction",
+    "body": "Hi Baron Paints Team,\n\nYour Mahotsav Aluminum Paint is a varnish-based finish specified for metal substrates.\n\nI'm Zhiwu from Ningbo Neon Lion Technology Co., Ltd. We supply ELO, an epoxy-functional additive for formulation-dependent flexibility trials.\n\nWould your technical or sourcing team review its TDS for an initial evaluation?\n\nIf you don't handle raw-material evaluation, could you point me to the right person?\n\nBest regards,\nZhiwu\nNingbo Neon Lion Technology Co., Ltd.\nEmail: zhiwu@neonlion.cn",
+    "companyFact": "Your Mahotsav Aluminum Paint is a varnish-based finish specified for metal substrates.",
+    "evidenceUrl": "https://www.baronpaints.com/industrial-products/paints/mahotsav-aluminum-paint",
+    "verifiedAt": "2026-12-05",
+    "bodyWordCount": 73
+  }
+}
 ]).map(lead => verifiedAdditionalWaterborneMatches[lead.id] ? {...lead, productMatches:verifiedAdditionalWaterborneMatches[lead.id]} : lead)
